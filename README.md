@@ -72,21 +72,42 @@ src/
 
 ## The screening model
 
-The questionnaire and scoring live in **`src/data/chapronScore.js`**. It is
-adapted from:
+The questionnaire and scoring live in **`src/data/chapronScore.js`** and
+implement the **exact published "Score 1"** from:
 
 > Chapron C, et al. *A new validated screening method for endometriosis
 > diagnosis based on patient questionnaires.* eClinicalMedicine. 2022;44:101263.
 
-That study validated three score thresholds for identifying risk populations
-(low `< 11`, high `>= 18`, very high `>= 25`). The per-item point weights in this
-repo are a **transparent, clinically-informed approximation** of the same
-markers (severe primary dysmenorrhea, absenteeism, NSAID-resistant pain, oral
-contraceptives prescribed for dysmenorrhea, deep dyspareunia, non-menstrual
-pelvic pain, cyclic GI/urinary symptoms, family history, etc.), scaled so the
-published thresholds remain meaningful — they are **not** the study's exact
-proprietary regression coefficients. A clinical team can drop the exact
-coefficients into that single file without touching any UI code.
+In that study each predictor is dichotomized (0/1), the logistic-regression β
+coefficients are rounded and multiplied by ten, and the results are summed:
+
+```
+Score 1 = family history of endometriosis   × 14
+        + VAS GI symptoms ≥ 5               × 14
+        + VAS urinary tract symptoms ≥ 1    × 12
+        + VAS dysmenorrhea ≥ 6              × 11
+        + BMI < 22                          ×  7
+        + primary infertility              ×  6
+        + VAS deep dyspareunia ≥ 3          ×  6
+        + regular cycles < 28 days         ×  4      (max 74)
+```
+
+Validated risk thresholds: low `< 11` (sensitivity 91%), high `>= 18`
+(specificity 75%, sensitivity 73%), very high `>= 25` (specificity 91%);
+C-index 0.81 with internal and external validation. The file also documents the
+5-variable "Score 2" variant for reference.
+
+**Why Chapron?** A review of patient-completed endometriosis questionnaires
+(see the uploaded deep-research report) ranks the 2022 Chapron score as the best
+overall choice — it has the strongest evidence package (surgical/histologic
+reference standard, internal *and* external validation). The Fauconnier tool is
+numerically stronger for extreme rule-in/rule-out but rests on a smaller,
+more bias-prone dataset; the 2026 SAFE score is promising for adolescents but
+too new. No questionnaire is validated for routine primary-care screening, so
+this is a **risk-stratification aid, not a diagnostic test**.
+
+> ⚠️ Score 1 was derived in a specialist surgical population under ~42, so
+> real-world accuracy in a broad self-screening setting will be lower.
 
 ## Before going to production
 

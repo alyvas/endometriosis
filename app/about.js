@@ -17,15 +17,17 @@ export default function About() {
 
       <Card style={styles.card}>
         <Text style={styles.p}>
-          This tool is based on the questionnaire-based endometriosis screening approach
-          described by Chapron and colleagues. Their research showed that answers to a set
-          of symptom and history questions can identify people who are more likely to have
-          endometriosis and who may benefit from specialist evaluation.
+          This tool implements the questionnaire-based endometriosis screening score
+          (“Score 1”) published by Chapron and colleagues. Their research showed that
+          answers to a set of symptom and history questions can identify people who are
+          more likely to have endometriosis and who may benefit from specialist evaluation.
         </Text>
         <Text style={styles.p}>
-          You answer {QUESTIONS.length} questions about menstrual pain, pelvic pain,
-          cyclic symptoms, and personal and family history. Each answer contributes points,
-          and the total (out of {MAX_SCORE}) places you into a likelihood band.
+          You answer {QUESTIONS.length} questions covering menstrual pain, deep pain with
+          sex, cyclic gut and urinary symptoms, cycle length, fertility history, family
+          history, and BMI. Each item contributes the study’s published points when it
+          crosses the study’s threshold, and the total (out of {MAX_SCORE}) places you into
+          a likelihood band.
         </Text>
       </Card>
 
@@ -44,10 +46,11 @@ export default function About() {
           <Text style={styles.bandName}>Much higher likelihood</Text> — {THRESHOLDS.veryHigh} or more
         </Text>
         <Text style={styles.pSmall}>
-          The thresholds ({THRESHOLDS.low} / {THRESHOLDS.high} / {THRESHOLDS.veryHigh}) come
-          from the validated screening study. The point weights used here are a transparent
-          approximation of the study’s markers, scaled to those thresholds; they are not the
-          study’s exact proprietary coefficients.
+          The thresholds ({THRESHOLDS.low} / {THRESHOLDS.high} / {THRESHOLDS.veryHigh}) and the
+          per-item points are taken directly from the published, internally- and
+          externally-validated Score 1 (C-index 0.81). Note the score was developed in a
+          specialist surgical population, so its accuracy in a general, self-screening setting
+          is expected to be lower — treat the result as a risk estimate, not a diagnosis.
         </Text>
       </Card>
 

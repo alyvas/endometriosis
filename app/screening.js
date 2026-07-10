@@ -10,6 +10,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, PrimaryButton, SectionLabel } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
+import { BmiInput } from '../src/components/BmiInput';
 import { colors, spacing, radius, font } from '../src/theme';
 import { QUESTIONS } from '../src/data/chapronScore';
 import { useScreening } from '../src/state/ScreeningContext';
@@ -72,29 +73,38 @@ export default function Screening() {
               <Card key={q.id} style={styles.qCard}>
                 <Text style={styles.qText}>{q.text}</Text>
                 {q.help ? <Text style={styles.qHelp}>{q.help}</Text> : null}
-                <View style={styles.options}>
-                  {q.options.map((opt) => {
-                    const selected = answers[q.id] === opt.value;
-                    return (
-                      <Pressable
-                        key={opt.value}
-                        onPress={() => setAnswer(q.id, opt.value)}
-                        style={[styles.option, selected && styles.optionSelected]}
-                        accessibilityRole="radio"
-                        accessibilityState={{ selected }}
-                      >
-                        <View style={[styles.radio, selected && styles.radioSelected]}>
-                          {selected ? <View style={styles.radioDot} /> : null}
-                        </View>
-                        <Text
-                          style={[styles.optionText, selected && styles.optionTextSelected]}
+                {q.type === 'bmi' ? (
+                  <View style={styles.options}>
+                    <BmiInput
+                      value={answers[q.id]}
+                      onResolve={(v) => setAnswer(q.id, v)}
+                    />
+                  </View>
+                ) : (
+                  <View style={styles.options}>
+                    {q.options.map((opt) => {
+                      const selected = answers[q.id] === opt.value;
+                      return (
+                        <Pressable
+                          key={opt.value}
+                          onPress={() => setAnswer(q.id, opt.value)}
+                          style={[styles.option, selected && styles.optionSelected]}
+                          accessibilityRole="radio"
+                          accessibilityState={{ selected }}
                         >
-                          {opt.label}
-                        </Text>
-                      </Pressable>
-                    );
-                  })}
-                </View>
+                          <View style={[styles.radio, selected && styles.radioSelected]}>
+                            {selected ? <View style={styles.radioDot} /> : null}
+                          </View>
+                          <Text
+                            style={[styles.optionText, selected && styles.optionTextSelected]}
+                          >
+                            {opt.label}
+                          </Text>
+                        </Pressable>
+                      );
+                    })}
+                  </View>
+                )}
               </Card>
             ))}
           </View>
