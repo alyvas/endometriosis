@@ -5,14 +5,17 @@ const ScreeningContext = createContext(null);
 
 export function ScreeningProvider({ children }) {
   const [answers, setAnswers] = useState({});
+  const [age, setAge] = useState('');
   const [result, setResult] = useState(null);
 
   const value = useMemo(
     () => ({
       answers,
+      age,
       result,
       setAnswer: (id, optionValue) =>
         setAnswers((prev) => ({ ...prev, [id]: optionValue })),
+      setAge,
       submit: () => {
         const r = computeScore(answers);
         setResult(r);
@@ -20,10 +23,11 @@ export function ScreeningProvider({ children }) {
       },
       reset: () => {
         setAnswers({});
+        setAge('');
         setResult(null);
       },
     }),
-    [answers, result]
+    [answers, age, result]
   );
 
   return <ScreeningContext.Provider value={value}>{children}</ScreeningContext.Provider>;

@@ -64,6 +64,31 @@ export default function About() {
         </Text>
       </Card>
 
+      <Card style={styles.card}>
+        <Text style={styles.h2}>Other screening tools</Text>
+        <Text style={styles.p}>
+          Chapron isn’t the only endometriosis questionnaire. We chose it because it has the
+          strongest overall evidence (a surgical/histologic reference standard with internal
+          and external validation). A few others are worth knowing about:
+        </Text>
+        <Text style={styles.toolName}>Fauconnier questionnaire</Text>
+        <Text style={styles.pSmall}>
+          A 21-item self-report tool with very strong rule-in/rule-out numbers, but built on a
+          smaller, more bias-prone sample without the same external validation.
+        </Text>
+        <Text style={styles.toolName}>SAFE score (2026)</Text>
+        <Text style={styles.pSmall}>
+          A newer 6-factor tool designed for adolescents and young adults — a promising fit
+          for a group the adult scores were never validated in, but still very new.
+        </Text>
+        <Text style={styles.pSmall}>
+          These use published statistical models whose exact coefficients we don’t yet have on
+          hand, so we haven’t added them. They can be layered in later without changing how
+          this app works — for example, running a second tool as a confidence check, or using
+          an age-appropriate tool for younger users.
+        </Text>
+      </Card>
+
       <Disclaimer variant="block" />
 
       <Text style={styles.citation}>Reference: {CITATION}</Text>
@@ -85,6 +110,12 @@ const styles = StyleSheet.create({
   card: { gap: spacing.md },
   p: { color: colors.textMuted, fontSize: font.small, lineHeight: 22 },
   pSmall: { color: colors.textFaint, fontSize: font.tiny, lineHeight: 18, marginTop: spacing.sm },
+  toolName: {
+    color: colors.text,
+    fontSize: font.small,
+    fontWeight: '800',
+    marginTop: spacing.md,
+  },
   bandRow: { color: colors.textMuted, fontSize: font.small, lineHeight: 24 },
   bandName: { color: colors.text, fontWeight: '800' },
   citation: {

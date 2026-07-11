@@ -207,6 +207,68 @@ export const RISK_LEVELS = {
   },
 };
 
+// Short labels for the per-factor breakdown shown on the results screen.
+export const FACTOR_LABELS = {
+  familyHistory: 'Family history of endometriosis',
+  giSymptoms: 'Cyclic gut symptoms (VAS ≥ 5)',
+  urinarySymptoms: 'Cyclic urinary symptoms',
+  dysmenorrhea: 'Severe menstrual pain (VAS ≥ 6)',
+  bmi: 'BMI under 22',
+  infertility: 'Primary infertility',
+  dyspareunia: 'Deep pain with sex (VAS ≥ 3)',
+  cycleLength: 'Regular cycles under 28 days',
+};
+
+/**
+ * Per-factor breakdown of the score, sorted by each factor's maximum weight.
+ * @returns {Array<{id, label, points, max, active, answered}>}
+ */
+export function getContributions(answers) {
+  return QUESTIONS.map((q) => {
+    const value = answers?.[q.id];
+    const opt = q.options.find((o) => o.value === value);
+    const points = opt ? opt.points : 0;
+    const max = Math.max(...q.options.map((o) => o.points));
+    return {
+      id: q.id,
+      label: FACTOR_LABELS[q.id] || q.section,
+      points,
+      max,
+      active: points > 0,
+      answered: value !== undefined && value !== null,
+    };
+  }).sort((a, b) => b.max - a.max);
+}
+
+/**
+ * Applicability caveat based on the user's age relative to the study
+ * population (symptomatic patients under ~42; not validated in adolescents).
+ * @returns {{tone:'warn'|'info', text:string}|null}
+ */
+export function applicabilityNote(age) {
+  const a = parseInt(age, 10);
+  if (!a || Number.isNaN(a)) return null;
+  if (a < 18) {
+    return {
+      tone: 'warn',
+      text:
+        'This score was developed and validated in adults. It has not been validated in ' +
+        'people under 18, and adolescent endometriosis can present differently. Please ' +
+        'discuss your symptoms with an adolescent gynecology provider, and treat this ' +
+        'result as general information only.',
+    };
+  }
+  if (a > 42) {
+    return {
+      tone: 'info',
+      text:
+        'This score was derived mainly in patients under about 42. If you are older, ' +
+        'interpret the result with extra caution and discuss it with your provider.',
+    };
+  }
+  return null;
+}
+
 /**
  * Compute BMI from height/weight in either unit system.
  * @returns {number|null} BMI, or null if inputs are incomplete/invalid.

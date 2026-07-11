@@ -5,6 +5,7 @@ import {
   ScrollView,
   StyleSheet,
   Pressable,
+  TextInput,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -18,7 +19,7 @@ import { useScreening } from '../src/state/ScreeningContext';
 export default function Screening() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { answers, setAnswer, submit } = useScreening();
+  const { answers, age, setAnswer, setAge, submit } = useScreening();
   const scrollRef = useRef(null);
 
   const answeredCount = useMemo(
@@ -65,6 +66,26 @@ export default function Screening() {
         </Text>
 
         <Disclaimer variant="banner" style={{ marginBottom: spacing.md }} />
+
+        <Card style={styles.qCard}>
+          <SectionLabel>About you</SectionLabel>
+          <Text style={styles.qText}>How old are you?</Text>
+          <Text style={styles.qHelp}>
+            Optional. This isn’t part of the score — it only helps us tell you how well the
+            score applies to your age group.
+          </Text>
+          <TextInput
+            value={age}
+            onChangeText={(t) => setAge(t.replace(/[^0-9]/g, '').slice(0, 2))}
+            placeholder="e.g. 29"
+            placeholderTextColor={colors.textFaint}
+            keyboardType="number-pad"
+            inputMode="numeric"
+            maxLength={2}
+            style={styles.ageInput}
+            accessibilityLabel="Age in years"
+          />
+        </Card>
 
         {sections.map(([section, qs]) => (
           <View key={section} style={styles.section}>
@@ -170,6 +191,18 @@ const styles = StyleSheet.create({
     color: colors.textMuted,
     fontSize: font.small,
     lineHeight: 19,
+  },
+  ageInput: {
+    marginTop: spacing.sm,
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: radius.md,
+    paddingVertical: 12,
+    paddingHorizontal: spacing.md,
+    fontSize: font.body,
+    color: colors.text,
+    backgroundColor: colors.surface,
+    maxWidth: 140,
   },
   options: {
     marginTop: spacing.sm,

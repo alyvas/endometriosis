@@ -6,13 +6,13 @@ import { Card, PrimaryButton, SecondaryButton } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { RiskMeter, levelStyle } from '../src/components/RiskMeter';
 import { colors, spacing, radius, font } from '../src/theme';
-import { CITATION } from '../src/data/chapronScore';
+import { CITATION, getContributions, applicabilityNote } from '../src/data/chapronScore';
 import { useScreening } from '../src/state/ScreeningContext';
 
 export default function Results() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { result, reset } = useScreening();
+  const { result, answers, age, reset } = useScreening();
 
   if (!result) {
     return (
@@ -26,6 +26,9 @@ export default function Results() {
   }
 
   const ls = levelStyle(result.levelKey);
+  const contributions = getContributions(answers);
+  const activeFactors = contributions.filter((c) => c.active);
+  const note = applicabilityNote(age);
 
   const retake = () => {
     reset();
@@ -49,6 +52,41 @@ export default function Results() {
         <RiskMeter score={result.score} levelKey={result.levelKey} />
         <Text style={styles.headline}>{result.level.headline}</Text>
         <Text style={styles.body}>{result.level.body}</Text>
+      </Card>
+
+      {note ? (
+        <View style={[styles.noteBox, note.tone === 'warn' ? styles.noteWarn : styles.noteInfo]}>
+          <Text style={[styles.noteText, note.tone === 'warn' ? styles.noteTextWarn : styles.noteTextInfo]}>
+            {note.text}
+          </Text>
+        </View>
+      ) : null}
+
+      <Card style={styles.breakdownCard}>
+        <Text style={styles.breakdownTitle}>What contributed to your score</Text>
+        {activeFactors.length === 0 ? (
+          <Text style={styles.breakdownEmpty}>
+            None of the scored factors were present in your answers.
+          </Text>
+        ) : (
+          activeFactors.map((c) => (
+            <View key={c.id} style={styles.factorRow}>
+              <Text style={styles.factorLabel}>{c.label}</Text>
+              <Text style={[styles.factorPoints, { color: ls.color }]}>+{c.points}</Text>
+            </View>
+          ))
+        )}
+        <View style={styles.factorDivider} />
+        <View style={styles.factorRow}>
+          <Text style={styles.factorTotalLabel}>Total</Text>
+          <Text style={styles.factorTotal}>
+            {result.score} / {result.maxScore}
+          </Text>
+        </View>
+        <Text style={styles.breakdownNote}>
+          Each factor adds fixed points from the validated model only when it crosses the
+          study’s threshold. Factors you left blank were counted as 0.
+        </Text>
       </Card>
 
       <Disclaimer variant="block" />
@@ -127,6 +165,73 @@ const styles = StyleSheet.create({
     color: colors.textMuted,
     fontSize: font.small,
     lineHeight: 22,
+  },
+  noteBox: {
+    borderRadius: radius.lg,
+    borderWidth: 1,
+    padding: spacing.lg,
+  },
+  noteWarn: {
+    backgroundColor: colors.riskVeryHighBg,
+    borderColor: colors.riskVeryHigh,
+  },
+  noteInfo: {
+    backgroundColor: colors.warningBg,
+    borderColor: colors.warningBorder,
+  },
+  noteText: { fontSize: font.small, lineHeight: 21, fontWeight: '600' },
+  noteTextWarn: { color: colors.riskVeryHigh },
+  noteTextInfo: { color: colors.warningText },
+  breakdownCard: {
+    gap: spacing.sm,
+  },
+  breakdownTitle: {
+    color: colors.text,
+    fontSize: font.h3,
+    fontWeight: '800',
+    marginBottom: spacing.xs,
+  },
+  breakdownEmpty: {
+    color: colors.textMuted,
+    fontSize: font.small,
+    lineHeight: 21,
+  },
+  factorRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 5,
+  },
+  factorLabel: {
+    color: colors.text,
+    fontSize: font.small,
+    flex: 1,
+    paddingRight: spacing.md,
+  },
+  factorPoints: {
+    fontSize: font.body,
+    fontWeight: '800',
+  },
+  factorDivider: {
+    height: 1,
+    backgroundColor: colors.border,
+    marginVertical: spacing.xs,
+  },
+  factorTotalLabel: {
+    color: colors.text,
+    fontSize: font.body,
+    fontWeight: '800',
+  },
+  factorTotal: {
+    color: colors.text,
+    fontSize: font.body,
+    fontWeight: '800',
+  },
+  breakdownNote: {
+    color: colors.textFaint,
+    fontSize: font.tiny,
+    lineHeight: 17,
+    marginTop: spacing.sm,
   },
   nextCard: {
     gap: spacing.sm,
