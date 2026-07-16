@@ -1,5 +1,5 @@
 import React from 'react';
-import { Text, View, ScrollView, StyleSheet } from 'react-native';
+import { Text, View, ScrollView, StyleSheet, Pressable } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, PrimaryButton, SecondaryButton } from '../src/components/ui';
@@ -59,6 +59,11 @@ export default function Results() {
           <Text style={[styles.noteText, note.tone === 'warn' ? styles.noteTextWarn : styles.noteTextInfo]}>
             {note.text}
           </Text>
+          {note.tone === 'warn' ? (
+            <Pressable onPress={() => router.push('/safe')} style={styles.noteLinkBtn}>
+              <Text style={styles.noteLinkText}>Try the teen &amp; young adult version →</Text>
+            </Pressable>
+          ) : null}
         </View>
       ) : null}
 
@@ -182,6 +187,8 @@ const styles = StyleSheet.create({
   noteText: { fontSize: font.small, lineHeight: 21, fontWeight: '600' },
   noteTextWarn: { color: colors.riskVeryHigh },
   noteTextInfo: { color: colors.warningText },
+  noteLinkBtn: { marginTop: spacing.md },
+  noteLinkText: { color: colors.riskVeryHigh, fontWeight: '800', fontSize: font.small },
   breakdownCard: {
     gap: spacing.sm,
   },

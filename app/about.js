@@ -65,27 +65,29 @@ export default function About() {
       </Card>
 
       <Card style={styles.card}>
-        <Text style={styles.h2}>Other screening tools</Text>
+        <Text style={styles.h2}>The two scores in this app</Text>
         <Text style={styles.p}>
-          Chapron isn’t the only endometriosis questionnaire. We chose it because it has the
-          strongest overall evidence (a surgical/histologic reference standard with internal
-          and external validation). A few others are worth knowing about:
+          This app includes two validated, exactly-implemented scores and routes you by age:
         </Text>
+        <Text style={styles.toolName}>Chapron score — adults</Text>
+        <Text style={styles.pSmall}>
+          The 8-factor score above (C-index 0.81), the best-validated adult tool, with a
+          surgical/histologic reference standard and internal + external validation.
+        </Text>
+        <Text style={styles.toolName}>SAFE score — teens & young adults</Text>
+        <Text style={styles.pSmall}>
+          A 6-factor score (each factor 1 point; 2 or more suggests a referral conversation)
+          built specifically for adolescents and young adults — the group the adult scores were
+          never validated in. Note its modest sensitivity: a low score does not rule
+          endometriosis out.
+        </Text>
+        <Text style={styles.h2}>Not yet included</Text>
         <Text style={styles.toolName}>Fauconnier questionnaire</Text>
         <Text style={styles.pSmall}>
-          A 21-item self-report tool with very strong rule-in/rule-out numbers, but built on a
-          smaller, more bias-prone sample without the same external validation.
-        </Text>
-        <Text style={styles.toolName}>SAFE score (2026)</Text>
-        <Text style={styles.pSmall}>
-          A newer 6-factor tool designed for adolescents and young adults — a promising fit
-          for a group the adult scores were never validated in, but still very new.
-        </Text>
-        <Text style={styles.pSmall}>
-          These use published statistical models whose exact coefficients we don’t yet have on
-          hand, so we haven’t added them. They can be layered in later without changing how
-          this app works — for example, running a second tool as a confidence check, or using
-          an age-appropriate tool for younger users.
+          A 21-item tool with very strong rule-in/rule-out numbers. It uses a logistic model
+          whose exact coefficients live in an online supplement we don’t yet have, so we have
+          not implemented it rather than approximate it. It can be added later as a second
+          “confidence check” without changing how this app works.
         </Text>
       </Card>
 

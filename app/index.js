@@ -32,9 +32,13 @@ export default function Home() {
         <Text style={styles.ctaTitle}>Symptom screening</Text>
         <Text style={styles.ctaBody}>
           {QUESTIONS.length} quick questions (about 3 minutes). Get a risk estimate and
-          guidance on what to do next.
+          guidance on what to do next. Two versions, based on validated screening scores:
         </Text>
-        <PrimaryButton title="Start the screening" onPress={() => router.push('/screening')} />
+        <PrimaryButton title="Adult check (Chapron)" onPress={() => router.push('/screening')} />
+        <SecondaryButton title="Teen & young adult check (SAFE)" onPress={() => router.push('/safe')} />
+        <Text style={styles.ctaHint}>
+          Under about 20? The teen &amp; young adult version was built for your age group.
+        </Text>
       </Card>
 
       <Card style={styles.ctaCard}>
@@ -106,6 +110,13 @@ const styles = StyleSheet.create({
     color: colors.textMuted,
     fontSize: font.small,
     lineHeight: 21,
+  },
+  ctaHint: {
+    color: colors.textFaint,
+    fontSize: font.tiny,
+    lineHeight: 17,
+    textAlign: 'center',
+    marginTop: spacing.xs,
   },
   linksRow: {
     flexDirection: 'row',

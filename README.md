@@ -97,17 +97,34 @@ Validated risk thresholds: low `< 11` (sensitivity 91%), high `>= 18`
 C-index 0.81 with internal and external validation. The file also documents the
 5-variable "Score 2" variant for reference.
 
-**Why Chapron?** A review of patient-completed endometriosis questionnaires
-(see the uploaded deep-research report) ranks the 2022 Chapron score as the best
-overall choice — it has the strongest evidence package (surgical/histologic
-reference standard, internal *and* external validation). The Fauconnier tool is
-numerically stronger for extreme rule-in/rule-out but rests on a smaller,
-more bias-prone dataset; the 2026 SAFE score is promising for adolescents but
-too new. No questionnaire is validated for routine primary-care screening, so
-this is a **risk-stratification aid, not a diagnostic test**.
+### Two scores, routed by age
 
-> ⚠️ Score 1 was derived in a specialist surgical population under ~42, so
-> real-world accuracy in a broad self-screening setting will be lower.
+The app now implements **two** exactly-reproduced, validated scores and routes
+users by age:
+
+- **Chapron Score 1 — adults** (`src/data/chapronScore.js`), described above.
+- **SAFE score — teens & young adults** (`src/data/safeScore.js`), from
+  *"Development of an early prediction model for endometriosis risk: the
+  simplified adolescent factors for endometriosis (SAFE) score,"*
+  eClinicalMedicine 2026 (open access). Six bootstrap-stable factors, each worth
+  1 point (range 0–6); a score **≥ 2** flags a referral conversation. Heavy
+  menstrual flow scores only when reported "yes" — "on contraception" scores 0.
+  Reported performance at ≥2: sensitivity ~60% / specificity ~83% (AUC ~0.79),
+  so a low score does **not** rule endometriosis out.
+
+**Why these two?** A review of patient-completed endometriosis questionnaires
+(the uploaded deep-research report) ranks the 2022 Chapron score as the best
+overall adult choice, and SAFE fills the adolescent gap Chapron doesn't cover.
+The **Fauconnier** tool has strong rule-in/rule-out numbers but its logistic
+coefficients live in an online supplement we don't have, so it is intentionally
+**not implemented** (approximating medical scoring is not acceptable). It can be
+added later as a second "confidence check." No questionnaire is validated for
+routine primary-care screening, so every score here is a **risk-stratification
+aid, not a diagnostic test**.
+
+> ⚠️ Chapron Score 1 was derived in a specialist surgical population under ~42;
+> SAFE has modest sensitivity. Real-world accuracy in broad self-screening is
+> lower than the headline figures.
 
 ## Before going to production
 

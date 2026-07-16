@@ -21,6 +21,7 @@ export default function RootLayout() {
         >
           <Stack.Screen name="index" options={{ title: 'EndoScreen', headerShown: false }} />
           <Stack.Screen name="screening" options={{ title: 'Symptom check' }} />
+          <Stack.Screen name="safe" options={{ title: 'Teen & young adult check' }} />
           <Stack.Screen name="results" options={{ title: 'Your results' }} />
           <Stack.Screen name="find-care" options={{ title: 'Find a specialist' }} />
           <Stack.Screen name="surgeon/[id]" options={{ title: 'Specialist' }} />
