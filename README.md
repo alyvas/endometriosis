@@ -112,15 +112,25 @@ users by age:
   Reported performance at ≥2: sensitivity ~60% / specificity ~83% (AUC ~0.79),
   so a low score does **not** rule endometriosis out.
 
-**Why these two?** A review of patient-completed endometriosis questionnaires
+- **Fauconnier check — detailed second opinion** (`src/data/fauconnierScore.js`),
+  from *"Early identification of women with endometriosis by means of a simple
+  patient-completed questionnaire screening tool,"* Fertility & Sterility 2021.
+  The 21-item ENDOPAIN-4D short form feeds the paper's exact logistic model
+  (intercept −7.11592, age coefficient 0.07954, and the 21 per-item coefficients
+  from Supplemental Table 2). It outputs a predicted probability and applies the
+  validated rules: **p < 0.11** rule-out (Se 98.1%), **p ≥ 0.83** rule-in
+  (Sp 98.0%), intermediate between. Offered as a confidence check from the
+  Chapron result. (Scoring math is exact; the patient-facing item wording is
+  written from the published abridged descriptors — license the verbatim
+  ENDOPAIN-4D wording for production.)
+
+**Why these three?** A review of patient-completed endometriosis questionnaires
 (the uploaded deep-research report) ranks the 2022 Chapron score as the best
-overall adult choice, and SAFE fills the adolescent gap Chapron doesn't cover.
-The **Fauconnier** tool has strong rule-in/rule-out numbers but its logistic
-coefficients live in an online supplement we don't have, so it is intentionally
-**not implemented** (approximating medical scoring is not acceptable). It can be
-added later as a second "confidence check." No questionnaire is validated for
-routine primary-care screening, so every score here is a **risk-stratification
-aid, not a diagnostic test**.
+overall adult choice; SAFE fills the adolescent gap Chapron doesn't cover; and
+Fauconnier's high-specificity rule-in / high-sensitivity rule-out make it a
+strong second opinion. No questionnaire is validated for routine primary-care
+screening, so every score here is a **risk-stratification aid, not a diagnostic
+test**.
 
 > ⚠️ Chapron Score 1 was derived in a specialist surgical population under ~42;
 > SAFE has modest sensitivity. Real-world accuracy in broad self-screening is

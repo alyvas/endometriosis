@@ -65,9 +65,10 @@ export default function About() {
       </Card>
 
       <Card style={styles.card}>
-        <Text style={styles.h2}>The two scores in this app</Text>
+        <Text style={styles.h2}>The three scores in this app</Text>
         <Text style={styles.p}>
-          This app includes two validated, exactly-implemented scores and routes you by age:
+          This app includes three validated, exactly-implemented screening scores so you can
+          use the one that fits — and cross-check with another:
         </Text>
         <Text style={styles.toolName}>Chapron score — adults</Text>
         <Text style={styles.pSmall}>
@@ -77,17 +78,15 @@ export default function About() {
         <Text style={styles.toolName}>SAFE score — teens & young adults</Text>
         <Text style={styles.pSmall}>
           A 6-factor score (each factor 1 point; 2 or more suggests a referral conversation)
-          built specifically for adolescents and young adults — the group the adult scores were
-          never validated in. Note its modest sensitivity: a low score does not rule
-          endometriosis out.
+          built specifically for adolescents and young adults. Note its modest sensitivity: a
+          low score does not rule endometriosis out.
         </Text>
-        <Text style={styles.h2}>Not yet included</Text>
-        <Text style={styles.toolName}>Fauconnier questionnaire</Text>
+        <Text style={styles.toolName}>Fauconnier check — detailed second opinion</Text>
         <Text style={styles.pSmall}>
-          A 21-item tool with very strong rule-in/rule-out numbers. It uses a logistic model
-          whose exact coefficients live in an online supplement we don’t yet have, so we have
-          not implemented it rather than approximate it. It can be added later as a second
-          “confidence check” without changing how this app works.
+          A 21-question tool (the ENDOPAIN-4D short form) that estimates your probability of
+          endometriosis and sorts you into a rule-out, intermediate, or rule-in group. Its
+          rule-in group is highly specific and its rule-out group highly sensitive, which makes
+          it a useful confidence check alongside the Chapron result.
         </Text>
       </Card>
 

@@ -112,6 +112,10 @@ export default function Results() {
           onPress={() => router.push('/find-care')}
           style={{ marginTop: spacing.md }}
         />
+        <SecondaryButton
+          title="Second opinion: detailed 21-question check"
+          onPress={() => router.push('/fauconnier')}
+        />
         <SecondaryButton title="Retake the screening" onPress={retake} />
       </Card>
 

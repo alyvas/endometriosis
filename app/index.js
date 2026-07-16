@@ -36,6 +36,9 @@ export default function Home() {
         </Text>
         <PrimaryButton title="Adult check (Chapron)" onPress={() => router.push('/screening')} />
         <SecondaryButton title="Teen & young adult check (SAFE)" onPress={() => router.push('/safe')} />
+        <Pressable onPress={() => router.push('/fauconnier')} style={styles.tertiaryLink}>
+          <Text style={styles.tertiaryLinkText}>Or take the detailed 21-question check (Fauconnier) →</Text>
+        </Pressable>
         <Text style={styles.ctaHint}>
           Under about 20? The teen &amp; young adult version was built for your age group.
         </Text>
@@ -117,6 +120,16 @@ const styles = StyleSheet.create({
     lineHeight: 17,
     textAlign: 'center',
     marginTop: spacing.xs,
+  },
+  tertiaryLink: {
+    alignItems: 'center',
+    paddingVertical: spacing.xs,
+  },
+  tertiaryLinkText: {
+    color: colors.primary,
+    fontSize: font.small,
+    fontWeight: '700',
+    textAlign: 'center',
   },
   linksRow: {
     flexDirection: 'row',
