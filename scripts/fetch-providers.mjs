@@ -180,8 +180,24 @@ function locationKey(p) {
   return `${(p.address || '').toLowerCase()}|${(p.phone || '').replace(/\D/g, '')}`;
 }
 
+// Route fetch through an HTTP(S) proxy when one is configured (e.g. a sandbox
+// egress proxy). Node's built-in fetch ignores HTTP(S)_PROXY, so we wire up an
+// undici ProxyAgent. No-op on a normal machine with direct egress.
+async function configureProxy() {
+  const proxy = process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY;
+  if (!proxy) return;
+  try {
+    const { setGlobalDispatcher, ProxyAgent } = await import('undici');
+    setGlobalDispatcher(new ProxyAgent(proxy));
+    console.log(`[proxy] routing requests through ${proxy}`);
+  } catch {
+    console.warn('[proxy] HTTPS_PROXY is set but "undici" is not installed; direct fetch may be blocked.');
+  }
+}
+
 // ---------- main ----------
 async function main() {
+  await configureProxy();
   const curated = readJson(CURATED_PATH, []);
   const curatedById = new Map(curated.map((c) => [String(c.id), c]));
   const cache = readJson(CACHE_PATH, { providers: {} });
