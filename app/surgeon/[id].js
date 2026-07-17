@@ -21,7 +21,11 @@ export default function SurgeonDetail() {
     return (
       <View style={styles.empty}>
         <Text style={styles.emptyText}>Specialist not found.</Text>
-        <Pressable onPress={() => router.replace('/find-care')}>
+        <Pressable
+          onPress={() => router.replace('/find-care')}
+          accessibilityRole="button"
+          accessibilityLabel="Back to search"
+        >
           <Text style={styles.link}>Back to search</Text>
         </Pressable>
       </View>
@@ -49,23 +53,42 @@ export default function SurgeonDetail() {
       <Card style={styles.infoCard}>
         <Text style={styles.infoLabel}>Location</Text>
         <Text style={styles.infoValue}>{surgeon.address}</Text>
-        <Pressable onPress={() => openUrl(mapsUrl)} style={styles.actionRow}>
+        <Pressable
+          onPress={() => openUrl(mapsUrl)}
+          style={styles.actionRow}
+          accessibilityRole="button"
+          accessibilityLabel={`Open ${surgeon.name}'s location in maps`}
+        >
           <Text style={styles.actionText}>Open in maps</Text>
         </Pressable>
 
-        <View style={styles.divider} />
+        {surgeon.phone ? (
+          <>
+            <View style={styles.divider} />
+            <Text style={styles.infoLabel}>Phone</Text>
+            <Pressable
+              onPress={() => openUrl(`tel:${surgeon.phone.replace(/[^0-9]/g, '')}`)}
+              accessibilityRole="button"
+              accessibilityLabel={`Call ${surgeon.name} at ${surgeon.phone}`}
+            >
+              <Text style={styles.infoLink}>{surgeon.phone}</Text>
+            </Pressable>
+          </>
+        ) : null}
 
-        <Text style={styles.infoLabel}>Phone</Text>
-        <Pressable onPress={() => openUrl(`tel:${surgeon.phone.replace(/[^0-9]/g, '')}`)}>
-          <Text style={styles.infoLink}>{surgeon.phone}</Text>
-        </Pressable>
-
-        <View style={styles.divider} />
-
-        <Text style={styles.infoLabel}>Website</Text>
-        <Pressable onPress={() => openUrl(surgeon.website)}>
-          <Text style={styles.infoLink}>{surgeon.website.replace(/^https?:\/\//, '')}</Text>
-        </Pressable>
+        {surgeon.website ? (
+          <>
+            <View style={styles.divider} />
+            <Text style={styles.infoLabel}>Website</Text>
+            <Pressable
+              onPress={() => openUrl(surgeon.website)}
+              accessibilityRole="button"
+              accessibilityLabel={`Open website for ${surgeon.name}`}
+            >
+              <Text style={styles.infoLink}>{surgeon.website.replace(/^https?:\/\//, '')}</Text>
+            </Pressable>
+          </>
+        ) : null}
       </Card>
 
       <Card style={styles.infoCard}>

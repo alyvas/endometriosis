@@ -6,53 +6,102 @@ import {
   StyleSheet,
   TextInput,
   Pressable,
+  Linking,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, Chip, SectionLabel } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, radius, font } from '../src/theme';
-import { searchSurgeons } from '../src/data/surgeons';
+import { searchSurgeons, US_STATES, stateName } from '../src/data/surgeons';
 import { INSURERS } from '../src/data/insurers';
+
+const openUrl = (url) => Linking.openURL(url).catch(() => {});
+const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;
+
+function StatePicker({ value, onChange }) {
+  const [open, setOpen] = useState(false);
+  const selected = value ? stateName(value) : 'Choose a state';
+  return (
+    <View>
+      <Pressable
+        onPress={() => setOpen((o) => !o)}
+        style={styles.pickerBtn}
+        accessibilityRole="button"
+        accessibilityLabel={`State: ${selected}. Tap to change.`}
+      >
+        <Text style={[styles.pickerText, !value && styles.pickerPlaceholder]}>{selected}</Text>
+        <Text style={styles.pickerCaret}>{open ? '▲' : '▼'}</Text>
+      </Pressable>
+      {open ? (
+        <View style={styles.pickerList}>
+          <ScrollView style={{ maxHeight: 220 }} nestedScrollEnabled keyboardShouldPersistTaps="handled">
+            {value ? (
+              <Pressable
+                onPress={() => { onChange(''); setOpen(false); }}
+                style={styles.pickerRow}
+                accessibilityRole="button"
+              >
+                <Text style={styles.pickerClear}>Clear state</Text>
+              </Pressable>
+            ) : null}
+            {US_STATES.map((s) => (
+              <Pressable
+                key={s.code}
+                onPress={() => { onChange(s.code); setOpen(false); }}
+                style={styles.pickerRow}
+                accessibilityRole="button"
+                accessibilityState={{ selected: value === s.code }}
+              >
+                <Text style={[styles.pickerRowText, value === s.code && styles.pickerRowSelected]}>
+                  {s.name}
+                </Text>
+              </Pressable>
+            ))}
+          </ScrollView>
+        </View>
+      ) : null}
+    </View>
+  );
+}
 
 export default function FindCare() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const [zip, setZip] = useState('');
+  const [state, setState] = useState('');
   const [insurance, setInsurance] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
+  const zipEntered = /^\d{5}$/.test(zip);
+  const canSearch = zipEntered || !!state;
+
   const search = useMemo(
-    () => searchSurgeons({ zip, insurance }),
-    [zip, insurance]
+    () => searchSurgeons({ zip: zipEntered ? zip : '', state, insurance }),
+    [zip, zipEntered, state, insurance]
   );
 
-  const zipEntered = /^\d{5}$/.test(zip);
-  const showResults = submitted;
+  const reset = () => setSubmitted(false);
+  const results = search.results;
 
   return (
     <ScrollView
       style={styles.screen}
-      contentContainerStyle={[
-        styles.content,
-        { paddingBottom: insets.bottom + spacing.xxl },
-      ]}
+      contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + spacing.xxl }]}
       keyboardShouldPersistTaps="handled"
     >
       <Text style={styles.intro}>
-        Search for endometriosis surgeons and specialists. Enter your ZIP code and,
-        optionally, filter by an insurance plan.
+        Find endometriosis specialists. Search by <Text style={styles.bold}>ZIP code</Text> or,
+        if you’re in a rural area, by <Text style={styles.bold}>state</Text> — and optionally
+        filter by insurance.
       </Text>
 
       <Card style={styles.searchCard}>
         <SectionLabel>ZIP code</SectionLabel>
         <TextInput
           value={zip}
-          onChangeText={(t) => {
-            setZip(t.replace(/[^0-9]/g, '').slice(0, 5));
-            setSubmitted(false);
-          }}
-          placeholder="e.g. 10022"
+          onChangeText={(t) => { setZip(t.replace(/[^0-9]/g, '').slice(0, 5)); reset(); }}
+          placeholder="e.g. 44106"
           placeholderTextColor={colors.textFaint}
           keyboardType="number-pad"
           inputMode="numeric"
@@ -60,6 +109,11 @@ export default function FindCare() {
           style={styles.input}
           accessibilityLabel="ZIP code"
         />
+
+        <Text style={styles.orRow}>or</Text>
+
+        <SectionLabel>State</SectionLabel>
+        <StatePicker value={state} onChange={(v) => { setState(v); reset(); }} />
 
         <SectionLabel style={{ marginTop: spacing.md }}>Insurance (optional)</SectionLabel>
         <View style={styles.chips}>
@@ -76,70 +130,111 @@ export default function FindCare() {
 
         <Pressable
           onPress={() => setSubmitted(true)}
-          disabled={!zipEntered}
+          disabled={!canSearch}
           style={({ pressed }) => [
             styles.searchBtn,
-            !zipEntered && styles.searchBtnDisabled,
-            pressed && zipEntered && styles.searchBtnPressed,
+            !canSearch && styles.searchBtnDisabled,
+            pressed && canSearch && styles.searchBtnPressed,
           ]}
+          accessibilityRole="button"
+          accessibilityLabel="Search specialists"
+          accessibilityState={{ disabled: !canSearch }}
         >
           <Text style={styles.searchBtnText}>Search specialists</Text>
         </Pressable>
-        {!zipEntered && zip.length > 0 ? (
-          <Text style={styles.hint}>Enter a 5-digit ZIP code.</Text>
+        {!canSearch && (zip.length > 0 || state) ? (
+          <Text style={styles.hint}>Enter a 5-digit ZIP code or choose a state.</Text>
         ) : null}
       </Card>
 
-      {showResults ? (
+      {submitted ? (
         <View style={styles.results}>
-          {!search.zipRecognized ? (
-            <Card style={styles.noticeCard}>
-              <Text style={styles.noticeText}>
-                We don’t have location data for ZIP {zip} in this demo directory, so
-                results aren’t distance-sorted. In production this would use a full
-                geolocation service.
-              </Text>
-            </Card>
-          ) : search.resolvedZip.approximate ? (
-            <Text style={styles.approxNote}>
-              Showing specialists nearest to the {zip.slice(0, 3)}xx area (approximate).
-            </Text>
-          ) : null}
-
           <Text style={styles.resultCount}>
-            {search.results.length} specialist{search.results.length === 1 ? '' : 's'}
-            {insurance ? ` accepting ${insurance}` : ''}
+            {results.length} specialist{results.length === 1 ? '' : 's'}
+            {search.stateUsed ? ` in ${stateName(search.stateUsed)}` : ''}
+            {insurance ? ` · ${insurance}` : ''}
           </Text>
 
-          {search.results.length === 0 ? (
+          {results.length > 0 ? (
+            <Pressable
+              onPress={() =>
+                router.push({
+                  pathname: '/call-list',
+                  params: { zip: zipEntered ? zip : '', state, insurance },
+                })
+              }
+              style={({ pressed }) => [styles.callListBtn, pressed && styles.searchBtnPressed]}
+              accessibilityRole="button"
+              accessibilityLabel="Make a printable call list of these providers"
+            >
+              <Text style={styles.callListBtnText}>📋  Make a call list</Text>
+            </Pressable>
+          ) : null}
+
+          {results.length === 0 ? (
             <Card>
               <Text style={styles.noticeText}>
-                No specialists matched your filters. Try removing the insurance filter or
-                searching a nearby ZIP code.
+                {search.stateUsed
+                  ? `No verified specialists are listed in ${stateName(search.stateUsed)} yet. This directory is still growing — try a neighboring state, ask your primary care provider for a referral, or ask any specialist about telehealth.`
+                  : 'No specialists matched your filters. Try removing the insurance filter or searching by state.'}
               </Text>
             </Card>
           ) : (
-            search.results.map((s) => (
-              <Pressable key={s.id} onPress={() => router.push(`/surgeon/${s.id}`)}>
-                <Card style={styles.surgeonCard}>
-                  <View style={styles.surgeonHeader}>
-                    <Text style={styles.surgeonName}>{s.name}</Text>
-                    {typeof s.distance === 'number' ? (
-                      <Text style={styles.distance}>{Math.round(s.distance)} mi</Text>
-                    ) : null}
-                  </View>
-                  <Text style={styles.practice}>{s.practice}</Text>
-                  <Text style={styles.specialty}>{s.specialty}</Text>
-                  <Text style={styles.location}>
-                    {s.city}, {s.state} {s.zip}
-                  </Text>
-                  {insurance ? (
-                    <View style={styles.acceptsRow}>
-                      <Text style={styles.acceptsText}>✓ Accepts {insurance}</Text>
-                    </View>
+            results.map((s) => (
+              <Card key={s.id} style={styles.surgeonCard}>
+                <View style={styles.surgeonHeader}>
+                  <Text style={styles.surgeonName}>{s.name}</Text>
+                  {typeof s.distance === 'number' ? (
+                    <Text style={styles.distance}>{Math.round(s.distance)} mi</Text>
                   ) : null}
-                </Card>
-              </Pressable>
+                </View>
+
+                <View style={s.verified ? styles.badgeVerified : styles.badgeUnverified}>
+                  <Text style={s.verified ? styles.badgeVerifiedText : styles.badgeUnverifiedText}>
+                    {s.verified
+                      ? '✓ Verified endometriosis specialist'
+                      : 'General OB/GYN — confirm they treat endometriosis'}
+                  </Text>
+                </View>
+
+                {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
+                <Text style={styles.specialty}>{s.specialty}</Text>
+                <Text style={styles.location}>
+                  {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
+                </Text>
+                {insurance ? <Text style={styles.acceptsText}>✓ Accepts {insurance}</Text> : null}
+
+                <View style={styles.actionRow}>
+                  {s.phone ? (
+                    <Pressable
+                      onPress={() => openUrl(telHref(s.phone))}
+                      style={styles.actionBtn}
+                      accessibilityRole="button"
+                      accessibilityLabel={`Call ${s.name} at ${s.phone}`}
+                    >
+                      <Text style={styles.actionBtnText}>📞 {s.phone}</Text>
+                    </Pressable>
+                  ) : null}
+                  {s.website ? (
+                    <Pressable
+                      onPress={() => openUrl(s.website)}
+                      style={styles.actionBtnAlt}
+                      accessibilityRole="button"
+                      accessibilityLabel={`Open website for ${s.name}`}
+                    >
+                      <Text style={styles.actionBtnAltText}>🌐 Website</Text>
+                    </Pressable>
+                  ) : null}
+                  <Pressable
+                    onPress={() => router.push(`/surgeon/${s.id}`)}
+                    style={styles.actionBtnAlt}
+                    accessibilityRole="button"
+                    accessibilityLabel={`See details for ${s.name}`}
+                  >
+                    <Text style={styles.actionBtnAltText}>Details ›</Text>
+                  </Pressable>
+                </View>
+              </Card>
             ))
           )}
         </View>
@@ -147,8 +242,8 @@ export default function FindCare() {
 
       <Disclaimer variant="banner" style={{ marginTop: spacing.md }} />
       <Text style={styles.dataNote}>
-        Provider listings in this demo are sample data. Always confirm a provider’s
-        credentials and insurance participation directly with their office.
+        Provider listings in this demo are sample data. Always confirm a provider’s credentials
+        and insurance participation directly with their office before booking.
       </Text>
     </ScrollView>
   );
@@ -163,14 +258,9 @@ const styles = StyleSheet.create({
     width: '100%',
     alignSelf: 'center',
   },
-  intro: {
-    color: colors.textMuted,
-    fontSize: font.small,
-    lineHeight: 21,
-  },
-  searchCard: {
-    gap: spacing.xs,
-  },
+  intro: { color: colors.textMuted, fontSize: font.small, lineHeight: 21 },
+  bold: { fontWeight: '800', color: colors.text },
+  searchCard: { gap: spacing.xs },
   input: {
     borderWidth: 1,
     borderColor: colors.border,
@@ -181,12 +271,40 @@ const styles = StyleSheet.create({
     color: colors.text,
     backgroundColor: colors.surface,
   },
-  chips: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    marginHorizontal: -spacing.xs,
-    marginTop: spacing.xs,
+  orRow: {
+    color: colors.textFaint,
+    fontSize: font.small,
+    fontWeight: '700',
+    textAlign: 'center',
+    marginVertical: spacing.sm,
   },
+  pickerBtn: {
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: radius.md,
+    paddingVertical: 12,
+    paddingHorizontal: spacing.md,
+    backgroundColor: colors.surface,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  pickerText: { color: colors.text, fontSize: font.body },
+  pickerPlaceholder: { color: colors.textFaint },
+  pickerCaret: { color: colors.textMuted, fontSize: font.tiny },
+  pickerList: {
+    borderWidth: 1,
+    borderColor: colors.border,
+    borderRadius: radius.md,
+    backgroundColor: colors.surface,
+    marginTop: spacing.xs,
+    overflow: 'hidden',
+  },
+  pickerRow: { paddingVertical: 11, paddingHorizontal: spacing.md, borderBottomWidth: 1, borderBottomColor: colors.surfaceAlt },
+  pickerRowText: { color: colors.text, fontSize: font.small },
+  pickerRowSelected: { color: colors.primary, fontWeight: '800' },
+  pickerClear: { color: colors.textMuted, fontSize: font.small, fontWeight: '700' },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', marginHorizontal: -spacing.xs, marginTop: spacing.xs },
   searchBtn: {
     marginTop: spacing.lg,
     backgroundColor: colors.primary,
@@ -197,72 +315,57 @@ const styles = StyleSheet.create({
   searchBtnDisabled: { opacity: 0.45 },
   searchBtnPressed: { backgroundColor: colors.primaryDark },
   searchBtnText: { color: colors.white, fontWeight: '700', fontSize: font.body },
-  hint: {
-    color: colors.textFaint,
-    fontSize: font.tiny,
-    marginTop: spacing.sm,
-    textAlign: 'center',
-  },
+  hint: { color: colors.textFaint, fontSize: font.tiny, marginTop: spacing.sm, textAlign: 'center' },
   results: { gap: spacing.md },
-  resultCount: {
-    color: colors.text,
-    fontWeight: '700',
-    fontSize: font.small,
-  },
-  approxNote: {
-    color: colors.textMuted,
-    fontSize: font.small,
-    fontStyle: 'italic',
-  },
-  noticeCard: { backgroundColor: colors.surfaceAlt },
-  noticeText: {
-    color: colors.textMuted,
-    fontSize: font.small,
-    lineHeight: 21,
-  },
-  surgeonCard: { gap: 3 },
-  surgeonHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
+  resultCount: { color: colors.text, fontWeight: '700', fontSize: font.small },
+  callListBtn: {
+    backgroundColor: colors.primarySoft,
+    paddingVertical: 13,
+    borderRadius: radius.pill,
     alignItems: 'center',
   },
-  surgeonName: {
-    color: colors.text,
-    fontSize: font.body,
-    fontWeight: '800',
-    flex: 1,
-  },
-  distance: {
-    color: colors.primary,
-    fontWeight: '800',
-    fontSize: font.small,
-    marginLeft: spacing.sm,
-  },
-  practice: {
-    color: colors.text,
-    fontSize: font.small,
-    fontWeight: '600',
-  },
-  specialty: {
-    color: colors.textMuted,
-    fontSize: font.small,
-    lineHeight: 19,
-  },
-  location: {
-    color: colors.textFaint,
-    fontSize: font.small,
+  callListBtnText: { color: colors.primaryDark, fontWeight: '800', fontSize: font.body },
+  noticeText: { color: colors.textMuted, fontSize: font.small, lineHeight: 21 },
+  surgeonCard: { gap: 4 },
+  surgeonHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  surgeonName: { color: colors.text, fontSize: font.body, fontWeight: '800', flex: 1 },
+  distance: { color: colors.primary, fontWeight: '800', fontSize: font.small, marginLeft: spacing.sm },
+  badgeVerified: {
+    alignSelf: 'flex-start',
+    backgroundColor: colors.riskLowBg,
+    borderRadius: radius.sm,
+    paddingVertical: 3,
+    paddingHorizontal: spacing.sm,
     marginTop: 2,
   },
-  acceptsRow: { marginTop: spacing.sm },
-  acceptsText: {
-    color: colors.riskLow,
-    fontSize: font.small,
-    fontWeight: '700',
+  badgeVerifiedText: { color: colors.riskLow, fontSize: font.tiny, fontWeight: '800' },
+  badgeUnverified: {
+    alignSelf: 'flex-start',
+    backgroundColor: colors.warningBg,
+    borderRadius: radius.sm,
+    paddingVertical: 3,
+    paddingHorizontal: spacing.sm,
+    marginTop: 2,
   },
-  dataNote: {
-    color: colors.textFaint,
-    fontSize: font.tiny,
-    lineHeight: 17,
-    textAlign: 'center',
+  badgeUnverifiedText: { color: colors.warningText, fontSize: font.tiny, fontWeight: '700' },
+  practice: { color: colors.text, fontSize: font.small, fontWeight: '600', marginTop: 2 },
+  specialty: { color: colors.textMuted, fontSize: font.small, lineHeight: 19 },
+  location: { color: colors.textFaint, fontSize: font.small, marginTop: 2 },
+  acceptsText: { color: colors.riskLow, fontSize: font.small, fontWeight: '700', marginTop: 2 },
+  actionRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, marginTop: spacing.sm },
+  actionBtn: {
+    backgroundColor: colors.primary,
+    paddingVertical: 9,
+    paddingHorizontal: spacing.md,
+    borderRadius: radius.pill,
   },
+  actionBtnText: { color: colors.white, fontWeight: '800', fontSize: font.small },
+  actionBtnAlt: {
+    backgroundColor: colors.surfaceAlt,
+    paddingVertical: 9,
+    paddingHorizontal: spacing.md,
+    borderRadius: radius.pill,
+  },
+  actionBtnAltText: { color: colors.primaryDark, fontWeight: '700', fontSize: font.small },
+  dataNote: { color: colors.textFaint, fontSize: font.tiny, lineHeight: 17, textAlign: 'center' },
 });

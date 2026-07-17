@@ -25,6 +25,7 @@ export default function RootLayout() {
           <Stack.Screen name="fauconnier" options={{ title: 'Detailed check' }} />
           <Stack.Screen name="results" options={{ title: 'Your results' }} />
           <Stack.Screen name="find-care" options={{ title: 'Find a specialist' }} />
+          <Stack.Screen name="call-list" options={{ title: 'Call list' }} />
           <Stack.Screen name="surgeon/[id]" options={{ title: 'Specialist' }} />
           <Stack.Screen name="about" options={{ title: 'About this tool' }} />
           <Stack.Screen name="terms" options={{ title: 'Terms & disclaimer' }} />
