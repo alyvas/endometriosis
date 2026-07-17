@@ -81,30 +81,68 @@ async function fetchNppesPage({ state, taxonomy, skip }) {
     version: '2.1',
     enumeration_type: 'NPI-1',
     taxonomy_description: taxonomy,
+    country_code: 'US',
     state,
     limit: '200',
     skip: String(skip),
   });
   const url = `https://npiregistry.cms.hhs.gov/api/?${params}`;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`NPPES ${res.status} for ${state}/${taxonomy}`);
-  const json = await res.json();
+  const json = await fetchJsonWithRetry(url, `${state}/${taxonomy}@${skip}`);
   return json.results || [];
 }
 
-// Pull every NPPES record for the given states (paged, sharded by taxonomy).
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// GET JSON with retry + exponential backoff for transient failures.
+// NOTE: Node's built-in fetch (undici) ignores HTTP(S)_PROXY. Behind a proxy,
+// set a global dispatcher (undici ProxyAgent) or run where egress is direct.
+async function fetchJsonWithRetry(url, label, attempt = 0) {
+  try {
+    const res = await fetch(url, { headers: { accept: 'application/json' } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } catch (err) {
+    if (attempt >= 4) throw new Error(`NPPES failed for ${label}: ${err.message}`);
+    const wait = 500 * 2 ** attempt;
+    console.warn(`  retry ${label} in ${wait}ms (${err.message})`);
+    await sleep(wait);
+    return fetchJsonWithRetry(url, label, attempt + 1);
+  }
+}
+
+const ALL_STATES = [
+  'AL','AK','AZ','AR','CA','CO','CT','DE','DC','FL','GA','HI','ID','IL','IN','IA',
+  'KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM',
+  'NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA',
+  'WV','WI','WY',
+];
+
+// Pull every NPPES record for the given states (paged, sharded by taxonomy),
+// rate-limited and de-duplicated by NPI. NPPES caps skip at 1000 (max 1200
+// records per state+taxonomy); if a shard hits that ceiling we warn — dense
+// states would need finer sharding by city/postal code (see CLAUDE.md).
 async function fetchAllLive(states) {
-  const out = [];
-  for (const state of states) {
+  const expanded = states.includes('ALL') ? ALL_STATES : states;
+  const byNpi = new Map();
+  for (const state of expanded) {
+    let stateCount = 0;
     for (const taxonomy of TAXONOMIES) {
+      let got = 0;
       for (let skip = 0; skip <= 1000; skip += 200) {
         const page = await fetchNppesPage({ state, taxonomy, skip });
-        out.push(...page);
+        for (const rec of page) byNpi.set(String(rec.number), rec);
+        got += page.length;
+        await sleep(150); // be polite to the free gov API
         if (page.length < 200) break; // last page
+        if (skip === 1000) {
+          console.warn(`  ⚠ ${state}/${taxonomy} hit the 1200-record ceiling — results truncated; shard by city.`);
+        }
       }
+      stateCount += got;
     }
+    console.log(`  ${state}: ${stateCount} raw records`);
   }
-  return out;
+  return [...byNpi.values()];
 }
 
 // ---------- normalize ----------
