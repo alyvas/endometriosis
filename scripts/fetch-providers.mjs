@@ -52,23 +52,40 @@ const DROP_AFTER = 2; // consecutive misses before a provider is dropped
 // start with "Obstetrics & Gynecology"). One query per state keeps the pull fast.
 const TAXONOMIES = ['Obstetrics & Gynecology'];
 
-// We then filter to endo-relevant PHYSICIAN taxonomies by NUCC code (the text
-// query also drags in Maternal-Fetal Medicine, nurse practitioners, and providers
-// whose primary specialty is unrelated but who hold a secondary OB/GYN taxonomy).
-// Kept: general OB/GYN + Gynecology + the surgical subspecialties + Repro Endo +
-// Complex Family Planning. Excluded: MFM (pregnancy), NPs/midwives, everything else.
-// Adjust this set to widen/narrow who counts as "could treat endometriosis".
+// We then filter to endo-relevant SURGICAL-gyn taxonomies by NUCC code. The text
+// query also drags in Maternal-Fetal Medicine, Gyn-Onc, Repro-Endo, nurse
+// practitioners, and providers whose primary specialty is unrelated but who hold
+// a secondary OB/GYN taxonomy. We keep only the pool most likely to contain
+// endometriosis surgeons: general OB/GYN (where MIGS/FMIGS-trained endo surgeons
+// are coded), Gynecology, and FPMRS/Urogynecology. Dropped: Gyn-Onc (cancer
+// focus), Reproductive Endocrinology (fertility/IVF), Complex Family Planning.
+// NOTE: no NPPES taxonomy isolates endometriosis-excision surgeons — that signal
+// only comes from the enrichment/curated layer (see `fellowship`, `verified`).
 const ENDO_TAXONOMY_CODES = new Set([
   '207V00000X', // Obstetrics & Gynecology (general)
   '207VG0400X', // Gynecology
-  '207VX0201X', // Gynecologic Oncology
-  '207VF0040X', // Female Pelvic Medicine & Reconstructive Surgery / Urogynecology
-  '207VE0102X', // Reproductive Endocrinology
-  '207VC0300X', // Complex Family Planning
+  '207VF0040X', // Female Pelvic Medicine & Reconstructive Surgery / Urogynecology (FPMRS)
 ]);
 
-// Surgical subspecialties that earn a "surgical subspecialist" note (not a rank).
-const SUBSPECIALTY_CODES = new Set(['207VX0201X', '207VF0040X']);
+// FPMRS/Urogynecology — a pelvic-surgery subspecialty we keep and label explicitly.
+const FPMRS_CODE = '207VF0040X';
+
+// Restrict to physicians (surgeons). NPPES `credential` is free text; keep only
+// records whose credential names MD/DO (or is blank — some physicians omit it),
+// and drop clearly non-physician credentials (nurse practitioners, PAs, midwives).
+const NON_PHYSICIAN_CREDS = new Set([
+  'NP', 'CNP', 'DNP', 'APRN', 'PA', 'PAC', 'CNM', 'WHNP', 'WHCNP', 'RN', 'RNC',
+  'MSN', 'CRNA', 'FNP', 'AGNP', 'ND', 'DDS', 'DMD', 'PHARMD', 'PHD',
+]);
+function credentialTokens(cred) {
+  return String(cred || '').toUpperCase().replace(/[^A-Z]/g, ' ').split(/\s+/).filter(Boolean);
+}
+function isPhysicianOrBlank(cred) {
+  const t = credentialTokens(cred);
+  if (t.length === 0) return true; // blank -> assume physician (taxonomy already gyn)
+  if (t.includes('MD') || t.includes('DO')) return true;
+  return !t.some((x) => NON_PHYSICIAN_CREDS.has(x));
+}
 
 // ---------- args ----------
 function parseArgs(argv) {
@@ -179,10 +196,15 @@ function normalizeNppes(rec) {
     id: npi,
     npi,
     name: basic.credential ? `${name}, ${basic.credential}` : name,
+    credential: basic.credential || '',
     practice: rec.organization_name || basic.organization_name || '',
     taxonomyCode: primaryTax.code || '',
-    subspecialist: SUBSPECIALTY_CODES.has(primaryTax.code),
     specialty: primaryTax.desc || 'Obstetrics & Gynecology',
+    // FPMRS/Urogynecology is explicitly labeled so the app can note it.
+    fpmrs: primaryTax.code === FPMRS_CODE,
+    // MIGS / FMIGS fellowship is NOT in NPPES — populated by the enrichment layer
+    // (subagent bio review) when found; null until then.
+    fellowship: null,
     address: [addr.address_1, addr.city, `${addr.state} ${zip5}`.trim()]
       .filter(Boolean)
       .join(', '),
@@ -255,10 +277,12 @@ async function main() {
   const byId = new Map(prev);
 
   let skippedTaxonomy = 0;
+  let skippedNonPhysician = 0;
   for (const rec of raw) {
     const norm = normalizeNppes(rec);
     if (!norm.zip || !norm.state) continue;
     if (!ENDO_TAXONOMY_CODES.has(norm.taxonomyCode)) { skippedTaxonomy++; continue; }
+    if (!isPhysicianOrBlank(norm.credential)) { skippedNonPhysician++; continue; }
     seen.add(norm.id);
     const before = prev.get(norm.id);
     let status;
@@ -315,7 +339,7 @@ async function main() {
   };
 
   writeJson(OUT_PATH, output);
-  console.log('diff:', counts, '| skipped (off-taxonomy):', skippedTaxonomy);
+  console.log('diff:', counts, '| skipped off-taxonomy:', skippedTaxonomy, '| skipped non-physician:', skippedNonPhysician);
   console.log(`wrote ${providers.length} providers -> ${OUT_PATH}`);
 }
 
