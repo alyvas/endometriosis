@@ -4,6 +4,50 @@ Cross-platform endometriosis screening + specialist-finder app. One Expo (React
 Native + react-native-web) codebase targets **web, iOS, and Android**. Routing is
 file-based via **Expo Router** (`app/`). Screening runs entirely on-device.
 
+## Current state (resume here)
+
+_Last updated: 2026-07-18 · working branch: `draft` (all commits land here; HEAD `d850cf9`)._
+
+**Done and shipped on `draft`:**
+- All three screening scores (Chapron / SAFE / Fauconnier) — exact, validated, with
+  age-based routing. Disclaimers + terms in place.
+- Specialist finder: **state OR ZIP** search, insurance filter, per-card phone + website,
+  provider **badges** (`providerBadges()`), "confirm they treat endometriosis" note for
+  unsignalled providers (`needsEndoConfirmation()`), multi-location support (a provider shows
+  in every practice state and at each of their ZIPs), and a **printable call-list**
+  (`app/call-list.js`; `window.print()` on web, `expo-print` PDF on native).
+- Provider pipeline (`scripts/fetch-providers.mjs`): live NPPES pull, taxonomy + physician
+  filter, single-JSON diff/caching, curated-overlay merge, enrichment-field preservation on
+  refresh. Schema consolidated (`specialty` enum + `specialtyLabel`, `fellowships[]`,
+  descriptive `performs_endometriosis_excision` / `endometriosis_center_of_excellence` /
+  `endometriosis_focus` flags).
+
+**Current data coverage:** **Ohio only** — 238 providers in `providers.generated.json`
+(64 multi-location). Bio-enrichment has been run on a **sample of 8 OH providers**: 5 now
+carry official health-system `website`s (confidence-gated ≥0.6); endometriosis flags all
+abstained honestly (these were urogyns/OB-GYNs, no endo call-out). Every other state shows an
+honest empty state until its NPPES fetch is run. The 15 fictional samples live in
+`scripts/data/providers.curated.example.json`; the live overlay (`providers.curated.json`) is `[]`.
+
+**In progress / next up:**
+- **MIGS-seed nationwide MVP** (see "Provider discovery — decision log"): pivot from
+  "enrich all ~15–25k OB/GYNs" to "seed from the ~650–700 living FMIGS/CBGF fellowship grads,"
+  who are the population most tied to endo excision. Awaiting go-ahead to fetch the CBGF program
+  list + fan out one subagent per program → cross-match names to NPPES. Best run **locally**
+  (this sandbox blocks `aagl.org` + `npiregistry.cms.hhs.gov`).
+- Optional: add a **signal-tier sort** (verified → endo-signal → MIGS/fellowship → location)
+  ahead of the current location-only ordering in `searchSurgeons` — approved in principle,
+  not yet wired.
+- Enrichment subagents default to **Sonnet** via `.claude/settings.local.json` (git-ignored:
+  `{"env":{"CLAUDE_CODE_SUBAGENT_MODEL":"claude-sonnet-5"}}`) — recreate this after a fresh clone.
+
+**Provider record schema** (`providers.generated.json` → `providers[]`): `id`(=NPI), `npi`,
+`name`, `credential`, `practice`, `taxonomyCode`, flat primary `address`/`city`/`state`/`zip`/
+`phone`, `locations[]` + `zips[]` + `states[]` (all practice sites), `insurance[]`, `specialty`
+(enum: `obgyn`|`gyn`|`urogyn`) + `specialtyLabel`, `fellowships[]`, `website`, the three
+`*_endometriosis_*` booleans, `verified`, `status`, `needsReview`, `enriched_at`,
+`website_confidence`, bookkeeping (`locationKey`, `missCount`, `firstSeen`, `lastSeen`).
+
 ## Architecture
 
 - `app/` — screens/routes. `src/data/` — scoring models + provider data.
@@ -31,6 +75,47 @@ file-based via **Expo Router** (`app/`). Screening runs entirely on-device.
   specialists: websites, `verified: true`, insurance) which always wins.
 - **Data reality:** NPPES has **no "endometriosis specialist" taxonomy and no websites** —
   it gives the broad OB/GYN base (unverified); the curated overlay supplies the vetted signal.
+- **Taxonomy filter:** single NPPES query on "Obstetrics & Gynecology", then keep only primary
+  taxonomy `207V00000X` (OB/GYN) · `207VG0400X` (Gynecology) · `207VF0040X` (Urogyn/FPMRS), and
+  physician credentials (MD/DO or blank). Gyn-Onc, Repro-Endo, and non-physicians (CNP/NP/PA)
+  are dropped. OH: 733 raw → 238 kept.
+- **Bio enrichment (no HTML cache):** subagents (Sonnet) read a provider's **own practice site
+  or hospital bio only** — never aggregators (Healthgrades/Vitals/Doximity) or the ToS-protected
+  specialist directories — and return derived facts only: `website`, `fellowships`, endo flags,
+  with a confidence score. Merge is **confidence-gated (≥0.6)** and **preserves prior enrichment
+  on refresh** (NPPES-owned fields refresh; enriched fields carried via `before?.x`).
+
+## Provider discovery — decision log (how we find the RIGHT specialists)
+
+The hard problem: NPPES returns *every* OB/GYN but can't tell who does endometriosis excision.
+Settled approach after empirical testing — a three-tier signal model, **free/public/no-ToS** only:
+
+- **Tier A — verified** (`verified:true`): hand-curated from vetted directories (iCareBetter
+  double-blind video review / SRC / Nancy's Nook) entered by a human from public facts. Never scraped.
+- **Tier B — signal:** NPPES surgical subspecialty (urogyn) + bio-enrichment flags (MIGS
+  fellowship, endo call-outs). Honest "confirm focus" framing, not proof.
+- **Tier C — general OB/GYN:** everyone else, labelled "confirm they treat endometriosis."
+
+**Tested and REJECTED — Medicare CPT 58662 enrichment:** only 16 providers nationwide bill it
+with ≥11 beneficiaries (endo patients are reproductive-age, not Medicare-eligible; CMS suppresses
+<11-beneficiary cells). Zero signal — do not build.
+
+**MIGS-seed MVP (current direction, validated by probe 2026-07-18):** rather than enriching all
+~15–25k OB/GYNs, seed from the population most tied to endo excision — **FMIGS** (now branded
+**CBGF**, Complex Benign Gynecology Fellowship, AAGL). Findings:
+- Public program list at `aagl.org/cbgf/program-listing/` (~59 programs; freely viewable — the 403
+  our fetch tools hit is bot-detection, not a ToS wall; loads locally). No directory-scrape ban.
+- Whole living pool ≈ **650–700 US grads** (JMIG: 657 grads 2002–2024, ~50/yr) — ~40× smaller
+  than "all OB/GYNs," far higher precision.
+- Program pages always list **current** fellows; ~40–60% also list **recent** alumni; few show
+  full history. Realistic recall of a "walk every program page" crawl ≈ **50–70%**, systematically
+  missing pre-2015 grads and brand-new programs.
+- **Plan:** fetch the 59-program list → one subagent per program (institutional pages only) →
+  extract fellow/alumni names + current practice → cross-match to NPPES for the authoritative
+  NPI/address/phone spine, tag `fellowships:['MIGS']`. High-precision nationwide backbone; backfill
+  the tail from the broad NPPES sweep + curated tier later. **Run locally** (network-blocked here).
+- **Honest limits:** MIGS-trained ≠ confirmed endo (still bio-confirm); not all endo specialists
+  are MIGS (precision-first, incomplete recall). Three-tier model stays.
 
 ## Roadmap / TODO (future work)
 
@@ -66,8 +151,9 @@ file-based via **Expo Router** (`app/`). Screening runs entirely on-device.
 - NPPES can't identify excision specialists (OB/GYN taxonomy only) and has no websites →
   curated overlay carries `verified` + `website`. Label unverified results honestly.
 - NPPES `skip` caps at 1000 → shard dense states by city/postal code.
-- Coverage today = 15 curated sample specialists in 12 states; other states show an honest
-  empty state until the NPPES fetch is run.
+- Coverage today = **Ohio only** (238 real NPPES providers, 5 bio-enriched with websites);
+  other states show an honest empty state until their NPPES fetch is run. The 15 fictional
+  curated samples are parked in `providers.curated.example.json` (live overlay is empty).
 - Licensing: NPPES is US-Gov public domain (OK to cache/redistribute); curated specialist
   directories are ToS-protected (manual/partnership only); Google Places caching is restricted.
 - Provider info in a health context → keep "last updated" date, "verify before booking",
@@ -78,4 +164,8 @@ file-based via **Expo Router** (`app/`). Screening runs entirely on-device.
 - `npm run web` (dev) · `npx expo export --platform web` (static build → `dist/`).
 - Verify changes by driving the real app (build → serve `dist/` with SPA fallback →
   Playwright with `/opt/pw-browsers/chromium-1194/chrome-linux/chrome`). Screenshot and look.
-- Branch: `claude/endometriosis-screening-app-4lxjra`.
+- **Working branch: `draft`** — all commits land here.
+- **Resuming after a fresh clone:** `git checkout draft && npm install`; recreate
+  `.claude/settings.local.json` (see "Current state") for Sonnet subagents. Run the live
+  provider pipeline + MIGS-seed crawl **locally** — this sandbox blocks `npiregistry.cms.hhs.gov`
+  and `aagl.org`.
