@@ -1,0 +1,22 @@
+{
+  "npi": "1558866061",
+  "name": "LOUISA CHATROUX, MD",
+  "program": "Brigham and Women’s Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7770-9a7e-7003-ab06-08775a6ccd42",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1558866061",
+    "name": "Louisa Chatroux, MD",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.akwomenshealth.com/about-us/dr-louisa-chatroux/",
+    "quote": "Her areas of focus are minimally invasive gynecologic surgery, endometriosis, fibroids, infertility, pelvic pain, hysteroscopy, and patient education.",
+    "used_web": true,
+    "notes": "The official Alaska Women’s Health bio matches Dr. Chatroux and Anchorage, AK. It also states she gained expertise in complex endometriosis surgery; no dedicated endometriosis center/program is named."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1992017115",
+  "name": "TAREK TOUBIA, M.D.",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777e-56c4-7c83-88b2-003a144e0e96",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1992017115",
+    "name": "Dr. Tarek Toubia",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": true,
+    "confidence": 0.98,
+    "source_url": "https://pelvicrehabilitation.com/providers/tarek-toubia-md-mscr-facog/",
+    "quote": "Dr. Tarek Toubia is a board-certified gynecologic surgeon specializing in minimally invasive surgery for endometriosis, fibroids, and complex pelvic conditions.",
+    "used_web": true,
+    "notes": "PRM's official bio matches the physician through his listed Obstetrics & Gynecology staff physician role at Jennie Stuart Health in Hopkinsville, KY, and identifies him with PRM's Nashville Center of Excellence."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1235579574",
+  "name": "ZIV TSAFRIR, M.D.",
+  "program": "Henry Ford Health- Henry Ford Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7781-9f2f-74b1-89a6-fb80c84e864e",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1235579574",
+    "name": "Dr. Ziv Tsafrir",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.15,
+    "source_url": null,
+    "quote": null,
+    "used_web": true,
+    "notes": "No qualifying current institutional physician bio/profile was found. Official Henry Ford pages located were alumni/research pages, not a physician bio; endometriosis claims from non-institutional sources were excluded."
+  },
+  "error": null
+}

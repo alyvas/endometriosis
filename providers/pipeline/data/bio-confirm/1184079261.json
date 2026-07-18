@@ -1,0 +1,22 @@
+{
+  "npi": "1184079261",
+  "name": "NURIA GARCIA-RUIZ, M.D.",
+  "program": "Cleveland Clinic Florida",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7775-e76c-7862-949e-4c246f10a2cf",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1184079261",
+    "name": "Dr. Nuria Garcia-Ruiz",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.24,
+    "source_url": "https://residency-ncal.kaiserpermanente.org/residency/obgyn/sf/faculty/",
+    "quote": null,
+    "used_web": true,
+    "notes": "Official Kaiser Permanente faculty page identifies her as a benign gynecologic surgeon and lists her MIGS fellowship, but does not explicitly state that she treats endometriosis, performs endometriosis excision/surgery, or belongs to an endometriosis center. Its separate endometriosis reference concerns another physician."
+  },
+  "error": null
+}

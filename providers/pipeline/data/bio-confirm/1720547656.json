@@ -1,0 +1,22 @@
+{
+  "npi": "1720547656",
+  "name": "HANNAH RYLES, MD",
+  "program": "Endeavor Health/University of Chicago",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777d-4c1a-76f2-9aad-5c25ddf019c8",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1720547656",
+    "name": "Hannah Ryles, MD",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.9,
+    "source_url": "https://obgyn.uchicago.edu/section-complex-gynecology-surgery",
+    "quote": "She specializes in the medical and surgical management of patients with large fibroids, endometriosis, adenomyosis, abnormal uterine bleeding, and ovarian cysts.",
+    "used_web": true,
+    "notes": "Official University of Chicago institutional physician profile block. The page lists her current UChicago affiliation rather than Evanston; NPI is not displayed."
+  },
+  "error": null
+}

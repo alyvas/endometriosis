@@ -182,18 +182,23 @@ export function providerBadges(s) {
   if (s.performs_endometriosis_excision) b.push({ label: 'Performs excision surgery', kind: 'endo' });
   if (s.endometriosis_center_of_excellence) b.push({ label: 'Endometriosis center', kind: 'endo' });
   if (s.endometriosis_focus) b.push({ label: 'Endometriosis focus', kind: 'endo' });
-  for (const f of s.fellowships || []) b.push({ label: `${f} fellowship`, kind: 'fellow' });
+  // FPMRS/urogynecology is not an endometriosis signal — don't surface it as a
+  // fellowship badge. Other fellowships (MIGS) still show.
+  for (const f of (s.fellowships || []).filter((f) => f !== 'FPMRS')) {
+    b.push({ label: `${f} fellowship`, kind: 'fellow' });
+  }
   return b;
 }
 
-// True when we have no endometriosis-specific signal for this provider yet —
-// the app shows an honest "confirm they treat endometriosis" note.
-export function needsEndoConfirmation(s) {
-  return (
-    !s.verified &&
-    !s.performs_endometriosis_excision &&
-    !s.endometriosis_center_of_excellence &&
-    !s.endometriosis_focus
+// A provider "treats endometriosis" for directory purposes when we have a
+// confirmed signal: a curated verification, or a bio-confirmed endometriosis
+// flag. (MIGS fellowship alone is training, not a treatment confirmation.)
+export function treatsEndometriosis(s) {
+  return !!(
+    s.verified ||
+    s.performs_endometriosis_excision ||
+    s.endometriosis_center_of_excellence ||
+    s.endometriosis_focus
   );
 }
 
@@ -231,8 +236,12 @@ export function searchSurgeons({ zip = '', state = '', insurance = '', radiusMil
   const stateSource = state ? 'explicit' : zipState ? 'zip' : null;
   const effectiveState = (state || zipState || '').toUpperCase();
 
-  // Insurance filter first.
-  let pool = SURGEONS.filter((s) => !insurance || (s.insurance || []).includes(insurance));
+  // Only providers confirmed to treat endometriosis (curated or bio-confirmed).
+  // MIGS-trained / FPMRS providers without a bio confirmation are excluded.
+  let pool = SURGEONS.filter(treatsEndometriosis);
+
+  // Insurance filter.
+  pool = pool.filter((s) => !insurance || (s.insurance || []).includes(insurance));
 
   // Strict state filter — matches ANY of the provider's practice states, so a
   // provider whose primary address is out of state still appears in a state they

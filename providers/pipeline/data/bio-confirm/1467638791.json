@@ -1,0 +1,22 @@
+{
+  "npi": "1467638791",
+  "name": "AKIVA GIMPELEVICH, D.O.",
+  "program": "Baylor College of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7783-c8ec-7b60-9af3-99a37f3390f7",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1467638791",
+    "name": "Akiva Gimpelevich, DO",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.35,
+    "source_url": "https://ghshospital.org/doctor/akiva-gimpelevich-do/",
+    "quote": null,
+    "used_web": true,
+    "notes": "Matched Granville Health System's official profile for Akiva Gimpelevich, DO in Oxford, NC. The bio lists a minimally invasive gynecological surgery fellowship but does not mention endometriosis, excision, endometriosis surgery, or a dedicated endometriosis center."
+  },
+  "error": null
+}

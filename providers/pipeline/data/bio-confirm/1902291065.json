@@ -1,0 +1,22 @@
+{
+  "npi": "1902291065",
+  "name": "LAURA RAMIREZ-CABAN",
+  "program": "Cleveland Clinic Florida",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777c-5651-7100-89aa-c81ab6428dc2",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1902291065",
+    "name": "Laura Cristina Ramirez-Caban, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.35,
+    "source_url": "https://providers.emoryhealthcare.org/provider/laura-cristina-ramirez-caban/2297210",
+    "quote": null,
+    "used_web": true,
+    "notes": "Matched Emory's official Atlanta provider profile. The profile does not explicitly list endometriosis treatment or endometriosis surgery; endometriosis appears only in a patient review, which was not used as bio evidence."
+  },
+  "error": null
+}

@@ -1,0 +1,11 @@
+{
+  "npi": "1790277671",
+  "name": "DANIELLE IKOMA",
+  "program": "New York University (NYU) Langone Health",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7784-e812-7a42-ae14-dee34f41b5c0",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

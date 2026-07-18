@@ -1,0 +1,22 @@
+{
+  "npi": "1811511363",
+  "name": "JESSICA DAI, MD",
+  "program": "Endeavor Health/University of Chicago",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777d-49e7-7b32-a8d7-3ad5906895ef",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1811511363",
+    "name": "Dr. Jessica Dai",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.4,
+    "source_url": "https://www.endeavorhealth.org/providers/jessica-dai",
+    "quote": null,
+    "used_web": true,
+    "notes": "Endeavor Health’s official profile matches Jessica Dai, MD, NPI 1811511363, with an Evanston location. The profile lists a minimally invasive gynecologic surgery fellowship but does not explicitly mention endometriosis, endometriosis treatment, or endometriosis surgery; no inference was made."
+  },
+  "error": null
+}

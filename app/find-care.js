@@ -12,13 +12,12 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, Chip, SectionLabel } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
-import { colors, spacing, radius, font } from '../src/theme';
+import { colors, spacing, radius, font, fonts } from '../src/theme';
 import {
   searchSurgeons,
   US_STATES,
   stateName,
   providerBadges,
-  needsEndoConfirmation,
 } from '../providers/runtime/surgeons';
 import { INSURERS } from '../providers/runtime/insurers';
 
@@ -206,9 +205,6 @@ export default function FindCare() {
                     </View>
                   ))}
                 </View>
-                {needsEndoConfirmation(s) ? (
-                  <Text style={styles.confirmNote}>Confirm they treat endometriosis before booking.</Text>
-                ) : null}
 
                 {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
                 <Text style={styles.specialty}>{s.specialtyLabel || s.specialty}</Text>
@@ -342,7 +338,7 @@ const styles = StyleSheet.create({
   noticeText: { color: colors.textMuted, fontSize: font.small, lineHeight: 21 },
   surgeonCard: { gap: 4 },
   surgeonHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  surgeonName: { color: colors.text, fontSize: font.body, fontWeight: '800', flex: 1 },
+  surgeonName: { color: colors.text, fontFamily: fonts.serif, fontSize: font.h3, fontWeight: '600', flex: 1 },
   distance: { color: colors.primary, fontWeight: '800', fontSize: font.small, marginLeft: spacing.sm },
   badgeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs, marginTop: 4 },
   badge: { borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: spacing.sm },

@@ -1,0 +1,11 @@
+{
+  "npi": "1437242807",
+  "name": "ARNOLD ADVINCULA, MD",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7784-e980-7f12-b24a-2a587ba9365e",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1396996294",
+  "name": "EDWARD TANGCHITNOB, M.D.",
+  "program": "Scripps Clinic",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7777-122c-7ee2-b632-ef3654eb017e",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1396996294",
+    "name": "Dr. Edward Tangchitnob",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.tangchitnobmd.com/services/laser-excision-endometriosis-c02-laser-vaporization-of-endometriosis",
+    "quote": "Dumrong Tangchitnob, MD, and Edward Tangchitnob, MD, are expert surgeons with experience treating endometriosis.",
+    "used_web": true,
+    "notes": "Official Timeless Health MD page matches Edward Tangchitnob and the West Covina practice. The page is specifically for laser excision of endometriosis and describes CO2 laser vaporization to remove abnormal tissue. No dedicated endometriosis center/program is named."
+  },
+  "error": null
+}

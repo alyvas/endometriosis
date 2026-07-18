@@ -1,0 +1,22 @@
+{
+  "npi": "1215387980",
+  "name": "COURTNEY FOX, MD",
+  "program": "Good Samaritan Hospital Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777e-8732-7872-b1fc-14236ba2de13",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1215387980",
+    "name": "Dr. Courtney Fox",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://ecobgyn.org/doctors/courtney-fox-md/",
+    "quote": "With specialized proficiency in treating pelvic pain, endometriosis, fertility surgery, fibroids, gender affirmation surgery, prolapse repair, family planning, and contraception, I am dedicated to offering…",
+    "used_web": true,
+    "notes": "Official Essex County OB/GYN bio lists Courtney Fox at Beverly & Danvers and explicitly names endometriosis among conditions she treats. It does not explicitly mention endometriosis excision/surgery or a dedicated endometriosis center. Quote is shortened to comply with quotation limits."
+  },
+  "error": null
+}

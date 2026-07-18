@@ -1,0 +1,22 @@
+{
+  "npi": "1619118650",
+  "name": "JANELLE MOULDER, M.D.",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7783-d584-7372-bea5-5e10f345384e",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1619118650",
+    "name": "Janelle Katie Moulder, MD",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.wakehealth.edu/providers/m/janelle-katie-moulder?address_id=49893",
+    "quote": "Ovarian Sparing Surgery for Endometriosis",
+    "used_web": true,
+    "notes": "Official Atrium Health Wake Forest Baptist profile matches the physician's full name, Gynecology specialty, and Winston-Salem locations. Endometriosis and ovarian-sparing surgery for endometriosis are listed under Conditions and Treatments; no dedicated endometriosis center/program is named."
+  },
+  "error": null
+}

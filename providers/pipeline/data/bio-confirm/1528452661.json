@@ -1,0 +1,22 @@
+{
+  "npi": "1528452661",
+  "name": "WENJIA ZHANG, M.D.",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7776-ccb6-7780-9e02-44657831c12d",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1528452661",
+    "name": "Wenjia Zhang, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.ucsfhealth.org/providers/wenjia-zhang",
+    "quote": "Dr. Wenjia Zhang is a gynecologist and minimally invasive gynecologic surgeon who cares for patients with endometriosis, fibroids, pelvic pain, ovarian cysts, Asherman's syndrome, problems from poor healing of C-section incisions, and other conditions of the reproductive system.",
+    "used_web": true,
+    "notes": "UCSF Health’s official bio matches the physician’s name, OB/GYN specialty, minimally invasive gynecologic surgery role, and San Francisco location. The bio explicitly says she cares for patients with endometriosis, but does not explicitly state endometriosis excision/surgery or name a dedicated endometriosis center."
+  },
+  "error": null
+}

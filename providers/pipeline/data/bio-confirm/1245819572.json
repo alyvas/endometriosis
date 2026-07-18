@@ -1,0 +1,22 @@
+{
+  "npi": "1245819572",
+  "name": "NAOMI ATOBILOYE, MD",
+  "program": "Washington University School of Medicine in St. Louis",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7783-0e47-7aa3-936e-17cc409e5498",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1245819572",
+    "name": "Dr. Naomi Atobiloye",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.6,
+    "source_url": "https://obgyn.wustl.edu/people/naomi-atobiloye-md/",
+    "quote": null,
+    "used_web": true,
+    "notes": "Official WashU Medicine bio matches Naomi Atobiloye, MD in St. Louis. It does not mention endometriosis, endometriosis treatment, excision, or endometriosis surgery. Fellowship context was not used to infer treatment."
+  },
+  "error": null
+}

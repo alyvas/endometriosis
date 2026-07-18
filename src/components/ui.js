@@ -5,7 +5,7 @@ import {
   Pressable,
   StyleSheet,
 } from 'react-native';
-import { colors, spacing, radius, font, shadow } from '../theme';
+import { colors, spacing, radius, font, fonts, shadow } from '../theme';
 
 export function Card({ style, children }) {
   return <View style={[styles.card, style]}>{children}</View>;
@@ -87,6 +87,7 @@ const styles = StyleSheet.create({
   },
   primaryBtnText: {
     color: colors.white,
+    fontFamily: fonts.sans,
     fontSize: font.body,
     fontWeight: '700',
   },
@@ -100,6 +101,7 @@ const styles = StyleSheet.create({
   },
   secondaryBtnText: {
     color: colors.primaryDark,
+    fontFamily: fonts.sans,
     fontSize: font.body,
     fontWeight: '700',
   },
@@ -130,6 +132,7 @@ const styles = StyleSheet.create({
   },
   chipText: {
     color: colors.text,
+    fontFamily: fonts.sans,
     fontSize: font.small,
     fontWeight: '600',
   },
@@ -137,9 +140,10 @@ const styles = StyleSheet.create({
     color: colors.white,
   },
   sectionLabel: {
+    fontFamily: fonts.sans,
     fontSize: font.tiny,
     fontWeight: '700',
-    letterSpacing: 0.8,
+    letterSpacing: 1.2,
     textTransform: 'uppercase',
     color: colors.primary,
     marginBottom: spacing.sm,

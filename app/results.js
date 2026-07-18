@@ -5,7 +5,7 @@ import { useRouter } from 'expo-router';
 import { Card, PrimaryButton, SecondaryButton } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { RiskMeter, levelStyle } from '../src/components/RiskMeter';
-import { colors, spacing, radius, font } from '../src/theme';
+import { colors, spacing, radius, font, fonts } from '../src/theme';
 import { CITATION, getContributions, applicabilityNote } from '../src/data/chapronScore';
 import { useScreening } from '../src/state/ScreeningContext';
 
@@ -107,10 +107,14 @@ export default function Results() {
         <Text style={styles.nextItem}>
           • You can bring this result with you — it may help start the conversation.
         </Text>
+        <SecondaryButton
+          title="🖨  Print / save my result"
+          onPress={() => router.push('/results-print')}
+          style={{ marginTop: spacing.md }}
+        />
         <PrimaryButton
           title="Find a specialist near me"
           onPress={() => router.push('/find-care')}
-          style={{ marginTop: spacing.md }}
         />
         <SecondaryButton
           title="Second opinion: detailed 21-question check"
@@ -166,9 +170,10 @@ const styles = StyleSheet.create({
   },
   headline: {
     color: colors.text,
-    fontSize: font.h3,
-    fontWeight: '800',
-    lineHeight: 24,
+    fontFamily: fonts.serif,
+    fontSize: font.h2,
+    fontWeight: '600',
+    lineHeight: 28,
   },
   body: {
     color: colors.textMuted,
@@ -198,8 +203,9 @@ const styles = StyleSheet.create({
   },
   breakdownTitle: {
     color: colors.text,
+    fontFamily: fonts.serif,
     fontSize: font.h3,
-    fontWeight: '800',
+    fontWeight: '600',
     marginBottom: spacing.xs,
   },
   breakdownEmpty: {
@@ -249,8 +255,9 @@ const styles = StyleSheet.create({
   },
   nextTitle: {
     color: colors.text,
+    fontFamily: fonts.serif,
     fontSize: font.h3,
-    fontWeight: '800',
+    fontWeight: '600',
     marginBottom: spacing.xs,
   },
   nextItem: {

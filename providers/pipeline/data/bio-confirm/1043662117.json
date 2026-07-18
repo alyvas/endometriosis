@@ -1,0 +1,22 @@
+{
+  "npi": "1043662117",
+  "name": "HILARY HABER, MD",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7780-2893-7431-a74d-ca0ca1cc2fca",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1043662117",
+    "name": "Dr. Hilary Haber",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.nwh.org/womens-health-center/center-for-minimally-invasive-gynecologic-surgery/our-team",
+    "quote": "Special interests include endometriosis, fibroids and complex gynecology as well as a passion for education and surgical teaching.",
+    "used_web": true,
+    "notes": "Official Newton-Wellesley Hospital bio matches Hilary R. Haber, MD, OB/GYN, in the Boston area. The bio explicitly lists endometriosis as a special interest, but does not explicitly state endometriosis excision/surgery or her membership in the named endometriosis collaborative."
+  },
+  "error": null
+}

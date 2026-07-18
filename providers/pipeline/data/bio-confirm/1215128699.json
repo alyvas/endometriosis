@@ -1,0 +1,22 @@
+{
+  "npi": "1215128699",
+  "name": "LYDIA GARCIA, MD",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7784-3006-7e72-9ded-4d980cb5ed4a",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1215128699",
+    "name": "Lydia E. Garcia, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.snhhealth.org/providers/lydia-e-garcia-md",
+    "quote": "Endometriosis",
+    "used_web": true,
+    "notes": "Southern New Hampshire Health’s official profile lists “Endometriosis” under Clinical Interests and identifies her Nashua practice. It does not explicitly state endometriosis excision or surgery, nor name a dedicated endometriosis center/program."
+  },
+  "error": null
+}

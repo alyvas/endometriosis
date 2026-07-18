@@ -1,0 +1,22 @@
+{
+  "npi": "1740860279",
+  "name": "LINDA OTIENO, MD",
+  "program": "Danbury Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7777-858d-71f1-8eb9-7406ddbec5a2",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1740860279",
+    "name": "Linda Awuor Otieno, MD",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.97,
+    "source_url": "https://findcare.nuvancehealth.org/provider/linda-otieno/7014140",
+    "quote": "She specializes in the surgical and medical management of complex benign gynecologic conditions, including fibroids, endometriosis, abnormal uterine bleeding, and chronic pelvic pain, with a focus on minimally invasive approaches whenever possible.",
+    "used_web": true,
+    "notes": "Official Nuvance Health profile matches Linda Otieno, MD and lists Danbury Hospital, Danbury, CT. The bio explicitly names endometriosis and surgical management; it does not name a dedicated endometriosis center or program."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1356900880",
+  "name": "EMILY OLIG, MD",
+  "program": "Mayo Clinic Arizona",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777d-f723-7a31-95a7-b726a13b7a6d",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1356900880",
+    "name": "Dr. Emily Olig",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://findadoctor.kansashealthsystem.com/provider/emily-m-olig/5807296",
+    "quote": "Her clinical expertise is in medical and surgical management of endometriosis, fibroids, enlarged uteri, and chronic pelvic pain.",
+    "used_web": true,
+    "notes": "The official University of Kansas Health System bio also states she is trained in thorough excision of endometriosis. Her Kansas City location and NPI match the institutional medical-staff roster."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1619350055",
+  "name": "MARAL MALEKZADEH, D.O.",
+  "program": "Cleveland Clinic Florida",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7781-c88b-71e1-8909-53d0d5409e04",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1619350055",
+    "name": "Dr. Maral Malekzadeh",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.96,
+    "source_url": "https://www.medstarhealth.org/blog/author-profile/maral-malekzadeh-do-ms",
+    "quote": "As a subspecialist in advanced laparoscopic and robotic surgeries, she strives to provide exceptional and personalized care to women with complex gynecologic conditions such as endometriosis, uterine fibroids, ovarian cysts and abnormal uterine bleeding.",
+    "used_web": true,
+    "notes": "The institutional bio explicitly names endometriosis as a condition she cares for, but does not explicitly state endometriosis excision or endometriosis surgery."
+  },
+  "error": null
+}

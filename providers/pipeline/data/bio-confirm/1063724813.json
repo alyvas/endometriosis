@@ -1,0 +1,22 @@
+{
+  "npi": "1063724813",
+  "name": "JOELLE ABOOD, M.D.",
+  "program": "Henry Ford Health- Henry Ford Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7782-0c11-7a41-a36e-fb825a3ee6e7",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1063724813",
+    "name": "Dr. Joelle Abood",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.35,
+    "source_url": "https://www.henryford.com/physician-directory/a/abood-joelle",
+    "quote": null,
+    "used_web": true,
+    "notes": "Henry Ford Health's official physician profile matches Joelle A. Abood, MD and lists gynecology services, but does not mention endometriosis, excision, or endometriosis surgery."
+  },
+  "error": null
+}

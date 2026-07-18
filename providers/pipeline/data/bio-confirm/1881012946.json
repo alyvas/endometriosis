@@ -1,0 +1,22 @@
+{
+  "npi": "1881012946",
+  "name": "PETER MOVILLA",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777e-7b12-7573-8bb6-5783d574618e",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1881012946",
+    "name": "Dr. Peter Movilla",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.32,
+    "source_url": "https://doctors.massgeneralbrigham.org/provider/peter-r-movilla/3007959",
+    "quote": null,
+    "used_web": true,
+    "notes": "Current Mass General Brigham profile matches Peter R. Movilla, MD at Newton-Wellesley Center for Minimally Invasive Gynecologic Surgery in Newton, MA, but does not mention endometriosis."
+  },
+  "error": null
+}

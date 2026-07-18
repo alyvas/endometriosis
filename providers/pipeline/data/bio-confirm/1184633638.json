@@ -1,0 +1,22 @@
+{
+  "npi": "1184633638",
+  "name": "LILY TSAI, MD",
+  "program": "Scripps Clinic",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7772-a286-73c3-89fb-41bd535444d9",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1184633638",
+    "name": "Lily Tsai, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.scripps.org/physicians/6787-lily-tsai",
+    "quote": "issues, such as abnormal bleeding, heavy periods, fibroids, ovarian cysts, endometriosis, uterine adhesions and painful intercourse/pelvic pain, among other complex diagnoses.",
+    "used_web": true,
+    "notes": "Scripps Health’s official profile matches Dr. Tsai and Scripps Clinic Encinitas. The bio explicitly lists endometriosis among conditions she diagnoses and treats. It does not explicitly state endometriosis excision/surgery or membership in a dedicated endometriosis center."
+  },
+  "error": null
+}

@@ -1,0 +1,11 @@
+{
+  "npi": "1649705898",
+  "name": "VERONICA GALAVIZ, MD",
+  "program": "Good Samaritan Hospital Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7784-d19e-7142-a7fc-c693062db5fd",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

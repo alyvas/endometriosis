@@ -1,0 +1,22 @@
+{
+  "npi": "1447348750",
+  "name": "DENNIZ ZOLNOUN, MD",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7778-ad7e-7521-9f98-1b621630b68a",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1447348750",
+    "name": "Dr. Denniz Zolnoun",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.18,
+    "source_url": null,
+    "quote": null,
+    "used_web": true,
+    "notes": "No current physician-specific institutional bio was found. The official [Manatee Gynecology provider page](https://manateegynecology.com/providers) does not list Dr. Zolnoun; official hospital/practice pages found no physician-specific endometriosis statement. Per the sourcing rule, no claim is made."
+  },
+  "error": null
+}

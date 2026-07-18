@@ -1,0 +1,11 @@
+{
+  "npi": "1497333538",
+  "name": "DAVID PASTERNAK, MD",
+  "program": "Baylor College of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7785-4403-78f2-b189-8b0af363a716",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

@@ -43,9 +43,29 @@ gate. 48 low-confidence/no-match names parked in `providers/pipeline/data/migs-r
 (honest, not dropped). Pipeline: `migs-crawl.mjs` → `verify-crawl.mjs` → `nppes-match.mjs` →
 `build-migs-seed.mjs` → `fetch-providers.mjs --migs`.
 
+**Directory is now endo-CONFIRMED only (2026-07-18).** Per owner directive, the app shows only
+providers bio-confirmed to treat endometriosis; FPMRS is no longer surfaced as a fellowship, and
+the "confirm they treat endometriosis" copy is gone. `searchSurgeons` filters on
+`treatsEndometriosis()` (curated `verified` OR a bio-confirmed endo flag). Bio-confirmation ran a
+Codex **`gpt-5.6-luna` xhigh** crawl per MIGS provider (`bio-confirm.mjs` → `apply-bio-confirm.mjs`;
+reads the provider's own institutional bio, sets `endometriosis_focus`/`performs_endometriosis_excision`/
+`endometriosis_center_of_excellence` only on an explicit on-page confirmation, model+source+quote
+verified). Result: **72 confirmed** (34 excision, 6 center) across 22 states. **67 of 213 crawls
+returned empty because Codex usage depleted mid-run** (clustered entirely in the run's second half) —
+those are UNCHECKED, not negatives; re-run `bio-confirm.mjs --all` when usage refreshes (~half of the
+67 would likely confirm). 67 genuine "no endo on bio" + 7 that failed apply-verification are in
+`bio-confirm-review.json`.
+
+**UI: "Ink & Bloom" theme (2026-07-18).** `src/theme.js` rewritten — warm ivory ground, sage accent
+(no pink), near-sharp corners, flat hairline shadows, serif display (`fonts.serif`) + sans body
+(`fonts.sans`). No botanical illustrations. Applied via tokens app-wide + serif on headings/provider
+names. A **printable screening result** was added (`app/results-print.js`, "Print / save my result"
+button on results) mirroring the provider call-list (web `window.print`, native `expo-print`).
+
 **In progress / next up:**
+- **Re-run bio-confirm on the 67 unchecked** MIGS providers once Codex usage refreshes.
 - **Backfill the tail**: MIGS-seed recall is precision-first/incomplete (missed pre-2015 grads
-  + 22 fellows with no NPI yet + 17 non-OB/GYN same-names). Broad per-state NPPES sweeps +
+  + fellows with no NPI yet + non-OB/GYN same-names). Broad per-state NPPES sweeps +
   curated Tier A remain the recall backfill. Re-running `--migs` re-checks location conflicts.
 - Optional: add a **signal-tier sort** (verified → endo-signal → MIGS/fellowship → location)
   ahead of the current location-only ordering in `searchSurgeons` — approved in principle,

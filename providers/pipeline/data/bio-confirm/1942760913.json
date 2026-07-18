@@ -1,0 +1,22 @@
+{
+  "npi": "1942760913",
+  "name": "DANIEL LOVELL, MD",
+  "program": "Baylor College of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777e-8948-7480-afb3-29788e204274",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1942760913",
+    "name": "Dr. Daniel Lovell",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.4,
+    "source_url": "https://doctors.massgeneralbrigham.org/provider/daniel-y-lovell/7167925",
+    "quote": null,
+    "used_web": true,
+    "notes": "Current Mass General Brigham/Atrius Health institutional profile located and identity matches. The bio does not mention endometriosis, excision, or an endometriosis center; MIGS fellowship was not used to infer treatment."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1316436306",
+  "name": "SHRUTI MALHOTRA, DO",
+  "program": "Maimonides Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7772-9fc1-71b3-9e78-227f3eeb22b6",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1316436306",
+    "name": "Dr. Shruti Varma Malhotra, DO",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.15,
+    "source_url": null,
+    "quote": null,
+    "used_web": true,
+    "notes": "Kaiser Permanente's official provider directory matches her name, NPI, specialty, and Downey location, but no physician-specific institutional bio/profile mentioning endometriosis was found."
+  },
+  "error": null
+}

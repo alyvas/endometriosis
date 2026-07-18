@@ -1,0 +1,22 @@
+{
+  "npi": "1952864498",
+  "name": "KELSEY STEWART, MD",
+  "program": "Mayo Clinic Rochester",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7782-8aa8-7d31-9ce8-c63f27ae6b1b",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1952864498",
+    "name": "Dr. Kelsey Stewart",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.92,
+    "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/meet-our-fellows/",
+    "quote": "I am learning from five MIGS-trained faculty each with a specific clinical and surgical focus in fibroids, endometriosis, fertility-sparing surgery, and pelvic pain respectively.",
+    "used_web": true,
+    "notes": "The official Mayo bio mentions endometriosis as a faculty focus, not as Dr. Stewart’s own treatment or surgery. No excision or dedicated endometriosis center/program is stated."
+  },
+  "error": null
+}

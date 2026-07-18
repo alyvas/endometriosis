@@ -1,0 +1,22 @@
+{
+  "npi": "1801411871",
+  "name": "MELISSA CANTAVE, MD",
+  "program": "Mayo Clinic Florida",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7779-46d7-7e13-9a21-7e0a34a1682d",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1801411871",
+    "name": "Dr. Melissa Cantave",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.4,
+    "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/",
+    "quote": null,
+    "used_web": true,
+    "notes": "Mayo Clinic's institutional fellow profile matches Melissa Cantave in Jacksonville and describes her complex benign gynecology surgical training, but her own section does not mention endometriosis, endometriosis surgery, or a dedicated endometriosis program."
+  },
+  "error": null
+}

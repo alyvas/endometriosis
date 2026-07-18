@@ -1,0 +1,11 @@
+{
+  "npi": "1407219900",
+  "name": "ANNA ZELIVIANSKAIA, MD",
+  "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7785-3250-7752-9035-ce13139d5c2a",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

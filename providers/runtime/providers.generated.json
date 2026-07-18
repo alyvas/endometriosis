@@ -45,9 +45,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02115|6175258582",
@@ -71,7 +71,12 @@
         "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.akwomenshealth.com/about-us/dr-louisa-chatroux/",
+      "endo_quote": "Her areas of focus are minimally invasive gynecologic surgery, endometriosis, fibroids, infertility, pelvic pain, hysteroscopy, and patient education.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1083143473",
@@ -271,9 +276,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85006,85013,85016,85022,85203,85253|6023588588",
@@ -290,7 +295,12 @@
         "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.honorhealth.com/physicians/shabnam-gupta",
+      "endo_quote": "In addition to specializing in the surgical treatment of complex benign gynecologic conditions (fibroids, endometriosis, abnormal uterine bleeding, adnexal masses),",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1386104800",
@@ -366,9 +376,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85006,85016,85022,85203,85253,85258|6023588588",
@@ -385,7 +395,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://azgyn.com/team/erin-ferrigni/",
+      "endo_quote": "Research interests include endometriosis, robotic surgery, pelvic pain, uterine fibroids and quality improvement.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1699138248",
@@ -468,9 +483,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85006,85016,85022,85203,85253|6023588588",
@@ -487,7 +502,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.honorhealth.com/physicians/dana-mckee",
+      "endo_quote": "Her clinical and research interests include the medical and surgical management of complex benign gynecologic diseases including pelvic pain, endometriosis, abnormal uterine bleeding, fibroids, and adnexal masses.",
+      "endo_confidence": 0.97,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1730576927",
@@ -577,9 +597,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85006,85016,85022,85203,85253,86305|6023588588",
@@ -596,7 +616,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://azgyn.com/team/dr-john-davitt/",
+      "endo_quote": "He offers excisional therapy for endometriosis with complete pelvic peritonectomy.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1497280085",
@@ -632,9 +657,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85006|6025215700",
@@ -651,7 +676,12 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://doctors.bannerhealth.com/provider/princess-urbina/4274135",
+      "endo_quote": "Robotic-assisted and laparoscopic excision of endometriosis",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1164876256",
@@ -733,9 +763,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85006,85016,85022,85203,85253|6023588588",
@@ -752,7 +782,12 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://azgyn.com/team/dr-nisha-garg/",
+      "endo_quote": "She specializes in the surgical management of complex gynecologic conditions such as fibroids, endometriosis, abnormal uterine bleeding, congenital uterine anomalies, and adnexal masses.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1538363148",
@@ -1094,7 +1129,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "85259|4803018000",
@@ -1111,7 +1146,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.mayoclinic.org/biographies/louie-michelle-y-m-d/bio-20524985",
+      "endo_quote": "Minimally invasive, fertility/uterine-sparing procedures for uterine fibroids/leiomyoma, ovarian cysts, pelvic masses, Essure-removal, uterine anomalies, and endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1093159972",
@@ -1157,7 +1197,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02481|7812630033",
@@ -1181,7 +1221,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://mydoctor.kaiserpermanente.org/ncal/doctor/valenciamiller",
+      "endo_quote": "My professional areas of interest include pelvic pain, endometriosis, adenomyosis, fibroids, and heavy menstrual bleeding.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1710182779",
@@ -1219,7 +1264,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "90210|3109974884",
@@ -1236,7 +1281,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.providence.org/doctors/gynecology/ca/beverly-hills/matthew-siedhoff-1710182779",
+      "endo_quote": "Dr. Matthew Siedhoff is a fellowship-trained, minimally invasive gynecologic surgeon in Los Angeles specializing in advanced laparoscopic and robotic surgery for endometriosis, uterine fibroids, and complex pelvic conditions.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1316436306",
@@ -1347,7 +1397,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "92024|7606337245",
@@ -1364,7 +1414,12 @@
         "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.scripps.org/physicians/6787-lily-tsai",
+      "endo_quote": "issues, such as abnormal bleeding, heavy periods, fibroids, ovarian cysts, endometriosis, uterine adhesions and painful intercourse/pelvic pain, among other complex diagnoses.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1871859843",
@@ -1463,9 +1518,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "92251|7605506327",
@@ -1482,7 +1537,12 @@
         "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.drzadeh.com/da-vinci-surgery/",
+      "endo_quote": "These include, but are not limited to, cervical and uterine cancer, uterine fibroids, endometriosis, uterine prolapse and menorrhagia or excessive bleeding.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1366653552",
@@ -2259,7 +2319,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "90048|2177120747",
@@ -2276,7 +2336,12 @@
         "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.cedars-sinai.org/provider/kacey-hamilton-4399838.html",
+      "endo_quote": "Complex Endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1720707417",
@@ -2312,9 +2377,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
-      "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "90048|3106142076",
@@ -2331,7 +2396,12 @@
         "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://surgerygroupla.com/raanan-meyer-md",
+      "endo_quote": "As Director of the Comprehensive Endometriosis Center at SGLA, Dr. Raanan Meyer leads a multidisciplinary team dedicated to the diagnosis, surgical management, and long-term care of patients with endometriosis.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1730742727",
@@ -2376,7 +2446,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "90048|3104237439",
@@ -2393,7 +2463,12 @@
         "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.cedars-sinai.org/provider/liron-barel-4671171.html",
+      "endo_quote": "Complex Endometriosis",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1609286012",
@@ -2495,7 +2570,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "01805,90048|3104239268",
@@ -2512,7 +2587,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.cedars-sinai.org/provider/kelly-wright-816326.html",
+      "endo_quote": "Complex Endometriosis",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1699162958",
@@ -2676,7 +2756,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "48109,90048|3104239268",
@@ -2693,7 +2773,12 @@
         "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.cedars-sinai.org/provider/katharine-ciesielski-4320802.html",
+      "endo_quote": "Complex Endometriosis",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1073044624",
@@ -3045,9 +3130,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "34744,92508|4073034190",
@@ -3071,7 +3156,12 @@
         "source_url": "https://somnews.ucr.edu/articles/2024/10/03/janet-cruz-profile"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://medschoolnews.ucr.edu/articles/2024/10/03/janet-cruz-profile",
+      "endo_quote": "Cruz performed an endometriosis excision surgery, removing cysts and restoring anatomy function where possible to damaged parts of her reproductive system.",
+      "endo_confidence": 0.97,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1427687680",
@@ -3234,7 +3324,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "92128|8586057944",
@@ -3251,7 +3341,12 @@
         "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.scripps.org/physicians/8242-tresa-lombardi",
+      "endo_quote": "She provides gynecology-only care for a wide range of conditions, with expertise in treatment of endometriosis, uterine fibroids and sexual dysfunction.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1528452661",
@@ -3289,7 +3384,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "94110|4154765192",
@@ -3306,7 +3401,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.ucsfhealth.org/providers/wenjia-zhang",
+      "endo_quote": "Dr. Wenjia Zhang is a gynecologist and minimally invasive gynecologic surgeon who cares for patients with endometriosis, fibroids, pelvic pain, ovarian cysts, Asherman's syndrome, problems from poor healing of C-section incisions, and other conditions of the reproductive system.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1003376831",
@@ -3407,7 +3507,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "90095,90404|3107947274",
@@ -3424,7 +3524,12 @@
         "source_url": "https://www.uclahealth.org/providers/kathryn-goldrath"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.uclahealth.org/providers/kathryn-goldrath",
+      "endo_quote": "Dr. Goldrath's clinical interests include endometriosis, fibroids, benign ovarian cysts, and minimally invasive surgery.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1841456027",
@@ -3515,9 +3620,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "91790|6263385377",
@@ -3534,7 +3639,12 @@
         "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.tangchitnobmd.com/services/laser-excision-endometriosis-c02-laser-vaporization-of-endometriosis",
+      "endo_quote": "Dumrong Tangchitnob, MD, and Edward Tangchitnob, MD, are expert surgeons with experience treating endometriosis.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1861815151",
@@ -3589,8 +3699,8 @@
       ],
       "website": "",
       "performs_endometriosis_excision": false,
-      "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "44195,80045,94110|7208480000",
@@ -3607,7 +3717,12 @@
         "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.cumedicine.us/providers/ob-gyn/Megan-Orlando",
+      "endo_quote": "Adolescent Reproductive Health - Adolescent Gynecology, Contraception, Endometriosis, Lower Genital Tract Disorders",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1205194271",
@@ -3704,7 +3819,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "80209,80210|3033166677",
@@ -3721,7 +3836,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.adventhealth.com/doctors/mandi-beman-md-1154467793",
+      "endo_quote": "Endometriosis Surgery for Infertility",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1215597778",
@@ -3766,9 +3886,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "63108,80205|3033384545",
@@ -3785,7 +3905,12 @@
         "source_url": "https://obgyn.wustl.edu/education/fellowships/our-fellowship-alumni/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://healthy.kaiserpermanente.org/colorado/clinicians/alison-kosmacki-3135622",
+      "endo_quote": "Specifically, I enjoy providing surgical care to patients with large fibroids, severe endometriosis, ovarian cysts, and a variety of other non-cancerous pelvic pathologies.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1740860279",
@@ -3821,9 +3946,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "06810|2037397000",
@@ -3840,7 +3965,12 @@
         "source_url": "https://learning.nuvancehealth.org/minimally-invasive-gynecologic-surgery-fellowship-faculty-2/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://findcare.nuvancehealth.org/provider/linda-otieno/7014140",
+      "endo_quote": "She specializes in the surgical and medical management of complex benign gynecologic conditions, including fibroids, endometriosis, abnormal uterine bleeding, and chronic pelvic pain, with a focus on minimally invasive approaches whenever possible.",
+      "endo_confidence": 0.97,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1982283016",
@@ -3992,9 +4122,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "20009,20176,22203|5717078522",
@@ -4018,7 +4148,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.cwcare.net/providers/paul-tyan/",
+      "endo_quote": "He provides the best surgical standard for the management of endometriosis and fibroids.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1912560624",
@@ -4056,7 +4191,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "20037|2027154000",
@@ -4073,7 +4208,12 @@
         "source_url": "https://residency.christianacare.org/cbg/fellows"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.cwcare.net/providers/sarah-swartz-md/",
+      "endo_quote": "Endometriosis Treatment",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1639664220",
@@ -4293,7 +4433,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "20007|2024448531",
@@ -4310,7 +4450,12 @@
         "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.medstarhealth.org/doctors/nicholas-d-hazen-md",
+      "endo_quote": "Dr. Hazen specializes in Minimally Invasive Gynecological Surgery, with particular focus on management of uterine fibroids, and pelvic pain/endometriosis.",
+      "endo_confidence": 0.97,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1801188040",
@@ -4356,8 +4501,8 @@
       ],
       "website": "",
       "performs_endometriosis_excision": false,
-      "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "19317,19718|3027336510",
@@ -4374,7 +4519,12 @@
         "source_url": "https://residency.christianacare.org/cbg/fellows"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.yalemedicine.org/specialists/terri-huynh",
+      "endo_quote": "She treats fibroids, adenomyosis, abnormal uterine bleeding, chronic pelvic pain, endometriosis, and performs hysterectomy, utilizing her skills in advanced laparoscopy and robotic surgery.",
+      "endo_confidence": 0.96,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1417243106",
@@ -4529,7 +4679,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "34209|9417924993",
@@ -4546,7 +4696,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://manateegynecology.com/desai",
+      "endo_quote": "Dr. Desai’s special interests include advanced laparoscopic and robotic surgery, chronic pain disorders including pain with intercourse, and minimally invasive treatments for abnormal bleeding, uterine fibroids, and endometriosis.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1013981406",
@@ -4685,9 +4840,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "needsReview": true,
@@ -4704,7 +4859,12 @@
         "grad_year": "2024",
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
       },
-      "match_confidence": 0.9
+      "match_confidence": 0.9,
+      "endo_source": "https://www.mayoclinic.org/biographies/horton-toni-s-d-o/bio-20598942",
+      "endo_quote": "Dr. Horton’s clinical interests focus on advanced laparoscopic and robotic gynecologic surgery, pelvic pain, endometriosis, and surgical education.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1154900165",
@@ -4750,9 +4910,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "needsReview": true,
@@ -4769,7 +4929,12 @@
         "grad_year": null,
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/"
       },
-      "match_confidence": 0.7
+      "match_confidence": 0.7,
+      "endo_source": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/",
+      "endo_quote": "I’m especially interested in how robotic-assisted surgery is advancing the management of complex gynecologic conditions like uterine fibroids and endometriosis.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1801411871",
@@ -4870,9 +5035,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "32209|9042442061",
@@ -4889,7 +5054,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
       },
       "match_confidence": 0.9,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://obgyn.med.jax.ufl.edu/profile/lewis-gregory/",
+      "endo_quote": "His clinical practice focuses on advanced laparoscopic and robotic surgery for the treatment of endometriosis, pelvic pain, uterine fibroids, and abnormal uterine bleeding.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1598183634",
@@ -4935,9 +5105,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "32224,80045|9049532000",
@@ -4954,7 +5124,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.mayoclinic.org/biographies/carrubba-aakriti-r-m-d/bio-20490691",
+      "endo_quote": "Examples of procedures she performs regularly include hysteroscopy, conventional laparoscopy and robotic surgery, hysterectomy, myomectomy, and endometriosis excision.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1205275419",
@@ -5103,7 +5278,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "32224|9049532000",
@@ -5120,7 +5295,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.mayoclinic.org/tests-procedures/minimally-invasive-surgery/doctors-departments/pdc-20384772?lastinitial=D&p=1%2C1%2C1%2C1.html&page=1",
+      "endo_quote": "Areas of focus: Minimally invasive surgery, Myomectomy, Hysterectomy, Robotic surgery, Robotic hysterectomy, Robotic myomectomy, Single-incision laparoscopic surgery, Hysteroscopy, Gynecological surgery, Endometriosis, Uterine fibroid, Uterine polyps, Adenomyosis, Menstrual cycle conditions",
+      "endo_confidence": 0.95,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1194813493",
@@ -5158,7 +5338,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "32207|9043994862",
@@ -5175,7 +5355,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.toplinemd.com/north-florida-gynecology-specialists/mary-ellen-wechter/",
+      "endo_quote": "She is an expert in the management of complex gynecologic problems, not limited to fibroids, endometriosis, pelvic pain, abnormal bleeding, abnormal pap smears, vaginitis, ovarian and Fallopian tube problems, vulvar diseases, sexual dysfunction, painful intercourse, breast problems, menopausal symptoms, and the gynecologic sequelae of breast cancer and cancer treatment.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1053707356",
@@ -5442,7 +5627,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "33606,48202|8138218038",
@@ -5459,7 +5644,12 @@
         "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://obgyn.med.wayne.edu/profile/ec4943",
+      "endo_quote": "Her clinical expertise spans advanced laparoscopy, abnormal uterine bleeding (AUB), fibroid management, endometriosis, and menopause care.",
+      "endo_confidence": 0.96,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1538423967",
@@ -5733,7 +5923,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "33331|9546595229",
@@ -5750,7 +5940,12 @@
         "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://healthy.kaiserpermanente.org/southern-california/physicians/jessica-savoni-7046915",
+      "endo_quote": "I have additional medical and surgical training in complex gynecology, including the treatment of fibroids and endometriosis.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1225562879",
@@ -5786,9 +5981,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "33331|9546595000",
@@ -5805,7 +6000,12 @@
         "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecologic-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://providers.clevelandclinic.org/provider/tarangi-sutaria/4269514",
+      "endo_quote": "Dr. Sutaria’s specialty interests include minimally invasive conventional laparoscopic and robotic surgery, with a focus on conditions such as fibroids, endometriosis, chronic pelvic pain, abnormal uterine bleeding, and cervical dysplasia.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1366976185",
@@ -5953,7 +6153,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "32792|4073034190",
@@ -5970,7 +6170,12 @@
         "source_url": "https://www.va.gov/orlando-health-care/programs/advanced-fellowship-in-minimally-invasive-gynecological-surgery-af-migs/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.adventhealth.com/women/doctors/hannah-lewis-do-msms-1154881894",
+      "endo_quote": "Her clinical interests include endometriosis, chronic pelvic pain, fibroids and abnormal uterine bleeding.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1275777922",
@@ -6189,7 +6394,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "96820|8083865180",
@@ -6206,7 +6411,12 @@
         "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.findgliss.com/about-us",
+      "endo_quote": "Specialties: Pelvic pain, endometriosis, uterine fibroids and weight loss.",
+      "endo_confidence": 0.97,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1831576602",
@@ -6260,7 +6470,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "60005,60048,60637|8476181000",
@@ -6277,7 +6487,12 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.uchicagomedicine.org/find-a-physician/physician/farah-alvi",
+      "endo_quote": "She is committed to offering her patients compassionate, comprehensive, personalized care that features high-quality treatment options with less pain, improved healing, and quicker recovery time for early- and advanced-stage endometriosis, uterine fibroids, adenomyosis, ovarian cysts and abnormal bleeding.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1659953172",
@@ -6503,7 +6718,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "60611|3126946447",
@@ -6520,7 +6735,12 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.nm.org/doctors/1801355243/petra-c-voigt-md",
+      "endo_quote": "Endometriosis",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1083974885",
@@ -6558,7 +6778,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "60611|3124724673",
@@ -6575,7 +6795,12 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.loyolamedicine.org/provider/laura-matthews-glaser-md",
+      "endo_quote": "laparoscopic surgery for endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1811511363",
@@ -6690,9 +6915,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "19104,60201|8475702520",
@@ -6709,7 +6934,12 @@
         "source_url": "https://www.endeavorhealth.org/academics-medical-education/fellowship-programs/minimally-invasive-gynecologic-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://obgyn.uchicago.edu/section-complex-gynecology-surgery",
+      "endo_quote": "She specializes in the medical and surgical management of patients with large fibroids, endometriosis, adenomyosis, abnormal uterine bleeding, and ovarian cysts.",
+      "endo_confidence": 0.9,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1194821843",
@@ -6745,9 +6975,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "60076|8479266544",
@@ -6764,7 +6994,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.endeavorhealth.org/providers/frank-tu",
+      "endo_quote": "Endometriosis",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1205966538",
@@ -6862,7 +7097,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "46123,46202|3179485923",
@@ -6879,7 +7114,12 @@
         "source_url": "https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.riverview.org/provider/deena-elsahy-md",
+      "endo_quote": "Dr. Elsahy specializes in diagnosing and treating common gynecological conditions such as endometriosis, fibroids, abnormal uterine bleeding and chronic pelvic pain.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1356900880",
@@ -6924,9 +7164,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "66160,85054|9135886200",
@@ -6943,7 +7183,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://findadoctor.kansashealthsystem.com/provider/emily-m-olig/5807296",
+      "endo_quote": "Her clinical expertise is in medical and surgical management of endometriosis, fibroids, enlarged uteri, and chronic pelvic pain.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1912039306",
@@ -7210,9 +7455,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
-      "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "42240|2709851376",
@@ -7229,7 +7474,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://pelvicrehabilitation.com/providers/tarek-toubia-md-mscr-facog/",
+      "endo_quote": "Dr. Tarek Toubia is a board-certified gynecologic surgeon specializing in minimally invasive surgery for endometriosis, fibroids, and complex pelvic conditions.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1851746127",
@@ -7578,7 +7828,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "01805,01915,32806|9789274800",
@@ -7595,7 +7845,12 @@
         "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://ecobgyn.org/doctors/courtney-fox-md/",
+      "endo_quote": "With specialized proficiency in treating pelvic pain, endometriosis, fertility surgery, fibroids, gender affirmation surgery, prolapse repair, family planning, and contraception, I am dedicated to offering…",
+      "endo_confidence": 0.98,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1942760913",
@@ -7788,9 +8043,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
-      "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02115|6175258582",
@@ -7807,7 +8062,12 @@
         "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://bostonurogyn.com/providers/jon-ivar-einarsson-md-phd-mph/",
+      "endo_quote": "He also runs a private practice in Iceland, which is the highest volume endometriosis center nationally.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1558998450",
@@ -7908,7 +8168,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02114,02115|6175258582",
@@ -7925,7 +8185,12 @@
         "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://physiciandirectory.brighamandwomens.org/details/12611/mobolaji-ajao-obstetrics_gynecology-boston",
+      "endo_quote": "endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1982967105",
@@ -7978,7 +8243,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02111,02114|6177246850",
@@ -7995,7 +8260,12 @@
         "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://emersonhealth.org/providers/nisse-clark/",
+      "endo_quote": "Laparoscopic/minimally-invasive surgery, hysterectomy, myomectomy, hysteroscopy, fibroids, abnormal uterine bleeding, endometriosis, pelvic pain, ovarian masses/cysts",
+      "endo_confidence": 0.95,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1689179269",
@@ -8192,7 +8462,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02118|6174142000",
@@ -8209,7 +8479,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.bumc.bu.edu/obgyn/nyia-noel-md-mph/",
+      "endo_quote": "Her clinical expertise includes fibroids, endometriosis, and perioperative quality improvement in safety-net settings.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1043662117",
@@ -8264,7 +8539,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02115,02118,95817|6174142000",
@@ -8281,7 +8556,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.nwh.org/womens-health-center/center-for-minimally-invasive-gynecologic-surgery/our-team",
+      "endo_quote": "Special interests include endometriosis, fibroids and complex gynecology as well as a passion for education and surgical teaching.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1376981241",
@@ -8317,9 +8597,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "01805|7817448560",
@@ -8336,7 +8616,12 @@
         "source_url": "https://residency.christianacare.org/cbg/fellows"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://physicians.lahey.org/details/4041",
+      "endo_quote": "Minimally Invasive Surgery for the treatment of: Advanced Endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1659347797",
@@ -8374,7 +8659,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02462|6172435205",
@@ -8391,7 +8676,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.nwh.org/womens-health-center/center-for-minimally-invasive-gynecologic-surgery/our-team",
+      "endo_quote": "She has a special interest in abnormal uterine bleeding, fibroids, endometriosis, treatments that optimize fertility, and office hysteroscopy.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1023404944",
@@ -8507,7 +8797,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "21204,21287|4109556710",
@@ -8524,7 +8814,12 @@
         "source_url": "https://profiles.hopkinsmedicine.org/provider/anja-s-frost/2701503"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://profiles.hopkinsmedicine.org/provider/anja-s-frost/2701503",
+      "endo_quote": "Her other professional interests include minimally invasive surgery and treatment of fibroids, adenomyosis, abnormal uterine bleeding, endometriosis and ovarian cysts.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1538628326",
@@ -8560,9 +8855,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "21218|4105547333",
@@ -8579,7 +8874,12 @@
         "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.medstarhealth.org/Doctors/lauren-leigh-cosgriff-md",
+      "endo_quote": "Dr. Cosgriff treats complex gynecologic conditions, including chronic pelvic pain, endometriosis, fibroids, adenomyosis, ovarian cysts, and abnormal uterine bleeding.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1801987649",
@@ -8932,9 +9232,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "48201|3137454525",
@@ -8951,7 +9251,12 @@
         "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://pelvicrehabilitation.com/providers/christopher-kliethermes/",
+      "endo_quote": "Dr. Christopher Kliethermes is a gynecologic surgeon specializing in endometriosis excision surgery in Troy, Michigan.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1760019301",
@@ -9302,7 +9607,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "48912|5173642570",
@@ -9319,7 +9624,12 @@
         "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.medstarhealth.org/blog/author-profile/maral-malekzadeh-do-ms",
+      "endo_quote": "As a subspecialist in advanced laparoscopic and robotic surgeries, she strives to provide exceptional and personalized care to women with complex gynecologic conditions such as endometriosis, uterine fibroids, ovarian cysts and abnormal uterine bleeding.",
+      "endo_confidence": 0.96,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1063724813",
@@ -9410,9 +9720,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "55429|7635877000",
@@ -9429,7 +9739,12 @@
         "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://premierwomenshealthmn.com/providers/matthew-palmer/",
+      "endo_quote": "Recognized expert endometriosis excision surgeon by Nancy’s Nook endometriosis Facebook Community",
+      "endo_confidence": 0.97,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1841921384",
@@ -9526,9 +9841,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "02115,55905|5072842511",
@@ -9545,7 +9860,12 @@
         "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.mayoclinic.org/biographies/rassier-sarah-l-m-d-m-p-h/bio-20486662",
+      "endo_quote": "Endometriosis surgery",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1588292999",
@@ -9719,7 +10039,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "55905|5072842511",
@@ -9736,7 +10056,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.mayoclinic.org/biographies/cope-adela-g-m-d/bio-20436229",
+      "endo_quote": "In addition to her clinical activities, Dr. Cope is active in clinical research with multiple peer-reviewed publications on endometriosis and uterine fibroids.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1316197221",
@@ -9937,9 +10262,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "63108|3147475470",
@@ -9956,7 +10281,12 @@
         "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.bjc.org/provider/elise-bardawil-1578805826",
+      "endo_quote": "Dr. Bardawil sees patients for minimally invasive gynecologic surgery for fibroids, abnormal uterine bleeding, endometriosis, and other conditions.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1144713843",
@@ -10009,9 +10339,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "60611,63110,63117|3146173500",
@@ -10028,7 +10358,12 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.slu.edu/medicine/obstetrics-gynecology/faculty/yu-lulu.php",
+      "endo_quote": "She routinely performs advanced surgical procedures such as complex hysteroscopies as well as laparoscopic treatments for fibroids and endometriosis.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1245819572",
@@ -10450,9 +10785,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "27157,27599,37920|3367162255",
@@ -10469,7 +10804,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.wakehealth.edu/providers/m/janelle-katie-moulder?address_id=49893",
+      "endo_quote": "Ovarian Sparing Surgery for Endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1245737030",
@@ -10562,7 +10902,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "03060|6035775353",
@@ -10579,7 +10919,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.snhhealth.org/providers/lydia-e-garcia-md",
+      "endo_quote": "Endometriosis",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1497068423",
@@ -10623,9 +10968,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "07631,10017|6464814998",
@@ -10649,7 +10994,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://internationalendo.com/drmadhubagaria/",
+      "endo_quote": "Her approach to endometriosis surgery focuses on complete excision of endometriotic tissue, addressing the root cause of symptoms rather than simply managing them.",
+      "endo_confidence": 0.96,
+      "endo_onpage": "deferred",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1386148773",
@@ -10688,7 +11038,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "08536|6098356550",
@@ -10705,7 +11055,12 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.pennmedicine.org/providers/gina-carroll-ranieri",
+      "endo_quote": "I specialize in caring for patients with endometriosis, chronic pelvic pain, fibroids, and abnormal uterine bleeding.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1508903881",
@@ -23282,9 +23637,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
-      "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "77030|8328241000",
@@ -23301,7 +23656,12 @@
         "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.texaschildrens.org/find-a-provider/xiaoming-guan-md-phd",
+      "endo_quote": "Dr. Guan has extensive experience treating complex and challenging cases of endometriosis, uterine fibroids, and pelvic masses at various stages.",
+      "endo_confidence": 0.99,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18"
     },
     {
       "id": "1205027323",

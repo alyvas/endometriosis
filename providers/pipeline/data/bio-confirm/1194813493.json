@@ -1,0 +1,22 @@
+{
+  "npi": "1194813493",
+  "name": "MARY WECHTER, M.D., M.P.H.",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777a-0f18-74b3-a808-dbc1e82af991",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1194813493",
+    "name": "Mary Ellen Wechter, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.toplinemd.com/north-florida-gynecology-specialists/mary-ellen-wechter/",
+    "quote": "She is an expert in the management of complex gynecologic problems, not limited to fibroids, endometriosis, pelvic pain, abnormal bleeding, abnormal pap smears, vaginitis, ovarian and Fallopian tube problems, vulvar diseases, sexual dysfunction, painful intercourse, breast problems, menopausal symptoms, and the gynecologic sequelae of breast cancer and cancer treatment.",
+    "used_web": true,
+    "notes": "Official North Florida Gynecology Specialists profile matches the physician and Jacksonville/Baptist context. The bio explicitly names endometriosis among conditions managed, but does not explicitly state endometriosis excision/surgery or identify a dedicated endometriosis center/program."
+  },
+  "error": null
+}

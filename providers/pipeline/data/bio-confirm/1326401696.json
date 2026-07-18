@@ -1,0 +1,22 @@
+{
+  "npi": "1326401696",
+  "name": "SHABNAM GUPTA, MD",
+  "program": "Brigham and Women’s Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7770-9a88-7df0-a1ce-62899c27f6bc",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1326401696",
+    "name": "Dr. Shabnam Gupta",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.honorhealth.com/physicians/shabnam-gupta",
+    "quote": "In addition to specializing in the surgical treatment of complex benign gynecologic conditions (fibroids, endometriosis, abnormal uterine bleeding, adnexal masses),",
+    "used_web": true,
+    "notes": "Official HonorHealth bio confirms surgical treatment of endometriosis. The page does not name a dedicated endometriosis center/program."
+  },
+  "error": null
+}

@@ -4,7 +4,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, PrimaryButton, SecondaryButton } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
-import { colors, spacing, radius, font } from '../src/theme';
+import { colors, spacing, radius, font, fonts } from '../src/theme';
 import { QUESTIONS } from '../src/data/chapronScore';
 
 export default function Home() {
@@ -91,9 +91,11 @@ const styles = StyleSheet.create({
   },
   title: {
     color: colors.text,
+    fontFamily: fonts.serif,
     fontSize: font.h1,
-    fontWeight: '800',
-    lineHeight: 34,
+    fontWeight: '600',
+    lineHeight: 37,
+    letterSpacing: -0.3,
     marginBottom: spacing.md,
   },
   subtitle: {
@@ -106,8 +108,9 @@ const styles = StyleSheet.create({
   },
   ctaTitle: {
     color: colors.text,
-    fontSize: font.h3,
-    fontWeight: '800',
+    fontFamily: fonts.serif,
+    fontSize: font.h2,
+    fontWeight: '600',
   },
   ctaBody: {
     color: colors.textMuted,

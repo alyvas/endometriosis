@@ -1,0 +1,22 @@
+{
+  "npi": "1790717304",
+  "name": "KINNARI DESAI, MD",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7778-e85f-7d32-812f-88b5d1c5a8f6",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1790717304",
+    "name": "Dr. Kinnari Desai",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://manateegynecology.com/desai",
+    "quote": "Dr. Desai’s special interests include advanced laparoscopic and robotic surgery, chronic pain disorders including pain with intercourse, and minimally invasive treatments for abnormal bleeding, uterine fibroids, and endometriosis.",
+    "used_web": true,
+    "notes": "Official Manatee Gynecology bio matches Dr. Desai and the Bradenton practice context. It explicitly mentions minimally invasive treatments for endometriosis, but does not explicitly state endometriosis excision or surgery."
+  },
+  "error": null
+}

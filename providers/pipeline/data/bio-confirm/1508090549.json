@@ -1,0 +1,22 @@
+{
+  "npi": "1508090549",
+  "name": "TERESA WALSH, MD",
+  "program": "Baylor College of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777c-c42f-7e70-92ce-dc6688d9cb6b",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1508090549",
+    "name": "Dr. Teresa Walsh",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.97,
+    "source_url": "https://www.findgliss.com/about-us",
+    "quote": "Specialties: Pelvic pain, endometriosis, uterine fibroids and weight loss.",
+    "used_web": true,
+    "notes": "Official Gliss Wellness group bio identifies Dr. Teresa Walsh as co-founder and explicitly lists endometriosis among her specialties. It does not mention excision or endometriosis surgery, nor a dedicated endometriosis center/program."
+  },
+  "error": null
+}

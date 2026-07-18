@@ -1,0 +1,22 @@
+{
+  "npi": "1982223269",
+  "name": "JOHN HAYDEN, MD",
+  "program": "Northwestern Feinberg School of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777c-e252-7061-bcc5-e012c360bfd9",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1982223269",
+    "name": "John P. Hayden, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.9,
+    "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html",
+    "quote": null,
+    "used_web": true,
+    "notes": "The official Northwestern Feinberg bio matches John Hayden's training and Chicago institutional context but does not mention endometriosis, endometriosis surgery, excision, or membership in a dedicated endometriosis center/program."
+  },
+  "error": null
+}

@@ -1,0 +1,11 @@
+{
+  "npi": "1588051759",
+  "name": "JEFFREY WOO",
+  "program": "Scripps Clinic",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7785-522f-7611-a35a-6396330a9f7a",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

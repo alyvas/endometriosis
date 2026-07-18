@@ -1,0 +1,22 @@
+{
+  "npi": "1265964092",
+  "name": "DANIEL NASSAR",
+  "program": "University of California, Los Angeles",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7773-8f92-7ec3-a54a-2f0def6d38dc",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1265964092",
+    "name": "Daniel Nassar, DO, MPH, FACOG",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://providers.ucsd.edu/details/1265964092/obstetrics-%26-gynecology",
+    "quote": "This has led to a special focus on patients with pelvic pain, uterine fibroids, adenomyosis, endometriosis, ovarian cysts, cesarean scar defects, and more.",
+    "used_web": true,
+    "notes": "Official UC San Diego Health profile matches the NPI and La Jolla context. The bio explicitly names endometriosis as a special clinical focus, but does not explicitly state endometriosis excision/surgery or affiliation with a dedicated endometriosis center."
+  },
+  "error": null
+}

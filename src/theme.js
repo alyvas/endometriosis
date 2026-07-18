@@ -1,30 +1,35 @@
 // Central design tokens so the app reads as one system across web, iOS, and Android.
+//
+// Theme: "Ink & Bloom" — warm ivory ground, near-black ink, a single restrained
+// sage accent, a high-contrast serif for display and a refined sans for text.
+// Generous whitespace, hairline rules, near-sharp corners, no drop shadows.
+// (No botanical illustrations — the "bloom" is in the palette and typography.)
 export const colors = {
-  bg: '#FBF7FA',
+  bg: '#FBF9F3',        // warm ivory
   surface: '#FFFFFF',
-  surfaceAlt: '#F4ECF3',
-  border: '#E7DCE6',
-  primary: '#8E3B6B', // plum — endometriosis awareness palette
-  primaryDark: '#6E2A52',
-  primarySoft: '#F3E4EE',
-  text: '#241B22',
-  textMuted: '#6C5E68',
-  textFaint: '#9A8C96',
+  surfaceAlt: '#F1EEE3', // ivory tint (chips, fills)
+  border: '#E4DFD2',     // hairline
+  primary: '#5C6B4A',    // sage — the single restrained accent
+  primaryDark: '#46523A',
+  primarySoft: '#E9EBDD', // sage tint
+  text: '#1B1A15',        // warm near-black
+  textMuted: '#5E5A50',
+  textFaint: '#8E897C',
   white: '#FFFFFF',
 
-  // Risk levels
-  riskLow: '#2E7D5B',
-  riskLowBg: '#E4F3EC',
-  riskModerate: '#B7791F',
-  riskModerateBg: '#FBF0DA',
-  riskHigh: '#C05621',
-  riskHighBg: '#FBE7DA',
-  riskVeryHigh: '#B23B3B',
-  riskVeryHighBg: '#F8E1E1',
+  // Risk levels (semantic — deliberately separate from the sage accent).
+  riskLow: '#3F7A57',
+  riskLowBg: '#E7F0E7',
+  riskModerate: '#9C7A22',
+  riskModerateBg: '#F5EDD6',
+  riskHigh: '#B15A2A',
+  riskHighBg: '#F5E6D8',
+  riskVeryHigh: '#A73B37',
+  riskVeryHighBg: '#F3E1DF',
 
-  warningBg: '#FFF8E6',
-  warningBorder: '#F0D48A',
-  warningText: '#7A5A10',
+  warningBg: '#F6F0DC',
+  warningBorder: '#E1D2A2',
+  warningText: '#6E5A22',
 };
 
 export const spacing = {
@@ -36,29 +41,40 @@ export const spacing = {
   xxl: 32,
 };
 
+// Near-sharp corners — elegant and modern, not rounded.
 export const radius = {
-  sm: 8,
-  md: 12,
-  lg: 16,
-  xl: 22,
-  pill: 999,
+  sm: 2,
+  md: 3,
+  lg: 4,
+  xl: 6,
+  pill: 3,
+};
+
+// Type roles. `serif` carries display/headings; `sans` carries body + UI.
+// Comma stacks resolve on web + macOS to the intended faces (licensed
+// equivalents — e.g. Fraunces / Inter — get bundled via expo-font for native).
+export const fonts = {
+  serif: 'Hoefler Text, "Iowan Old Style", "Palatino Linotype", Georgia, serif',
+  sans: '"Avenir Next", "Helvetica Neue", -apple-system, system-ui, sans-serif',
 };
 
 export const font = {
-  h1: 28,
-  h2: 22,
+  h1: 30,
+  h2: 23,
   h3: 18,
   body: 16,
   small: 14,
   tiny: 12,
 };
 
+// Flat by design — cards read via hairline borders, not shadow. Kept minimal
+// so native still has a whisper of depth without breaking the flat aesthetic.
 export const shadow = {
   card: {
-    shadowColor: '#3A1E30',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.08,
-    shadowRadius: 8,
-    elevation: 2,
+    shadowColor: '#1B1A15',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.04,
+    shadowRadius: 2,
+    elevation: 1,
   },
 };

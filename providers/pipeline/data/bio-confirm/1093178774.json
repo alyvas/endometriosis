@@ -1,0 +1,22 @@
+{
+  "npi": "1093178774",
+  "name": "GHADEAR SHUKR, M.D.",
+  "program": "Henry Ford Health- Henry Ford Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777b-3bbb-7212-9f12-1e50103a2e08",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1093178774",
+    "name": "Dr. Ghadear Shukr",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.96,
+    "source_url": "https://obgyn.med.wayne.edu/profile/ec4943",
+    "quote": "Her clinical expertise spans advanced laparoscopy, abnormal uterine bleeding (AUB), fibroid management, endometriosis, and menopause care.",
+    "used_web": true,
+    "notes": "Official Wayne State bio identifies her as the same physician who previously served at USF Tampa; the provided Tampa location appears outdated. No explicit endometriosis excision/surgery or dedicated endometriosis center is stated."
+  },
+  "error": null
+}

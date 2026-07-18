@@ -1,0 +1,22 @@
+{
+  "npi": "1578805826",
+  "name": "ELISE BARDAWIL, MD",
+  "program": "Baylor College of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7782-fdc0-7cc2-ab58-58247777229b",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1578805826",
+    "name": "Dr. Elise Bardawil",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.bjc.org/provider/elise-bardawil-1578805826",
+    "quote": "Dr. Bardawil sees patients for minimally invasive gynecologic surgery for fibroids, abnormal uterine bleeding, endometriosis, and other conditions.",
+    "used_web": true,
+    "notes": "Official BJC/WashU institutional profile; name, St. Louis location, and NPI match."
+  },
+  "error": null
+}

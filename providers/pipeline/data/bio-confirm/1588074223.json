@@ -1,0 +1,22 @@
+{
+  "npi": "1588074223",
+  "name": "NATASHA MEHANDRU, M.D.",
+  "program": "Cleveland Clinic Florida",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777c-470b-78f2-bdc2-632db6ec9283",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1588074223",
+    "name": "Dr. Natasha Mehandru, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.18,
+    "source_url": null,
+    "quote": null,
+    "used_web": true,
+    "notes": "No matching institutional physician bio was found. Cleveland Clinic’s official page lists her only as a 2020 fellowship alumna; its generic program text mentioning endometriosis/excision was not attributed to her and was not used to infer treatment."
+  },
+  "error": null
+}

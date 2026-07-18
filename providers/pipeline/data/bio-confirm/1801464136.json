@@ -1,0 +1,22 @@
+{
+  "npi": "1801464136",
+  "name": "SHELBY HARTWELL, MD",
+  "program": "Cleveland Clinic Florida",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777b-4afa-71d1-8eae-6b1156ac21c5",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1801464136",
+    "name": "Dr. Shelby Hartwell",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.2,
+    "source_url": null,
+    "quote": null,
+    "used_web": true,
+    "notes": "No individual institutional bio/profile was found. Cleveland Clinic's official fellowship page lists Shelby Hartwell as a current fellow and separately describes endometriosis excision as a faculty/program procedure, but it does not attribute endometriosis treatment or surgery to her. No inference was made from fellowship participation."
+  },
+  "error": null
+}

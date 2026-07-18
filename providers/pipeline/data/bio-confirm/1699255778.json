@@ -1,0 +1,22 @@
+{
+  "npi": "1699255778",
+  "name": "HANNAH MILLIMET, MD",
+  "program": "University of Michigan Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7781-102d-7330-a0de-a1651783e2b3",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1699255778",
+    "name": "Dr. Hannah Millimet",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.uofmhealth.org/profile/1699255778/hannah-millimet",
+    "quote": null,
+    "used_web": true,
+    "notes": "The University of Michigan Health profile matches the physician, NPI, specialty, and Ann Arbor location. The physician’s own profile does not explicitly mention treating endometriosis, endometriosis surgery/excision, or membership in an endometriosis program."
+  },
+  "error": null
+}

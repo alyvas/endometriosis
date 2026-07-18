@@ -1,0 +1,22 @@
+{
+  "npi": "1427687680",
+  "name": "NATALIE RIVERA, MD",
+  "program": "University of California, Riverside",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7776-7980-76c3-861a-d0559b678749",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1427687680",
+    "name": "Natalie Rivera, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.ucrhealth.org/provider/natalie-rivera-md/",
+    "quote": null,
+    "used_web": true,
+    "notes": "Matched the official UCR Health profile by name, Riverside location, and 19330 Jesse Lane address. The page explicitly lists “Endometriosis” under Medical Services, but contains no full sentence mentioning it. No endometriosis excision/surgery or dedicated endometriosis center is stated."
+  },
+  "error": null
+}

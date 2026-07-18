@@ -1,0 +1,22 @@
+{
+  "npi": "1407813694",
+  "name": "JON EINARSSON, M.D.",
+  "program": "Baylor College of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777f-120a-7e03-b3d6-e586e5bb480f",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1407813694",
+    "name": "Jon Ivar Einarsson, MD, PhD, MPH",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": true,
+    "confidence": 0.98,
+    "source_url": "https://bostonurogyn.com/providers/jon-ivar-einarsson-md-phd-mph/",
+    "quote": "He also runs a private practice in Iceland, which is the highest volume endometriosis center nationally.",
+    "used_web": true,
+    "notes": "Official Boston Urogyn provider bio identifies the Boston-area physician and explicitly describes laparoscopic excision for sciatic-nerve and severe endometriosis."
+  },
+  "error": null
+}

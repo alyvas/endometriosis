@@ -1,0 +1,22 @@
+{
+  "npi": "1457471138",
+  "name": "ERIN CAREY, M.D.",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7783-39c9-74d1-819f-3308e70039c3",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1457471138",
+    "name": "Dr. Erin Carey",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.62,
+    "source_url": "https://www.unchealth.org/care-services/doctors/c/erin-carey-md-mscr",
+    "quote": null,
+    "used_web": true,
+    "notes": "UNC Health's official profile matches Dr. Erin Carey in Chapel Hill and lists minimally invasive gynecologic surgery, but does not explicitly mention treating endometriosis, endometriosis surgery/excision, or membership in an endometriosis center/program."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1912039306",
+  "name": "AUSTIN FINDLEY, MD",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777e-2d4e-7983-a06a-6c81eab172e8",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1912039306",
+    "name": "Austin D. Findley, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.3,
+    "source_url": "https://findadoctor.kansashealthsystem.com/provider/austin-d-findley/1220336",
+    "quote": null,
+    "used_web": true,
+    "notes": "The official University of Kansas Health System physician profile matches the Kansas City practice context but does not mention endometriosis. No inference was made from his MIGS fellowship or from separate institutional condition pages."
+  },
+  "error": null
+}

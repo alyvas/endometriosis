@@ -1,0 +1,22 @@
+{
+  "npi": "1811286255",
+  "name": "MICHELLE LOUIE, M.D.",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7772-3118-73e1-ab5f-7e439845d046",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1811286255",
+    "name": "Dr. Michelle Louie",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.mayoclinic.org/biographies/louie-michelle-y-m-d/bio-20524985",
+    "quote": "Minimally invasive, fertility/uterine-sparing procedures for uterine fibroids/leiomyoma, ovarian cysts, pelvic masses, Essure-removal, uterine anomalies, and endometriosis",
+    "used_web": true,
+    "notes": "Mayo Clinic’s official physician bio explicitly lists endometriosis among her clinical interests and conditions treated, but does not explicitly state endometriosis excision or surgery, nor membership in a dedicated endometriosis center/program."
+  },
+  "error": null
+}

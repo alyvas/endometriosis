@@ -1,0 +1,22 @@
+{
+  "npi": "1164876256",
+  "name": "NISHA GARG",
+  "program": "Northwestern Feinberg School of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7771-6f15-7e52-a884-e7168ec02a2e",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1164876256",
+    "name": "Dr. Nisha Garg",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://azgyn.com/team/dr-nisha-garg/",
+    "quote": "She specializes in the surgical management of complex gynecologic conditions such as fibroids, endometriosis, abnormal uterine bleeding, congenital uterine anomalies, and adnexal masses.",
+    "used_web": true,
+    "notes": "Official Arizona Gynecology Consultants bio; physician and Phoenix practice context match. It explicitly describes surgical management of endometriosis, but does not mention excision by name or a dedicated endometriosis center/program."
+  },
+  "error": null
+}

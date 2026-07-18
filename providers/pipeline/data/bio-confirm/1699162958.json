@@ -1,0 +1,22 @@
+{
+  "npi": "1699162958",
+  "name": "ALEXANDER WANG",
+  "program": "Orlando VA Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7775-1525-7211-939a-74fa9381d1ac",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1699162958",
+    "name": "Alexander Stephen Wang, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.62,
+    "source_url": "https://profiles.ucla.edu/alexander.wang",
+    "quote": null,
+    "used_web": true,
+    "notes": "The official UCLA profile matches Alexander Stephen Wang in Obstetrics and Gynecology but does not mention endometriosis, endometriosis surgery, or an endometriosis center. No qualifying official VA clinician bio was found."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1588292999",
+  "name": "KRISTEN WOODWARD, MD",
+  "program": "Legacy Health Medical Group",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7782-54bd-7921-a71d-99644901a663",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1588292999",
+    "name": "Dr. Kristen Woodward",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.72,
+    "source_url": "https://www.legacyhealth.org/for-health-professionals/education-for-health-professionals/graduate-medical-education/fellowship-programs/complex-benign-gynecology/meet-the-faculty",
+    "quote": "Her interests include endometriosis and chronic pelvic pain, complex hysteroscopy, and the physician-patient relationship.",
+    "used_web": true,
+    "notes": "Legacy Health’s official bio mentions endometriosis as an interest, but does not explicitly say she treats/manages it or performs endometriosis surgery. The page identifies her Mayo Clinic Rochester residency, matching the provided Rochester context."
+  },
+  "error": null
+}

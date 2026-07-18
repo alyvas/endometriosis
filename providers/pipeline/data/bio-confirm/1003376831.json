@@ -1,0 +1,22 @@
+{
+  "npi": "1003376831",
+  "name": "EVANGELIA LAZARIS, MD",
+  "program": "University of Michigan Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7776-eedc-7c03-8250-0f32eaea836f",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1003376831",
+    "name": "Dr. Evangelia Lazaris",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.25,
+    "source_url": "https://scvmc.scvh.org/find-provider/Evangelia-L-Lazaris",
+    "quote": null,
+    "used_web": true,
+    "notes": "Matched the official Santa Clara Valley Medical Center profile by name, specialty, and San Jose location. The bio does not mention endometriosis, excision, or an endometriosis program."
+  },
+  "error": null
+}

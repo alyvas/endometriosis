@@ -1,0 +1,22 @@
+{
+  "npi": "1245737030",
+  "name": "NICHOLAS JESSE, MD",
+  "program": "Vanderbilt University Medical Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7784-15b5-7880-976b-7328efcd9b48",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1245737030",
+    "name": "Nicholas J Jesse, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.nebraskamed.com/doctors/nicholas-j-jesse",
+    "quote": null,
+    "used_web": true,
+    "notes": "Matched the official Nebraska Medicine profile by name, Omaha locations, and gynecology specialty. The profile lists “Endometriosis” under SERVICES, but does not explicitly state endometriosis excision/surgery or membership in a dedicated endometriosis center."
+  },
+  "error": null
+}

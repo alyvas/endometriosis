@@ -5,7 +5,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../../src/components/ui';
 import { Disclaimer } from '../../src/components/Disclaimer';
 import { colors, spacing, radius, font } from '../../src/theme';
-import { SURGEONS, providerBadges, needsEndoConfirmation } from '../../providers/runtime/surgeons';
+import { SURGEONS, providerBadges } from '../../providers/runtime/surgeons';
 
 function openUrl(url) {
   Linking.openURL(url).catch(() => {});
@@ -55,12 +55,6 @@ export default function SurgeonDetail() {
             </View>
           ))}
         </View>
-        {needsEndoConfirmation(surgeon) ? (
-          <Text style={styles.confirmNote}>
-            We don’t have a confirmed endometriosis signal for this provider — confirm they treat
-            endometriosis before booking.
-          </Text>
-        ) : null}
       </Card>
 
       <Card style={styles.infoCard}>

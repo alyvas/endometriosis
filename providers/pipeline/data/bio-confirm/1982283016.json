@@ -1,0 +1,22 @@
+{
+  "npi": "1982283016",
+  "name": "KIMBERLY FORLENZA, MD",
+  "program": "University of Connecticut Health",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7777-af76-7220-8482-f4d34a824007",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1982283016",
+    "name": "Kimberly Forlenza, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.4,
+    "source_url": "https://health.uconn.edu/graduate-medical-education/complex-benign-gynecology-fellowship/fellows/",
+    "quote": null,
+    "used_web": true,
+    "notes": "Matching official UConn Health profile lists Kim Forlenza in Farmington, but does not mention endometriosis, endometriosis surgery, excision, or an endometriosis center/program."
+  },
+  "error": null
+}

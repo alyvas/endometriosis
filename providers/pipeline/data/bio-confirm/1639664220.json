@@ -1,0 +1,22 @@
+{
+  "npi": "1639664220",
+  "name": "JORDANN-MISHAEL DUNCAN, MD",
+  "program": "Mayo Clinic Arizona",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7778-0fa0-71b1-bdf8-3c65a8ede458",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1639664220",
+    "name": "Jordann-Mischael Duncan",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.97,
+    "source_url": "https://profiles.howard.edu/jordann-mishael-lewis",
+    "quote": "Her academic and research pursuits include fibroid care, health disparities, endometriosis, chronic pelvic pain and education.",
+    "used_web": true,
+    "notes": "Howard University’s official profile identifies Jordann-Mishael Duncan in the biography, but mentions endometriosis only among academic and research pursuits—not explicitly as a condition she treats or a surgery she performs."
+  },
+  "error": null
+}

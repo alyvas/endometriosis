@@ -1,0 +1,22 @@
+{
+  "npi": "1841456027",
+  "name": "MICHELLE PARK, M.D.",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7777-08e4-72e0-ac93-a0a375f49e2e",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1841456027",
+    "name": "Michelle G. Park, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.3,
+    "source_url": "https://healthy.kaiserpermanente.org/southern-california/physicians/michelle-park-2614189",
+    "quote": null,
+    "used_web": true,
+    "notes": "Official Kaiser Permanente profile matches the physician by name and exact NPI. It does not mention endometriosis, endometriosis surgery, excision, or an endometriosis program."
+  },
+  "error": null
+}

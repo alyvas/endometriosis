@@ -1,0 +1,22 @@
+{
+  "npi": "1730576927",
+  "name": "JOHN DAVITT",
+  "program": "Mayo Clinic Arizona",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7771-50a3-7bc0-8b70-6eb91dd54be7",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1730576927",
+    "name": "Dr. John Davitt",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://azgyn.com/team/dr-john-davitt/",
+    "quote": "He offers excisional therapy for endometriosis with complete pelvic peritonectomy.",
+    "used_web": true,
+    "notes": "Official Arizona Gynecology Consultants bio; physician and Phoenix practice context match."
+  },
+  "error": null
+}

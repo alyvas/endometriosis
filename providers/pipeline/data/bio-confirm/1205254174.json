@@ -1,0 +1,22 @@
+{
+  "npi": "1205254174",
+  "name": "NICHOLAS HAZEN, M.D.",
+  "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7778-a96d-7c50-8b22-d39475b5cc51",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1205254174",
+    "name": "Dr. Nicholas Hazen",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.97,
+    "source_url": "https://www.medstarhealth.org/doctors/nicholas-d-hazen-md",
+    "quote": "Dr. Hazen specializes in Minimally Invasive Gynecological Surgery, with particular focus on management of uterine fibroids, and pelvic pain/endometriosis.",
+    "used_web": true,
+    "notes": "Official MedStar Health profile matches Nicholas Duff Hazen, MD, with Washington, DC practice locations. The bio explicitly mentions management of endometriosis but does not explicitly state endometriosis excision or surgery, and does not name a dedicated endometriosis center/program."
+  },
+  "error": null
+}

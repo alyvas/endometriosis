@@ -1,0 +1,11 @@
+{
+  "npi": "1255852604",
+  "name": "HANNAH FRENCH, MD",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7785-3d78-7913-ae5b-138436c3bf36",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

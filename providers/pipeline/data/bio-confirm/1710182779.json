@@ -1,0 +1,22 @@
+{
+  "npi": "1710182779",
+  "name": "MATTHEW SIEDHOFF, MD",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7772-61ef-7252-af98-07f213731ec7",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1710182779",
+    "name": "Dr. Matthew Siedhoff",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://www.providence.org/doctors/gynecology/ca/beverly-hills/matthew-siedhoff-1710182779",
+    "quote": "Dr. Matthew Siedhoff is a fellowship-trained, minimally invasive gynecologic surgeon in Los Angeles specializing in advanced laparoscopic and robotic surgery for endometriosis, uterine fibroids, and complex pelvic conditions.",
+    "used_web": true,
+    "notes": "Official Providence profile matches his name, gynecology specialty, Beverly Hills location, and NPI in the URL. It explicitly describes surgery for endometriosis, but does not explicitly say excision or name a dedicated endometriosis center/program."
+  },
+  "error": null
+}

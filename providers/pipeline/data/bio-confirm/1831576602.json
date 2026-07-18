@@ -1,0 +1,22 @@
+{
+  "npi": "1831576602",
+  "name": "FARAH ALVI, M.D.",
+  "program": "Northwestern Feinberg School of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f777c-d004-7233-a917-9333dd5b8f92",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1831576602",
+    "name": "Farah Alvi, MD",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.98,
+    "source_url": "https://www.uchicagomedicine.org/find-a-physician/physician/farah-alvi",
+    "quote": "She is committed to offering her patients compassionate, comprehensive, personalized care that features high-quality treatment options with less pain, improved healing, and quicker recovery time for early- and advanced-stage endometriosis, uterine fibroids, adenomyosis, ovarian cysts and abnormal bleeding.",
+    "used_web": true,
+    "notes": "Official UChicago Medicine physician profile. It explicitly describes treatment options for endometriosis, but does not explicitly state endometriosis excision/surgery or membership in a dedicated endometriosis center."
+  },
+  "error": null
+}

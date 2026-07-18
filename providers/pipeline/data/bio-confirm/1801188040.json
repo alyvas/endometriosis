@@ -1,0 +1,22 @@
+{
+  "npi": "1801188040",
+  "name": "TERRI HUYNH, MD",
+  "program": "Christiana Health Care System",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7778-aa62-7a33-9413-8faae250327d",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1801188040",
+    "name": "Dr. Terri Huynh",
+    "treats_endometriosis": true,
+    "performs_excision": false,
+    "endometriosis_center": true,
+    "confidence": 0.96,
+    "source_url": "https://www.yalemedicine.org/specialists/terri-huynh",
+    "quote": "She treats fibroids, adenomyosis, abnormal uterine bleeding, chronic pelvic pain, endometriosis, and performs hysterectomy, utilizing her skills in advanced laparoscopy and robotic surgery.",
+    "used_web": true,
+    "notes": "Yale Medicine's official profile lists an Endometriosis Program under her Departments and Programs. It does not explicitly state that she performs endometriosis excision or endometriosis surgery."
+  },
+  "error": null
+}

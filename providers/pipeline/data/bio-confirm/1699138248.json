@@ -1,0 +1,22 @@
+{
+  "npi": "1699138248",
+  "name": "DANA MCKEE, M.D.",
+  "program": "Mayo Clinic Arizona",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7770-9aa5-7e82-a60d-f164d1478b87",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1699138248",
+    "name": "Dr. Dana McKee",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.97,
+    "source_url": "https://www.honorhealth.com/physicians/dana-mckee",
+    "quote": "Her clinical and research interests include the medical and surgical management of complex benign gynecologic diseases including pelvic pain, endometriosis, abnormal uterine bleeding, fibroids, and adnexal masses.",
+    "used_web": true,
+    "notes": "HonorHealth’s official Phoenix physician profile matches Dana McKee, MD and explicitly mentions medical and surgical management including endometriosis. No dedicated endometriosis center/program is named."
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1366653552",
+  "name": "YOKO SUZUKI, M.D.",
+  "program": "Brigham and Women’s Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7772-e86e-7b03-8757-ffa3753664d5",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1366653552",
+    "name": "Dr. Yoko Suzuki",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.4,
+    "source_url": "https://www.hoag.org/physician/yoko-suzuki-md",
+    "quote": null,
+    "used_web": true,
+    "notes": "Hoag's official Irvine OB/GYN profile matches the physician's name and specialty, but it does not mention endometriosis or endometriosis surgery. It lists a minimally invasive gynecology surgery fellowship only; no inference was made."
+  },
+  "error": null
+}

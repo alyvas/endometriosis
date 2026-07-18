@@ -1,0 +1,22 @@
+{
+  "npi": "1497280085",
+  "name": "PRINCESS URBINA, M.D.",
+  "program": "Northwestern Feinberg School of Medicine",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7771-5ef6-7380-92ab-626a7eca5ac2",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1497280085",
+    "name": "Princess Urbina, MD",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.99,
+    "source_url": "https://doctors.bannerhealth.com/provider/princess-urbina/4274135",
+    "quote": "Robotic-assisted and laparoscopic excision of endometriosis",
+    "used_web": true,
+    "notes": "Banner Health's official Phoenix physician profile lists Endometriosis under conditions treated and the quoted excision procedure. The profile does not name a dedicated endometriosis center/program."
+  },
+  "error": null
+}

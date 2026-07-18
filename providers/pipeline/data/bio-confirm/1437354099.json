@@ -1,0 +1,22 @@
+{
+  "npi": "1437354099",
+  "name": "MATTHEW PALMER, D.O.",
+  "program": "Henry Ford Health- Henry Ford Hospital",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7782-44fe-7c81-95a0-bba149b521f7",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1437354099",
+    "name": "Matthew Palmer, DO",
+    "treats_endometriosis": true,
+    "performs_excision": true,
+    "endometriosis_center": false,
+    "confidence": 0.97,
+    "source_url": "https://premierwomenshealthmn.com/providers/matthew-palmer/",
+    "quote": "Recognized expert endometriosis excision surgeon by Nancy’s Nook endometriosis Facebook Community",
+    "used_web": true,
+    "notes": "Official Premier Women’s Health bio matches the physician and lists Endometriosis Treatment and Endometriosis among his services/interests."
+  },
+  "error": null
+}

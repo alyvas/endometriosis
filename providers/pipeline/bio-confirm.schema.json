@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["npi", "name", "treats_endometriosis", "performs_excision", "endometriosis_center", "confidence", "source_url", "quote", "used_web", "notes"],
+  "properties": {
+    "npi": { "type": "string" },
+    "name": { "type": "string" },
+    "treats_endometriosis": { "type": "boolean", "description": "bio explicitly says they treat/manage endometriosis" },
+    "performs_excision": { "type": "boolean", "description": "bio explicitly says they perform excision/surgery for endometriosis" },
+    "endometriosis_center": { "type": "boolean", "description": "bio names a dedicated endometriosis center/program they belong to" },
+    "confidence": { "type": "number", "description": "0-1 confidence the confirmation is correct and on an institutional page" },
+    "source_url": { "type": ["string", "null"], "description": "the institutional bio URL the confirmation came from" },
+    "quote": { "type": ["string", "null"], "description": "exact sentence from that page mentioning endometriosis, or null" },
+    "used_web": { "type": "boolean" },
+    "notes": { "type": "string" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "npi": "1871859843",
+  "name": "MARRON WONG, M.D.",
+  "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7772-b24a-7c62-a1f7-0d5986fc71aa",
+  "exit_code": 0,
+  "extract": {
+    "npi": "1871859843",
+    "name": "Marron Wong, MD",
+    "treats_endometriosis": false,
+    "performs_excision": false,
+    "endometriosis_center": false,
+    "confidence": 0.25,
+    "source_url": null,
+    "quote": null,
+    "used_web": true,
+    "notes": "Kaiser Permanente’s current official provider directory matches Marron Wong, MD, NPI 1871859843, in Fremont, CA, but no qualifying current Kaiser physician bio/profile mentioning endometriosis was found. No inference was made from fellowship, publications, or non-current institutional pages."
+  },
+  "error": null
+}

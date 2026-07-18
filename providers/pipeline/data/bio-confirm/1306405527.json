@@ -1,0 +1,11 @@
+{
+  "npi": "1306405527",
+  "name": "CAROLINE KWON, MD",
+  "program": "University of North Carolina",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7785-2aee-7613-9886-7ac11963f311",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}

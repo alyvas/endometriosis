@@ -1,0 +1,11 @@
+{
+  "npi": "1821558693",
+  "name": "SHOBHA SRIDHAR, MD",
+  "program": "Cleveland Clinic Ohio",
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f7785-0e33-7a40-9478-53b6bb36487a",
+  "exit_code": 1,
+  "extract": null,
+  "error": "Reading additional input from stdin...\n"
+}
