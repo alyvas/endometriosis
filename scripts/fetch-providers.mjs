@@ -7,10 +7,13 @@
  * of verified specialists (websites, appointment links, verified flag), and
  * writes src/data/providers.generated.json for the app to consume.
  *
- * CACHING / DIFF (the important part): a persisted cache keyed by NPI lets a
- * re-run reuse unchanged records and detect change, so we don't re-verify what
- * hasn't moved and don't drop providers on a transient miss:
- *   - unchanged (same address + phone) -> reuse cached record verbatim
+ * CACHING / DIFF (the important part): the previous providers.generated.json IS
+ * the cache — a re-run reads it as prior state (keyed by NPI), reuses unchanged
+ * records, preserves subagent-enrichment fields (website/fellowship/bioSignals),
+ * and detects change, so we don't re-verify what hasn't moved or drop providers
+ * on a transient miss. No separate cache file, and no page HTML is ever stored —
+ * only derived facts + links.
+ *   - unchanged (same address + phone) -> reuse record, keep enrichment
  *   - changed address/phone            -> status 'moved', needsReview: true
  *   - absent from NPPES this run        -> missCount++, drop after DROP_AFTER misses
  *   - new NPI                           -> status 'new', verified: false
@@ -39,19 +42,33 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 
 const CURATED_PATH = resolve(ROOT, 'scripts/data/providers.curated.json');
-const CACHE_PATH = resolve(ROOT, 'scripts/data/providers.cache.json');
 const OUT_PATH = resolve(ROOT, 'src/data/providers.generated.json');
 const CENTROIDS_PATH = resolve(ROOT, 'scripts/data/zip-centroids.json'); // optional metro coords
 
 const DROP_AFTER = 2; // consecutive misses before a provider is dropped
 
-// OB/GYN taxonomy descriptions the NPPES read API accepts (text match).
-const TAXONOMIES = [
-  'Obstetrics & Gynecology',
-  'Obstetrics & Gynecology, Female Pelvic Medicine and Reconstructive Surgery',
-  'Obstetrics & Gynecology, Gynecology',
-  'Obstetrics & Gynecology, Reproductive Endocrinology',
-];
+// NPPES taxonomy_description is a "contains" match, so one query on the base
+// string returns general OB/GYN AND every subspecialty (their descriptions all
+// start with "Obstetrics & Gynecology"). One query per state keeps the pull fast.
+const TAXONOMIES = ['Obstetrics & Gynecology'];
+
+// We then filter to endo-relevant PHYSICIAN taxonomies by NUCC code (the text
+// query also drags in Maternal-Fetal Medicine, nurse practitioners, and providers
+// whose primary specialty is unrelated but who hold a secondary OB/GYN taxonomy).
+// Kept: general OB/GYN + Gynecology + the surgical subspecialties + Repro Endo +
+// Complex Family Planning. Excluded: MFM (pregnancy), NPs/midwives, everything else.
+// Adjust this set to widen/narrow who counts as "could treat endometriosis".
+const ENDO_TAXONOMY_CODES = new Set([
+  '207V00000X', // Obstetrics & Gynecology (general)
+  '207VG0400X', // Gynecology
+  '207VX0201X', // Gynecologic Oncology
+  '207VF0040X', // Female Pelvic Medicine & Reconstructive Surgery / Urogynecology
+  '207VE0102X', // Reproductive Endocrinology
+  '207VC0300X', // Complex Family Planning
+]);
+
+// Surgical subspecialties that earn a "surgical subspecialist" note (not a rank).
+const SUBSPECIALTY_CODES = new Set(['207VX0201X', '207VF0040X']);
 
 // ---------- args ----------
 function parseArgs(argv) {
@@ -110,11 +127,12 @@ async function fetchJsonWithRetry(url, label, attempt = 0) {
   }
 }
 
+// 50 states + DC + Puerto Rico (US territory; providers are in NPPES, care is scarce).
 const ALL_STATES = [
   'AL','AK','AZ','AR','CA','CO','CT','DE','DC','FL','GA','HI','ID','IL','IN','IA',
   'KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM',
   'NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA',
-  'WV','WI','WY',
+  'WV','WI','WY','PR',
 ];
 
 // Pull every NPPES record for the given states (paged, sharded by taxonomy),
@@ -162,6 +180,8 @@ function normalizeNppes(rec) {
     npi,
     name: basic.credential ? `${name}, ${basic.credential}` : name,
     practice: rec.organization_name || basic.organization_name || '',
+    taxonomyCode: primaryTax.code || '',
+    subspecialist: SUBSPECIALTY_CODES.has(primaryTax.code),
     specialty: primaryTax.desc || 'Obstetrics & Gynecology',
     address: [addr.address_1, addr.city, `${addr.state} ${zip5}`.trim()]
       .filter(Boolean)
@@ -200,8 +220,12 @@ async function main() {
   await configureProxy();
   const curated = readJson(CURATED_PATH, []);
   const curatedById = new Map(curated.map((c) => [String(c.id), c]));
-  const cache = readJson(CACHE_PATH, { providers: {} });
-  cache.providers = cache.providers || {};
+
+  // Prior state = the previous generated JSON itself (single source of truth; no
+  // separate cache file). This preserves subagent-enrichment fields (website,
+  // fellowship, bioSignals, confidence) across refreshes.
+  const prevOut = readJson(OUT_PATH, { providers: [] });
+  const prev = new Map((prevOut.providers || []).map((p) => [String(p.id), p]));
 
   // Gather NPPES records (live or mock).
   let raw = [];
@@ -215,7 +239,7 @@ async function main() {
       .map((s) => s.trim().toUpperCase())
       .filter(Boolean);
     if (states.length === 0) {
-      console.error('Provide --states=OH,NY (or --mock=path). Aborting.');
+      console.error('Provide --states=OH,NY (or --states=ALL, or --mock=path). Aborting.');
       process.exit(1);
     }
     console.log(`[live] fetching NPPES for states: ${states.join(', ')}`);
@@ -227,63 +251,50 @@ async function main() {
   const seen = new Set();
   const counts = { unchanged: 0, moved: 0, new: 0, dropped: 0, curatedOnly: 0 };
 
-  // Process NPPES records through the cache.
+  // Working set starts from prior state so enrichment survives; NPPES fields refresh.
+  const byId = new Map(prev);
+
+  let skippedTaxonomy = 0;
   for (const rec of raw) {
     const norm = normalizeNppes(rec);
     if (!norm.zip || !norm.state) continue;
+    if (!ENDO_TAXONOMY_CODES.has(norm.taxonomyCode)) { skippedTaxonomy++; continue; }
     seen.add(norm.id);
-    const prev = cache.providers[norm.id];
+    const before = prev.get(norm.id);
     let status;
-    if (!prev) {
-      status = 'new';
-      counts.new++;
-    } else if (prev.locationKey === locationKey(norm)) {
-      status = 'active';
-      counts.unchanged++;
-    } else {
-      status = 'moved';
-      counts.moved++;
-    }
-    cache.providers[norm.id] = {
-      ...norm,
+    if (!before) { status = 'new'; counts.new++; }
+    else if (before.locationKey === locationKey(norm)) { status = 'active'; counts.unchanged++; }
+    else { status = 'moved'; counts.moved++; }
+    const coords = centroids[norm.zip];
+    byId.set(norm.id, {
+      ...before, // preserve enrichment: website, fellowship, bioSignals, confidence
+      ...norm, // refresh NPPES facts: name, address, phone, taxonomy
+      ...(coords ? { lat: coords.lat, lng: coords.lng } : {}),
+      verified: before?.verified === true,
       status,
-      needsReview: status === 'moved' || status === 'new',
+      needsReview: status === 'moved' || status === 'new' || !!before?.needsReview,
       locationKey: locationKey(norm),
       missCount: 0,
-      firstSeen: prev?.firstSeen || DATE,
+      firstSeen: before?.firstSeen || DATE,
       lastSeen: DATE,
-    };
-  }
-
-  // Age out records not seen this run (unless they're curated-only, which never expire).
-  for (const [npi, entry] of Object.entries(cache.providers)) {
-    if (seen.has(npi)) continue;
-    if (curatedById.has(npi)) continue; // curated overlay keeps it alive
-    entry.missCount = (entry.missCount || 0) + 1;
-    if (entry.missCount >= DROP_AFTER) {
-      delete cache.providers[npi];
-      counts.dropped++;
-    } else {
-      entry.status = 'stale';
-    }
-  }
-
-  // Build the app output: cache ∪ curated, with curated overlay winning.
-  const byId = new Map();
-  for (const [npi, entry] of Object.entries(cache.providers)) {
-    const coords = centroids[entry.zip];
-    byId.set(npi, {
-      ...entry,
-      ...(coords ? { lat: coords.lat, lng: coords.lng } : {}),
-      verified: false,
     });
   }
+
+  // Age out records not seen this run (curated entries never expire).
+  for (const [npi, entry] of [...byId]) {
+    if (seen.has(npi) || curatedById.has(npi)) continue;
+    const miss = (entry.missCount || 0) + 1;
+    if (miss >= DROP_AFTER) { byId.delete(npi); counts.dropped++; }
+    else byId.set(npi, { ...entry, missCount: miss, status: 'stale' });
+  }
+
+  // Curated overlay wins (name, website, verified, insurance, ...).
   for (const c of curated) {
     const id = String(c.id);
     const base = byId.get(id) || {};
     byId.set(id, {
       ...base,
-      ...c, // curated fields win: name, website, insurance, verified, lat/lng, etc.
+      ...c,
       verified: c.verified !== false,
       status: base.status || c.status || 'active',
       lastUpdated: DATE,
@@ -291,10 +302,10 @@ async function main() {
     if (!seen.has(id) && !base.id) counts.curatedOnly++;
   }
 
-  const providers = [...byId.values()].sort((a, b) => {
-    if (!!b.verified !== !!a.verified) return a.verified ? -1 : 1;
-    return (a.state || '').localeCompare(b.state || '') || (a.city || '').localeCompare(b.city || '');
-  });
+  // Location-only ordering — no quality ranking (facts are conveyed by badges).
+  const providers = [...byId.values()].sort(
+    (a, b) => (a.state || '').localeCompare(b.state || '') || (a.city || '').localeCompare(b.city || '')
+  );
 
   const output = {
     generatedAt: DATE,
@@ -304,8 +315,7 @@ async function main() {
   };
 
   writeJson(OUT_PATH, output);
-  writeJson(CACHE_PATH, cache);
-  console.log('diff:', counts);
+  console.log('diff:', counts, '| skipped (off-taxonomy):', skippedTaxonomy);
   console.log(`wrote ${providers.length} providers -> ${OUT_PATH}`);
 }
 
