@@ -1,0 +1,41 @@
+{
+  "program": "New York University (NYU) Langone Health",
+  "index": 33,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a6-fcd8-71e1-a861-351beedeb6ce",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "NYU Langone Health — Fellowship in Complex Benign Gynecology (CBG), formerly Minimally Invasive Gynecologic Surgery (MIGS/FMIGS)",
+    "sources": [
+      "https://med.nyu.edu/departments-institutes/obstetrics-gynecology/education/fellowships/complex-benign-gynecology-fellowship",
+      "https://nyulangone.org/doctors/1649686874/tracey-o-akanbi",
+      "https://nyulangone.org/doctors/1790277671/danielle-m-ikoma"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Tracey O. Akanbi, MD",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "stated_practice": "NYU Langone Ambulatory Care Brooklyn Heights and NYU Langone Ambulatory Care Bay Ridge",
+        "stated_city": "Brooklyn",
+        "stated_state": "NY",
+        "source_url": "https://nyulangone.org/doctors/1649686874/tracey-o-akanbi"
+      },
+      {
+        "name": "Danielle M. Ikoma, MD",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "stated_practice": "NYU Langone Brooklyn Medical Associates—Clinton Hill and NYU Langone Ambulatory Care Bay Ridge",
+        "stated_city": "Brooklyn",
+        "stated_state": "NY",
+        "source_url": "https://nyulangone.org/doctors/1790277671/danielle-m-ikoma"
+      }
+    ],
+    "notes": "NYU’s official fellowship page identifies Tracey O. Akanbi and Danielle M. Ikoma as current CBG fellows. Their official NYU profiles show fellowship year 2027 and Brooklyn, NY practice locations. The fellowship page does not label cohorts as this year versus last year and does not list past fellows or recent alumni."
+  },
+  "raw_last_message": "{\"program\":\"NYU Langone Health — Fellowship in Complex Benign Gynecology (CBG), formerly Minimally Invasive Gynecologic Surgery (MIGS/FMIGS)\",\"sources\":[\"https://med.nyu.edu/departments-institutes/obs",
+  "error": null
+}

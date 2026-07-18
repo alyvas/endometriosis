@@ -1,0 +1,1233 @@
+[
+  {
+    "slug": "advocate-lutheran-general-hospital",
+    "program": "Advocate Lutheran General Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 1,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 1
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-05-08-019f769e-3961-7a81-bb26-912b93fcd188.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "banner-university-medical-center-university-of-arizona-com",
+    "program": "Banner University Medical Center, University of Arizona COM",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-05-08-019f769e-394f-71a0-bb61-4df41fb4aacb.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "baylor-college-of-medicine",
+    "program": "Baylor College of Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 18,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 18
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-05-08-019f769e-3953-7733-89e6-192902164488.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "beth-israel-lahey-health",
+    "program": "Beth Israel Lahey Health",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-05-08-019f769e-3960-79a2-9015-ae4ca0c5f9ce.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "brigham-and-womens-hospital",
+    "program": "Brigham and Women’s Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 9,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 9
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-05-08-019f769e-394f-71a2-8cd2-a4a2a4244309.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "cedars-sinai-medical-center",
+    "program": "Cedars-Sinai Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 6,
+        "total": 6
+      }
+    },
+    "verdict": "PASS_WARN",
+    "details": [
+      "ON-PAGE: 6 name(s) on unreadable sources (PDF/JS/fetch-fail) → deferred to NPPES match, not a fail"
+    ],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-05-08-019f769e-3950-7791-9cf2-50cb56a26e32.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "christiana-health-care-system",
+    "program": "Christiana Health Care System",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 6,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 6
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-06-22-019f769f-59ec-7b53-b58e-b624e868f227.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "cleveland-clinic-florida",
+    "program": "Cleveland Clinic Florida",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 16,
+        "contradicted": 0,
+        "unreadable": 1,
+        "total": 17
+      }
+    },
+    "verdict": "PASS_WARN",
+    "details": [
+      "ON-PAGE: 1 name(s) on unreadable sources (PDF/JS/fetch-fail) → deferred to NPPES match, not a fail"
+    ],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-06-59-019f769f-e996-76e2-b83b-50f39a2f5963.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "cleveland-clinic-ohio",
+    "program": "Cleveland Clinic Ohio",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 9,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 9
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-07-04-019f769f-fcf6-73d0-a444-b1c0f915b9fb.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "columbia-university-medical-center",
+    "program": "Columbia University Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 4,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 4
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-07-04-019f769f-febb-74d1-90d4-f81a653579ba.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "danbury-hospital",
+    "program": "Danbury Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 1,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 1
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-08-17-019f76a1-1b24-7b22-a7d9-7d9afe8178a1.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "dell-medical-school-the-university-of-texas-at-austin",
+    "program": "Dell Medical School – The University of Texas at Austin",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 5,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 5
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-08-26-019f76a1-3e03-7103-8c5b-3f683ce66a5d.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "duke-university-health-system",
+    "program": "Duke University Health System",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-08-32-019f76a1-5534-7cf0-99da-5ed75d55e158.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "eastern-virginia-medical-school",
+    "program": "Eastern Virginia Medical School",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-08-47-019f76a1-904d-76b2-b825-38a6f4ae67e2.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "emory-school-of-medicine",
+    "program": "Emory School of Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-09-11-019f76a1-eece-77c2-9253-d6ee2c819bb7.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "endeavor-health-university-of-chicago",
+    "program": "Endeavor Health/University of Chicago",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 3,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 3
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-09-24-019f76a2-1eb1-7af0-9d7d-382dc7a09a80.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "good-samaritan-hospital-medical-center",
+    "program": "Good Samaritan Hospital Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 7,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 7
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-09-34-019f76a2-47fa-7042-b22a-51987d9e6eb4.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "henry-ford-health-henry-ford-hospital",
+    "program": "Henry Ford Health- Henry Ford Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 11,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 11
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-09-53-019f76a2-8ff8-7c51-9487-e835132c950f.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "icahn-school-of-medicine-at-mount-sinai",
+    "program": "Icahn School of Medicine at Mount Sinai",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-10-06-019f76a2-c446-7141-9906-a0dc9ce9b5e9.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "indiana-university-school-of-medicine",
+    "program": "Indiana University School of Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 2,
+        "total": 2
+      }
+    },
+    "verdict": "PASS_WARN",
+    "details": [
+      "ON-PAGE: 2 name(s) on unreadable sources (PDF/JS/fetch-fail) → deferred to NPPES match, not a fail"
+    ],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-10-07-019f76a2-c7bd-75a3-b908-8a0bbc5d06f3.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "john-hopkins-hospital",
+    "program": "John Hopkins Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 1,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 1
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-10-15-019f76a2-e90e-7a11-8f83-f6d2fd0e2286.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "kaleida-health-millard-fillmore-suburban-hospital",
+    "program": "Kaleida Health, Millard Fillmore Suburban Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-10-33-019f76a3-2df8-7010-bd20-7d8e9bc150a1.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "legacy-health-medical-group",
+    "program": "Legacy Health Medical Group",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 3,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 3
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-11-06-019f76a3-aeeb-7cf1-bc69-4ab26b55442a.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "magee-womens-hospital-university-of-pittsburgh-school-of-med",
+    "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 4,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 4
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-11-10-019f76a3-beb6-79b0-a683-7a151d6ce2f6.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "maimonides-medical-center",
+    "program": "Maimonides Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-11-44-019f76a4-43c2-7760-aeb6-e290f69b0939.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "mayo-clinic-arizona",
+    "program": "Mayo Clinic Arizona",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 16,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 16
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-12-48-019f76a5-3d41-7973-ac6a-5144fc2d6b84.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "mayo-clinic-florida",
+    "program": "Mayo Clinic Florida",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 13,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 13
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-13-47-019f76a6-2481-7ef2-aa92-bc89d2da5a2a.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "mayo-clinic-rochester",
+    "program": "Mayo Clinic Rochester",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 4,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 4
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-14-02-019f76a6-5ed1-78f3-8eaa-fbefdc77be61.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "medstar-georgetown-university-hospital-washington-hospital-c",
+    "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 9,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 9
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-14-09-019f76a6-7af3-7c13-8df7-d5f2f748aee5.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "montefiore-medical-center-albert-einstein-com",
+    "program": "Montefiore Medical Center, Albert Einstein COM",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-14-13-019f76a6-8b39-70e1-8ab2-b4af836b7876.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "new-york-university-nyu-langone-health",
+    "program": "New York University (NYU) Langone Health",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-14-43-019f76a6-fcd8-71e1-a861-351beedeb6ce.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "newton-wellesley-hospital-mass-general-brigham-nwh",
+    "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 21,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 21
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-14-44-019f76a7-0414-7332-83f1-f7c6352dd840.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "north-shore-university-hospital-northwell-health",
+    "program": "North Shore University Hospital, Northwell Health",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-15-32-019f76a7-bdb1-7613-877f-e610fa83b57d.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "northwestern-feinberg-school-of-medicine",
+    "program": "Northwestern Feinberg School of Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 11,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 11
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-16-35-019f76a8-b592-7dd1-b4f6-ddfadcfa8c83.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "orlando-va-medical-center",
+    "program": "Orlando VA Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 4,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 4
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-16-38-019f76a8-be16-7ef3-aee4-4f1a71bbf6b6.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "penn-state-milton-s-hershey-medical-center",
+    "program": "Penn State Milton S. Hershey Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 3,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 3
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-16-46-019f76a8-dfc9-7be3-855f-ecf87742380d.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "prisma-health-upstate",
+    "program": "Prisma Health-Upstate",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-17-39-019f76a9-ad1f-7793-9a8b-279c4be69af3.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "scripps-clinic",
+    "program": "Scripps Clinic",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 8,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 8
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-18-13-019f76aa-3372-7bf1-94ca-a4fe2830530a.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "stony-brook-medicine",
+    "program": "Stony Brook Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-18-26-019f76aa-657a-77c1-bda0-dafafe52c1f3.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-california-los-angeles",
+    "program": "University of California, Los Angeles",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 3,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 3
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-18-37-019f76aa-9163-7db1-bd83-37733430130e.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-california-riverside",
+    "program": "University of California, Riverside",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 3,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 3
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-19-27-019f76ab-5538-77e1-b7ee-77f52b57d455.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-connecticut-health",
+    "program": "University of Connecticut Health",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-19-39-019f76ab-81f9-7440-91a5-ab81ab3de811.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-louisville-school-of-medicine",
+    "program": "University of Louisville School of Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 1,
+        "contradicted": 1,
+        "unreadable": 1,
+        "total": 3
+      }
+    },
+    "verdict": "FAIL",
+    "details": [
+      "ON-PAGE: \"Megan Cesta\" surname absent from readable html on medicine.louisville.edu (3309 chars, status 200)"
+    ],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-19-43-019f76ab-91a2-79b0-b386-b403f4fef14a.jsonl",
+    "contradictedNames": [
+      "Megan Cesta"
+    ]
+  },
+  {
+    "slug": "university-of-michigan-medical-center",
+    "program": "University of Michigan Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 5,
+        "contradicted": 0,
+        "unreadable": 1,
+        "total": 6
+      }
+    },
+    "verdict": "PASS_WARN",
+    "details": [
+      "ON-PAGE: 1 name(s) on unreadable sources (PDF/JS/fetch-fail) → deferred to NPPES match, not a fail"
+    ],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-20-36-019f76ac-609f-7871-9f61-64ae0c27ac7b.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-north-carolina",
+    "program": "University of North Carolina",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 26,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 26
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-20-44-019f76ac-8134-7620-9305-dc22e5b603dc.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-tennessee-college-of-medicine-erlanger-health-",
+    "program": "University of Tennessee College of Medicine, Erlanger Health System",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-21-40-019f76ad-599c-7d31-a155-62a8c8f5b9ec.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "university-of-texas-southwestern-medical-center",
+    "program": "University of Texas Southwestern Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-22-09-019f76ad-cc1d-7193-94ac-6875c47167c4.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "vanderbilt-university-medical-center",
+    "program": "Vanderbilt University Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 1,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 1
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-23-20-019f76ae-e357-7940-bc70-75c01dfb9e10.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "virginia-mason-franciscan-health",
+    "program": "Virginia Mason Franciscan Health",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 4,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 4
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-24-17-019f76af-bfb6-7701-af9a-5511f466c28b.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "walter-reed-national-military-medical-center",
+    "program": "Walter Reed National Military Medical Center",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 0,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 0
+      }
+    },
+    "verdict": "PASS_EMPTY",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-24-36-019f76b0-095e-7451-8f06-b70ca7efa46e.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "washington-university-school-of-medicine-in-st-louis",
+    "program": "Washington University School of Medicine in St. Louis",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-25-54-019f76b1-3b61-7100-9702-390cbc3aa40c.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "weill-cornell-medicine",
+    "program": "Weill Cornell Medicine",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-25-57-019f76b1-461d-7831-93c8-41274730c3d8.jsonl",
+    "contradictedNames": []
+  },
+  {
+    "slug": "yale-new-haven-health-bridgeport-hospital",
+    "program": "Yale New Haven Health, Bridgeport Hospital",
+    "checks": {
+      "model": true,
+      "schema": true,
+      "sources": true,
+      "onPage": {
+        "present": 2,
+        "contradicted": 0,
+        "unreadable": 0,
+        "total": 2
+      }
+    },
+    "verdict": "PASS",
+    "details": [],
+    "served": {
+      "model": "gpt-5.6-luna",
+      "effort": "xhigh"
+    },
+    "rollout_path": "/Users/alyssa/.codex/sessions/2026/07/18/rollout-2026-07-18T15-26-13-019f76b1-85de-7153-b6c0-2dcddaae941c.jsonl",
+    "contradictedNames": []
+  }
+]

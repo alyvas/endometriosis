@@ -19,8 +19,8 @@ import {
   stateName,
   providerBadges,
   needsEndoConfirmation,
-} from '../src/data/surgeons';
-import { INSURERS } from '../src/data/insurers';
+} from '../providers/runtime/surgeons';
+import { INSURERS } from '../providers/runtime/insurers';
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;

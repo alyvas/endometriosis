@@ -1,0 +1,52 @@
+{
+  "program": "University of California, Los Angeles",
+  "index": 45,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76aa-9163-7db1-bd83-37733430130e",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "UCLA AAGL/CBGF (Complex Benign Gynecology) / FMIGS Fellowship",
+    "sources": [
+      "https://www.uclahealth.org/departments/obgyn/education/fellowship-programs/complex-benign-gynecology-cbg-fellowship",
+      "https://www.uclahealth.org/departments/obgyn/about-us/news/newsletter-summer-2025/education-update",
+      "https://www.uclahealth.org/sites/default/files/documents/f3/obgyn-housestaff-roster-24-25.pdf?f=daaac474",
+      "https://www.uclahealth.org/providers/kathryn-goldrath",
+      "https://www.uclahealth.org/departments/obgyn/education/residency/graduated-residents"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Michelle Han",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.uclahealth.org/departments/obgyn/education/fellowship-programs/complex-benign-gynecology-cbg-fellowship"
+      },
+      {
+        "name": "Daniel Nassar",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.uclahealth.org/sites/default/files/documents/f3/obgyn-housestaff-roster-24-25.pdf?f=daaac474"
+      },
+      {
+        "name": "Kathryn E. Goldrath",
+        "role": "recent_alumnus",
+        "grad_year": "2023",
+        "stated_practice": "UCLA Health — Marina del Rey OBGYN",
+        "stated_city": "Marina del Rey",
+        "stated_state": "CA",
+        "source_url": "https://www.uclahealth.org/providers/kathryn-goldrath"
+      }
+    ],
+    "notes": "UCLA’s current CBG fellowship page lists Michelle Han as the current fellow. UCLA’s official 2024–2025 house-staff roster lists Daniel Nassar as Fellow II/MIGS, representing the immediately prior cohort; it does not state a graduation year or post-fellowship practice. UCLA’s institutional provider profile states that Kathryn E. Goldrath completed the UCLA Minimally Invasive Gynecologic Surgery fellowship in 2023 and practices at UCLA Health’s Marina del Rey OBGYN."
+  },
+  "raw_last_message": "{\"program\":\"UCLA AAGL/CBGF (Complex Benign Gynecology) / FMIGS Fellowship\",\"sources\":[\"https://www.uclahealth.org/departments/obgyn/education/fellowship-programs/complex-benign-gynecology-cbg-fellowsh",
+  "error": null
+}

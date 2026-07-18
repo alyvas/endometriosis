@@ -1,0 +1,86 @@
+{
+  "program": "Good Samaritan Hospital Medical Center",
+  "index": 17,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a2-47fa-7042-b22a-51987d9e6eb4",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Good Samaritan University Hospital Minimally Invasive Gynecologic Surgery (AAGL/FMIGS/CBGF) Fellowship",
+    "sources": [
+      "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    ],
+    "searched_but_rejected": [
+      "https://freida.ama-assn.org/program/1103500211/program-work-schedule"
+    ],
+    "people": [
+      {
+        "name": "Hannah L. Marshall, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      {
+        "name": "Lyanne Colon-Santos, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Clinical Instructor in Obstetrics and Gynecology, Howard University Hospital",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      {
+        "name": "Anthony Nguyen, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2024",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      {
+        "name": "Veronica Galaviz, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2023",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      {
+        "name": "Courtney R. Fox, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2022",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      {
+        "name": "Salvatore Paolillo, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2021",
+        "stated_practice": "The Kaldas Center",
+        "stated_city": "Appleton",
+        "stated_state": "Wisconsin",
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      {
+        "name": "Isabel Eisner, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2020",
+        "stated_practice": "Temple University Hospital",
+        "stated_city": "Philadelphia",
+        "stated_state": "Pennsylvania",
+        "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+      }
+    ],
+    "notes": "The institutional page lists current fellows by PGY level: Hannah L. Marshall as PGY 6 and Lyanne Colon-Santos as PGY 5; it does not state calendar fellowship years. Alumni are listed for 2024 through 2020. Explicit post-fellowship practice locations are provided only for Salvatore Paolillo and Isabel Eisner."
+  },
+  "raw_last_message": "{\"program\":\"Good Samaritan University Hospital Minimally Invasive Gynecologic Surgery (AAGL/FMIGS/CBGF) Fellowship\",\"sources\":[\"https://www.catholichealthli.org/good-samaritan-university-hospital/abou",
+  "error": null
+}

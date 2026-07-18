@@ -5,7 +5,7 @@
  * Pulls OB/GYN providers from the free, public-domain NPPES NPI Registry API,
  * normalizes them into the app's provider schema, merges a hand-curated overlay
  * of verified specialists (websites, appointment links, verified flag), and
- * writes src/data/providers.generated.json for the app to consume.
+ * writes providers/runtime/providers.generated.json for the app to consume.
  *
  * CACHING / DIFF (the important part): the previous providers.generated.json IS
  * the cache — a re-run reads it as prior state (keyed by NPI), reuses unchanged
@@ -21,9 +21,9 @@
  * insurance / appointmentUrl.
  *
  * USAGE
- *   node scripts/fetch-providers.mjs --states=OH,NY          # live NPPES fetch
- *   node scripts/fetch-providers.mjs --mock=path/to.json     # offline pipeline test
- *   node scripts/fetch-providers.mjs --states=OH --date=2026-07-17
+ *   node providers/pipeline/fetch-providers.mjs --states=OH,NY          # live NPPES fetch
+ *   node providers/pipeline/fetch-providers.mjs --mock=path/to.json     # offline pipeline test
+ *   node providers/pipeline/fetch-providers.mjs --states=OH --date=2026-07-17
  *
  * NOTE: cron scheduling is intentionally NOT wired up yet (see CLAUDE.md). Run
  * manually for now. Live runs require outbound HTTPS to npiregistry.cms.hhs.gov;
@@ -39,11 +39,15 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const ROOT = resolve(__dirname, '..');
+// This script lives at providers/pipeline/, so repo ROOT is two levels up.
+const ROOT = resolve(__dirname, '../..');
 
-const CURATED_PATH = resolve(ROOT, 'scripts/data/providers.curated.json');
-const OUT_PATH = resolve(ROOT, 'src/data/providers.generated.json');
-const CENTROIDS_PATH = resolve(ROOT, 'scripts/data/zip-centroids.json'); // optional metro coords
+const CURATED_PATH = resolve(ROOT, 'providers/pipeline/data/providers.curated.json');
+const OUT_PATH = resolve(ROOT, 'providers/runtime/providers.generated.json');
+const CENTROIDS_PATH = resolve(ROOT, 'providers/pipeline/data/zip-centroids.json'); // optional metro coords
+const MIGS_SEED_PATH = resolve(ROOT, 'providers/pipeline/data/migs-seed.json'); // MIGS-fellowship Tier-B overlay
+
+const MIGS_MIN_CONFIDENCE = 0.6; // gate: only merge MIGS matches at/above this NPPES-match confidence
 
 const DROP_AFTER = 2; // consecutive misses before a provider is dropped
 
@@ -129,6 +133,15 @@ async function fetchNppesPage({ state, taxonomy, skip }) {
   return json.results || [];
 }
 
+// Fetch a single NPPES record by NPI. Used by the MIGS-seed merge to pull the
+// authoritative spine for a matched fellow whose state was not part of any
+// --states sweep (so it isn't already in the working set).
+export async function fetchNppesByNpi(npi) {
+  const params = new URLSearchParams({ version: '2.1', number: String(npi) });
+  const json = await fetchJsonWithRetry(`https://npiregistry.cms.hhs.gov/api/?${params}`, `npi:${npi}`);
+  return (json.results || [])[0] || null;
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // GET JSON with retry + exponential backoff for transient failures.
@@ -185,7 +198,7 @@ async function fetchAllLive(states) {
 }
 
 // ---------- normalize ----------
-function toLocation(a) {
+export function toLocation(a) {
   const zip5 = (a.postal_code || '').slice(0, 5);
   if (!zip5 || !a.state) return null;
   return {
@@ -197,7 +210,7 @@ function toLocation(a) {
   };
 }
 
-function normalizeNppes(rec) {
+export function normalizeNppes(rec) {
   const npi = String(rec.number);
   const basic = rec.basic || {};
   const primaryTax =
@@ -281,7 +294,11 @@ async function main() {
   const prev = new Map((prevOut.providers || []).map((p) => [String(p.id), p]));
 
   // Gather NPPES records (live or mock).
+  // sweptStates scopes the age-out below: null = full universe (mock or --states=ALL,
+  // so any unseen provider ages out); a Set = only those states were queried this
+  // run (age out only providers there); empty Set = MIGS-only run (age out nothing).
   let raw = [];
+  let sweptStates = null;
   if (args.mock) {
     const mock = readJson(resolve(ROOT, args.mock), { results: [] });
     raw = mock.results || mock;
@@ -291,13 +308,20 @@ async function main() {
       .split(',')
       .map((s) => s.trim().toUpperCase())
       .filter(Boolean);
-    if (states.length === 0) {
-      console.error('Provide --states=OH,NY (or --states=ALL, or --mock=path). Aborting.');
+    if (states.length === 0 && !args.migs) {
+      console.error('Provide --states=OH,NY (or --states=ALL, --mock=path, or --migs). Aborting.');
       process.exit(1);
     }
-    console.log(`[live] fetching NPPES for states: ${states.join(', ')}`);
-    raw = await fetchAllLive(states);
-    console.log(`[live] fetched ${raw.length} raw records`);
+    if (states.length) {
+      console.log(`[live] fetching NPPES for states: ${states.join(', ')}`);
+      raw = await fetchAllLive(states);
+      console.log(`[live] fetched ${raw.length} raw records`);
+      // Global age-out only for a full ALL sweep; otherwise scope to swept states.
+      sweptStates = states.includes('ALL') ? null : new Set(states);
+    } else {
+      console.log('[migs] MIGS-seed-only run — no state sweep; providers added via by-NPI fetch.');
+      sweptStates = new Set(); // age out nothing
+    }
   }
 
   const centroids = readJson(CENTROIDS_PATH, {});
@@ -347,12 +371,106 @@ async function main() {
     });
   }
 
-  // Age out records not seen this run (curated entries never expire).
+  // Age out records not seen this run — but ONLY within the states we actually
+  // swept (curated entries never expire; providers in un-swept states are left
+  // untouched, so a per-state or MIGS-only run can't expire the rest of the map).
   for (const [npi, entry] of [...byId]) {
     if (seen.has(npi) || curatedById.has(npi)) continue;
+    if (sweptStates) {
+      if (sweptStates.size === 0) continue; // MIGS-only run: age out nothing
+      const entryStates = (entry.states && entry.states.length ? entry.states : [entry.state]).map((s) => (s || '').toUpperCase());
+      if (!entryStates.some((s) => sweptStates.has(s))) continue; // not in a swept state
+    }
     const miss = (entry.missCount || 0) + 1;
     if (miss >= DROP_AFTER) { byId.delete(npi); counts.dropped++; }
     else byId.set(npi, { ...entry, missCount: miss, status: 'stale' });
+  }
+
+  // MIGS-seed overlay (Tier B — signal, not proof). Confidence-gated. Adds the
+  // 'MIGS' fellowship tag from the CBGF/FMIGS crawl and, where the NPPES state is
+  // stale, lets the roster's stated current-practice state win (flagged so a
+  // re-run knows to re-check whether NPPES has caught up). Never sets endo flags
+  // or verified — MIGS-trained ≠ confirmed endo.
+  const migsSeed = readJson(MIGS_SEED_PATH, []);
+  for (const s of migsSeed) {
+    const id = String(s.npi);
+    if ((s.match_confidence ?? 0) < MIGS_MIN_CONFIDENCE) { counts.migsBelowGate = (counts.migsBelowGate || 0) + 1; continue; }
+    let base = byId.get(id);
+    // Provider not in the working set (their state wasn't swept) — pull the NPPES
+    // spine by NPI so they can be searched nationwide.
+    if (!base && !args.mock) {
+      try {
+        const rec = await fetchNppesByNpi(id);
+        if (rec) {
+          const norm = normalizeNppes(rec);
+          if (norm.zip && norm.state && ENDO_TAXONOMY_CODES.has(norm.taxonomyCode)) {
+            const spec = SPECIALTY[norm.taxonomyCode] || { code: 'obgyn', label: 'OB/GYN' };
+            base = {
+              ...norm, specialty: spec.code, specialtyLabel: spec.label,
+              fellowships: spec.code === 'urogyn' ? ['FPMRS'] : [],
+              website: '', performs_endometriosis_excision: false,
+              endometriosis_center_of_excellence: false, endometriosis_focus: false,
+              verified: false, status: 'new', locationKey: locationKey(norm),
+              missCount: 0, firstSeen: DATE, lastSeen: DATE,
+            };
+          }
+        }
+      } catch (e) { console.warn(`  [migs] NPI ${id} fetch failed: ${e.message}`); }
+    }
+    if (!base) { counts.migsUnresolved = (counts.migsUnresolved || 0) + 1; continue; }
+
+    // Tag MIGS (preserve any existing fellowships, e.g. FPMRS).
+    const fellowships = [...new Set([...(base.fellowships || []), 'MIGS'])];
+
+    // Location override: roster current-practice state wins over a stale NPPES
+    // address. Inject a roster-derived primary location + state so the app
+    // surfaces the provider where they actually practice now, and flag it.
+    let loc = {};
+    const conflict = s.location_override && s.location_override.roster_state
+      && s.location_override.roster_state !== s.location_override.nppes_state
+      ? s.location_override : null;
+    if (conflict) {
+      const rosterLoc = {
+        address: [conflict.roster_city, conflict.roster_state].filter(Boolean).join(', ')
+          + ' — per program roster; NPPES lists ' + (conflict.nppes_city || conflict.nppes_state) + ' (not yet updated)',
+        city: conflict.roster_city || '', state: conflict.roster_state, zip: '', phone: base.phone || '',
+      };
+      const others = (base.locations || []).filter((l) => (l.state || '') !== conflict.roster_state);
+      const locations = [rosterLoc, ...others];
+      loc = {
+        address: rosterLoc.address, city: rosterLoc.city, state: rosterLoc.state, zip: '',
+        locations,
+        zips: [...new Set(locations.map((l) => l.zip).filter(Boolean))],
+        states: [...new Set(locations.map((l) => l.state).filter(Boolean))],
+        practice_location_source: 'roster',
+        location_conflict: { ...conflict, resolved: false, detected_at: conflict.detected_at || DATE },
+      };
+    } else {
+      // No conflict (NPPES agrees or roster silent): NPPES location stands. If a
+      // prior run had recorded a conflict that NPPES has since caught up on, mark resolved.
+      const prior = base.location_conflict;
+      loc = {
+        practice_location_source: 'nppes',
+        location_conflict: prior && prior.roster_state === base.state
+          ? { ...prior, resolved: true, resolved_at: DATE }
+          : null,
+      };
+    }
+
+    const needsReview = !!conflict || (s.verdict && s.verdict !== 'STRONG') || !!base.needsReview;
+    byId.set(id, {
+      ...base,
+      ...loc,
+      fellowships,
+      roster_name: s.roster_name || base.roster_name,
+      migs_source: s.migs_source || base.migs_source,
+      match_confidence: s.match_confidence,
+      verified: base.verified === true, // never elevated by MIGS
+      needsReview,
+      status: base.status || 'new',
+      lastSeen: DATE,
+    });
+    counts.migs = (counts.migs || 0) + 1;
   }
 
   // Curated overlay wins (name, website, verified, insurance, ...).
@@ -386,7 +504,12 @@ async function main() {
   console.log(`wrote ${providers.length} providers -> ${OUT_PATH}`);
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+// Run only when executed directly (so build-migs-seed.mjs can import the
+// normalizer + by-NPI fetch without triggering a full pipeline run).
+const INVOKED_DIRECTLY = resolve(process.argv[1] || '') === resolve(fileURLToPath(import.meta.url));
+if (INVOKED_DIRECTLY) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}

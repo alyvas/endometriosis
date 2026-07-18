@@ -1,0 +1,585 @@
+{
+  "generatedAt": "2026-07-18",
+  "count": 48,
+  "review": [
+    {
+      "roster_name": "Brianna Sohl, MD",
+      "program": "Advocate Lutheran General Hospital",
+      "role": "current_fellow",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1083293435",
+        "name": "BRIANNA SOHL",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "IL"
+      },
+      "runnerUp": {
+        "npi": "1578621900",
+        "name": "BRYAN SOHL",
+        "taxDesc": "Obstetrics & Gynecology, Maternal & Fetal Medicine",
+        "state": "OR",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Jaden Rachel Schupp",
+      "program": "Baylor College of Medicine",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Oge Eizke, MD",
+      "program": "Cedars-Sinai Medical Center",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Richard Hsu, MD",
+      "program": "Christiana Health Care System",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Natalia del Mazo, MD",
+      "program": "Cleveland Clinic Florida",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Olivia Casas Diaz, MD",
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "George Kurian Thomas, MD",
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1174985931",
+        "name": "GEORGE THOMAS",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "KY"
+      },
+      "runnerUp": {
+        "npi": "1891101887",
+        "name": "GEORGE THOMAS",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "FL",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Jennifer Cooper, MD",
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1043624232",
+        "name": "JENNIFER COOPER",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "AR"
+      },
+      "runnerUp": {
+        "npi": "1003801671",
+        "name": "JENNIFER COOPER",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "CO",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Maria Alzamora, MD",
+      "program": "Cleveland Clinic Ohio",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Miguel Luna, MD",
+      "program": "Cleveland Clinic Ohio",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Jessica Deleeuw",
+      "program": "Dell Medical School – The University of Texas at Austin",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "K. Mariah Sankey-Thomas",
+      "program": "Dell Medical School – The University of Texas at Austin",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Stephanie Lim, MD",
+      "program": "Duke University Health System",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Carrie Shadowen, MD",
+      "program": "Eastern Virginia Medical School",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Jacqueline Mercado",
+      "program": "Emory School of Medicine",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Hannah L. Marshall, MD",
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "current_fellow",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1972063808",
+        "name": "HANNAH MARSHALL",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "CA"
+      },
+      "runnerUp": {
+        "npi": "1720782857",
+        "name": "HANNAH MARSHALL",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "OH",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Lyanne Colon-Santos, MD",
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Karim Abdel Nawfal, MD",
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Victoria Arruga Novoa y Novoa, M.D.",
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Thomas Gaughan, MD",
+      "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Hannah K. Wichmann, MD, MPH",
+      "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Clarissa Diniz, M.D.",
+      "program": "Mayo Clinic Arizona",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Ritchie Delara, M.D.",
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Paulette Coombs, D.O.",
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Mateo Leon, M.D.",
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Lina Fouad, M.D.",
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1285944462",
+        "name": "LINA FOUAD",
+        "taxDesc": "Obstetrics & Gynecology, Gynecology",
+        "state": "FL"
+      },
+      "runnerUp": {
+        "npi": "1285218552",
+        "name": "LINA FOUAD",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "TX",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Maya Dhanani, M.D.",
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Morgan Briggs, M.D.",
+      "program": "Mayo Clinic Rochester",
+      "role": "current_fellow",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1700381035",
+        "name": "MORGAN BRIGGS",
+        "taxDesc": "Obstetrics & Gynecology, Urogynecology and Reconstructive Pelvic Surgery",
+        "state": "MN"
+      },
+      "runnerUp": {
+        "npi": "1598149908",
+        "name": "MORGAN DE KLEINE",
+        "taxDesc": "Obstetrics & Gynecology, Gynecology",
+        "state": "IN",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Diana Encalada Soto, M.D.",
+      "program": "Mayo Clinic Rochester",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Jill McDonnell, MD",
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "fellow_unknown_year",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Rebecca Thompson, MD",
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "recent_alumnus",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1518464619",
+        "name": "REBECCA THOMPSON",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "OR"
+      },
+      "runnerUp": {
+        "npi": "1386379642",
+        "name": "REBECCA THOMPSON",
+        "taxDesc": "Nurse Practitioner, Obstetrics & Gynecology",
+        "state": "TX",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Firas Shalabi, MD, MPH",
+      "program": "Montefiore Medical Center, Albert Einstein COM",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Rachel Zeuner, MD",
+      "program": "Montefiore Medical Center, Albert Einstein COM",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Leigh Ann Humpries",
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "current_fellow",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Aarthi Cholkeri",
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Mandi Bush",
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Stina Salazar",
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Hannah Pope, MD",
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "current_fellow",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1366326258",
+        "name": "HANNAH POPE",
+        "taxDesc": "Nurse Practitioner, Obstetrics & Gynecology",
+        "state": "TN"
+      },
+      "runnerUp": {
+        "npi": "1679159032",
+        "name": "HANNAH POPE",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "IL",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Kayla Nixon, MD",
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "C. Sola Ajewole, MD",
+      "program": "Orlando VA Medical Center",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Amy Brown, M.D.",
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "verdict": "WEAK",
+      "confidence": 0.4,
+      "reason": "below gate (0.4 < 0.6) or ambiguous",
+      "best": {
+        "npi": "1326189747",
+        "name": "AMY BROWN",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "TX"
+      },
+      "runnerUp": {
+        "npi": "1447223615",
+        "name": "AMY BROWN",
+        "taxDesc": "Obstetrics & Gynecology",
+        "state": "MN",
+        "score": 0.4
+      }
+    },
+    {
+      "roster_name": "Meredith Mc Mullen, M.D.",
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Patricia Giglio Ayers, M.D.",
+      "program": "University of Connecticut Health",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Susie As-Sanie, MD,MPH",
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Mitch Dizon, MD, MSCR",
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Noor Dasouki Abu-Alnadi,MD, MSCR",
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Gina Silverstein, MD",
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "verdict": "NO_MATCH",
+      "confidence": 0,
+      "reason": "no NPPES candidate",
+      "best": null,
+      "runnerUp": null
+    },
+    {
+      "roster_name": "Katya Wentzel, MD",
+      "program": "Yale New Haven Health, Bridgeport Hospital",
+      "role": "current_fellow",
+      "verdict": "REJECT_TAXONOMY",
+      "confidence": 0,
+      "reason": "candidates found but none OB/GYN",
+      "best": null,
+      "runnerUp": null
+    }
+  ]
+}

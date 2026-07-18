@@ -1,0 +1,103 @@
+{
+  "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+  "index": 30,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a6-7af3-7c13-8df7-d5f2f748aee5",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "MedStar Health—Georgetown University Fellowship Program in Minimally Invasive Gynecologic Surgery (FMIGS/MIGS), serving MedStar Georgetown University Hospital and MedStar Washington Hospital Center",
+    "sources": [
+      "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/fellows",
+      "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Alexandra Snyder, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/fellows"
+      },
+      {
+        "name": "Rosanna Sobota, MD, MPH",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/fellows"
+      },
+      {
+        "name": "Jill McDonnell, MD",
+        "role": "fellow_unknown_year",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/fellows"
+      },
+      {
+        "name": "Lauren Cosgriff, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2025",
+        "stated_practice": "MIGS Attending, MedStar Good Samaritan Hospital",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+      },
+      {
+        "name": "Aparna Ramanathan, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2024",
+        "stated_practice": "MIGS Attending, University of Washington",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+      },
+      {
+        "name": "Rebecca Thompson, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2023",
+        "stated_practice": "MIGS Attending, Indiana University",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+      },
+      {
+        "name": "Anna Zelivianskaia, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2022",
+        "stated_practice": "MIGS Attending, Temple Health at Lewis Katz School of Medicine Temple University",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+      },
+      {
+        "name": "Elizabeth Brunn, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2021",
+        "stated_practice": "MIGS Attending, Virginia Hospital Center- Health Physicians OBGYN Arlington",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+      },
+      {
+        "name": "Nicholas Hazen, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2020",
+        "stated_practice": "FDA- Project Reviews",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+      }
+    ],
+    "notes": "The official Fellows page lists Alexandra Snyder as PGY-6, Rosanna Sobota as PGY-5, and Jill McDonnell as an incoming fellow; no calendar years are stated for them. The official Alumni page lists graduates from 2025 through 2020 and their current positions, but does not state cities or states. No aggregator or ToS-protected directory was used."
+  },
+  "raw_last_message": "{\"program\":\"MedStar Health—Georgetown University Fellowship Program in Minimally Invasive Gynecologic Surgery (FMIGS/MIGS), serving MedStar Georgetown University Hospital and MedStar Washington Hospit",
+  "error": null
+}

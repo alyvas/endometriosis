@@ -6,7 +6,11 @@ file-based via **Expo Router** (`app/`). Screening runs entirely on-device.
 
 ## Current state (resume here)
 
-_Last updated: 2026-07-18 · working branch: `draft` (all commits land here; HEAD `d850cf9`)._
+_Last updated: 2026-07-18 · working branch: `draft` (all commits land here)._
+
+**All provider code now lives under `providers/`** — `providers/runtime/` (app-facing:
+`surgeons.js`, `insurers.js`, `providers.generated.json`, `zip-prefix-to-state.json`) and
+`providers/pipeline/` (Node scripts + `data/`). The three screening scores stay in `src/data/`.
 
 **Done and shipped on `draft`:**
 - All three screening scores (Chapron / SAFE / Fauconnier) — exact, validated, with
@@ -22,19 +26,27 @@ _Last updated: 2026-07-18 · working branch: `draft` (all commits land here; HEA
   descriptive `performs_endometriosis_excision` / `endometriosis_center_of_excellence` /
   `endometriosis_focus` flags).
 
-**Current data coverage:** **Ohio only** — 238 providers in `providers.generated.json`
-(64 multi-location). Bio-enrichment has been run on a **sample of 8 OH providers**: 5 now
-carry official health-system `website`s (confidence-gated ≥0.6); endometriosis flags all
-abstained honestly (these were urogyns/OB-GYNs, no endo call-out). Every other state shows an
-honest empty state until its NPPES fetch is run. The 15 fictional samples live in
-`scripts/data/providers.curated.example.json`; the live overlay (`providers.curated.json`) is `[]`.
+**Current data coverage:** **nationwide (35 states)** — **448 providers** in
+`providers.generated.json`. 238 are the original Ohio NPPES base; **210 net-new are the
+MIGS-seed nationwide backbone** (213 total carry `fellowships:['MIGS']`). Top states: CA 31,
+FL 24, NY 16, PA 15, AZ 14, MA 14, TX 13, MI 10. MIGS providers are **Tier B** (`verified:false`,
+endo flags all honest-empty — MIGS-trained ≠ confirmed endo); 18 carry a **location override**
+(roster current-practice state wins over a stale NPPES address, flagged `location_conflict`
+`resolved:false` for re-check). States with no coverage still show an honest empty state.
+
+**MIGS-seed nationwide MVP — SHIPPED (2026-07-18).** Ran locally: fetched the 59-program CBGF
+list from `aagl.org`, crawled 53 US programs with **Codex `gpt-5.6-luna` xhigh** web-search
+agents (institutional pages only), verified each crawl (served-model check + institutional
+sources + on-page name re-fetch incl. PDF/JS), cross-matched 268 fellows to NPPES (OB/GYN
+taxonomy hard gate + rare-surname bonus), and merged the 219 that cleared the ≥0.6 confidence
+gate. 48 low-confidence/no-match names parked in `providers/pipeline/data/migs-review.json`
+(honest, not dropped). Pipeline: `migs-crawl.mjs` → `verify-crawl.mjs` → `nppes-match.mjs` →
+`build-migs-seed.mjs` → `fetch-providers.mjs --migs`.
 
 **In progress / next up:**
-- **MIGS-seed nationwide MVP** (see "Provider discovery — decision log"): pivot from
-  "enrich all ~15–25k OB/GYNs" to "seed from the ~650–700 living FMIGS/CBGF fellowship grads,"
-  who are the population most tied to endo excision. Awaiting go-ahead to fetch the CBGF program
-  list + fan out one subagent per program → cross-match names to NPPES. Best run **locally**
-  (this sandbox blocks `aagl.org` + `npiregistry.cms.hhs.gov`).
+- **Backfill the tail**: MIGS-seed recall is precision-first/incomplete (missed pre-2015 grads
+  + 22 fellows with no NPI yet + 17 non-OB/GYN same-names). Broad per-state NPPES sweeps +
+  curated Tier A remain the recall backfill. Re-running `--migs` re-checks location conflicts.
 - Optional: add a **signal-tier sort** (verified → endo-signal → MIGS/fellowship → location)
   ahead of the current location-only ordering in `searchSurgeons` — approved in principle,
   not yet wired.
@@ -110,12 +122,16 @@ with ≥11 beneficiaries (endo patients are reproductive-age, not Medicare-eligi
 - Program pages always list **current** fellows; ~40–60% also list **recent** alumni; few show
   full history. Realistic recall of a "walk every program page" crawl ≈ **50–70%**, systematically
   missing pre-2015 grads and brand-new programs.
-- **Plan:** fetch the 59-program list → one subagent per program (institutional pages only) →
-  extract fellow/alumni names + current practice → cross-match to NPPES for the authoritative
-  NPI/address/phone spine, tag `fellowships:['MIGS']`. High-precision nationwide backbone; backfill
-  the tail from the broad NPPES sweep + curated tier later. **Run locally** (network-blocked here).
-- **Honest limits:** MIGS-trained ≠ confirmed endo (still bio-confirm); not all endo specialists
-  are MIGS (precision-first, incomplete recall). Three-tier model stays.
+- **SHIPPED 2026-07-18.** 53 US programs crawled → 268 fellows → 219 merged (≥0.6). Nationwide,
+  35 states. Backfill the tail from the broad NPPES sweep + curated tier later.
+- **Web-crawl agents run on Codex** (owner directive), model **`gpt-5.6-luna` xhigh** (or
+  `gpt-5.6-terra`; both approved). Web access is the model's native `web_search` tool under a
+  read-only sandbox. `verify-crawl.mjs` asserts the *served* model == requested (reads the session
+  rollout's `turn_context` — catches silent fallback), checks sources are institutional (hard
+  blocklist), and re-fetches each cited page (HTML + PDF via `pdftotext`) to confirm names on-page.
+  Launcher gotcha: `codex exec` hangs unless spawned with stdin closed (`stdio:['ignore',...]`).
+- **Honest limits:** MIGS-trained ≠ confirmed endo (still bio-confirm; endo flags stay empty);
+  not all endo specialists are MIGS (precision-first, incomplete recall). Three-tier model stays.
 
 ## Roadmap / TODO (future work)
 

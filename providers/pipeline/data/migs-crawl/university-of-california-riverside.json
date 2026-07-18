@@ -1,0 +1,55 @@
+{
+  "program": "University of California, Riverside",
+  "index": 46,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76ab-5538-77e1-b7ee-77f52b57d455",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "University of California, Riverside School of Medicine — Complex Benign Gynecology (CBG) / FMIGS fellowship",
+    "sources": [
+      "https://gme.ucr.edu/graduate-medical-education-committee",
+      "https://somnews.ucr.edu/articles/2024/10/03/janet-cruz-profile",
+      "https://medschoolnews.ucr.edu/articles/2023/12/27/fmigs-program-receives-grant",
+      "https://www.ucrhealth.org/provider/natalie-rivera-md/"
+    ],
+    "searched_but_rejected": [
+      "https://www.doximity.com/pub/golnaz-namazi-md",
+      "https://www.linkedin.com/in/natalie-savini-md-aa5b1a86",
+      "https://muckrack.com/media-outlet/blackvoicenews"
+    ],
+    "people": [
+      {
+        "name": "Sarah Simko, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://gme.ucr.edu/graduate-medical-education-committee"
+      },
+      {
+        "name": "Janet Cruz, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": "UCR Health",
+        "stated_city": "Riverside",
+        "stated_state": "CA",
+        "source_url": "https://somnews.ucr.edu/articles/2024/10/03/janet-cruz-profile"
+      },
+      {
+        "name": "Natalie Rivera, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": "UCR Health – Riverside South",
+        "stated_city": "Riverside",
+        "stated_state": "CA",
+        "source_url": "https://www.ucrhealth.org/provider/natalie-rivera-md/"
+      }
+    ],
+    "notes": "The latest official UCR listing identifies Sarah Simko, MD as a 2025–2026 CBG fellow; an October 2024 official UCR article also identified her as a fellow, covering the prior academic year. The dedicated “Meet our CBG Fellows” page was located but exposed no names in text, and no dedicated past-fellows roster was available. Janet Cruz and Natalie Rivera were included only because official UCR pages explicitly document their UCR MIGS fellowship training and current UCR practice."
+  },
+  "raw_last_message": "{\"program\":\"University of California, Riverside School of Medicine — Complex Benign Gynecology (CBG) / FMIGS fellowship\",\"sources\":[\"https://gme.ucr.edu/graduate-medical-education-committee\",\"https://",
+  "error": null
+}

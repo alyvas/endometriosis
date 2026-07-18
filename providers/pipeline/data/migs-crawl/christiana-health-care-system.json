@@ -1,0 +1,79 @@
+{
+  "program": "Christiana Health Care System",
+  "index": 7,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f769f-59ec-7b53-b58e-b624e868f227",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "ChristianaCare Fellowship in Complex Benign Gynecology (AAGL/CBGF/FMIGS)",
+    "sources": [
+      "https://residency.christianacare.org/cbg/fellows"
+    ],
+    "searched_but_rejected": [
+      "https://www.healthgrades.com/providers/sarah-swartz-tugqwrp633",
+      "https://www.practo.com/new-haven-ct/doctor/terri-huynh-gynecologist-obstetrician",
+      "https://www.doximity.com/pub/michelle-pacis-md"
+    ],
+    "people": [
+      {
+        "name": "Richard Hsu, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://residency.christianacare.org/cbg/fellows"
+      },
+      {
+        "name": "Sarah Swartz, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://residency.christianacare.org/cbg/fellows"
+      },
+      {
+        "name": "Caitlin Ingraham, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://residency.christianacare.org/cbg/fellows"
+      },
+      {
+        "name": "Rachel Cullifer, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://residency.christianacare.org/cbg/fellows"
+      },
+      {
+        "name": "Christina Johnson, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://residency.christianacare.org/cbg/fellows"
+      },
+      {
+        "name": "Terri Huynh, MD",
+        "role": "recent_alumnus",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://residency.christianacare.org/cbg/fellows"
+      }
+    ],
+    "notes": "The official roster identifies Richard Hsu, MD as the current fellow and lists five previous fellows. It provides no cohort or graduation years and no current practice locations; the listed locations are residency institutions only. Therefore, the specific fellow from last year cannot be identified from the institutional roster."
+  },
+  "raw_last_message": "{\"program\":\"ChristianaCare Fellowship in Complex Benign Gynecology (AAGL/CBGF/FMIGS)\",\"sources\":[\"https://residency.christianacare.org/cbg/fellows\"],\"searched_but_rejected\":[\"https://www.healthgrades.",
+  "error": null
+}

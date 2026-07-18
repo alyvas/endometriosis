@@ -1,0 +1,39 @@
+{
+  "program": "University of Texas Southwestern Medical Center",
+  "index": 52,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76ad-cc1d-7193-94ac-6875c47167c4",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "University of Texas Southwestern Medical Center — Fellowship in Minimally Invasive Gynecologic Surgery (MIGS/FMIGS)",
+    "sources": [
+      "https://www.utsouthwestern.edu/departments/obstetrics-gynecology/divisions/gynecology/fellowship/current-fellows.html"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Shadae Beale, M.D.",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.utsouthwestern.edu/departments/obstetrics-gynecology/divisions/gynecology/fellowship/current-fellows.html"
+      },
+      {
+        "name": "Aarti Kumar, M.D.",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.utsouthwestern.edu/departments/obstetrics-gynecology/divisions/gynecology/fellowship/current-fellows.html"
+      }
+    ],
+    "notes": "The official page lists Shadae Beale, M.D. as Year 2 Fellow and Aarti Kumar, M.D. as Year 1 Fellow. It does not state graduation years, current practices, or practice locations, and no past fellows/alumni are listed on the institutional fellowship pages located during this run."
+  },
+  "raw_last_message": "{\"program\":\"University of Texas Southwestern Medical Center — Fellowship in Minimally Invasive Gynecologic Surgery (MIGS/FMIGS)\",\"sources\":[\"https://www.utsouthwestern.edu/departments/obstetrics-gynec",
+  "error": null
+}

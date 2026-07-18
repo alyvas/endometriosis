@@ -1,0 +1,41 @@
+{
+  "program": "Maimonides Medical Center",
+  "index": 26,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a4-43c2-7760-aeb6-e290f69b0939",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Maimonides Medical Center Minimally Invasive Gynecologic Surgery Fellowship (MIGS/FMIGS)",
+    "sources": [
+      "https://maimo.org/medical-education/fellowship-programs/minimally-invasive-gynecologic-surgery/",
+      "https://maimo.org/maimonides-expands-brooklyns-largest-robotic-surgery-program/",
+      "https://maimo.org/wp-content/uploads/2022/03/feb_issue_51.pdf"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Shruti Varma",
+        "role": "fellow_unknown_year",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://maimo.org/maimonides-expands-brooklyns-largest-robotic-surgery-program/"
+      },
+      {
+        "name": "Shantel Jiggetts",
+        "role": "fellow_unknown_year",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://maimo.org/wp-content/uploads/2022/03/feb_issue_51.pdf"
+      }
+    ],
+    "notes": "The current official fellowship page states that the program has three fellows but does not name current or prior fellows and has no past-fellows or graduate-destinations roster. Maimonides institutional publications identify Shruti Varma as a MIGS fellow in 2023 and Shantel Jiggetts as a MIGS fellow in 2022. Neither publication states a graduation year or current post-fellowship practice, so 2025–26 and 2024–25 fellows could not be confirmed."
+  },
+  "raw_last_message": "{\"program\":\"Maimonides Medical Center Minimally Invasive Gynecologic Surgery Fellowship (MIGS/FMIGS)\",\"sources\":[\"https://maimo.org/medical-education/fellowship-programs/minimally-invasive-gynecologic",
+  "error": null
+}

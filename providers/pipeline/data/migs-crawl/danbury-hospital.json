@@ -1,0 +1,34 @@
+{
+  "program": "Danbury Hospital",
+  "index": 11,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a1-1b24-7b22-a7d9-7d9afe8178a1",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Zucker School of Medicine at Hofstra/Northwell Complex Benign Gynecology Fellowship at Danbury Hospital (AAGL/CBGF / FMIGS)",
+    "sources": [
+      "https://learning.nuvancehealth.org/minimally-invasive-gynecologic-surgery-fellowship-faculty-2/",
+      "https://learning.nuvancehealth.org/fellowship-programs/minimally-invasive-gynecologic-surgery/"
+    ],
+    "searched_but_rejected": [
+      "https://www.doximity.com/pub/nicole-brzozowski-md",
+      "https://residencyadvisor.com/program/nuvance-health-consortium-danbury-hospital-program-obstetrics-and-gynecology-danbury-ct-2200821055"
+    ],
+    "people": [
+      {
+        "name": "Linda Otieno, MD, MPH",
+        "role": "fellow_unknown_year",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://learning.nuvancehealth.org/minimally-invasive-gynecologic-surgery-fellowship-faculty-2/"
+      }
+    ],
+    "notes": "The official Nuvance Health Medical Education faculty page lists Linda Otieno, MD, MPH under “Fellow.” It does not state an academic year, current practice, or list past fellows/alumni. The official program page states that the program recruits one fellow every two years and is recruiting for Academic Year 2026–27, but provides no additional roster names. No prior-year or alumni records were added."
+  },
+  "raw_last_message": "{\"program\":\"Zucker School of Medicine at Hofstra/Northwell Complex Benign Gynecology Fellowship at Danbury Hospital (AAGL/CBGF / FMIGS)\",\"sources\":[\"https://learning.nuvancehealth.org/minimally-invasi",
+  "error": null
+}

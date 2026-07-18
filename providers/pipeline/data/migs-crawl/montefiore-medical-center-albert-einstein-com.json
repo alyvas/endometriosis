@@ -1,0 +1,47 @@
+{
+  "program": "Montefiore Medical Center, Albert Einstein COM",
+  "index": 31,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a6-8b39-70e1-8ab2-b4af836b7876",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "AAGL/CBGF (Complex Benign Gynecology) / FMIGS fellowship at Montefiore Medical Center, Albert Einstein COM",
+    "sources": [
+      "https://virtualtour.montefioreeinstein.org/complex-benign-gynecology-fellowship",
+      "https://einsteinmed.edu/departments/obgyn/divisions/minimally-invasive-surgery/",
+      "https://doctors.montefioreeinstein.org/providers/1841851730/firas-shalabi",
+      "https://montefioreeinstein.org/profiles/1447839378/rachel-zeuner"
+    ],
+    "searched_but_rejected": [
+      "https://doctor.webmd.com/doctor/rachel-zeuner-28e0e66a-f539-4cd6-91c6-91fb0d35570e-overview",
+      "https://www.doctor.com/Rachel-Zeuner",
+      "https://www.medifind.com/doctors/rachel-zeuner/570350894",
+      "https://www.healthcare4ppl.com/physician/new-york/bronx/rachel-zeuner-1447839378.html"
+    ],
+    "people": [
+      {
+        "name": "Firas Shalabi, MD, MPH",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Montefiore Medical Park at Eastchester — Obstetrics and Gynecology",
+        "stated_city": "Bronx",
+        "stated_state": "New York",
+        "source_url": "https://virtualtour.montefioreeinstein.org/complex-benign-gynecology-fellowship"
+      },
+      {
+        "name": "Rachel Zeuner, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Montefiore Einstein — Obstetrics & Gynecology",
+        "stated_city": "Bronx; Scarsdale; Hartsdale",
+        "stated_state": "New York",
+        "source_url": "https://virtualtour.montefioreeinstein.org/complex-benign-gynecology-fellowship"
+      }
+    ],
+    "notes": "The official Montefiore Einstein page labels this the 2026 program and lists Firas Shalabi as PGY-6 and Rachel Zeuner as PGY-5. It does not list past fellows, alumni, or a named prior cohort, so no recent alumni were added. Practice details come only from official Montefiore Einstein provider profiles; Rachel’s profile lists multiple locations rather than a single primary site."
+  },
+  "raw_last_message": "{\"program\":\"AAGL/CBGF (Complex Benign Gynecology) / FMIGS fellowship at Montefiore Medical Center, Albert Einstein COM\",\"sources\":[\"https://virtualtour.montefioreeinstein.org/complex-benign-gynecology",
+  "error": null
+}

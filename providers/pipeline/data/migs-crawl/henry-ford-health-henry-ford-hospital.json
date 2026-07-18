@@ -1,0 +1,121 @@
+{
+  "program": "Henry Ford Health- Henry Ford Hospital",
+  "index": 18,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a2-8ff8-7c51-9487-e835132c950f",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "AAGL/CBGF (Complex Benign Gynecology) / FMIGS Fellowship — Henry Ford Health, Henry Ford Hospital",
+    "sources": [
+      "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/current-fellow",
+      "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Maggie Jiang, D.O.",
+        "role": "current_fellow",
+        "grad_year": "2024-2026",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/current-fellow"
+      },
+      {
+        "name": "Karim Abdel Nawfal, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2011",
+        "stated_practice": "Clemenceu/Beirut",
+        "stated_city": "Beirut",
+        "stated_state": null,
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Marisa Dahlman, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2012",
+        "stated_practice": "Virginia Mason/ Seattle, WA",
+        "stated_city": "Seattle",
+        "stated_state": "WA",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Mathew Palmer, DO",
+        "role": "recent_alumnus",
+        "grad_year": "2013",
+        "stated_practice": "Oakdale Obstetrics & Gynecology, St. Paul, MN",
+        "stated_city": "St. Paul",
+        "stated_state": "MN",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Lauren Schiff, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2014",
+        "stated_practice": "University North Carolina/UNC Health, Hillsborough, NC",
+        "stated_city": "Hillsborough",
+        "stated_state": "NC",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Ziv Tsafrir, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2015",
+        "stated_practice": "Herzliya Medical Center, Tel Aviv Israel",
+        "stated_city": "Tel Aviv",
+        "stated_state": null,
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Joelle Abood, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2016",
+        "stated_practice": "Henry Ford Health, West Bloomfield, MI",
+        "stated_city": "West Bloomfield",
+        "stated_state": "MI",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Omar Ala Zwain, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2018",
+        "stated_practice": "Ascension Providence, Farmington Hills,MI",
+        "stated_city": "Farmington Hills",
+        "stated_state": "MI",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Clara Waisum Chan, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2020",
+        "stated_practice": "Kaiser Permanente, Woodland Hills, CA",
+        "stated_city": "Woodland Hills",
+        "stated_state": "CA",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Ghadear Shukr, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2022",
+        "stated_practice": "Florida",
+        "stated_city": null,
+        "stated_state": "Florida",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      },
+      {
+        "name": "Victoria Arruga Novoa y Novoa, M.D.",
+        "role": "recent_alumnus",
+        "grad_year": "2024",
+        "stated_practice": "University of Nevada, Reno",
+        "stated_city": "Reno",
+        "stated_state": "Nevada",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+      }
+    ],
+    "notes": "Henry Ford’s official current-fellow page lists one fellow for 2024-2026. Its alumni page lists the graduates and destinations above; it does not list a separate 2025-2026 or 2026-2028 fellow. “2019 no fellow” was not included as a person."
+  },
+  "raw_last_message": "{\"program\":\"AAGL/CBGF (Complex Benign Gynecology) / FMIGS Fellowship — Henry Ford Health, Henry Ford Hospital\",\"sources\":[\"https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fello",
+  "error": null
+}

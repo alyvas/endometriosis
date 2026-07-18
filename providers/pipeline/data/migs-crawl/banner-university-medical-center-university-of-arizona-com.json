@@ -1,0 +1,41 @@
+{
+  "program": "Banner University Medical Center, University of Arizona COM",
+  "index": 2,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f769e-394f-71a0-bb61-4df41fb4aacb",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "AAGL-accredited Complex Benign Gynecology / FMIGS Fellowship — Banner–University Medical Center Phoenix, University of Arizona College of Medicine–Phoenix",
+    "sources": [
+      "https://phoenixmed.arizona.edu/migs-fellowship/who-we-are/fellows"
+    ],
+    "searched_but_rejected": [
+      "https://www.fellowshipcouncil.org/directory-of-fellowships/display-listing/?match=1&pid=1293"
+    ],
+    "people": [
+      {
+        "name": "Natasha Makarova, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://phoenixmed.arizona.edu/migs-fellowship/who-we-are/fellows"
+      },
+      {
+        "name": "Emily Marra, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://phoenixmed.arizona.edu/migs-fellowship/who-we-are/fellows"
+      }
+    ],
+    "notes": "The official page lists Natasha Makarova, MD (PGY 6) and Emily Marra, MD (PGY 5). It does not state class/graduation years or current practice locations. No program-specific alumni or past-fellows roster was found on the institutional site during this run."
+  },
+  "raw_last_message": "{\"program\":\"AAGL-accredited Complex Benign Gynecology / FMIGS Fellowship — Banner–University Medical Center Phoenix, University of Arizona College of Medicine–Phoenix\",\"sources\":[\"https://phoenixmed.a",
+  "error": null
+}

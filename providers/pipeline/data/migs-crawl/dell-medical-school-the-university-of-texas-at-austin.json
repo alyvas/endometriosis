@@ -1,0 +1,70 @@
+{
+  "program": "Dell Medical School – The University of Texas at Austin",
+  "index": 12,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a1-3e03-7103-8c5b-3f683ce66a5d",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Dell Medical School – The University of Texas at Austin Complex Benign Gynecology Fellowship (AAGL/CBGF/FMIGS)",
+    "sources": [
+      "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship",
+      "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/fellow-listing",
+      "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/alumni"
+    ],
+    "searched_but_rejected": [
+      "https://freida.ama-assn.org/program/2214822004/life-culture"
+    ],
+    "people": [
+      {
+        "name": "Jessica Deleeuw",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/fellow-listing"
+      },
+      {
+        "name": "Fleur Mak",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/fellow-listing"
+      },
+      {
+        "name": "K. Mariah Sankey-Thomas",
+        "role": "recent_alumnus",
+        "grad_year": "2025",
+        "stated_practice": "Pelvic rehabilitative medicine",
+        "stated_city": "Chicago",
+        "stated_state": "Illinois",
+        "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/alumni"
+      },
+      {
+        "name": "Brooke Andrews, M.D.",
+        "role": "recent_alumnus",
+        "grad_year": "2024",
+        "stated_practice": "Women’s Healthcare Associates, LLC — Peterkort North",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/alumni"
+      },
+      {
+        "name": "Abigail Cain, M.D.",
+        "role": "recent_alumnus",
+        "grad_year": "2023",
+        "stated_practice": "Virtuosa GYN",
+        "stated_city": "San Antonio",
+        "stated_state": "TX",
+        "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/alumni"
+      }
+    ],
+    "notes": "The official Dell Med fellow listing identifies current fellows by PGY level only (PGY-5 and PGY-6), without calendar years or practice locations. The alumni page lists classes of 2025, 2024 and 2023; placement text is transcribed as shown, with null used where city/state was not stated."
+  },
+  "raw_last_message": "{\"program\":\"Dell Medical School – The University of Texas at Austin Complex Benign Gynecology Fellowship (AAGL/CBGF/FMIGS)\",\"sources\":[\"https://dellmed.utexas.edu/education/academics/graduate-medical-",
+  "error": null
+}

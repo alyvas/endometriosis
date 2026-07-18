@@ -1,0 +1,38 @@
+{
+  "program": "Advocate Lutheran General Hospital",
+  "index": 0,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f769e-3961-7a81-bb26-912b93fcd188",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Advocate Lutheran General Hospital AAGL/CBGF/FMIGS Fellowship",
+    "sources": [
+      "https://www.advocatehealth.com/-/media/Project/Health-System-Enterprise/AdvocateHealthCom/advocatehealth/documents/education/residency-opportunities/advocate-lgh/obstetrics-gynecology/algh-ob-meet-the-residents.PDF?rev=c84d960d28e141c688cba25ee3f546c6"
+    ],
+    "searched_but_rejected": [
+      "https://doctor.webmd.com/doctor/brianna-sohl-1ae8bee4-06e6-4d17-9df0-8a64f9c9c95c-overview",
+      "https://www.doximity.com/pub/brianna-sohl-md",
+      "https://www.healthcare4ppl.com/physician/illinois/park-ridge/brianna-sohl-1083293435.html",
+      "https://www.everydayhealth.care/providers/5525251/brianna-carolyn-sohl-md/",
+      "https://www.medifind.com/doctors/brianna-sohl/257376108",
+      "https://www.signalhire.com/profiles/aarathi-cholkeri-singh%27s-email/53780474",
+      "https://prabook.com/web/aarathi.cholkeri-singh/791458"
+    ],
+    "people": [
+      {
+        "name": "Brianna Sohl, MD",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.advocatehealth.com/-/media/Project/Health-System-Enterprise/AdvocateHealthCom/advocatehealth/documents/education/residency-opportunities/advocate-lgh/obstetrics-gynecology/algh-ob-meet-the-residents.PDF?rev=c84d960d28e141c688cba25ee3f546c6"
+      }
+    ],
+    "notes": "The official institutional roster lists one MIGS fellow for 2025–2027: Brianna Sohl, MD. It does not list a prior-year fellow, past fellows/alumni, or current practice details, so no additional people were added."
+  },
+  "raw_last_message": "{\"program\":\"Advocate Lutheran General Hospital AAGL/CBGF/FMIGS Fellowship\",\"sources\":[\"https://www.advocatehealth.com/-/media/Project/Health-System-Enterprise/AdvocateHealthCom/advocatehealth/document",
+  "error": null
+}

@@ -1,0 +1,39 @@
+{
+  "program": "Stony Brook Medicine",
+  "index": 42,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76aa-657a-77c1-bda0-dafafe52c1f3",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Complex Benign Gynecology Fellowship (FMIGS) — Stony Brook Medicine",
+    "sources": [
+      "https://renaissance.stonybrookmedicine.edu/obgyn/fellowships/complex-benign"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Aliyah Ali, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://renaissance.stonybrookmedicine.edu/obgyn/fellowships/complex-benign"
+      },
+      {
+        "name": "Tiffani Miller, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://renaissance.stonybrookmedicine.edu/obgyn/fellowships/complex-benign"
+      }
+    ],
+    "notes": "The official fellowship page lists Aliyah Ali, MD (2024–2026) and Tiffani Miller, MD (2025–2027) under Current Fellows. It does not list past fellows/alumni or current practice locations."
+  },
+  "raw_last_message": "{\"program\":\"Complex Benign Gynecology Fellowship (FMIGS) — Stony Brook Medicine\",\"sources\":[\"https://renaissance.stonybrookmedicine.edu/obgyn/fellowships/complex-benign\"],\"searched_but_rejected\":[],\"p",
+  "error": null
+}

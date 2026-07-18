@@ -63,11 +63,20 @@ app/                         # Expo Router screens (routes)
 src/
   data/
     chapronScore.js          # Questions, point weights, thresholds, scoring — the medical core
-    surgeons.js              # Sample specialist directory + ZIP geo search
-    insurers.js              # Insurance filter options
+    safeScore.js             # SAFE screen (teens/young adults)
+    fauconnierScore.js       # Fauconnier ENDOPAIN-4D
   components/                # Reusable UI (buttons, cards, disclaimer, risk meter)
   state/ScreeningContext.js  # Holds answers/results across screens
   theme.js                   # Design tokens
+providers/                   # Specialist-finder subsystem (all provider code lives here)
+  runtime/                   # App-facing: imported by app/find-care, surgeon/[id], call-list
+    surgeons.js              # Specialist directory + ZIP geo search + badges
+    insurers.js              # Insurance filter options
+    providers.generated.json # Provider data (NPPES base ∪ curated ∪ MIGS seed)
+    zip-prefix-to-state.json # ZIP→state lookup
+  pipeline/                  # Node data pipeline (not bundled into the app)
+    fetch-providers.mjs      # NPPES refresh + confidence-gated merge
+    data/                    # curated overlay + CBGF program list
 ```
 
 ## The screening model
@@ -138,7 +147,7 @@ test**.
 
 ## Before going to production
 
-- Replace the sample surgeon directory (`src/data/surgeons.js`) with a verified,
+- Replace the sample surgeon directory (`providers/runtime/surgeons.js`) with a verified,
   regularly-updated provider feed, and wire ZIP resolution to a real geocoding
   service.
 - Have clinicians confirm the scoring weights (ideally the exact validated

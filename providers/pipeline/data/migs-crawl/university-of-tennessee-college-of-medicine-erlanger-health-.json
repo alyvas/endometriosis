@@ -1,0 +1,27 @@
+{
+  "program": "University of Tennessee College of Medicine, Erlanger Health System",
+  "index": 51,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76ad-599c-7d31-a155-62a8c8f5b9ec",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "University of Tennessee College of Medicine-Chattanooga / Erlanger Health System — AAGL MIGS/CBG/FMIGS fellowship",
+    "sources": [
+      "https://www.erlanger.org/about-us/a-teaching-hospital/residencies-and-fellowships",
+      "https://uthsc.edu/comc/gme/residents-fellows/gme-program-lengths.php",
+      "https://uthsc.edu/comc/gme/gmec.php"
+    ],
+    "searched_but_rejected": [
+      "https://www.doximity.com/pub/mitch-dizon-md",
+      "https://freida.ama-assn.org/program/4504721113",
+      "https://ichgcp.net/clinical-trials-registry/NCT03027661",
+      "https://www.signalhire.com/profiles/elizabeth-hartmann%27s-email/169003216"
+    ],
+    "people": [],
+    "notes": "No names reported. Official pages confirm the two-year, non-standard, AAGL-accredited MIGS fellowship, but its linked fellowship page (https://uthsc.edu/comc/obgyn/fellowship.php) currently returns 404, and no institutional fellow roster or alumni list was found. The available OB/GYN graduates page is a residency roster, not a MIGS-fellowship roster."
+  },
+  "raw_last_message": "{\"program\":\"University of Tennessee College of Medicine-Chattanooga / Erlanger Health System — AAGL MIGS/CBG/FMIGS fellowship\",\"sources\":[\"https://www.erlanger.org/about-us/a-teaching-hospital/residen",
+  "error": null
+}

@@ -1,0 +1,3413 @@
+[
+  {
+    "npi": "1083143473",
+    "roster_name": "Natasha Makarova, MD",
+    "nppes_name": "NATASHA MAKAROVA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Banner University Medical Center, University of Arizona COM",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://phoenixmed.arizona.edu/migs-fellowship/who-we-are/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1972182095",
+    "roster_name": "Emily Marra, MD",
+    "nppes_name": "EMILY MARRA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Banner University Medical Center, University of Arizona COM",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://phoenixmed.arizona.edu/migs-fellowship/who-we-are/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1225632391",
+    "roster_name": "Amber Marie Trujillo Lalla",
+    "nppes_name": "AMBER LALLA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1497333538",
+    "roster_name": "David Pasternak",
+    "nppes_name": "DAVID PASTERNAK",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1407813694",
+    "roster_name": "Jon Einarsson, M.D., MPH",
+    "nppes_name": "JON EINARSSON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2004",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1538363148",
+    "roster_name": "Belinda Beck, M.D.",
+    "nppes_name": "BELINDA BECK",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2008",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1467638791",
+    "roster_name": "Akiva Gimpelevich, DO",
+    "nppes_name": "AKIVA GIMPELEVICH",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2010",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1174777015",
+    "roster_name": "Xiaoming Guan, M.D., Ph.D.",
+    "nppes_name": "XIAOMING GUAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2011",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1205027323",
+    "roster_name": "Vicki Ng, M.D.",
+    "nppes_name": "VICKI NG",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2013",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1508090549",
+    "roster_name": "Teresa Walsh, M.D.",
+    "nppes_name": "TERESA WALSH",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2015",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1912299058",
+    "roster_name": "Christopher Kliethermes, M.D.",
+    "nppes_name": "CHRISTOPHER KLIETHERMES",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2017",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1053657189",
+    "roster_name": "Kelly Blazek, M.D.",
+    "nppes_name": "KELLY BLAZEK",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2018",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1578805826",
+    "roster_name": "Elise Bardawil, M.D.",
+    "nppes_name": "ELISE BARDAWIL",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2019",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1053707356",
+    "roster_name": "Stephanie Delgado, M.D.",
+    "nppes_name": "STEPHANIE DELGADO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1083009393",
+    "roster_name": "Tamisa Koythong, M.D.",
+    "nppes_name": "TAMISA KOYTHONG",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1528590726",
+    "roster_name": "Brooke Thigpen, M.D.",
+    "nppes_name": "BROOKE THIGPEN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1003348384",
+    "roster_name": "Sowmya Sunkara, M.D.",
+    "nppes_name": "SOWMYA SUNKARA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1942760913",
+    "roster_name": "Daniel Lovell, M.D.",
+    "nppes_name": "DANIEL LOVELL",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": {
+      "nppes_state": "TX",
+      "nppes_city": "HOUSTON",
+      "roster_state": "MA",
+      "roster_city": "Boston",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1750942264",
+    "roster_name": "Emily Sendukas, M.D.",
+    "nppes_name": "EMILY SENDUKAS",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Baylor College of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.bcm.edu/departments/obstetrics-and-gynecology/education/fellowships/complex-benign-gynecology-fellowship/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1558998450",
+    "roster_name": "Alison Fitzgerald, MD",
+    "nppes_name": "ALISON FITZGERALD",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "current_fellow",
+      "grad_year": "2026",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1366653552",
+    "roster_name": "Yoko Suzuki, MD MPH",
+    "nppes_name": "YOKO SUZUKI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2010",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1831235977",
+    "roster_name": "Sarah (Cohen) Rassier, MD MPH",
+    "nppes_name": "SARAH RASSIER",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2012",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1942475710",
+    "roster_name": "Elmira Manoucheri, MD MPH",
+    "nppes_name": "ELMIRA MANOUCHERI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2014",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1851522486",
+    "roster_name": "Mobolaji Ajao, MD MPH",
+    "nppes_name": "MOBOLAJI AJAO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2016",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1982967105",
+    "roster_name": "Nisse Clark, MD MPH",
+    "nppes_name": "NISSE CLARK",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2018",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1306257662",
+    "roster_name": "Kristin Pepin, MD MPH",
+    "nppes_name": "KRISTEN PEPIN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1326401696",
+    "roster_name": "Shabnam Gupta, MD MPH",
+    "nppes_name": "SHABNAM GUPTA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1558866061",
+    "roster_name": "Louisa Chatroux, MD MPH",
+    "nppes_name": "LOUISA CHATROUX",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Brigham and Women’s Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    },
+    "location_override": {
+      "nppes_state": "MA",
+      "nppes_city": "BOSTON",
+      "roster_state": "AK",
+      "roster_city": "Anchorage",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1821675455",
+    "roster_name": "Connie Liao, MD",
+    "nppes_name": "CONNIE LIAO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cedars-Sinai Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1558913194",
+    "roster_name": "Rebecca Schneyer, MD",
+    "nppes_name": "REBECCA SCHNEYER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cedars-Sinai Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1649137761",
+    "roster_name": "Maya Shats, MD",
+    "nppes_name": "MAYA SHATS",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cedars-Sinai Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1124512330",
+    "roster_name": "Kacey Hamilton, MD",
+    "nppes_name": "KACEY HAMILTON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cedars-Sinai Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1720707417",
+    "roster_name": "Raanan Meyer, MD",
+    "nppes_name": "RAANAN MEYER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cedars-Sinai Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.cedars-sinai.edu/education/graduate-medical/fellowship/complex-benign-gynecology/fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1912560624",
+    "roster_name": "Sarah Swartz, MD",
+    "nppes_name": "SARAH SWARTZ",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Christiana Health Care System",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://residency.christianacare.org/cbg/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1891226981",
+    "roster_name": "Caitlin Ingraham, MD",
+    "nppes_name": "CAITLIN INGRAHAM",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Christiana Health Care System",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://residency.christianacare.org/cbg/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1972997336",
+    "roster_name": "Rachel Cullifer, MD",
+    "nppes_name": "RACHEL CULLIFER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Christiana Health Care System",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://residency.christianacare.org/cbg/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1376981241",
+    "roster_name": "Christina Johnson, MD",
+    "nppes_name": "CHRISTINA JOHNSON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Christiana Health Care System",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://residency.christianacare.org/cbg/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1801188040",
+    "roster_name": "Terri Huynh, MD",
+    "nppes_name": "TERRI HUYNH",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Christiana Health Care System",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://residency.christianacare.org/cbg/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1801464136",
+    "roster_name": "Shelby Hartwell, MD",
+    "nppes_name": "SHELBY HARTWELL",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "current_fellow",
+      "grad_year": "2027",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1851978415",
+    "roster_name": "Taylore King, MD",
+    "nppes_name": "TAYLORE KING",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "current_fellow",
+      "grad_year": "2027",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1487211702",
+    "roster_name": "Vanessa Fuentes, MD",
+    "nppes_name": "VANESSA FUENTES",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "current_fellow",
+      "grad_year": "2026",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1144888264",
+    "roster_name": "Courtney Poston, MD",
+    "nppes_name": "COURTNEY POSTON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1952807075",
+    "roster_name": "Jessica Savoni, DO",
+    "nppes_name": "JESSICA SAVONI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1225562879",
+    "roster_name": "Tarangi Sutaria, MD",
+    "nppes_name": "TARANGI SUTARIA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1902240401",
+    "roster_name": "Ali McGregor, MD",
+    "nppes_name": "ALI MCGREGOR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1366976185",
+    "roster_name": "Sonia Carlson, MD",
+    "nppes_name": "SONIA CARLSON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1184079261",
+    "roster_name": "Nuria Garcia-Ruiz, MD",
+    "nppes_name": "NURIA GARCIA-RUIZ",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1619350055",
+    "roster_name": "Maral Malekzadeh, DO",
+    "nppes_name": "MARAL MALEKZADEH",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1902291065",
+    "roster_name": "Laura Ramirez-Caban, MD",
+    "nppes_name": "LAURA RAMIREZ-CABAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1588074223",
+    "roster_name": "Natasha Mehandru, MD",
+    "nppes_name": "NATASHA MEHANDRU",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1477553378",
+    "roster_name": "Katherine Smith, MD",
+    "nppes_name": "CATHERINE SMITH",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2019",
+      "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1942878152",
+    "roster_name": "Lisa Berkowitz, MD",
+    "nppes_name": "LISA BERKOWITZ",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "current_fellow",
+      "grad_year": "2027",
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1821558693",
+    "roster_name": "Shobha Sridhar, MD",
+    "nppes_name": "SHOBHA SRIDHAR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "current_fellow",
+      "grad_year": "2026",
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1861815151",
+    "roster_name": "Megan Orlando, MD",
+    "nppes_name": "MEGAN ORLANDO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1922538362",
+    "roster_name": "Angelina Carey-Love, MD",
+    "nppes_name": "ANGELINA CAREY-LOVE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1962820498",
+    "roster_name": "Jensara Clay, MD",
+    "nppes_name": "JENSARA CLAY",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1689179269",
+    "roster_name": "Tom Gallant, MD",
+    "nppes_name": "THOMAS GALLANT",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1730742727",
+    "roster_name": "Liron Bar-El, MD",
+    "nppes_name": "LIRON BAR-EL",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Cleveland Clinic Ohio",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1679153712",
+    "roster_name": "Monica Allen, MD",
+    "nppes_name": "MONICA ALLEN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Columbia University Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1871118851",
+    "roster_name": "Caroline Min, MD",
+    "nppes_name": "CAROLINE MIN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Columbia University Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1700405792",
+    "roster_name": "Natalia Parra, MD",
+    "nppes_name": "NATALIA PARRA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Columbia University Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1093275794",
+    "roster_name": "Jessica Chaoul, MD",
+    "nppes_name": "JESSICA CHAOUL",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Columbia University Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1740860279",
+    "roster_name": "Linda Otieno, MD, MPH",
+    "nppes_name": "LINDA OTIENO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Danbury Hospital",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://learning.nuvancehealth.org/minimally-invasive-gynecologic-surgery-fellowship-faculty-2/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1609413459",
+    "roster_name": "Fleur Mak",
+    "nppes_name": "FLEUR MAK",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Dell Medical School – The University of Texas at Austin",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/fellow-listing"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1801391198",
+    "roster_name": "Brooke Andrews, M.D.",
+    "nppes_name": "BROOKE ANDREWS",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Dell Medical School – The University of Texas at Austin",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1679004519",
+    "roster_name": "Abigail Cain, M.D.",
+    "nppes_name": "ABIGAIL CAIN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Dell Medical School – The University of Texas at Austin",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1285014514",
+    "roster_name": "Tam Nguyen, MD, MPH",
+    "nppes_name": "TAMMY NGUYEN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Duke University Health System",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://obgyn.duke.edu/personnel/tam-nguyen-md-mph"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1942869052",
+    "roster_name": "Zenobia Ofori-Dankwa, MD",
+    "nppes_name": "ZENOBIA OFORI-DANKWA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Eastern Virginia Medical School",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.odu.edu/obstetrics-gynecology/fellowships/complex-benign-gynecology-fellowship/our-fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1639743354",
+    "roster_name": "Darington Richardson",
+    "nppes_name": "DARINGTON RICHARDSON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Emory School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://med.emory.edu/departments/gynecology-obstetrics/education/fellowships/our-fellows/index.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1699352526",
+    "roster_name": "Josef Jackson, MD",
+    "nppes_name": "JOSEF JACKSON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Endeavor Health/University of Chicago",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.endeavorhealth.org/academics-medical-education/fellowship-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1811511363",
+    "roster_name": "Jessica Dai, MD",
+    "nppes_name": "JESSICA DAI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Endeavor Health/University of Chicago",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.endeavorhealth.org/academics-medical-education/fellowship-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1720547656",
+    "roster_name": "Hannah Ryles, MD",
+    "nppes_name": "HANNAH RYLES",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Endeavor Health/University of Chicago",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.endeavorhealth.org/academics-medical-education/fellowship-programs/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1003311242",
+    "roster_name": "Anthony Nguyen, MD",
+    "nppes_name": "ANTHONY NGUYEN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1649705898",
+    "roster_name": "Veronica Galaviz, MD",
+    "nppes_name": "VERONICA GALAVIZ",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1215387980",
+    "roster_name": "Courtney R. Fox, MD",
+    "nppes_name": "COURTNEY FOX",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1588051916",
+    "roster_name": "Salvatore Paolillo, MD",
+    "nppes_name": "SALVATORE PAOLILLO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": {
+      "nppes_state": "TN",
+      "nppes_city": "JOHNSON CITY",
+      "roster_state": "WI",
+      "roster_city": "Appleton",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1497173678",
+    "roster_name": "Isabel Eisner, MD",
+    "nppes_name": "ISABEL EISNER",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Good Samaritan Hospital Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://www.catholichealthli.org/good-samaritan-university-hospital/about/medical-education/minimally-invasive-gynecologic-surgery-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1760019301",
+    "roster_name": "Maggie Jiang, D.O.",
+    "nppes_name": "MAGGIE JIANG",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "current_fellow",
+      "grad_year": "2024-2026",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/current-fellow"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1144497728",
+    "roster_name": "Marisa Dahlman, MD MPH",
+    "nppes_name": "MARISA DAHLMAN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2012",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1437354099",
+    "roster_name": "Mathew Palmer, DO",
+    "nppes_name": "MATTHEW PALMER",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2013",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1215199526",
+    "roster_name": "Lauren Schiff, MD",
+    "nppes_name": "LAUREN SCHIFF",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2014",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1235579574",
+    "roster_name": "Ziv Tsafrir, MD",
+    "nppes_name": "ZIV TSAFRIR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2015",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1063724813",
+    "roster_name": "Joelle Abood, MD",
+    "nppes_name": "JOELLE ABOOD",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2016",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1477816890",
+    "roster_name": "Omar Ala Zwain, MD",
+    "nppes_name": "OMAR ZWAIN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2018",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": {
+      "nppes_state": "FL",
+      "nppes_city": "WINTER PARK",
+      "roster_state": "MI",
+      "roster_city": "Farmington Hills",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1609286012",
+    "roster_name": "Clara Waisum Chan, MD",
+    "nppes_name": "CLARA CHAN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1093178774",
+    "roster_name": "Ghadear Shukr, MD",
+    "nppes_name": "GHADEAR SHUKR",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Henry Ford Health- Henry Ford Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1144710823",
+    "roster_name": "Deena A. Elsahy, MD",
+    "nppes_name": "DEENA ELSAHY",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Indiana University School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1609430230",
+    "roster_name": "Sara C. Spielman, MD",
+    "nppes_name": "SARA SPIELMAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Indiana University School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1730612045",
+    "roster_name": "Anja S. Frost",
+    "nppes_name": "ANJA FROST",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "John Hopkins Hospital",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://profiles.hopkinsmedicine.org/provider/anja-s-frost/2701503"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1588292999",
+    "roster_name": "Kristen Woodward, MD",
+    "nppes_name": "KRISTEN WOODWARD",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Legacy Health Medical Group",
+      "role": "current_fellow",
+      "grad_year": "2026",
+      "source_url": "https://www.legacyhealth.org/for-health-professionals/education-for-health-professionals/graduate-medical-education/fellowship-programs/complex-benign-gynecology/meet-the-faculty"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1184681736",
+    "roster_name": "Claire Gould, MD",
+    "nppes_name": "CLAIRE GOULD",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Legacy Health Medical Group",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.legacyhealth.org/for-health-professionals/education-for-health-professionals/graduate-medical-education/fellowship-programs/complex-benign-gynecology/meet-the-faculty"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1770945172",
+    "roster_name": "Leslie Palacios-Helgeson, MD",
+    "nppes_name": "LESLIE PALACIOS-HELGESON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Legacy Health Medical Group",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://www.legacyhealth.org/for-health-professionals/education-for-health-professionals/graduate-medical-education/fellowship-programs/complex-benign-gynecology/meet-the-faculty"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1770112203",
+    "roster_name": "Isabel L.I. Janmey, MD, MPH",
+    "nppes_name": "ISABEL JANMEY",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.obgyn.pitt.edu/people/isabel-li-janmey-md-mph"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1174152227",
+    "roster_name": "Christine Pando, MD",
+    "nppes_name": "CHRISTINE PANDO",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.obgyn.pitt.edu/people/christine-pando-md"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1316436306",
+    "roster_name": "Shruti Varma",
+    "nppes_name": "SHRUTI MALHOTRA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Maimonides Medical Center",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://maimo.org/maimonides-expands-brooklyns-largest-robotic-surgery-program/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1720440746",
+    "roster_name": "Shantel Jiggetts",
+    "nppes_name": "SHANTEL JIGGETTS",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Maimonides Medical Center",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://maimo.org/wp-content/uploads/2022/03/feb_issue_51.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1053940767",
+    "roster_name": "Abena Bruce, M.D.",
+    "nppes_name": "ABENA BRUCE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/fellow-profiles/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1225657158",
+    "roster_name": "Catherine Rowley, M.D.",
+    "nppes_name": "CATHERINE ROWLEY",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/fellow-profiles/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1912586447",
+    "roster_name": "Evan Austin, M.D.",
+    "nppes_name": "EVAN AUSTIN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/fellow-profiles/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1386104800",
+    "roster_name": "Erin Ferrigni, M.D.",
+    "nppes_name": "ERIN FERRIGNI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1356900880",
+    "roster_name": "Emily Olig, M.D.",
+    "nppes_name": "EMILY OLIG",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1639664220",
+    "roster_name": "Jordann-Mishael Duncan, M.D.",
+    "nppes_name": "JORDANN-MISHAEL DUNCAN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1386148773",
+    "roster_name": "Gina Ranieri, D.O.",
+    "nppes_name": "GINA RANIERI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1497068423",
+    "roster_name": "Madhu Bagaria, M.B.B.S.",
+    "nppes_name": "MADHU BAGARIA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": {
+      "nppes_state": "NY",
+      "nppes_city": "NEW YORK",
+      "roster_state": "NJ",
+      "roster_city": "Englewood",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1811428774",
+    "roster_name": "Trina Mansour, M.D.",
+    "nppes_name": "TRINA MANSOUR",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1194188441",
+    "roster_name": "Lauren Griebel, M.D.",
+    "nppes_name": "LAUREN GRIEBEL",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1699138248",
+    "roster_name": "Dana McKee, M.D.",
+    "nppes_name": "DANA MCKEE",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1649713058",
+    "roster_name": "Meenal Misal, M.D.",
+    "nppes_name": "MEENAL MISAL",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1730576927",
+    "roster_name": "John Davitt, M.D.",
+    "nppes_name": "JOHN DAVITT",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1932519204",
+    "roster_name": "Rachael Haverland, M.D.",
+    "nppes_name": "RACHAEL HAVERLAND",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Arizona",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-arizona/alumni/"
+    },
+    "location_override": {
+      "nppes_state": "AZ",
+      "nppes_city": "SCOTTSDALE",
+      "roster_state": "TX",
+      "roster_city": "Dallas",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1801411871",
+    "roster_name": "Melissa Cantave, M.D.",
+    "nppes_name": "MELISSA CANTAVE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1154900165",
+    "roster_name": "Eric Messer Shuffle, M.D.",
+    "nppes_name": "ERIC SHUFFLE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1184128662",
+    "roster_name": "Toni Horton, D.O.",
+    "nppes_name": "TONI HORTON",
+    "match_confidence": 0.9,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1235661059",
+    "roster_name": "Hannah Palin, M.D.",
+    "nppes_name": "HANNAH PALIN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1841640786",
+    "roster_name": "Gregory Lewis, M.B.B.S.",
+    "nppes_name": "GREGORY LEWIS",
+    "match_confidence": 0.9,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1598183634",
+    "roster_name": "Aakriti Carrubba, M.D.",
+    "nppes_name": "AAKRITI CARRUBBA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1205275419",
+    "roster_name": "Alfredo Jijon, M.D.",
+    "nppes_name": "ALFREDO JIJON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2019",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1912260613",
+    "roster_name": "Paulami Guha, M.D.",
+    "nppes_name": "PAULAMI GUHA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2018",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1073812681",
+    "roster_name": "Christopher Destephano, M.D., M.P.H.",
+    "nppes_name": "CHRISTOPHER DESTEPHANO",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Florida",
+      "role": "recent_alumnus",
+      "grad_year": "2017",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1952864498",
+    "roster_name": "Kelsey Stewart, M.D.",
+    "nppes_name": "KELSEY STEWART",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Rochester",
+      "role": "current_fellow",
+      "grad_year": "2026",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/meet-our-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1548676786",
+    "roster_name": "Adela Cope, M.D., M.S.",
+    "nppes_name": "ADELA COPE",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Mayo Clinic Rochester",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1497379002",
+    "roster_name": "Alexandra Snyder, MD",
+    "nppes_name": "ALEXANDRA SNYDER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1366028987",
+    "roster_name": "Rosanna Sobota, MD, MPH",
+    "nppes_name": "ROSANNA SOBOTA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/fellows"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1538628326",
+    "roster_name": "Lauren Cosgriff, MD",
+    "nppes_name": "LAUREN COSGRIFF",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1386938918",
+    "roster_name": "Aparna Ramanathan, MD",
+    "nppes_name": "APARNA RAMANATHAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1407219900",
+    "roster_name": "Anna Zelivianskaia, MD",
+    "nppes_name": "ANNA ZELIVIANSKAIA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1871989749",
+    "roster_name": "Elizabeth Brunn, MD",
+    "nppes_name": "ELIZABETH BRUNN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1205254174",
+    "roster_name": "Nicholas Hazen, MD",
+    "nppes_name": "NICHOLAS HAZEN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "MedStar Georgetown University Hospital, Washington Hospital Center",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://www.medstarhealth.org/education/fellowship-programs/minimally-invasive-gynecologic-surgery/alumni"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1649686874",
+    "roster_name": "Tracey O. Akanbi, MD",
+    "nppes_name": "TRACEY AKANBI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "New York University (NYU) Langone Health",
+      "role": "current_fellow",
+      "grad_year": "2027",
+      "source_url": "https://nyulangone.org/doctors/1649686874/tracey-o-akanbi"
+    },
+    "location_override": {
+      "nppes_state": "MA",
+      "nppes_city": "BOSTON",
+      "roster_state": "NY",
+      "roster_city": "Brooklyn",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1790277671",
+    "roster_name": "Danielle M. Ikoma, MD",
+    "nppes_name": "DANIELLE IKOMA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "New York University (NYU) Langone Health",
+      "role": "current_fellow",
+      "grad_year": "2027",
+      "source_url": "https://nyulangone.org/doctors/1790277671/danielle-m-ikoma"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1629636113",
+    "roster_name": "Tesia Koi",
+    "nppes_name": "TESIA KIM",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1801987649",
+    "roster_name": "James Robinson",
+    "nppes_name": "JAMES ROBINSON",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2005",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1659347797",
+    "roster_name": "Stephanie Morris",
+    "nppes_name": "STEPHANIE MORRIS",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2006",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1154467793",
+    "roster_name": "Mandi Beman",
+    "nppes_name": "MANDI BEMAN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2008",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1083772461",
+    "roster_name": "Gretchen Makai",
+    "nppes_name": "GRETCHEN MAKAI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2009",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1215128699",
+    "roster_name": "Lydia Garcia",
+    "nppes_name": "LYDIA GARCIA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2011",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1932390051",
+    "roster_name": "Kelly Wright",
+    "nppes_name": "KELLY WRIGHT",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2012",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1841456027",
+    "roster_name": "Michelle Park",
+    "nppes_name": "MICHELLE PARK",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2014",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1205144755",
+    "roster_name": "Megan Loring",
+    "nppes_name": "MEGAN LORING",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2015",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1972822575",
+    "roster_name": "Nyia Noel",
+    "nppes_name": "NYIA NOEL",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2016",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1871859843",
+    "roster_name": "Marron Wong",
+    "nppes_name": "MARRON WONG",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2018",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1093159972",
+    "roster_name": "Valencia Miller",
+    "nppes_name": "VALENCIA MILLER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2019",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": {
+      "nppes_state": "MA",
+      "nppes_city": "WELLESLEY",
+      "roster_state": "CA",
+      "roster_city": null,
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1881012946",
+    "roster_name": "Peter Movilla",
+    "nppes_name": "PETER MOVILLA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": {
+      "nppes_state": "KY",
+      "nppes_city": "LEXINGTON",
+      "roster_state": "MA",
+      "roster_city": null,
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1023404944",
+    "roster_name": "Jovana Tavcar",
+    "nppes_name": "JOVANA TAVCAR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": {
+      "nppes_state": "DC",
+      "nppes_city": "WASHINGTON",
+      "roster_state": "MD",
+      "roster_city": null,
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1528452661",
+    "roster_name": "Wenjia Zhang",
+    "nppes_name": "WENJIA ZHANG",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1255852604",
+    "roster_name": "Hannah French",
+    "nppes_name": "HANNAH FRENCH",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1043662117",
+    "roster_name": "Hilary Haber",
+    "nppes_name": "HILARY HABER",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1982223269",
+    "roster_name": "John Hayden, MD",
+    "nppes_name": "JOHN HAYDEN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1801355243",
+    "roster_name": "Petra Voigt, MD",
+    "nppes_name": "PETRA VOIGT",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1144713843",
+    "roster_name": "Lulu Yu, MD",
+    "nppes_name": "LULU YU",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1497280085",
+    "roster_name": "Princess Urbina, MD",
+    "nppes_name": "PRINCESS URBINA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1164876256",
+    "roster_name": "Nisha Garg, MD",
+    "nppes_name": "NISHA GARG",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1689094377",
+    "roster_name": "Jessica Traylor, MD",
+    "nppes_name": "JESSICA TRAYLOR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": {
+      "nppes_state": "IL",
+      "nppes_city": "CHICAGO",
+      "roster_state": "MD",
+      "roster_city": "Silver Spring",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1194068197",
+    "roster_name": "Jaclyn Friedman, MD",
+    "nppes_name": "JACLYN DENENFELD",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1831576602",
+    "roster_name": "Farah Alvi, MD, MS",
+    "nppes_name": "FARAH ALVI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1083974885",
+    "roster_name": "Laura Glaser, MD",
+    "nppes_name": "LAURA GLASER",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Northwestern Feinberg School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1942550298",
+    "roster_name": "Chensi Ouyang, MD",
+    "nppes_name": "CHENSI OUYANG",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Orlando VA Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2018",
+      "source_url": "https://www.va.gov/orlando-health-care/programs/advanced-fellowship-in-minimally-invasive-gynecological-surgery-af-migs/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1699162958",
+    "roster_name": "Alexander Wang, MD",
+    "nppes_name": "ALEXANDER WANG",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Orlando VA Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.va.gov/orlando-health-care/programs/advanced-fellowship-in-minimally-invasive-gynecological-surgery-af-migs/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1154881894",
+    "roster_name": "Hannah Lewis, DO",
+    "nppes_name": "HANNAH LEWIS",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Orlando VA Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.va.gov/orlando-health-care/programs/advanced-fellowship-in-minimally-invasive-gynecological-surgery-af-migs/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1609232602",
+    "roster_name": "Ashlie Carter, MD",
+    "nppes_name": "ASHLIE CARTER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Penn State Milton S. Hershey Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://med.psu.edu/residencies-fellowships/professional-programs/complex-benign-gynecology-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1881221778",
+    "roster_name": "Annalese Williams, MD",
+    "nppes_name": "ANNALESE WILLIAMS",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Penn State Milton S. Hershey Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://med.psu.edu/residencies-fellowships/professional-programs/complex-benign-gynecology-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1205457306",
+    "roster_name": "Maggie Flint, MD",
+    "nppes_name": "MARGARET FLINT",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Penn State Milton S. Hershey Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://med.psu.edu/residencies-fellowships/professional-programs/complex-benign-gynecology-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1588051759",
+    "roster_name": "Jeffrey Woo, M.D.",
+    "nppes_name": "JEFFREY WOO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
+    },
+    "location_override": {
+      "nppes_state": "CA",
+      "nppes_city": "SAN DIEGO",
+      "roster_state": "VA",
+      "roster_city": "Norfolk",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1427340082",
+    "roster_name": "Tresa Lombardi, M.D.",
+    "nppes_name": "TRESA LOMBARDI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "grad_year": "2017",
+      "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1396996294",
+    "roster_name": "Edward Tangchitnob, M.D.",
+    "nppes_name": "EDWARD TANGCHITNOB",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "grad_year": "2013",
+      "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1487847927",
+    "roster_name": "Marisa Adelman",
+    "nppes_name": "MARISA ADELMAN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "grad_year": "2012",
+      "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1184633638",
+    "roster_name": "Lily Tsai, M.D.",
+    "nppes_name": "LILY TSAI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "grad_year": "2011",
+      "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1043497860",
+    "roster_name": "Hamid Zadeh, M.D.",
+    "nppes_name": "HAMID ZADEH",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Scripps Clinic",
+      "role": "recent_alumnus",
+      "grad_year": "2010",
+      "source_url": "https://www.scripps.org/sparkle-assets/documents/scripps-clinic-migs-gme-alumni-2021.pdf"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1013537562",
+    "roster_name": "Aliyah Ali, MD",
+    "nppes_name": "ALIYAH ALI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Stony Brook Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://renaissance.stonybrookmedicine.edu/obgyn/fellowships/complex-benign"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1053992461",
+    "roster_name": "Tiffani Miller, MD",
+    "nppes_name": "TIFFANI-AMBER MILLER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Stony Brook Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://renaissance.stonybrookmedicine.edu/obgyn/fellowships/complex-benign"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1336559285",
+    "roster_name": "Michelle Han",
+    "nppes_name": "MICHELLE HAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of California, Los Angeles",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.uclahealth.org/departments/obgyn/education/fellowship-programs/complex-benign-gynecology-cbg-fellowship"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1265964092",
+    "roster_name": "Daniel Nassar",
+    "nppes_name": "DANIEL NASSAR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of California, Los Angeles",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.uclahealth.org/sites/default/files/documents/f3/obgyn-housestaff-roster-24-25.pdf?f=daaac474"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1164953030",
+    "roster_name": "Kathryn E. Goldrath",
+    "nppes_name": "KATHRYN GOLDRATH",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of California, Los Angeles",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://www.uclahealth.org/providers/kathryn-goldrath"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1962064097",
+    "roster_name": "Sarah Simko, MD",
+    "nppes_name": "SARAH SIMKO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of California, Riverside",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://gme.ucr.edu/graduate-medical-education-committee"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1447697206",
+    "roster_name": "Janet Cruz, MD",
+    "nppes_name": "JANET CRUZ",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of California, Riverside",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://somnews.ucr.edu/articles/2024/10/03/janet-cruz-profile"
+    },
+    "location_override": {
+      "nppes_state": "FL",
+      "nppes_city": "KISSIMMEE",
+      "roster_state": "CA",
+      "roster_city": "Riverside",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1427687680",
+    "roster_name": "Natalie Rivera, MD",
+    "nppes_name": "NATALIE RIVERA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of California, Riverside",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://www.ucrhealth.org/provider/natalie-rivera-md/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1982283016",
+    "roster_name": "Kim Forlenza, M.D.",
+    "nppes_name": "KIMBERLY FORLENZA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Connecticut Health",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://health.uconn.edu/graduate-medical-education/complex-benign-gynecology-fellowship/fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1386141943",
+    "roster_name": "William Nolan",
+    "nppes_name": "WILLIAM NOLAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Louisville School of Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://profiles.louisville.edu/william.nolan"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1801384854",
+    "roster_name": "Shivani Parikh",
+    "nppes_name": "SHIVANI PARIKH",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Louisville School of Medicine",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://uoflhealth.org/provider/shivani-parikh-minimally-invasive-gynecologic-surgery/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1699255778",
+    "roster_name": "Hannah Millimet, MD",
+    "nppes_name": "HANNAH MILLIMET",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Michigan Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://medschool.umich.edu/profile/hannah-millimet-md"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1760002729",
+    "roster_name": "Veronica Fox, MD",
+    "nppes_name": "VERONICA FOX",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Michigan Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2026",
+      "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1154946184",
+    "roster_name": "Sarah Santiago, MD",
+    "nppes_name": "SARAH SANTIAGO",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Michigan Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2026",
+      "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1003376831",
+    "roster_name": "Evangelia Lazaris, MD, MS",
+    "nppes_name": "EVANGELIA LAZARIS",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Michigan Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1093211633",
+    "roster_name": "Katharine Ciesielski, MD",
+    "nppes_name": "KATHARINE CIESIELSKI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Michigan Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2024",
+      "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1225560048",
+    "roster_name": "Alexandra Foxx, MD",
+    "nppes_name": "ALEXANDRA FOXX",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Michigan Medical Center",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1306405527",
+    "roster_name": "Caroline Kwon",
+    "nppes_name": "CAROLINE KWON",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.med.unc.edu/obgyn/people/caroline-kwon/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1699302901",
+    "roster_name": "Renee Sullender, MD, MPH",
+    "nppes_name": "RENEE SULLENDER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.med.unc.edu/obgyn/people/renee-sullender-md-mph/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1437242807",
+    "roster_name": "Arnold Advincula, MD",
+    "nppes_name": "ARNOLD ADVINCULA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "1999",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1447348750",
+    "roster_name": "Denniz Zolnoun, MD, MPH",
+    "nppes_name": "DENNIZ ZOLNOUN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2001",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1043326689",
+    "roster_name": "Georgine Lamvu, MD, MPH",
+    "nppes_name": "GEORGINE LAMVU",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2003",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1194821843",
+    "roster_name": "Frank Tu, MD, MPH",
+    "nppes_name": "FRANK TU",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2004",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1194813493",
+    "roster_name": "Mary Ellen Wechter, MD,MPH",
+    "nppes_name": "MARY WECHTER",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2006",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1164510533",
+    "roster_name": "Jacqueline Rohl, MD, MPH",
+    "nppes_name": "JACQUELINE ROHL",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2007",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1790717304",
+    "roster_name": "Kinnari Desai, MD, MPH",
+    "nppes_name": "KINNARI DESAI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2008",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1386799583",
+    "roster_name": "Amanda Yunker,DO, MSCR",
+    "nppes_name": "AMANDA YUNKER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2010",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1710182779",
+    "roster_name": "Matthew Siedhoff, MD, MSCR",
+    "nppes_name": "MATTHEW SIEDHOFF",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2011",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1457471138",
+    "roster_name": "Erin Carey, MD,MSCR",
+    "nppes_name": "ERIN CAREY",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2012",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": {
+      "nppes_state": "KS",
+      "nppes_city": "KANSAS CITY",
+      "roster_state": "NC",
+      "roster_city": "Chapel Hill",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1912039306",
+    "roster_name": "Austin Findley, MD, MSCR",
+    "nppes_name": "AUSTIN FINDLEY",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2013",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1396903514",
+    "roster_name": "Kumari Hobbs, MD, MSCR",
+    "nppes_name": "KUMARI HOBBS",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2014",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1619118650",
+    "roster_name": "Janelle Moulder, MD, MSCR",
+    "nppes_name": "JANELLE MOULDER",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2015",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1992017115",
+    "roster_name": "Tarek Toubia, MD, MSCR",
+    "nppes_name": "TAREK TOUBIA",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2016",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1811286255",
+    "roster_name": "Michelle Louie, MD, MSCR",
+    "nppes_name": "MICHELLE LOUIE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2017",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1740696186",
+    "roster_name": "Paul Tyan, MD, MSCR",
+    "nppes_name": "PAUL TYAN",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2020",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": {
+      "nppes_state": "VA",
+      "nppes_city": "LEESBURG",
+      "roster_state": "DC",
+      "roster_city": "Washington",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1043609712",
+    "roster_name": "Jackie Wong, MD, MSCR",
+    "nppes_name": "JACQUELINE WONG",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2021",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1578917332",
+    "roster_name": "Asha McClurg, MD, MSCR",
+    "nppes_name": "ASHA MCCLURG",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2022",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": {
+      "nppes_state": "UT",
+      "nppes_city": "SALT LAKE CITY",
+      "roster_state": "NC",
+      "roster_city": "Chapel Hill",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1073044624",
+    "roster_name": "Diamond Goodwin, MD, MS",
+    "nppes_name": "DIAMOND GOODWIN",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2023",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1306405527",
+    "roster_name": "Caroline Kwon, MD",
+    "nppes_name": "CAROLINE KWON",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of North Carolina",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1932603370",
+    "roster_name": "Shadae Beale, M.D.",
+    "nppes_name": "SHADAE BEALE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Texas Southwestern Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.utsouthwestern.edu/departments/obstetrics-gynecology/divisions/gynecology/fellowship/current-fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1578199048",
+    "roster_name": "Aarti Kumar, M.D.",
+    "nppes_name": "AARTI KUMAR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "University of Texas Southwestern Medical Center",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.utsouthwestern.edu/departments/obstetrics-gynecology/divisions/gynecology/fellowship/current-fellows.html"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1245737030",
+    "roster_name": "Nicholas Jesse",
+    "nppes_name": "NICHOLAS JESSE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Vanderbilt University Medical Center",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://www.vumc.org/ping-master/person/minimally-invasive-gynecologic-surgery"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1669000501",
+    "roster_name": "Caitlin Hamilton, MD",
+    "nppes_name": "CAITLIN HAMILTON",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Virginia Mason Franciscan Health",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://virginiamason.cloud-cme.com/course/courseoverview?EID=12222&P=5"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1215490446",
+    "roster_name": "Parisa Khalighi, MD",
+    "nppes_name": "PARISA KHALIGHI",
+    "match_confidence": 1,
+    "verdict": "STRONG",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Virginia Mason Franciscan Health",
+      "role": "recent_alumnus",
+      "grad_year": null,
+      "source_url": "https://virginiamason.cloud-cme.com/course/courseoverview?EID=12222&P=5"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1346745957",
+    "roster_name": "Michelle Gruttadauria, MD",
+    "nppes_name": "MICHELLE GRUTTADAURIA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Virginia Mason Franciscan Health",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://virginiamason.cloud-cme.com/updatesingyn"
+    },
+    "location_override": {
+      "nppes_state": "MA",
+      "nppes_city": "BURLINGTON",
+      "roster_state": "WA",
+      "roster_city": "Seattle",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1720584667",
+    "roster_name": "Angela Qu, DO",
+    "nppes_name": "ANGELA QU",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Virginia Mason Franciscan Health",
+      "role": "fellow_unknown_year",
+      "grad_year": null,
+      "source_url": "https://virginiamason.cloud-cme.com/updatesingyn"
+    },
+    "location_override": {
+      "nppes_state": "CT",
+      "nppes_city": "NEW HAVEN",
+      "roster_state": "WA",
+      "roster_city": "Seattle",
+      "detected_at": "2026-07-18",
+      "resolved": false
+    }
+  },
+  {
+    "npi": "1245819572",
+    "roster_name": "Naomi Atobiloye, MD",
+    "nppes_name": "NAOMI ATOBILOYE",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Washington University School of Medicine in St. Louis",
+      "role": "current_fellow",
+      "grad_year": "2027",
+      "source_url": "https://obgyn.wustl.edu/education/fellowships/minimally-invasive-gynecologic-surgery-fellowship/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1215597778",
+    "roster_name": "Alison Kosmacki, MD",
+    "nppes_name": "ALISON KOSMACKI",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Washington University School of Medicine in St. Louis",
+      "role": "recent_alumnus",
+      "grad_year": "2025",
+      "source_url": "https://obgyn.wustl.edu/education/fellowships/our-fellowship-alumni/"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1265091623",
+    "roster_name": "Sarah Thappa, DO, MS",
+    "nppes_name": "SARAH THAPPA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Weill Cornell Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://obgyn.weillcornell.org/sarah-thappa-do-ms"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1124604871",
+    "roster_name": "Anna Najor, MD, MPH, MS",
+    "nppes_name": "ANNA NAJOR",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Weill Cornell Medicine",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://obgyn.weillcornell.org/anna-najor-md-mph-ms"
+    },
+    "location_override": null
+  },
+  {
+    "npi": "1376996751",
+    "roster_name": "Michelle Ichikawa, MD",
+    "nppes_name": "MICHELLE ICHIKAWA",
+    "match_confidence": 0.7,
+    "verdict": "LIKELY",
+    "rare_surname": true,
+    "migs_source": {
+      "program": "Yale New Haven Health, Bridgeport Hospital",
+      "role": "current_fellow",
+      "grad_year": null,
+      "source_url": "https://www.bridgeporthospital.org/medical-professionals/gme/Our-Programs/Fellowship-Programs/MIGS"
+    },
+    "location_override": null
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "program": "Walter Reed National Military Medical Center",
+  "index": 55,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76b0-095e-7451-8f06-b70ca7efa46e",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "AAGL/CBGF (FMIGS/NCC MIGS) fellowship at Walter Reed National Military Medical Center",
+    "sources": [
+      "https://health.mil/Education-and-Training/DHA-GME/Institutions/NCC/Programs/obgynmis"
+    ],
+    "searched_but_rejected": [
+      "https://www.tebra.com/care/ob-gyns/clarkstown-ny/",
+      "https://cn.linkedin.com/company/istar-medical",
+      "https://be.linkedin.com/company/istar-medical"
+    ],
+    "people": [],
+    "notes": "The official Health.mil fellowship page was found and reviewed. It describes the NCC MIGS fellowship and Walter Reed site but lists no current fellows, prior-year fellows, graduates, graduation years, or post-training practices. The affiliated USUHS fellowship catalogue likewise lists the program without names. Per the sourcing rule, people[] is empty."
+  },
+  "raw_last_message": "{\"program\":\"AAGL/CBGF (FMIGS/NCC MIGS) fellowship at Walter Reed National Military Medical Center\",\"sources\":[\"https://health.mil/Education-and-Training/DHA-GME/Institutions/NCC/Programs/obgynmis\"],\"s",
+  "error": null
+}

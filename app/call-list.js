@@ -12,7 +12,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../src/components/ui';
 import { colors, spacing, radius, font } from '../src/theme';
-import { searchSurgeons, stateName, PROVIDERS_UPDATED_AT } from '../src/data/surgeons';
+import { searchSurgeons, stateName, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;

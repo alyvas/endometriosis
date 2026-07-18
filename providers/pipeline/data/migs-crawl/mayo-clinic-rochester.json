@@ -1,0 +1,60 @@
+{
+  "program": "Mayo Clinic Rochester",
+  "index": 29,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a6-5ed1-78f3-8eaa-fbefdc77be61",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Mayo Clinic Rochester Complex Benign Gynecology (CBGF/FMIGS) Fellowship",
+    "sources": [
+      "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/meet-our-fellows/",
+      "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/alumni/"
+    ],
+    "searched_but_rejected": [
+      "https://health.usnews.com/"
+    ],
+    "people": [
+      {
+        "name": "Kelsey Stewart, M.D.",
+        "role": "current_fellow",
+        "grad_year": "2026",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/meet-our-fellows/"
+      },
+      {
+        "name": "Morgan Briggs, M.D.",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/meet-our-fellows/"
+      },
+      {
+        "name": "Diana Encalada Soto, M.D.",
+        "role": "recent_alumnus",
+        "grad_year": "2023",
+        "stated_practice": "MIGS Faculty, University Southern Florida Health",
+        "stated_city": "Tampa Bay",
+        "stated_state": "FL",
+        "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/alumni/"
+      },
+      {
+        "name": "Adela Cope, M.D., M.S.",
+        "role": "recent_alumnus",
+        "grad_year": "2021",
+        "stated_practice": "Assistant Professor, Minimally Invasive Gynecology Surgery at Mayo Clinic",
+        "stated_city": "Rochester",
+        "stated_state": "MN",
+        "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/alumni/"
+      }
+    ],
+    "notes": "The Mayo current-fellows page lists Kelsey Stewart (Class of 2026) and Morgan Briggs (Class of 2027). The alumni page lists only Diana Encalada Soto (Class of 2023) and Adela Cope (Class of 2021). Current-fellow grad_year values are the page's stated Class years; no current practice is stated for them."
+  },
+  "raw_last_message": "{\"program\":\"Mayo Clinic Rochester Complex Benign Gynecology (CBGF/FMIGS) Fellowship\",\"sources\":[\"https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-min",
+  "error": null
+}

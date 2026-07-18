@@ -1,0 +1,44 @@
+{
+  "program": "Indiana University School of Medicine",
+  "index": 21,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a2-c7bd-75a3-b908-8a0bbc5d06f3",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Indiana University School of Medicine Complex Benign Gynecology / FMIGS Fellowship",
+    "sources": [
+      "https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fellowship",
+      "https://medicine.iu.edu/obgyn/specialties/complex-benign-gynecology/fellowship"
+    ],
+    "searched_but_rejected": [
+      "https://doctor.webmd.com/doctor/deena-elsahy-cd546420-6e4e-45e3-b1a4-e8cc11cb0c61-overview",
+      "https://www.yellowpages.com/indianapolis-in/mip/deena-ahmed-elsahy-md-545374862",
+      "https://openpayrolls.com/university-college/indiana-university/2019/page-626"
+    ],
+    "people": [
+      {
+        "name": "Deena A. Elsahy, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fellowship"
+      },
+      {
+        "name": "Sara C. Spielman, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fellowship"
+      }
+    ],
+    "notes": "The IU institutional roster labels both as Current Fellows: Deena A. Elsahy, MD (PGY 6) and Sara C. Spielman, MD (PGY 5), corresponding to the current and preceding fellowship years. The page does not state graduation years, current practices, cities, or states, and lists no past fellows/alumni. IU’s current production page confirms the program is now called Complex Benign Gynecology but contains no roster."
+  },
+  "raw_last_message": "{\"program\":\"Indiana University School of Medicine Complex Benign Gynecology / FMIGS Fellowship\",\"sources\":[\"https://staging.medicine.iu.edu/obgyn/specialties/minimally-invasive-gynecologic-surgery/fel",
+  "error": null
+}

@@ -1,0 +1,63 @@
+{
+  "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+  "index": 25,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a3-beb6-79b0-a683-7a151d6ce2f6",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "AAGL/CBGF / FMIGS fellowship at Magee-Women’s Hospital, University of Pittsburgh School of Medicine",
+    "sources": [
+      "https://www.obgyn.pitt.edu/fellowships/complex-benign-gynecology-formally-known-migs",
+      "https://www.obgyn.pitt.edu/people/thomas-gaughan-md",
+      "https://www.obgyn.pitt.edu/people/isabel-li-janmey-md-mph",
+      "https://www.obgyn.pitt.edu/people/christine-pando-md",
+      "https://www.obgyn.pitt.edu/people/hannah-k-wichmann-md-mph"
+    ],
+    "searched_but_rejected": [
+      "https://www.fellowshipcouncil.org/directory-of-fellowships/display-listing/?match=1&pid=1133"
+    ],
+    "people": [
+      {
+        "name": "Thomas Gaughan, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Graduate Medical Fellow, Minimally Invasive Gynecological Surgery, UPMC Magee-Womens Hospital",
+        "stated_city": "Pittsburgh",
+        "stated_state": "PA",
+        "source_url": "https://www.obgyn.pitt.edu/people/thomas-gaughan-md"
+      },
+      {
+        "name": "Isabel L.I. Janmey, MD, MPH",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Graduate Medical Fellow, Minimally Invasive Gynecological Surgery, UPMC Magee-Womens Hospital",
+        "stated_city": "Pittsburgh",
+        "stated_state": "PA",
+        "source_url": "https://www.obgyn.pitt.edu/people/isabel-li-janmey-md-mph"
+      },
+      {
+        "name": "Christine Pando, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Graduate Medical Fellow, Minimally Invasive Gynecological Surgery, UPMC Magee-Womens Hospital",
+        "stated_city": "Pittsburgh",
+        "stated_state": "PA",
+        "source_url": "https://www.obgyn.pitt.edu/people/christine-pando-md"
+      },
+      {
+        "name": "Hannah K. Wichmann, MD, MPH",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": "Graduate Medical Fellow, Minimally Invasive Gynecological Surgery, UPMC Magee-Womens Hospital",
+        "stated_city": "Pittsburgh",
+        "stated_state": "PA",
+        "source_url": "https://www.obgyn.pitt.edu/people/hannah-k-wichmann-md-mph"
+      }
+    ],
+    "notes": "The official fellowship page lists these four people under “Meet our Current Fellows.” It does not identify first- versus second-year cohorts or provide graduation years, and it has no past-fellows/alumni section. No post-fellowship practice was listed for these current fellows."
+  },
+  "raw_last_message": "{\"program\":\"AAGL/CBGF / FMIGS fellowship at Magee-Women’s Hospital, University of Pittsburgh School of Medicine\",\"sources\":[\"https://www.obgyn.pitt.edu/fellowships/complex-benign-gynecology-formally-k",
+  "error": null
+}

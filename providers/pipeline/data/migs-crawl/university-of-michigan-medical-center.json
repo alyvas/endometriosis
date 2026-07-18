@@ -1,0 +1,82 @@
+{
+  "program": "University of Michigan Medical Center",
+  "index": 49,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76ac-609f-7871-9f61-64ae0c27ac7b",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "University of Michigan Medical School — Complex Benign Gynecology (CBG/AAGL/FMIGS) Fellowship",
+    "sources": [
+      "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology",
+      "https://medschool.umich.edu/profile/hannah-millimet-md"
+    ],
+    "searched_but_rejected": [
+      "https://www.linkedin.com/in/joseph-white-md-ms-a0a728b6",
+      "https://www.doximity.com/pub/joseph-white-md-d5bb54bf",
+      "https://doctor.webmd.com/doctor/hannah-millimet-f246bb70-df68-4d4a-ba76-e5ccdf9dead4-overview",
+      "https://www.healthgrades.com/physician/dr-hannah-millimet-xyp2g7p",
+      "https://www.medifind.com/doctors/hannah-r-millimet/9734321"
+    ],
+    "people": [
+      {
+        "name": "Hannah Millimet, MD",
+        "role": "current_fellow",
+        "grad_year": null,
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://medschool.umich.edu/profile/hannah-millimet-md"
+      },
+      {
+        "name": "Veronica Fox, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2026",
+        "stated_practice": "Complex Benign Gynecology Surgeon, Intermountain Health, Salt Lake City",
+        "stated_city": "Salt Lake City",
+        "stated_state": null,
+        "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+      },
+      {
+        "name": "Sarah Santiago, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2026",
+        "stated_practice": "Complex Benign Gynecology Faculty, University of Michigan",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+      },
+      {
+        "name": "Evangelia Lazaris, MD, MS",
+        "role": "recent_alumnus",
+        "grad_year": "2025",
+        "stated_practice": "MIGS Surgeon, Santa Clara Valley Health Care",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+      },
+      {
+        "name": "Katharine Ciesielski, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2024",
+        "stated_practice": "Faculty, Cedars Sinai",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+      },
+      {
+        "name": "Alexandra Foxx, MD",
+        "role": "recent_alumnus",
+        "grad_year": "2023",
+        "stated_practice": "Faculty, University of Rochester",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowships/complex-benign-gynecology"
+      }
+    ],
+    "notes": "The official fellowship page lists five recent graduates and their first positions after fellowship. Its Current Fellows section currently contains no names in the retrieved page text. Hannah Millimet is directly identified on an official University of Michigan profile as a MIGS Fellow/Complex Benign Gynecology Advanced Trainee. Graduation years are the ending years of the fellowship ranges shown on the program page; no city or state was inferred when not explicitly stated."
+  },
+  "raw_last_message": "{\"program\":\"University of Michigan Medical School — Complex Benign Gynecology (CBG/AAGL/FMIGS) Fellowship\",\"sources\":[\"https://medschool.umich.edu/departments/obstetrics-gynecology/education/fellowshi",
+  "error": null
+}

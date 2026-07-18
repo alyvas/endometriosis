@@ -1,0 +1,102 @@
+{
+  "program": "Brigham and Women’s Hospital",
+  "index": 5,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f769e-394f-71a2-8cd2-a4a2a4244309",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "Brigham and Women’s Hospital Fellowship Program in Minimally Invasive Gynecologic Surgery (MIGS)",
+    "sources": [
+      "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+    ],
+    "searched_but_rejected": [],
+    "people": [
+      {
+        "name": "Alison Fitzgerald, MD",
+        "role": "current_fellow",
+        "grad_year": "2026",
+        "stated_practice": null,
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Yoko Suzuki, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2010",
+        "stated_practice": "Private practice",
+        "stated_city": null,
+        "stated_state": "California",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Sarah (Cohen) Rassier, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2012",
+        "stated_practice": "Associate MIGS fellowship program director, Mayo Clinic",
+        "stated_city": "Rochester",
+        "stated_state": "Minnesota",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Elmira Manoucheri, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2014",
+        "stated_practice": "Gynecologist at Kaiser Permanente",
+        "stated_city": null,
+        "stated_state": "California",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Mobolaji Ajao, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2016",
+        "stated_practice": "Director, MIGS Brigham and Women’s Hospital/Massachusetts General Hospital",
+        "stated_city": null,
+        "stated_state": null,
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Nisse Clark, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2018",
+        "stated_practice": "MIGS faculty Emerson Health",
+        "stated_city": "Concord",
+        "stated_state": "Massachusetts",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Kristin Pepin, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2020",
+        "stated_practice": "Associate MIGS fellowship program director, Cornell",
+        "stated_city": null,
+        "stated_state": "New York",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Shabnam Gupta, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2022",
+        "stated_practice": "MIGS faculty at Arizona Gynecology Consultants",
+        "stated_city": "Phoenix",
+        "stated_state": "Arizona",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      {
+        "name": "Louisa Chatroux, MD MPH",
+        "role": "recent_alumnus",
+        "grad_year": "2024",
+        "stated_practice": "Gynecologist/MIGS",
+        "stated_city": "Anchorage",
+        "stated_state": "Alaska",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      }
+    ],
+    "notes": "The institutional page labels Alison Fitzgerald, MD as the current fellow for 2024–2026 and lists Louisa Chatroux, MD MPH as the immediately preceding fellow (2022–2024). No additional current fellow is listed."
+  },
+  "raw_last_message": "{\"program\":\"Brigham and Women’s Hospital Fellowship Program in Minimally Invasive Gynecologic Surgery (MIGS)\",\"sources\":[\"https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-inv",
+  "error": null
+}

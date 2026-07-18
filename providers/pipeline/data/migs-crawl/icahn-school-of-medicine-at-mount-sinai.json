@@ -1,0 +1,20 @@
+{
+  "program": "Icahn School of Medicine at Mount Sinai",
+  "index": 20,
+  "requested_model": "gpt-5.6-luna",
+  "requested_effort": "xhigh",
+  "thread_id": "019f76a2-c446-7141-9906-a0dc9ce9b5e9",
+  "rollout_path": null,
+  "exit_code": 0,
+  "extract": {
+    "program": "AAGL/CBGF / FMIGS fellowship at Icahn School of Medicine at Mount Sinai",
+    "sources": [
+      "https://icahn.mssm.edu/education/residencies-fellowships/list/complex-benign-gynecology-fellowship"
+    ],
+    "searched_but_rejected": [],
+    "people": [],
+    "notes": "The official Icahn School of Medicine fellowship page was checked on July 18, 2026. It does not list current fellows, last year's fellows, alumni, or post-fellowship practices. No names were extracted."
+  },
+  "raw_last_message": "{\"program\":\"AAGL/CBGF / FMIGS fellowship at Icahn School of Medicine at Mount Sinai\",\"sources\":[\"https://icahn.mssm.edu/education/residencies-fellowships/list/complex-benign-gynecology-fellowship\"],\"s",
+  "error": null
+}
