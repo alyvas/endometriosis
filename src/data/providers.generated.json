@@ -1950,7 +1950,8 @@
       "locationKey": "44304|3307620954",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1487943742",
@@ -1985,7 +1986,7 @@
       "fellowships": [
         "FPMRS"
       ],
-      "website": "",
+      "website": "https://mychart.summahealth.org/mychart/app/providers/JeniferByrnesDO/WP-24NqKPAj5evghiWrvt-2Fsb-2FiQ-3D-3D-24pfEJgy9USMbw2sBH0IfKLuWBdtDUcBsvhe-2Fv0y84TTM-3D",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
       "endometriosis_focus": false,
@@ -1995,7 +1996,9 @@
       "locationKey": "44304|3304340543",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "website_confidence": 0.95,
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1346278405",
@@ -2028,7 +2031,7 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [],
-      "website": "",
+      "website": "https://providers.clevelandclinic.org/provider/lynne-cola/4269520",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
       "endometriosis_focus": false,
@@ -2038,7 +2041,9 @@
       "locationKey": "44333|3306658143",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "website_confidence": 0.75,
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1124088356",
@@ -2081,7 +2086,8 @@
       "locationKey": "44304|3304340543",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1932164704",
@@ -2245,7 +2251,7 @@
       "fellowships": [
         "FPMRS"
       ],
-      "website": "",
+      "website": "https://www.uhhospitals.org/doctors/South-Mary-1215011184",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
       "endometriosis_focus": false,
@@ -2255,7 +2261,9 @@
       "locationKey": "44320|2342052040",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "website_confidence": 0.7,
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1619117439",
@@ -2384,7 +2392,8 @@
       "locationKey": "44122|2168443954",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1578771192",
@@ -2470,7 +2479,7 @@
       "fellowships": [
         "FPMRS"
       ],
-      "website": "",
+      "website": "https://ketteringhealth.org/doctors/christopher-j-strauchon-1215195144/",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
       "endometriosis_focus": false,
@@ -2480,7 +2489,9 @@
       "locationKey": "45429,45431|9374369825",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "website_confidence": 0.95,
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1629337159",
@@ -3638,7 +3649,7 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [],
-      "website": "",
+      "website": "https://www.uchealth.com/physician/priya-gursahaney/",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
       "endometriosis_focus": false,
@@ -3648,7 +3659,9 @@
       "locationKey": "45219|5134758588",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "website_confidence": 0.65,
+      "enriched_at": "2026-07-18"
     },
     {
       "id": "1952499626",
