@@ -28,7 +28,7 @@ function buildHtml(providers, subtitle) {
           <span class="called">called ☐</span></div>
         <div class="badge">${s.verified ? 'Verified endometriosis specialist' : 'General OB/GYN — confirm they treat endometriosis'}</div>
         ${s.practice ? `<div class="line">${s.practice}</div>` : ''}
-        <div class="line">${s.specialty}</div>
+        <div class="line">${s.specialtyLabel || s.specialty}</div>
         <div class="line">${[s.city, s.state].filter(Boolean).join(', ')} ${s.zip}</div>
         ${s.phone ? `<div class="phone">☎ ${s.phone}</div>` : ''}
         ${s.website ? `<div class="line">${s.website.replace(/^https?:\/\//, '')}</div>` : ''}
@@ -168,7 +168,7 @@ export default function CallList() {
                   : 'General OB/GYN — confirm they treat endometriosis'}
               </Text>
               {s.practice ? <Text style={styles.line}>{s.practice}</Text> : null}
-              <Text style={styles.line}>{s.specialty}</Text>
+              <Text style={styles.line}>{s.specialtyLabel || s.specialty}</Text>
               <Text style={styles.line}>
                 {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
               </Text>

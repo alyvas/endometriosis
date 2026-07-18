@@ -198,7 +198,7 @@ export default function FindCare() {
                 </View>
 
                 {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
-                <Text style={styles.specialty}>{s.specialty}</Text>
+                <Text style={styles.specialty}>{s.specialtyLabel || s.specialty}</Text>
                 <Text style={styles.location}>
                   {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
                 </Text>

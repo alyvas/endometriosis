@@ -67,8 +67,12 @@ const ENDO_TAXONOMY_CODES = new Set([
   '207VF0040X', // Female Pelvic Medicine & Reconstructive Surgery / Urogynecology (FPMRS)
 ]);
 
-// FPMRS/Urogynecology — a pelvic-surgery subspecialty we keep and label explicitly.
-const FPMRS_CODE = '207VF0040X';
+// Normalized specialty enum + display label, keyed by NUCC taxonomy code.
+const SPECIALTY = {
+  '207V00000X': { code: 'obgyn', label: 'OB/GYN' },
+  '207VG0400X': { code: 'gyn', label: 'Gynecology' },
+  '207VF0040X': { code: 'urogyn', label: 'Urogynecology (FPMRS)' },
+};
 
 // Restrict to physicians (surgeons). NPPES `credential` is free text; keep only
 // records whose credential names MD/DO (or is blank — some physicians omit it),
@@ -192,6 +196,8 @@ function normalizeNppes(rec) {
     (rec.taxonomies || []).find((t) => t.primary) || (rec.taxonomies || [])[0] || {};
   const name = [basic.first_name, basic.last_name].filter(Boolean).join(' ').trim();
   const zip5 = (addr.postal_code || '').slice(0, 5);
+  // NPPES-owned fields only. specialty enum, fellowships, website, and endo flags
+  // are assembled in main() so the enrichment layer's values aren't clobbered on refresh.
   return {
     id: npi,
     npi,
@@ -199,12 +205,6 @@ function normalizeNppes(rec) {
     credential: basic.credential || '',
     practice: rec.organization_name || basic.organization_name || '',
     taxonomyCode: primaryTax.code || '',
-    specialty: primaryTax.desc || 'Obstetrics & Gynecology',
-    // FPMRS/Urogynecology is explicitly labeled so the app can note it.
-    fpmrs: primaryTax.code === FPMRS_CODE,
-    // MIGS / FMIGS fellowship is NOT in NPPES — populated by the enrichment layer
-    // (subagent bio review) when found; null until then.
-    fellowship: null,
     address: [addr.address_1, addr.city, `${addr.state} ${zip5}`.trim()]
       .filter(Boolean)
       .join(', '),
@@ -213,7 +213,6 @@ function normalizeNppes(rec) {
     zip: zip5,
     phone: addr.telephone_number || '',
     insurance: [], // NPPES has no insurance; supplied by curated overlay
-    website: '', // NPPES has no website; supplied by curated overlay
   };
 }
 
@@ -290,10 +289,20 @@ async function main() {
     else if (before.locationKey === locationKey(norm)) { status = 'active'; counts.unchanged++; }
     else { status = 'moved'; counts.moved++; }
     const coords = centroids[norm.zip];
+    const spec = SPECIALTY[norm.taxonomyCode] || { code: 'obgyn', label: 'OB/GYN' };
+    // fellowships = taxonomy-derived (FPMRS for urogyn) ∪ enrichment-derived (MIGS/FMIGS).
+    const taxFellowships = spec.code === 'urogyn' ? ['FPMRS'] : [];
+    const enrichFellowships = (before?.fellowships || []).filter((f) => f !== 'FPMRS');
     byId.set(norm.id, {
-      ...before, // preserve enrichment: website, fellowship, bioSignals, confidence
+      ...before, // preserve enrichment (website, endo flags, MIGS fellowship)
       ...norm, // refresh NPPES facts: name, address, phone, taxonomy
       ...(coords ? { lat: coords.lat, lng: coords.lng } : {}),
+      specialty: spec.code, // enum: 'obgyn' | 'gyn' | 'urogyn'
+      specialtyLabel: spec.label,
+      fellowships: [...new Set([...taxFellowships, ...enrichFellowships])],
+      // enrichment-owned; preserved from prior run, defaulted for new records:
+      website: before?.website || '',
+      endo: before?.endo || { center: false, excision: false, focus: false },
       verified: before?.verified === true,
       status,
       needsReview: status === 'moved' || status === 'new' || !!before?.needsReview,

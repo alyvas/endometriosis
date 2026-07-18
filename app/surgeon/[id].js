@@ -46,7 +46,7 @@ export default function SurgeonDetail() {
         <Text style={styles.name}>{surgeon.name}</Text>
         <Text style={styles.practice}>{surgeon.practice}</Text>
         <View style={styles.specialtyPill}>
-          <Text style={styles.specialtyPillText}>{surgeon.specialty}</Text>
+          <Text style={styles.specialtyPillText}>{surgeon.specialtyLabel || surgeon.specialty}</Text>
         </View>
       </Card>
 
