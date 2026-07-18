@@ -5,7 +5,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../../src/components/ui';
 import { Disclaimer } from '../../src/components/Disclaimer';
 import { colors, spacing, radius, font } from '../../src/theme';
-import { SURGEONS } from '../../src/data/surgeons';
+import { SURGEONS, providerBadges, needsEndoConfirmation } from '../../src/data/surgeons';
 
 function openUrl(url) {
   Linking.openURL(url).catch(() => {});
@@ -44,10 +44,23 @@ export default function SurgeonDetail() {
     >
       <Card style={styles.headerCard}>
         <Text style={styles.name}>{surgeon.name}</Text>
-        <Text style={styles.practice}>{surgeon.practice}</Text>
+        {surgeon.practice ? <Text style={styles.practice}>{surgeon.practice}</Text> : null}
         <View style={styles.specialtyPill}>
           <Text style={styles.specialtyPillText}>{surgeon.specialtyLabel || surgeon.specialty}</Text>
         </View>
+        <View style={styles.badgeRow}>
+          {providerBadges(surgeon).map((b) => (
+            <View key={b.label} style={styles.badge}>
+              <Text style={styles.badgeText}>{b.label}</Text>
+            </View>
+          ))}
+        </View>
+        {needsEndoConfirmation(surgeon) ? (
+          <Text style={styles.confirmNote}>
+            We don’t have a confirmed endometriosis signal for this provider — confirm they treat
+            endometriosis before booking.
+          </Text>
+        ) : null}
       </Card>
 
       <Card style={styles.infoCard}>
@@ -91,24 +104,38 @@ export default function SurgeonDetail() {
         ) : null}
       </Card>
 
-      <Card style={styles.infoCard}>
-        <Text style={styles.infoLabel}>Insurance accepted</Text>
-        <Text style={styles.insuranceCaption}>
-          Confirm current participation directly with the office before booking.
-        </Text>
-        <View style={styles.insWrap}>
-          {surgeon.insurance.map((ins) => (
-            <View key={ins} style={styles.insPill}>
-              <Text style={styles.insText}>{ins}</Text>
-            </View>
+      {Array.isArray(surgeon.locations) && surgeon.locations.length > 1 ? (
+        <Card style={styles.infoCard}>
+          <Text style={styles.infoLabel}>Other practice locations ({surgeon.locations.length})</Text>
+          {surgeon.locations.map((l, i) => (
+            <Text key={`${l.zip}-${i}`} style={styles.locLine}>
+              {l.address}
+            </Text>
           ))}
-        </View>
-      </Card>
+        </Card>
+      ) : null}
+
+      {surgeon.insurance && surgeon.insurance.length ? (
+        <Card style={styles.infoCard}>
+          <Text style={styles.infoLabel}>Insurance accepted</Text>
+          <Text style={styles.insuranceCaption}>
+            Confirm current participation directly with the office before booking.
+          </Text>
+          <View style={styles.insWrap}>
+            {surgeon.insurance.map((ins) => (
+              <View key={ins} style={styles.insPill}>
+                <Text style={styles.insText}>{ins}</Text>
+              </View>
+            ))}
+          </View>
+        </Card>
+      ) : null}
 
       <Disclaimer variant="banner" />
       <Text style={styles.sampleNote}>
-        This listing is sample data for demonstration. Verify all provider details
-        independently.
+        Provider facts are from the public NPPES registry; any website, fellowship, or
+        endometriosis flags come from the provider’s own public bio. Verify all details —
+        credentials, that they treat endometriosis, and insurance — directly before booking.
       </Text>
     </ScrollView>
   );
@@ -144,6 +171,16 @@ const styles = StyleSheet.create({
     marginTop: spacing.xs,
   },
   specialtyPillText: { color: colors.primaryDark, fontWeight: '700', fontSize: font.small },
+  badgeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs, marginTop: spacing.xs },
+  badge: {
+    backgroundColor: colors.riskLowBg,
+    borderRadius: radius.sm,
+    paddingVertical: 3,
+    paddingHorizontal: spacing.sm,
+  },
+  badgeText: { color: colors.riskLow, fontSize: font.tiny, fontWeight: '800' },
+  confirmNote: { color: colors.warningText, fontSize: font.tiny, fontStyle: 'italic', marginTop: spacing.sm, lineHeight: 16 },
+  locLine: { color: colors.textMuted, fontSize: font.small, lineHeight: 20, marginTop: 2 },
   infoCard: { gap: spacing.xs },
   infoLabel: {
     color: colors.primary,

@@ -170,6 +170,61 @@ export function resolveZip(zip) {
  * @returns {{ results:Array, resolvedZip:object|null, zipRecognized:boolean,
  *             stateUsed:string|null, stateSource:'explicit'|'zip'|null }}
  */
+/**
+ * Factual badges for a provider — no quality ranking, just what's known.
+ * `kind` groups them for styling: 'endo' (endometriosis signals), 'fellow'
+ * (fellowship training), 'verified' (curated).
+ * @returns {Array<{label:string, kind:'endo'|'fellow'|'verified'}>}
+ */
+export function providerBadges(s) {
+  const b = [];
+  if (s.verified) b.push({ label: '✓ Verified specialist', kind: 'verified' });
+  if (s.performs_endometriosis_excision) b.push({ label: 'Performs excision surgery', kind: 'endo' });
+  if (s.endometriosis_center_of_excellence) b.push({ label: 'Endometriosis center', kind: 'endo' });
+  if (s.endometriosis_focus) b.push({ label: 'Endometriosis focus', kind: 'endo' });
+  for (const f of s.fellowships || []) b.push({ label: `${f} fellowship`, kind: 'fellow' });
+  return b;
+}
+
+// True when we have no endometriosis-specific signal for this provider yet —
+// the app shows an honest "confirm they treat endometriosis" note.
+export function needsEndoConfirmation(s) {
+  return (
+    !s.verified &&
+    !s.performs_endometriosis_excision &&
+    !s.endometriosis_center_of_excellence &&
+    !s.endometriosis_focus
+  );
+}
+
+// A provider's practice sites. New records carry `locations`; fall back to the
+// flat primary fields for older/curated records that don't.
+function providerLocations(s) {
+  if (Array.isArray(s.locations) && s.locations.length) return s.locations;
+  return [{ address: s.address, city: s.city, state: s.state, zip: s.zip, phone: s.phone }];
+}
+
+// Choose the location to display for a given search: exact-ZIP match wins, then a
+// location in the searched state, then the nearest with coordinates, then primary.
+function pickLocation(locs, { zip, state, origin }) {
+  const byZip = zip && locs.find((l) => l.zip === zip);
+  if (byZip) return byZip;
+  const inState = state ? locs.filter((l) => (l.state || '').toUpperCase() === state) : locs;
+  const pool = inState.length ? inState : locs;
+  if (origin) {
+    let best = null;
+    let bestD = Infinity;
+    for (const l of pool) {
+      const c = ZIP_CENTROIDS[l.zip];
+      if (!c) continue;
+      const d = haversineMiles(origin, c);
+      if (d < bestD) { bestD = d; best = l; }
+    }
+    if (best) return best;
+  }
+  return pool[0] || locs[0];
+}
+
 export function searchSurgeons({ zip = '', state = '', insurance = '', radiusMiles = 0 } = {}) {
   const origin = resolveZip(zip);
   const zipState = zipToState(zip);
@@ -179,27 +234,45 @@ export function searchSurgeons({ zip = '', state = '', insurance = '', radiusMil
   // Insurance filter first.
   let pool = SURGEONS.filter((s) => !insurance || (s.insurance || []).includes(insurance));
 
-  // Strict state filter when we have a state. No silent fallback to other
-  // states — an empty result is honest ("none listed in <state> yet") and the
-  // UI surfaces it. (With real NPPES data every state has providers.)
-  let results = effectiveState
-    ? pool.filter((s) => (s.state || '').toUpperCase() === effectiveState)
-    : pool;
+  // Strict state filter — matches ANY of the provider's practice states, so a
+  // provider whose primary address is out of state still appears in a state they
+  // practice in. Empty result stays honest ("none listed in <state> yet").
+  if (effectiveState) {
+    pool = pool.filter((s) => {
+      const states = s.states && s.states.length ? s.states : [s.state];
+      return states.map((x) => (x || '').toUpperCase()).includes(effectiveState);
+    });
+  }
 
-  // Annotate with distance where we can, and an exact-ZIP flag.
-  results = results.map((s) => {
-    const hasCoords = origin && typeof s.lat === 'number' && typeof s.lng === 'number';
-    const distance = hasCoords ? haversineMiles(origin, { lat: s.lat, lng: s.lng }) : null;
-    return { ...s, distance, exactZip: !!zip && s.zip === zip };
+  // Resolve each provider to the location relevant to this search, and annotate
+  // distance + exact-ZIP against that location (so a provider is placed at the
+  // correct site, not just their primary one).
+  let results = pool.map((s) => {
+    const locs = providerLocations(s);
+    const loc = pickLocation(locs, { zip, state: effectiveState, origin }) || {};
+    const c = origin ? ZIP_CENTROIDS[loc.zip] : null;
+    const distance = c ? haversineMiles(origin, c) : null;
+    const zipsAll = s.zips && s.zips.length ? s.zips : [s.zip];
+    return {
+      ...s,
+      // present the matching site's location for display:
+      address: loc.address || s.address,
+      city: loc.city || s.city,
+      state: loc.state || s.state,
+      zip: loc.zip || s.zip,
+      phone: loc.phone || s.phone,
+      locationCount: locs.length,
+      distance,
+      exactZip: !!zip && zipsAll.includes(zip),
+    };
   });
 
   if (radiusMiles > 0 && origin) {
     results = results.filter((s) => s.distance == null || s.distance <= radiusMiles);
   }
 
-  // Ordering: verified → exact ZIP → nearer distance → city.
+  // Location relevance ordering (not a quality ranking): exact ZIP → nearer → city.
   results.sort((a, b) => {
-    if (!!b.verified !== !!a.verified) return a.verified ? -1 : 1;
     if (b.exactZip !== a.exactZip) return a.exactZip ? -1 : 1;
     const ad = a.distance == null ? Infinity : a.distance;
     const bd = b.distance == null ? Infinity : b.distance;

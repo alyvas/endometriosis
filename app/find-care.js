@@ -13,11 +13,21 @@ import { useRouter } from 'expo-router';
 import { Card, Chip, SectionLabel } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, radius, font } from '../src/theme';
-import { searchSurgeons, US_STATES, stateName } from '../src/data/surgeons';
+import {
+  searchSurgeons,
+  US_STATES,
+  stateName,
+  providerBadges,
+  needsEndoConfirmation,
+} from '../src/data/surgeons';
 import { INSURERS } from '../src/data/insurers';
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;
+const badgeStyle = (kind) =>
+  kind === 'fellow' ? styles.badgeFellow : kind === 'verified' ? styles.badgeVerified : styles.badgeEndo;
+const badgeTextStyle = (kind) =>
+  kind === 'fellow' ? styles.badgeFellowText : kind === 'verified' ? styles.badgeVerifiedText : styles.badgeEndoText;
 
 function StatePicker({ value, onChange }) {
   const [open, setOpen] = useState(false);
@@ -189,18 +199,22 @@ export default function FindCare() {
                   ) : null}
                 </View>
 
-                <View style={s.verified ? styles.badgeVerified : styles.badgeUnverified}>
-                  <Text style={s.verified ? styles.badgeVerifiedText : styles.badgeUnverifiedText}>
-                    {s.verified
-                      ? '✓ Verified endometriosis specialist'
-                      : 'General OB/GYN — confirm they treat endometriosis'}
-                  </Text>
+                <View style={styles.badgeRow}>
+                  {providerBadges(s).map((b) => (
+                    <View key={b.label} style={[styles.badge, badgeStyle(b.kind)]}>
+                      <Text style={[styles.badgeText, badgeTextStyle(b.kind)]}>{b.label}</Text>
+                    </View>
+                  ))}
                 </View>
+                {needsEndoConfirmation(s) ? (
+                  <Text style={styles.confirmNote}>Confirm they treat endometriosis before booking.</Text>
+                ) : null}
 
                 {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
                 <Text style={styles.specialty}>{s.specialtyLabel || s.specialty}</Text>
                 <Text style={styles.location}>
                   {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
+                  {s.locationCount > 1 ? `  ·  ${s.locationCount} locations` : ''}
                 </Text>
                 {insurance ? <Text style={styles.acceptsText}>✓ Accepts {insurance}</Text> : null}
 
@@ -330,24 +344,16 @@ const styles = StyleSheet.create({
   surgeonHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   surgeonName: { color: colors.text, fontSize: font.body, fontWeight: '800', flex: 1 },
   distance: { color: colors.primary, fontWeight: '800', fontSize: font.small, marginLeft: spacing.sm },
-  badgeVerified: {
-    alignSelf: 'flex-start',
-    backgroundColor: colors.riskLowBg,
-    borderRadius: radius.sm,
-    paddingVertical: 3,
-    paddingHorizontal: spacing.sm,
-    marginTop: 2,
-  },
-  badgeVerifiedText: { color: colors.riskLow, fontSize: font.tiny, fontWeight: '800' },
-  badgeUnverified: {
-    alignSelf: 'flex-start',
-    backgroundColor: colors.warningBg,
-    borderRadius: radius.sm,
-    paddingVertical: 3,
-    paddingHorizontal: spacing.sm,
-    marginTop: 2,
-  },
-  badgeUnverifiedText: { color: colors.warningText, fontSize: font.tiny, fontWeight: '700' },
+  badgeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs, marginTop: 4 },
+  badge: { borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: spacing.sm },
+  badgeText: { fontSize: font.tiny, fontWeight: '800' },
+  badgeEndo: { backgroundColor: colors.riskLowBg },
+  badgeEndoText: { color: colors.riskLow },
+  badgeFellow: { backgroundColor: colors.primarySoft },
+  badgeFellowText: { color: colors.primaryDark },
+  badgeVerified: { backgroundColor: colors.riskLowBg },
+  badgeVerifiedText: { color: colors.riskLow },
+  confirmNote: { color: colors.warningText, fontSize: font.tiny, marginTop: 4, fontStyle: 'italic' },
   practice: { color: colors.text, fontSize: font.small, fontWeight: '600', marginTop: 2 },
   specialty: { color: colors.textMuted, fontSize: font.small, lineHeight: 19 },
   location: { color: colors.textFaint, fontSize: font.small, marginTop: 2 },

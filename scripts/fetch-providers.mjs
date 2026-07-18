@@ -185,19 +185,46 @@ async function fetchAllLive(states) {
 }
 
 // ---------- normalize ----------
+function toLocation(a) {
+  const zip5 = (a.postal_code || '').slice(0, 5);
+  if (!zip5 || !a.state) return null;
+  return {
+    address: [a.address_1, a.city, `${a.state} ${zip5}`.trim()].filter(Boolean).join(', '),
+    city: a.city || '',
+    state: a.state || '',
+    zip: zip5,
+    phone: a.telephone_number || '',
+  };
+}
+
 function normalizeNppes(rec) {
   const npi = String(rec.number);
   const basic = rec.basic || {};
-  const addr =
-    (rec.addresses || []).find((a) => a.address_purpose === 'LOCATION') ||
-    (rec.addresses || [])[0] ||
-    {};
   const primaryTax =
     (rec.taxonomies || []).find((t) => t.primary) || (rec.taxonomies || [])[0] || {};
   const name = [basic.first_name, basic.last_name].filter(Boolean).join(' ').trim();
-  const zip5 = (addr.postal_code || '').slice(0, 5);
-  // NPPES-owned fields only. specialty enum, fellowships, website, and endo flags
-  // are assembled in main() so the enrichment layer's values aren't clobbered on refresh.
+
+  // A provider can practice at multiple sites in different ZIPs/states. Collect
+  // every practice (LOCATION) address — the primary plus `practiceLocations` —
+  // so they surface in each ZIP and each state. Dedupe by zip+street.
+  const rawLocs = [
+    ...(rec.addresses || []).filter((a) => a.address_purpose === 'LOCATION'),
+    ...(rec.practiceLocations || []),
+  ];
+  const locations = [];
+  const seenLoc = new Set();
+  for (const a of rawLocs) {
+    const loc = toLocation(a);
+    if (!loc) continue;
+    const key = `${loc.zip}|${loc.address.toLowerCase()}`;
+    if (seenLoc.has(key)) continue;
+    seenLoc.add(key);
+    locations.push(loc);
+  }
+  const primary = locations[0] || { address: '', city: '', state: '', zip: '', phone: '' };
+
+  // NPPES-owned fields only. specialty enum, fellowships, website, and the
+  // endometriosis flags are assembled in main() so enrichment isn't clobbered.
   return {
     id: npi,
     npi,
@@ -205,20 +232,25 @@ function normalizeNppes(rec) {
     credential: basic.credential || '',
     practice: rec.organization_name || basic.organization_name || '',
     taxonomyCode: primaryTax.code || '',
-    address: [addr.address_1, addr.city, `${addr.state} ${zip5}`.trim()]
-      .filter(Boolean)
-      .join(', '),
-    city: addr.city || '',
-    state: addr.state || '',
-    zip: zip5,
-    phone: addr.telephone_number || '',
+    // Primary practice location (used for default display + centroid lookup).
+    address: primary.address,
+    city: primary.city,
+    state: primary.state,
+    zip: primary.zip,
+    phone: primary.phone,
+    // All practice sites, for multi-ZIP / multi-state search.
+    locations,
+    zips: [...new Set(locations.map((l) => l.zip))],
+    states: [...new Set(locations.map((l) => l.state))],
     insurance: [], // NPPES has no insurance; supplied by curated overlay
   };
 }
 
-// Identity for change detection: location + phone.
+// Identity for change detection: every practice ZIP + primary phone. A change at
+// any location (added/removed/moved site) flips this and flags the record.
 function locationKey(p) {
-  return `${(p.address || '').toLowerCase()}|${(p.phone || '').replace(/\D/g, '')}`;
+  const zips = (p.zips && p.zips.length ? p.zips : [p.zip]).slice().sort().join(',');
+  return `${zips}|${(p.phone || '').replace(/\D/g, '')}`;
 }
 
 // Route fetch through an HTTP(S) proxy when one is configured (e.g. a sandbox
@@ -302,7 +334,9 @@ async function main() {
       fellowships: [...new Set([...taxFellowships, ...enrichFellowships])],
       // enrichment-owned; preserved from prior run, defaulted for new records:
       website: before?.website || '',
-      endo: before?.endo || { center: false, excision: false, focus: false },
+      performs_endometriosis_excision: before?.performs_endometriosis_excision || false,
+      endometriosis_center_of_excellence: before?.endometriosis_center_of_excellence || false,
+      endometriosis_focus: before?.endometriosis_focus || false,
       verified: before?.verified === true,
       status,
       needsReview: status === 'moved' || status === 'new' || !!before?.needsReview,
