@@ -97,12 +97,20 @@ function discoverOne(t) {
       try { out = JSON.parse(readFileSync(outFile, 'utf8')); } catch { /* null */ }
       const served = findServedModel(tid);
       const modelOk = served && served.model && served.model.includes(MODEL);
+      // out===null → Codex produced no schema decision (error / rate-limit / hang).
+      // Treat as TRANSIENT: log to .err.json but DO NOT write the .json resume file,
+      // so the NPI is retried on the next run instead of being frozen as a false null.
+      if (out === null) {
+        const err = stderr.match(/error[^\n]*/i)?.[0] || stderr.slice(-200) || `exit ${code}`;
+        writeFileSync(resolve(OUT_DIR, `${t.npi}.err.json`), JSON.stringify({ npi: String(t.npi), name: t.name, thread_id: tid, exit_code: code, error: err }, null, 2) + '\n');
+        console.log(`  ${t.npi} ${t.name}: TRANSIENT (will retry) — ${err.slice(0, 80)}`);
+        return res({ npi: String(t.npi), name: t.name, transient: true });
+      }
       const rec = {
         npi: String(t.npi), name: t.name,
-        bio_url: out && out.bio_url ? out.bio_url : null,
-        source_host: out ? (out.source_host || (out.bio_url ? hostOf(out.bio_url) : null)) : null,
-        note: out ? out.note : (stderr.slice(-200) || 'no output'),
-        confidence: out ? out.confidence : null,
+        bio_url: out.bio_url || null,
+        source_host: out.source_host || (out.bio_url ? hostOf(out.bio_url) : null),
+        note: out.note, confidence: out.confidence,
         requested: `${MODEL}/${EFFORT}`, served: served ? `${served.model}/${served.effort}` : null,
         model_ok: !!modelOk, thread_id: tid, exit_code: code,
       };
@@ -159,8 +167,10 @@ async function main() {
   const t0 = Date.now();
   const results = await runPool(targets, discoverOne, CONCURRENCY);
   const withUrl = results.filter((r) => r.bio_url).length;
-  const badModel = results.filter((r) => !r.model_ok).length;
-  console.log(`[discover-codex] done in ${((Date.now() - t0) / 1000).toFixed(0)}s — ${withUrl}/${results.length} URLs, ${results.length - withUrl} null${badModel ? `, ⚠ ${badModel} served non-${MODEL}` : ''}`);
+  const transient = results.filter((r) => r.transient).length;
+  const nullUrl = results.length - withUrl - transient;
+  const badModel = results.filter((r) => !r.transient && !r.model_ok).length;
+  console.log(`[discover-codex] done in ${((Date.now() - t0) / 1000).toFixed(0)}s — ${withUrl} URLs, ${nullUrl} null, ${transient} transient(retry)${badModel ? `, ⚠ ${badModel} served non-${MODEL}` : ''}`);
   if (badModel) console.error(`[discover-codex] WARNING: ${badModel} calls did not serve ${MODEL} — inspect discover-codex/<npi>.json served field.`);
 
   if (args.merge) {
