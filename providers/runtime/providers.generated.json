@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 708,
+  "count": 768,
   "providers": [
     {
       "id": "1558866061",
@@ -9997,6 +9997,57 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1730641275",
+      "npi": "1730641275",
+      "name": "CLAIRE PACKER, MD, MPH",
+      "credential": "MD, MPH",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1975 4TH ST, SAN FRANCISCO, CA 94143",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94143",
+      "phone": "415-353-2566",
+      "locations": [
+        {
+          "address": "1975 4TH ST, SAN FRANCISCO, CA 94143",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94143",
+          "phone": "415-353-2566"
+        },
+        {
+          "address": "75 FRANCIS ST, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-7801"
+        }
+      ],
+      "zips": [
+        "94143",
+        "02115"
+      ],
+      "states": [
+        "CA",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1003376831",
       "npi": "1003376831",
       "name": "EVANGELIA LAZARIS, MD",
@@ -10529,6 +10580,57 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1144506643",
+      "npi": "1144506643",
+      "name": "RYAN CALLERY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "7373 WEST LN, STOCKTON, CA 95210",
+      "city": "STOCKTON",
+      "state": "CA",
+      "zip": "95210",
+      "phone": "209-476-2000",
+      "locations": [
+        {
+          "address": "7373 WEST LN, STOCKTON, CA 95210",
+          "city": "STOCKTON",
+          "state": "CA",
+          "zip": "95210",
+          "phone": "209-476-2000"
+        },
+        {
+          "address": "33 KENDALL ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-6255"
+        }
+      ],
+      "zips": [
+        "95210",
+        "01605"
+      ],
+      "states": [
+        "CA",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1629179932",
       "npi": "1629179932",
       "name": "ARIEH BERGMAN, M.D.,",
@@ -10666,6 +10768,59 @@
       },
       "match_confidence": 1,
       "needsReview": false
+    },
+    {
+      "id": "1720519416",
+      "npi": "1720519416",
+      "name": "SAMANTHA DEANDRADE, MD, MPH",
+      "credential": "MD, MPH",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1000 W CARSON ST, TORRANCE, CA 90502",
+      "city": "TORRANCE",
+      "state": "CA",
+      "zip": "90502",
+      "phone": "424-306-4061",
+      "locations": [
+        {
+          "address": "1000 W CARSON ST, TORRANCE, CA 90502",
+          "city": "TORRANCE",
+          "state": "CA",
+          "zip": "90502",
+          "phone": "424-306-4061"
+        },
+        {
+          "address": "75 FRANCIS ST, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-7801"
+        }
+      ],
+      "zips": [
+        "90502",
+        "02115"
+      ],
+      "states": [
+        "CA",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1104859164",
@@ -11272,6 +11427,83 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1316325244",
+      "npi": "1316325244",
+      "name": "ANGELA YUAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "580 COTTAGE GROVE RD STE 205, BLOOMFIELD, CT 06002",
+      "city": "BLOOMFIELD",
+      "state": "CT",
+      "zip": "06002",
+      "phone": "860-286-2996",
+      "locations": [
+        {
+          "address": "580 COTTAGE GROVE RD STE 205, BLOOMFIELD, CT 06002",
+          "city": "BLOOMFIELD",
+          "state": "CT",
+          "zip": "06002",
+          "phone": "860-286-2996"
+        },
+        {
+          "address": "56 FRANKLIN ST STE 1, WATERBURY, CT 06706",
+          "city": "WATERBURY",
+          "state": "CT",
+          "zip": "06706",
+          "phone": "203-709-6000"
+        },
+        {
+          "address": "444 MONTGOMERY ST, CHICOPEE, MA 01020",
+          "city": "CHICOPEE",
+          "state": "MA",
+          "zip": "01020",
+          "phone": "860-286-2996"
+        },
+        {
+          "address": "114 WOODLAND ST, HARTFORD, CT 06105",
+          "city": "HARTFORD",
+          "state": "CT",
+          "zip": "06105",
+          "phone": "860-714-4000"
+        },
+        {
+          "address": "271 CAREW ST, SPRINGFIELD, MA 01104",
+          "city": "SPRINGFIELD",
+          "state": "MA",
+          "zip": "01104",
+          "phone": "413-748-9000"
+        }
+      ],
+      "zips": [
+        "06002",
+        "06706",
+        "01020",
+        "06105",
+        "01104"
+      ],
+      "states": [
+        "CT",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1740860279",
       "npi": "1740860279",
       "name": "LINDA OTIENO, MD",
@@ -11425,6 +11657,125 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1851786677",
+      "npi": "1851786677",
+      "name": "CARA DELANEY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "263 FARMINGTON AVE, FARMINGTON, CT 06030",
+      "city": "FARMINGTON",
+      "state": "CT",
+      "zip": "06030",
+      "phone": "860-679-2792",
+      "locations": [
+        {
+          "address": "263 FARMINGTON AVE, FARMINGTON, CT 06030",
+          "city": "FARMINGTON",
+          "state": "CT",
+          "zip": "06030",
+          "phone": "860-679-2792"
+        },
+        {
+          "address": "1740 W TAYLOR ST, CHICAGO, IL 60612",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60612",
+          "phone": "866-600-2273"
+        },
+        {
+          "address": "850 HARRISON AVE # YACC5, BOSTON, MA 02118",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02118",
+          "phone": "617-414-2000"
+        }
+      ],
+      "zips": [
+        "06030",
+        "60612",
+        "02118"
+      ],
+      "states": [
+        "CT",
+        "IL",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1417248253",
+      "npi": "1417248253",
+      "name": "NEENA QASBA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "263 FARMINGTON AVENUE, FARMINGTON, CT 06030",
+      "city": "FARMINGTON",
+      "state": "CT",
+      "zip": "06030",
+      "phone": "860-679-2792",
+      "locations": [
+        {
+          "address": "263 FARMINGTON AVENUE, FARMINGTON, CT 06030",
+          "city": "FARMINGTON",
+          "state": "CT",
+          "zip": "06030",
+          "phone": "860-679-2792"
+        },
+        {
+          "address": "800 HOWARD AVE, NEW HAVEN, CT 06519",
+          "city": "NEW HAVEN",
+          "state": "CT",
+          "zip": "06519",
+          "phone": "203-737-4665"
+        },
+        {
+          "address": "759 CHESTNUT STREET, SPRINGFIELD, MA 01107",
+          "city": "SPRINGFIELD",
+          "state": "MA",
+          "zip": "01107",
+          "phone": "413-794-5307"
+        }
+      ],
+      "zips": [
+        "06030",
+        "06519",
+        "01107"
+      ],
+      "states": [
+        "CT",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -11598,6 +11949,92 @@
       "missCount": 0,
       "firstSeen": "2026-07-18",
       "lastSeen": "2026-07-18"
+    },
+    {
+      "id": "1043432123",
+      "npi": "1043432123",
+      "name": "ELENA TUNITSKY-BITTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "80 SEYMOUR STREET, HARTFORD, CT 06102",
+      "city": "HARTFORD",
+      "state": "CT",
+      "zip": "06102",
+      "phone": "860-545-4338",
+      "locations": [
+        {
+          "address": "80 SEYMOUR STREET, HARTFORD, CT 06102",
+          "city": "HARTFORD",
+          "state": "CT",
+          "zip": "06102",
+          "phone": "860-545-4338"
+        }
+      ],
+      "zips": [
+        "06102"
+      ],
+      "states": [
+        "CT"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1598763997",
+      "npi": "1598763997",
+      "name": "PAUL COPPOLA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "145 DURHAM RD, MADISON, CT 06443",
+      "city": "MADISON",
+      "state": "CT",
+      "zip": "06443",
+      "phone": "203-245-8035",
+      "locations": [
+        {
+          "address": "145 DURHAM RD, MADISON, CT 06443",
+          "city": "MADISON",
+          "state": "CT",
+          "zip": "06443",
+          "phone": "203-245-8035"
+        }
+      ],
+      "zips": [
+        "06443"
+      ],
+      "states": [
+        "CT"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1063675056",
@@ -12200,6 +12637,92 @@
       "endo_confidence": 0.97,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1770553919",
+      "npi": "1770553919",
+      "name": "CHERYL IGLESIA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "106 IRVING ST NW, WASHINGTON, DC 20010",
+      "city": "WASHINGTON",
+      "state": "DC",
+      "zip": "20010",
+      "phone": "202-877-6526",
+      "locations": [
+        {
+          "address": "106 IRVING ST NW, WASHINGTON, DC 20010",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "zip": "20010",
+          "phone": "202-877-6526"
+        }
+      ],
+      "zips": [
+        "20010"
+      ],
+      "states": [
+        "DC"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1720249543",
+      "npi": "1720249543",
+      "name": "JEANNINE MIRANNE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "110 IRVING ST NW, WASHINGTON, DC 20010",
+      "city": "WASHINGTON",
+      "state": "DC",
+      "zip": "20010",
+      "phone": "202-877-6526",
+      "locations": [
+        {
+          "address": "110 IRVING ST NW, WASHINGTON, DC 20010",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "zip": "20010",
+          "phone": "202-877-6526"
+        }
+      ],
+      "zips": [
+        "20010"
+      ],
+      "states": [
+        "DC"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1801188040",
@@ -13570,6 +14093,48 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1942214226",
+      "npi": "1942214226",
+      "name": "LIZA COLIMON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "21 COLUMBIA ST, ORLANDO, FL 32806",
+      "city": "ORLANDO",
+      "state": "FL",
+      "zip": "32806",
+      "phone": "321-841-5560",
+      "locations": [
+        {
+          "address": "21 COLUMBIA ST, ORLANDO, FL 32806",
+          "city": "ORLANDO",
+          "state": "FL",
+          "zip": "32806",
+          "phone": "321-841-5560"
+        }
+      ],
+      "zips": [
+        "32806"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1285014514",
       "npi": "1285014514",
       "name": "TAMMY NGUYEN, MD",
@@ -14493,6 +15058,73 @@
       "states": [
         "GA",
         "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1386901288",
+      "npi": "1386901288",
+      "name": "DANIELLE TAYLOR, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1220 GEORGE C. WILSON DRIVE, AUGUSTA, GA 30909",
+      "city": "AUGUSTA",
+      "state": "GA",
+      "zip": "30909",
+      "phone": "706-941-8206",
+      "locations": [
+        {
+          "address": "1220 GEORGE C. WILSON DRIVE, AUGUSTA, GA 30909",
+          "city": "AUGUSTA",
+          "state": "GA",
+          "zip": "30909",
+          "phone": "706-941-8206"
+        },
+        {
+          "address": "3624 J DEWEY GRAY CIR STE 308, AUGUSTA, GA 30909",
+          "city": "AUGUSTA",
+          "state": "GA",
+          "zip": "30909",
+          "phone": "706-922-7670"
+        },
+        {
+          "address": "119 BELMONT ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-1000"
+        },
+        {
+          "address": "3623 J DEWEY GRAY CIR STE 210, AUGUSTA, GA 30909",
+          "city": "AUGUSTA",
+          "state": "GA",
+          "zip": "30909",
+          "phone": "706-922-7670"
+        }
+      ],
+      "zips": [
+        "30909",
+        "01605"
+      ],
+      "states": [
+        "GA",
+        "MA"
       ],
       "insurance": [],
       "specialty": "urogyn",
@@ -15546,6 +16178,59 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1174083414",
+      "npi": "1174083414",
+      "name": "RAVI PATEL",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1875 DEMPSTER ST STE 665, PARK RIDGE, IL 60068",
+      "city": "PARK RIDGE",
+      "state": "IL",
+      "zip": "60068",
+      "phone": "847-825-1590",
+      "locations": [
+        {
+          "address": "1875 DEMPSTER ST STE 665, PARK RIDGE, IL 60068",
+          "city": "PARK RIDGE",
+          "state": "IL",
+          "zip": "60068",
+          "phone": "847-825-1590"
+        },
+        {
+          "address": "330 MOUNT AUBURN ST, CAMBRIDGE, MA 02138",
+          "city": "CAMBRIDGE",
+          "state": "MA",
+          "zip": "02138",
+          "phone": "617-492-3500"
+        }
+      ],
+      "zips": [
+        "60068",
+        "02138"
+      ],
+      "states": [
+        "IL",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1194821843",
       "npi": "1194821843",
       "name": "FRANK TU, MD, MPH",
@@ -15640,6 +16325,58 @@
       "states": [
         "IL",
         "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1407470651",
+      "npi": "1407470651",
+      "name": "BRADLEY SCHROEDER, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "11700 N MERIDIAN ST, CARMEL, IN 46032",
+      "city": "CARMEL",
+      "state": "IN",
+      "zip": "46032",
+      "phone": "317-688-2000",
+      "locations": [
+        {
+          "address": "11700 N MERIDIAN ST, CARMEL, IN 46032",
+          "city": "CARMEL",
+          "state": "IN",
+          "zip": "46032",
+          "phone": "317-688-2000"
+        },
+        {
+          "address": "550 UNIVERSITY BLVD, INDIANAPOLIS, IN 46202",
+          "city": "INDIANAPOLIS",
+          "state": "IN",
+          "zip": "46202",
+          "phone": "317-944-5000"
+        }
+      ],
+      "zips": [
+        "46032",
+        "46202"
+      ],
+      "states": [
+        "IN"
       ],
       "insurance": [],
       "specialty": "urogyn",
@@ -16544,6 +17281,48 @@
       "needsReview": true
     },
     {
+      "id": "1972553121",
+      "npi": "1972553121",
+      "name": "BARBARA STRICKER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "687 N MAIN ST, ATTLEBORO, MA 02703",
+      "city": "ATTLEBORO",
+      "state": "MA",
+      "zip": "02703",
+      "phone": "508-222-3200",
+      "locations": [
+        {
+          "address": "687 N MAIN ST, ATTLEBORO, MA 02703",
+          "city": "ATTLEBORO",
+          "state": "MA",
+          "zip": "02703",
+          "phone": "508-222-3200"
+        }
+      ],
+      "zips": [
+        "02703"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1215387980",
       "npi": "1215387980",
       "name": "COURTNEY FOX, MD",
@@ -16619,6 +17398,90 @@
       "endo_confidence": 0.98,
       "endo_onpage": "deferred",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1477585461",
+      "npi": "1477585461",
+      "name": "DAVID DICHIARA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "83 HERRICK STREET, BEVERLY, MA 01915",
+      "city": "BEVERLY",
+      "state": "MA",
+      "zip": "01915",
+      "phone": "978-927-4800",
+      "locations": [
+        {
+          "address": "83 HERRICK STREET, BEVERLY, MA 01915",
+          "city": "BEVERLY",
+          "state": "MA",
+          "zip": "01915",
+          "phone": "978-927-4800"
+        }
+      ],
+      "zips": [
+        "01915"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1063439545",
+      "npi": "1063439545",
+      "name": "DEBORAH BRADLEY",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "83 HERRICK ST, BEVERLY, MA 01915",
+      "city": "BEVERLY",
+      "state": "MA",
+      "zip": "01915",
+      "phone": "978-927-4800",
+      "locations": [
+        {
+          "address": "83 HERRICK ST, BEVERLY, MA 01915",
+          "city": "BEVERLY",
+          "state": "MA",
+          "zip": "01915",
+          "phone": "978-927-4800"
+        }
+      ],
+      "zips": [
+        "01915"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1942760913",
@@ -17332,6 +18195,700 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1013968551",
+      "npi": "1013968551",
+      "name": "ALISA GOLDBERG, MD MPH",
+      "credential": "MD MPH",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "75 FRANCIS STREET, BOSTON, MA 02115",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02115",
+      "phone": "617-732-8625",
+      "locations": [
+        {
+          "address": "75 FRANCIS STREET, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-8625"
+        }
+      ],
+      "zips": [
+        "02115"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1467089250",
+      "npi": "1467089250",
+      "name": "ARMIDE STOREY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "85 E CONCORD ST FL 6, BOSTON, MA 02118",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02118",
+      "phone": "617-414-5193",
+      "locations": [
+        {
+          "address": "85 E CONCORD ST FL 6, BOSTON, MA 02118",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02118",
+          "phone": "617-414-5193"
+        }
+      ],
+      "zips": [
+        "02118"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1679935431",
+      "npi": "1679935431",
+      "name": "ASHLEY NAVARRO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "850 HARRISON AVENUE, FL 4, BOSTON, MA 02118",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02118",
+      "phone": "617-414-2000",
+      "locations": [
+        {
+          "address": "850 HARRISON AVENUE, FL 4, BOSTON, MA 02118",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02118",
+          "phone": "617-414-2000"
+        }
+      ],
+      "zips": [
+        "02118"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1952832180",
+      "npi": "1952832180",
+      "name": "BENJAMIN MATTHEWS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "85 E CONCORD ST FL 6, BOSTON, MA 02118",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02118",
+      "phone": "617-414-5193",
+      "locations": [
+        {
+          "address": "85 E CONCORD ST FL 6, BOSTON, MA 02118",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02118",
+          "phone": "617-414-5193"
+        },
+        {
+          "address": "600 N WOLFE ST, BALTIMORE, MD 21287",
+          "city": "BALTIMORE",
+          "state": "MD",
+          "zip": "21287",
+          "phone": "410-955-5000"
+        }
+      ],
+      "zips": [
+        "02118",
+        "21287"
+      ],
+      "states": [
+        "MA",
+        "MD"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1972139848",
+      "npi": "1972139848",
+      "name": "CAROLYN BROOKHART, MD MPH",
+      "credential": "MD MPH",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "75 FRANCIS ST, BOSTON, MA 02115",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02115",
+      "phone": "617-732-5500",
+      "locations": [
+        {
+          "address": "75 FRANCIS ST, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-5500"
+        }
+      ],
+      "zips": [
+        "02115"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1497773154",
+      "npi": "1497773154",
+      "name": "CHRISTINE BRAUN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "55 FRUIT STREET, BOSTON, MA 02114",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02114",
+      "phone": "617-724-2229",
+      "locations": [
+        {
+          "address": "55 FRUIT STREET, BOSTON, MA 02114",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02114",
+          "phone": "617-724-2229"
+        }
+      ],
+      "zips": [
+        "02114"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1073924106",
+      "npi": "1073924106",
+      "name": "CHRISTINE FOLEY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "330 BROOKLINE AVE, BOSTON, MA 02215",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02215",
+      "phone": "617-667-4600",
+      "locations": [
+        {
+          "address": "330 BROOKLINE AVE, BOSTON, MA 02215",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02215",
+          "phone": "617-667-4600"
+        }
+      ],
+      "zips": [
+        "02215"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1033155395",
+      "npi": "1033155395",
+      "name": "DANIEL CRAMER, MD SCD",
+      "credential": "MD SCD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "221 LONGWOOD AVE, BOSTON, MA 02115",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02115",
+      "phone": "617-732-4895",
+      "locations": [
+        {
+          "address": "221 LONGWOOD AVE, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-4895"
+        }
+      ],
+      "zips": [
+        "02115"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1043439367",
+      "npi": "1043439367",
+      "name": "DANIEL KATZ, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "55 FRUIT ST, BOSTON, MA 02114",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02114",
+      "phone": "617-726-2770",
+      "locations": [
+        {
+          "address": "55 FRUIT ST, BOSTON, MA 02114",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02114",
+          "phone": "617-726-2770"
+        }
+      ],
+      "zips": [
+        "02114"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295196178",
+      "npi": "1295196178",
+      "name": "DANIELLE O'ROURKE-SUCHOFF, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "850 HARRISON AVE, BOSTON, MA 02118",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02118",
+      "phone": "617-414-2000",
+      "locations": [
+        {
+          "address": "850 HARRISON AVE, BOSTON, MA 02118",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02118",
+          "phone": "617-414-2000"
+        },
+        {
+          "address": "355 WAVERLY OAKS RD STE 275, WALTHAM, MA 02452",
+          "city": "WALTHAM",
+          "state": "MA",
+          "zip": "02452",
+          "phone": "781-893-5550"
+        }
+      ],
+      "zips": [
+        "02118",
+        "02452"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1366542326",
+      "npi": "1366542326",
+      "name": "BARBARA GLEASON, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "19 BAY STATE CT, BREWSTER, MA 02631",
+      "city": "BREWSTER",
+      "state": "MA",
+      "zip": "02631",
+      "phone": "508-255-2325",
+      "locations": [
+        {
+          "address": "19 BAY STATE CT, BREWSTER, MA 02631",
+          "city": "BREWSTER",
+          "state": "MA",
+          "zip": "02631",
+          "phone": "508-255-2325"
+        }
+      ],
+      "zips": [
+        "02631"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://providers.capecodhealth.org/ma/brewster/19-bay-state-court-gleason-barbara",
+      "endo_quote": "Hysteroscopy, Menopause, Uterine fibroids, Endometriosis, Colposcopy",
+      "endo_confidence": 0.75,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1467443770",
+      "npi": "1467443770",
+      "name": "ABRAHAM MORSE, MD, MBA",
+      "credential": "MD, MBA",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "106 BROOK ST, BROOKLINE, MA 02445",
+      "city": "BROOKLINE",
+      "state": "MA",
+      "zip": "02445",
+      "phone": "508-243-7396",
+      "locations": [
+        {
+          "address": "106 BROOK ST, BROOKLINE, MA 02445",
+          "city": "BROOKLINE",
+          "state": "MA",
+          "zip": "02445",
+          "phone": "508-243-7396"
+        }
+      ],
+      "zips": [
+        "02445"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1225195779",
+      "npi": "1225195779",
+      "name": "ALAN ALTMAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "55 POND AVE, BROOKLINE, MA 02445",
+      "city": "BROOKLINE",
+      "state": "MA",
+      "zip": "02445",
+      "phone": "617-232-0202",
+      "locations": [
+        {
+          "address": "55 POND AVE, BROOKLINE, MA 02445",
+          "city": "BROOKLINE",
+          "state": "MA",
+          "zip": "02445",
+          "phone": "617-232-0202"
+        }
+      ],
+      "zips": [
+        "02445"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1972593259",
+      "npi": "1972593259",
+      "name": "AUSTIN WERTHEIMER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1180 BEACON ST, BROOKLINE, MA 02446",
+      "city": "BROOKLINE",
+      "state": "MA",
+      "zip": "02446",
+      "phone": "617-734-7600",
+      "locations": [
+        {
+          "address": "1180 BEACON ST, BROOKLINE, MA 02446",
+          "city": "BROOKLINE",
+          "state": "MA",
+          "zip": "02446",
+          "phone": "617-734-7600"
+        }
+      ],
+      "zips": [
+        "02446"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1598751364",
+      "npi": "1598751364",
+      "name": "CARL LOPKIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1101 BEACON ST, BROOKLINE, MA 02446",
+      "city": "BROOKLINE",
+      "state": "MA",
+      "zip": "02446",
+      "phone": "617-232-7980",
+      "locations": [
+        {
+          "address": "1101 BEACON ST, BROOKLINE, MA 02446",
+          "city": "BROOKLINE",
+          "state": "MA",
+          "zip": "02446",
+          "phone": "617-232-7980"
+        }
+      ],
+      "zips": [
+        "02446"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1235177528",
+      "npi": "1235177528",
+      "name": "DAVID CHAPIN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1180 BEACON ST, BROOKLINE, MA 02446",
+      "city": "BROOKLINE",
+      "state": "MA",
+      "zip": "02446",
+      "phone": "617-202-9222",
+      "locations": [
+        {
+          "address": "1180 BEACON ST, BROOKLINE, MA 02446",
+          "city": "BROOKLINE",
+          "state": "MA",
+          "zip": "02446",
+          "phone": "617-202-9222"
+        }
+      ],
+      "zips": [
+        "02446"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1376981241",
       "npi": "1376981241",
       "name": "CHRISTINA JOHNSON, M.D.",
@@ -17443,6 +19000,90 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1861784027",
+      "npi": "1861784027",
+      "name": "AMBAREEN JAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "LAHEY HOSPITAL AND MEDICAL CENTER, BURLINGTON, MA 01805",
+      "city": "BURLINGTON",
+      "state": "MA",
+      "zip": "01805",
+      "phone": "781-744-8560",
+      "locations": [
+        {
+          "address": "LAHEY HOSPITAL AND MEDICAL CENTER, BURLINGTON, MA 01805",
+          "city": "BURLINGTON",
+          "state": "MA",
+          "zip": "01805",
+          "phone": "781-744-8560"
+        }
+      ],
+      "zips": [
+        "01805"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1144389040",
+      "npi": "1144389040",
+      "name": "CYNTHIA RASMUSSEN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "20 WALL ST, BURLINGTON, MA 01803",
+      "city": "BURLINGTON",
+      "state": "MA",
+      "zip": "01803",
+      "phone": "781-221-2940",
+      "locations": [
+        {
+          "address": "20 WALL ST, BURLINGTON, MA 01803",
+          "city": "BURLINGTON",
+          "state": "MA",
+          "zip": "01803",
+          "phone": "781-221-2940"
+        }
+      ],
+      "zips": [
+        "01803"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1134650344",
       "npi": "1134650344",
       "name": "CRISTINA ZOTTOLA, MD",
@@ -17502,6 +19143,48 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1972573913",
+      "npi": "1972573913",
+      "name": "ANTHONY DISCIULLO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "725 CONCORD AVE, CAMBRIDGE, MA 02138",
+      "city": "CAMBRIDGE",
+      "state": "MA",
+      "zip": "02138",
+      "phone": "617-354-5452",
+      "locations": [
+        {
+          "address": "725 CONCORD AVE, CAMBRIDGE, MA 02138",
+          "city": "CAMBRIDGE",
+          "state": "MA",
+          "zip": "02138",
+          "phone": "617-354-5452"
+        }
+      ],
+      "zips": [
+        "02138"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1720406879",
       "npi": "1720406879",
       "name": "ANILA JHA, MD",
@@ -17540,6 +19223,368 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1366207870",
+      "npi": "1366207870",
+      "name": "ADEL SHERVIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "18 PILL HILL LN, DUXBURY, MA 02332",
+      "city": "DUXBURY",
+      "state": "MA",
+      "zip": "02332",
+      "phone": "857-400-1415",
+      "locations": [
+        {
+          "address": "18 PILL HILL LN, DUXBURY, MA 02332",
+          "city": "DUXBURY",
+          "state": "MA",
+          "zip": "02332",
+          "phone": "857-400-1415"
+        }
+      ],
+      "zips": [
+        "02332"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1528077039",
+      "npi": "1528077039",
+      "name": "BARBARA SOARES, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "484 HIGHLAND AVE, FALL RIVER, MA 02720",
+      "city": "FALL RIVER",
+      "state": "MA",
+      "zip": "02720",
+      "phone": "508-679-2555",
+      "locations": [
+        {
+          "address": "484 HIGHLAND AVE, FALL RIVER, MA 02720",
+          "city": "FALL RIVER",
+          "state": "MA",
+          "zip": "02720",
+          "phone": "508-679-2555"
+        },
+        {
+          "address": "543 NORTH ST, NEW BEDFORD, MA 02740",
+          "city": "NEW BEDFORD",
+          "state": "MA",
+          "zip": "02740",
+          "phone": "508-973-2208"
+        }
+      ],
+      "zips": [
+        "02720",
+        "02740"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1255339248",
+      "npi": "1255339248",
+      "name": "CAROLINE BELIVEAU, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "484 HIGHLAND AVE, FALL RIVER, MA 02720",
+      "city": "FALL RIVER",
+      "state": "MA",
+      "zip": "02720",
+      "phone": "508-679-2555",
+      "locations": [
+        {
+          "address": "484 HIGHLAND AVE, FALL RIVER, MA 02720",
+          "city": "FALL RIVER",
+          "state": "MA",
+          "zip": "02720",
+          "phone": "508-679-2555"
+        }
+      ],
+      "zips": [
+        "02720"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1235129750",
+      "npi": "1235129750",
+      "name": "BERNADETTE CHAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "170 GOVERNORS AVE, MEDFORD, MA 02155",
+      "city": "MEDFORD",
+      "state": "MA",
+      "zip": "02155",
+      "phone": "781-306-6103",
+      "locations": [
+        {
+          "address": "170 GOVERNORS AVE, MEDFORD, MA 02155",
+          "city": "MEDFORD",
+          "state": "MA",
+          "zip": "02155",
+          "phone": "781-306-6103"
+        }
+      ],
+      "zips": [
+        "02155"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1841498755",
+      "npi": "1841498755",
+      "name": "AMOS ADELOWO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "115 WATER ST, MILFORD, MA 01757",
+      "city": "MILFORD",
+      "state": "MA",
+      "zip": "01757",
+      "phone": "774-462-3380",
+      "locations": [
+        {
+          "address": "115 WATER ST, MILFORD, MA 01757",
+          "city": "MILFORD",
+          "state": "MA",
+          "zip": "01757",
+          "phone": "774-462-3380"
+        },
+        {
+          "address": "900 UNION ST, WESTBOROUGH, MA 01581",
+          "city": "WESTBOROUGH",
+          "state": "MA",
+          "zip": "01581",
+          "phone": "508-870-9350"
+        },
+        {
+          "address": "123 SUMMER ST STE 150S, WORCESTER, MA 01608",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01608",
+          "phone": "508-368-3110"
+        }
+      ],
+      "zips": [
+        "01757",
+        "01581",
+        "01608"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1740347798",
+      "npi": "1740347798",
+      "name": "CAROLYN SHAAK, HD",
+      "credential": "HD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "405 GREAT PLAIN AVENUE, NEEDHAM, MA 02492",
+      "city": "NEEDHAM",
+      "state": "MA",
+      "zip": "02492",
+      "phone": "781-453-2927",
+      "locations": [
+        {
+          "address": "405 GREAT PLAIN AVENUE, NEEDHAM, MA 02492",
+          "city": "NEEDHAM",
+          "state": "MA",
+          "zip": "02492",
+          "phone": "781-453-2927"
+        }
+      ],
+      "zips": [
+        "02492"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1760487698",
+      "npi": "1760487698",
+      "name": "DANIEL SCHLITZER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "60 BRIGHAM ST, NEW BEDFORD, MA 02740",
+      "city": "NEW BEDFORD",
+      "state": "MA",
+      "zip": "02740",
+      "phone": "508-999-6245",
+      "locations": [
+        {
+          "address": "60 BRIGHAM ST, NEW BEDFORD, MA 02740",
+          "city": "NEW BEDFORD",
+          "state": "MA",
+          "zip": "02740",
+          "phone": "508-999-6245"
+        }
+      ],
+      "zips": [
+        "02740"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1194005934",
+      "npi": "1194005934",
+      "name": "ANGEL JOHNSON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "910 WASHINGTON STREET, NEW YORK, MA 10028",
+      "city": "NEW YORK",
+      "state": "MA",
+      "zip": "10028",
+      "phone": "408-529-2965",
+      "locations": [
+        {
+          "address": "910 WASHINGTON STREET, NEW YORK, MA 10028",
+          "city": "NEW YORK",
+          "state": "MA",
+          "zip": "10028",
+          "phone": "408-529-2965"
+        }
+      ],
+      "zips": [
+        "10028"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -17611,6 +19656,737 @@
       "endo_confidence": 0.98,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1437134806",
+      "npi": "1437134806",
+      "name": "CELA DOPPELT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2000 WASHINGTON ST, NEWTON, MA 02462",
+      "city": "NEWTON",
+      "state": "MA",
+      "zip": "02462",
+      "phone": "617-965-7800",
+      "locations": [
+        {
+          "address": "2000 WASHINGTON ST, NEWTON, MA 02462",
+          "city": "NEWTON",
+          "state": "MA",
+          "zip": "02462",
+          "phone": "617-965-7800"
+        }
+      ],
+      "zips": [
+        "02462"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1982675187",
+      "npi": "1982675187",
+      "name": "AMY MCGARAGHAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1 ESSEX CENTER DR, PEABODY, MA 01960",
+      "city": "PEABODY",
+      "state": "MA",
+      "zip": "01960",
+      "phone": "781-744-8000",
+      "locations": [
+        {
+          "address": "1 ESSEX CENTER DR, PEABODY, MA 01960",
+          "city": "PEABODY",
+          "state": "MA",
+          "zip": "01960",
+          "phone": "781-744-8000"
+        }
+      ],
+      "zips": [
+        "01960"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://physicians.lahey.org/details/904/",
+      "endo_quote": "Endometriosis Fibroids General Gynecology Minimally Invasive Surgery",
+      "endo_confidence": 0.7,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1982864914",
+      "npi": "1982864914",
+      "name": "CAROLINE LAWLER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3 CENTENNIAL DR, PEABODY, MA 01960",
+      "city": "PEABODY",
+      "state": "MA",
+      "zip": "01960",
+      "phone": "978-531-4200",
+      "locations": [
+        {
+          "address": "3 CENTENNIAL DR, PEABODY, MA 01960",
+          "city": "PEABODY",
+          "state": "MA",
+          "zip": "01960",
+          "phone": "978-531-4200"
+        }
+      ],
+      "zips": [
+        "01960"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1972681138",
+      "npi": "1972681138",
+      "name": "ASGHAR RAHAGHI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "206 1ST ST, PITTSFIELD, MA 01201",
+      "city": "PITTSFIELD",
+      "state": "MA",
+      "zip": "01201",
+      "phone": "413-499-4010",
+      "locations": [
+        {
+          "address": "206 1ST ST, PITTSFIELD, MA 01201",
+          "city": "PITTSFIELD",
+          "state": "MA",
+          "zip": "01201",
+          "phone": "413-499-4010"
+        }
+      ],
+      "zips": [
+        "01201"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295705655",
+      "npi": "1295705655",
+      "name": "DEBORAH BARTZ, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1620 TREMONT ST, ROXBURY CROSSING, MA 02120",
+      "city": "ROXBURY CROSSING",
+      "state": "MA",
+      "zip": "02120",
+      "phone": "617-525-7744",
+      "locations": [
+        {
+          "address": "1620 TREMONT ST, ROXBURY CROSSING, MA 02120",
+          "city": "ROXBURY CROSSING",
+          "state": "MA",
+          "zip": "02120",
+          "phone": "617-525-7744"
+        }
+      ],
+      "zips": [
+        "02120"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1962408153",
+      "npi": "1962408153",
+      "name": "BERNARD MAGEE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "555 MAIN ST, SHREWSBURY, MA 01545",
+      "city": "SHREWSBURY",
+      "state": "MA",
+      "zip": "01545",
+      "phone": "508-842-2010",
+      "locations": [
+        {
+          "address": "555 MAIN ST, SHREWSBURY, MA 01545",
+          "city": "SHREWSBURY",
+          "state": "MA",
+          "zip": "01545",
+          "phone": "508-842-2010"
+        }
+      ],
+      "zips": [
+        "01545"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1134199334",
+      "npi": "1134199334",
+      "name": "ALELI VILLANUEVA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "46 DAGGETT DR, WEST SPRINGFIELD, MA 01089",
+      "city": "WEST SPRINGFIELD",
+      "state": "MA",
+      "zip": "01089",
+      "phone": "413-747-4544",
+      "locations": [
+        {
+          "address": "46 DAGGETT DR, WEST SPRINGFIELD, MA 01089",
+          "city": "WEST SPRINGFIELD",
+          "state": "MA",
+          "zip": "01089",
+          "phone": "413-747-4544"
+        }
+      ],
+      "zips": [
+        "01089"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1366441602",
+      "npi": "1366441602",
+      "name": "CHARLES CAHILL, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "57 UNION ST, WESTFIELD, MA 01085",
+      "city": "WESTFIELD",
+      "state": "MA",
+      "zip": "01085",
+      "phone": "413-831-7960",
+      "locations": [
+        {
+          "address": "57 UNION ST, WESTFIELD, MA 01085",
+          "city": "WESTFIELD",
+          "state": "MA",
+          "zip": "01085",
+          "phone": "413-831-7960"
+        }
+      ],
+      "zips": [
+        "01085"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1306885835",
+      "npi": "1306885835",
+      "name": "CHARLOTTE BRODY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "70 PLEASANT ST, WEYMOUTH, MA 02190",
+      "city": "WEYMOUTH",
+      "state": "MA",
+      "zip": "02190",
+      "phone": "781-337-1518",
+      "locations": [
+        {
+          "address": "70 PLEASANT ST, WEYMOUTH, MA 02190",
+          "city": "WEYMOUTH",
+          "state": "MA",
+          "zip": "02190",
+          "phone": "781-337-1518"
+        }
+      ],
+      "zips": [
+        "02190"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1619092541",
+      "npi": "1619092541",
+      "name": "CLAUDIO DELISE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "851 MAIN ST STE 4, WEYMOUTH, MA 02190",
+      "city": "WEYMOUTH",
+      "state": "MA",
+      "zip": "02190",
+      "phone": "781-337-1345",
+      "locations": [
+        {
+          "address": "851 MAIN ST STE 4, WEYMOUTH, MA 02190",
+          "city": "WEYMOUTH",
+          "state": "MA",
+          "zip": "02190",
+          "phone": "781-337-1345"
+        }
+      ],
+      "zips": [
+        "02190"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1760624373",
+      "npi": "1760624373",
+      "name": "ABHILASHA TANGADA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "119 BELMONT ST, WORCESTER, MA 01605",
+      "city": "WORCESTER",
+      "state": "MA",
+      "zip": "01605",
+      "phone": "508-334-6388",
+      "locations": [
+        {
+          "address": "119 BELMONT ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-6388"
+        },
+        {
+          "address": "111 COLCHESTER AVE, BURLINGTON, VT 05401",
+          "city": "BURLINGTON",
+          "state": "VT",
+          "zip": "05401",
+          "phone": "802-847-2566"
+        }
+      ],
+      "zips": [
+        "01605",
+        "05401"
+      ],
+      "states": [
+        "MA",
+        "VT"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1922497874",
+      "npi": "1922497874",
+      "name": "ANNA WHELAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "119 BELMONT ST, WORCESTER, MA 01605",
+      "city": "WORCESTER",
+      "state": "MA",
+      "zip": "01605",
+      "phone": "508-334-0550",
+      "locations": [
+        {
+          "address": "119 BELMONT ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-0550"
+        },
+        {
+          "address": "455 TOLL GATE RD, WARWICK, RI 02886",
+          "city": "WARWICK",
+          "state": "RI",
+          "zip": "02886",
+          "phone": "401-737-7000"
+        },
+        {
+          "address": "101 DUDLEY ST, PROVIDENCE, RI 02905",
+          "city": "PROVIDENCE",
+          "state": "RI",
+          "zip": "02905",
+          "phone": "401-274-1122"
+        },
+        {
+          "address": "20 POWEL AVE, NEWPORT, RI 02840",
+          "city": "NEWPORT",
+          "state": "RI",
+          "zip": "02840",
+          "phone": "401-848-5556"
+        },
+        {
+          "address": "680 CENTRE ST, BROCKTON, MA 02302",
+          "city": "BROCKTON",
+          "state": "MA",
+          "zip": "02302",
+          "phone": "508-941-7379"
+        }
+      ],
+      "zips": [
+        "01605",
+        "02886",
+        "02905",
+        "02840",
+        "02302"
+      ],
+      "states": [
+        "MA",
+        "RI"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1639133630",
+      "npi": "1639133630",
+      "name": "BRENDA NEARY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "67 BELMONT ST, WORCESTER, MA 01605",
+      "city": "WORCESTER",
+      "state": "MA",
+      "zip": "01605",
+      "phone": "508-752-1491",
+      "locations": [
+        {
+          "address": "67 BELMONT ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-752-1491"
+        }
+      ],
+      "zips": [
+        "01605"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1285893016",
+      "npi": "1285893016",
+      "name": "BRITT LUNDE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "33 KENDALL ST, WORCESTER, MA 01605",
+      "city": "WORCESTER",
+      "state": "MA",
+      "zip": "01605",
+      "phone": "508-334-6255",
+      "locations": [
+        {
+          "address": "33 KENDALL ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-6255"
+        }
+      ],
+      "zips": [
+        "01605"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1679556997",
+      "npi": "1679556997",
+      "name": "CYNTHIA HALL, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "119 BELMONT ST, WORCESTER, MA 01605",
+      "city": "WORCESTER",
+      "state": "MA",
+      "zip": "01605",
+      "phone": "508-334-9840",
+      "locations": [
+        {
+          "address": "119 BELMONT ST, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-9840"
+        }
+      ],
+      "zips": [
+        "01605"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1104273408",
+      "npi": "1104273408",
+      "name": "DEANNA SVERDLOV, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "119 BELMONT STREET, WORCESTER, MA 01605",
+      "city": "WORCESTER",
+      "state": "MA",
+      "zip": "01605",
+      "phone": "508-334-0550",
+      "locations": [
+        {
+          "address": "119 BELMONT STREET, WORCESTER, MA 01605",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01605",
+          "phone": "508-334-0550"
+        },
+        {
+          "address": "800 WASHINGTON ST, BOSTON, MA 02111",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02111",
+          "phone": "617-636-5000"
+        }
+      ],
+      "zips": [
+        "01605",
+        "02111"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1023404944",
