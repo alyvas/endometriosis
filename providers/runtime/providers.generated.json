@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 638,
+  "count": 708,
   "providers": [
     {
       "id": "1558866061",
@@ -3793,6 +3793,57 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1386721728",
+      "npi": "1386721728",
+      "name": "MARILYN ROBERTSON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2055 W FRYE RD STE 9, CHANDLER, AZ 85224",
+      "city": "CHANDLER",
+      "state": "AZ",
+      "zip": "85224",
+      "phone": "480-821-3600",
+      "locations": [
+        {
+          "address": "2055 W FRYE RD STE 9, CHANDLER, AZ 85224",
+          "city": "CHANDLER",
+          "state": "AZ",
+          "zip": "85224",
+          "phone": "480-821-3600"
+        },
+        {
+          "address": "1 FULTON AVE STE 30, HEMPSTEAD, NY 11550",
+          "city": "HEMPSTEAD",
+          "state": "NY",
+          "zip": "11550",
+          "phone": "516-538-1932"
+        }
+      ],
+      "zips": [
+        "85224",
+        "11550"
+      ],
+      "states": [
+        "AZ",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -7935,6 +7986,66 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1770937815",
+      "npi": "1770937815",
+      "name": "MARIT PEARLMAN SHAPIRO",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2020 ZONAL AVE # IRD220, LOS ANGELES, CA 90089",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90089",
+      "phone": "800-872-2273",
+      "locations": [
+        {
+          "address": "2020 ZONAL AVE # IRD220, LOS ANGELES, CA 90089",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90089",
+          "phone": "800-872-2273"
+        },
+        {
+          "address": "111 E 210TH ST, BRONX, NY 10467",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10467",
+          "phone": "718-920-4321"
+        },
+        {
+          "address": "1380 LUSITANA ST STE 1004, HONOLULU, HI 96813",
+          "city": "HONOLULU",
+          "state": "HI",
+          "zip": "96813",
+          "phone": "808-686-4690"
+        }
+      ],
+      "zips": [
+        "90089",
+        "10467",
+        "96813"
+      ],
+      "states": [
+        "CA",
+        "NY",
+        "HI"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1114187556",
       "npi": "1114187556",
       "name": "AZIN SHAHRYARINEJAD, M.D., M.P.H.",
@@ -8687,6 +8798,57 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1184726481",
+      "npi": "1184726481",
+      "name": "RASHIDA N'GOUAMBA",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "50 ALESSANDRO PL STE 430, PASADENA, CA 91105",
+      "city": "PASADENA",
+      "state": "CA",
+      "zip": "91105",
+      "phone": "626-796-9114",
+      "locations": [
+        {
+          "address": "50 ALESSANDRO PL STE 430, PASADENA, CA 91105",
+          "city": "PASADENA",
+          "state": "CA",
+          "zip": "91105",
+          "phone": "626-796-9114"
+        },
+        {
+          "address": "9120 ATLANTIC AVENUE, OZONE PARK, NY 11416",
+          "city": "OZONE PARK",
+          "state": "NY",
+          "zip": "11416",
+          "phone": "718-641-8207"
+        }
+      ],
+      "zips": [
+        "91105",
+        "11416"
+      ],
+      "states": [
+        "CA",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -11225,6 +11387,174 @@
       "needsReview": true
     },
     {
+      "id": "1356921662",
+      "npi": "1356921662",
+      "name": "SAVANNAH KASZUBINSKI",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "263 FARMINGTON AVENUE, FARMINGTON, CT 06030",
+      "city": "FARMINGTON",
+      "state": "CT",
+      "zip": "06030",
+      "phone": "860-679-2792",
+      "locations": [
+        {
+          "address": "263 FARMINGTON AVENUE, FARMINGTON, CT 06030",
+          "city": "FARMINGTON",
+          "state": "CT",
+          "zip": "06030",
+          "phone": "860-679-2792"
+        },
+        {
+          "address": "601 ELMWOOD AVE, ROCHESTER, NY 14642",
+          "city": "ROCHESTER",
+          "state": "NY",
+          "zip": "14642",
+          "phone": "585-756-4800"
+        }
+      ],
+      "zips": [
+        "06030",
+        "14642"
+      ],
+      "states": [
+        "CT",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1164765038",
+      "npi": "1164765038",
+      "name": "KARLI GOLDSTEIN, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "779 NORTH ST, GREENWICH, CT 06831",
+      "city": "GREENWICH",
+      "state": "CT",
+      "zip": "06831",
+      "phone": "646-844-9602",
+      "locations": [
+        {
+          "address": "779 NORTH ST, GREENWICH, CT 06831",
+          "city": "GREENWICH",
+          "state": "CT",
+          "zip": "06831",
+          "phone": "646-844-9602"
+        },
+        {
+          "address": "4 WESTCHESTER PARK DR STE 400, WHITE PLAINS, NY 10604",
+          "city": "WHITE PLAINS",
+          "state": "NY",
+          "zip": "10604",
+          "phone": "646-844-9602"
+        },
+        {
+          "address": "204 CORLIES AVE, PELHAM, NY 10803",
+          "city": "PELHAM",
+          "state": "NY",
+          "zip": "10803",
+          "phone": "832-577-3773"
+        },
+        {
+          "address": "701 N BROADWAY, SLEEPY HOLLOW, NY 10591",
+          "city": "SLEEPY HOLLOW",
+          "state": "NY",
+          "zip": "10591",
+          "phone": "914-366-3000"
+        },
+        {
+          "address": "350 ENGLE ST, ENGLEWOOD, NJ 07631",
+          "city": "ENGLEWOOD",
+          "state": "NJ",
+          "zip": "07631",
+          "phone": "201-894-3000"
+        },
+        {
+          "address": "100 E 77TH ST, NEW YORK, NY 10075",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10075",
+          "phone": "212-434-2000"
+        },
+        {
+          "address": "535 5TH AVE, NEW YORK, NY 10017",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10017",
+          "phone": "646-844-9602"
+        },
+        {
+          "address": "4650 LINCOLN BLVD, MARINA DEL REY, CA 90292",
+          "city": "MARINA DEL REY",
+          "state": "CA",
+          "zip": "90292",
+          "phone": "310-823-8911"
+        },
+        {
+          "address": "8700 BEVERLY BLVD, WEST HOLLYWOOD, CA 90048",
+          "city": "WEST HOLLYWOOD",
+          "state": "CA",
+          "zip": "90048",
+          "phone": "310-423-3277"
+        },
+        {
+          "address": "450 N ROXBURY DR STE 240, BEVERLY HILLS, CA 90210",
+          "city": "BEVERLY HILLS",
+          "state": "CA",
+          "zip": "90210",
+          "phone": "310-651-2040"
+        }
+      ],
+      "zips": [
+        "06831",
+        "10604",
+        "10803",
+        "10591",
+        "07631",
+        "10075",
+        "10017",
+        "90292",
+        "90048",
+        "90210"
+      ],
+      "states": [
+        "CT",
+        "NY",
+        "NJ",
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1114507688",
       "npi": "1114507688",
       "name": "SINDHURA VALLABHANENI",
@@ -11371,6 +11701,110 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1841560521",
+      "npi": "1841560521",
+      "name": "NUAN CUI, M. D.",
+      "credential": "M. D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "34 MAPLE ST, NORWALK, CT 06850",
+      "city": "NORWALK",
+      "state": "CT",
+      "zip": "06850",
+      "phone": "203-852-2000",
+      "locations": [
+        {
+          "address": "34 MAPLE ST, NORWALK, CT 06850",
+          "city": "NORWALK",
+          "state": "CT",
+          "zip": "06850",
+          "phone": "203-852-2000"
+        },
+        {
+          "address": "13303 JAMAICA AVE, RICHMOND HILL, NY 11418",
+          "city": "RICHMOND HILL",
+          "state": "NY",
+          "zip": "11418",
+          "phone": "859-536-7088"
+        }
+      ],
+      "zips": [
+        "06850",
+        "11418"
+      ],
+      "states": [
+        "CT",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1487874483",
+      "npi": "1487874483",
+      "name": "ELENA POLOUKHINE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "12 LATHROP RD, PLAINFIELD, CT 06374",
+      "city": "PLAINFIELD",
+      "state": "CT",
+      "zip": "06374",
+      "phone": "860-457-9209",
+      "locations": [
+        {
+          "address": "12 LATHROP RD, PLAINFIELD, CT 06374",
+          "city": "PLAINFIELD",
+          "state": "CT",
+          "zip": "06374",
+          "phone": "860-457-9209"
+        },
+        {
+          "address": "877 STEWART AVE, GARDEN CITY, NY 11530",
+          "city": "GARDEN CITY",
+          "state": "NY",
+          "zip": "11530",
+          "phone": "516-222-0722"
+        }
+      ],
+      "zips": [
+        "06374",
+        "11530"
+      ],
+      "states": [
+        "CT",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -12099,6 +12533,57 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1013114545",
+      "npi": "1013114545",
+      "name": "BRIAN HUNT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "9800 S HEALTHPARK DR STE 205, FORT MYERS, FL 33908",
+      "city": "FORT MYERS",
+      "state": "FL",
+      "zip": "33908",
+      "phone": "239-343-7130",
+      "locations": [
+        {
+          "address": "9800 S HEALTHPARK DR STE 205, FORT MYERS, FL 33908",
+          "city": "FORT MYERS",
+          "state": "FL",
+          "zip": "33908",
+          "phone": "239-343-7130"
+        },
+        {
+          "address": "4 TECHNOLOGY DR, EAST SETAUKET, NY 11733",
+          "city": "EAST SETAUKET",
+          "state": "NY",
+          "zip": "11733",
+          "phone": "631-444-4686"
+        }
+      ],
+      "zips": [
+        "33908",
+        "11733"
+      ],
+      "states": [
+        "FL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1013981406",
       "npi": "1013981406",
       "name": "KAREN HARRIS, M.D.",
@@ -12811,6 +13296,59 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1245763820",
+      "npi": "1245763820",
+      "name": "ALEJANDRO GOMEZ-VISO",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1001 E OSCEOLA PKWY STE 230, KISSIMMEE, FL 34744",
+      "city": "KISSIMMEE",
+      "state": "FL",
+      "zip": "34744",
+      "phone": "321-842-4810",
+      "locations": [
+        {
+          "address": "1001 E OSCEOLA PKWY STE 230, KISSIMMEE, FL 34744",
+          "city": "KISSIMMEE",
+          "state": "FL",
+          "zip": "34744",
+          "phone": "321-842-4810"
+        },
+        {
+          "address": "550 1ST AVE, NEW YORK, NY 10016",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10016",
+          "phone": "212-263-5506"
+        }
+      ],
+      "zips": [
+        "34744",
+        "10016"
+      ],
+      "states": [
+        "FL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1053707356",
       "npi": "1053707356",
       "name": "STEPHANIE DELGADO, M.D.",
@@ -13154,6 +13692,59 @@
       "endo_confidence": 0.96,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1790771657",
+      "npi": "1790771657",
+      "name": "SOO KWON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2 TAMPA GENERAL CIR, TAMPA, FL 33606",
+      "city": "TAMPA",
+      "state": "FL",
+      "zip": "33606",
+      "phone": "813-821-8038",
+      "locations": [
+        {
+          "address": "2 TAMPA GENERAL CIR, TAMPA, FL 33606",
+          "city": "TAMPA",
+          "state": "FL",
+          "zip": "33606",
+          "phone": "813-821-8038"
+        },
+        {
+          "address": "969 PARK AVE, NEW YORK, NY 10028",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10028",
+          "phone": "212-288-0185"
+        }
+      ],
+      "zips": [
+        "33606",
+        "10028"
+      ],
+      "states": [
+        "FL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1538423967",
@@ -13868,6 +14459,59 @@
       "needsReview": true
     },
     {
+      "id": "1538522776",
+      "npi": "1538522776",
+      "name": "IVROSE JOSEPH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1120 15TH ST, AUGUSTA, GA 30912",
+      "city": "AUGUSTA",
+      "state": "GA",
+      "zip": "30912",
+      "phone": "706-721-8623",
+      "locations": [
+        {
+          "address": "1120 15TH ST, AUGUSTA, GA 30912",
+          "city": "AUGUSTA",
+          "state": "GA",
+          "zip": "30912",
+          "phone": "706-721-8623"
+        },
+        {
+          "address": "450 CLARKSON AVE, BROOKLYN, NY 11203",
+          "city": "BROOKLYN",
+          "state": "NY",
+          "zip": "11203",
+          "phone": "718-270-2012"
+        }
+      ],
+      "zips": [
+        "30912",
+        "11203"
+      ],
+      "states": [
+        "GA",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1629337241",
       "npi": "1629337241",
       "name": "SANA ANSARI, M.D.",
@@ -13907,6 +14551,59 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1477834398",
+      "npi": "1477834398",
+      "name": "JESSICA HARROCHE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "595 HURRICANE SHOALS RD NW STE 301, LAWRENCEVILLE, GA 30046",
+      "city": "LAWRENCEVILLE",
+      "state": "GA",
+      "zip": "30046",
+      "phone": "470-325-1280",
+      "locations": [
+        {
+          "address": "595 HURRICANE SHOALS RD NW STE 301, LAWRENCEVILLE, GA 30046",
+          "city": "LAWRENCEVILLE",
+          "state": "GA",
+          "zip": "30046",
+          "phone": "470-325-1280"
+        },
+        {
+          "address": "111 E 210TH ST, BRONX, NY 10467",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10467",
+          "phone": "718-920-9545"
+        }
+      ],
+      "zips": [
+        "30046",
+        "10467"
+      ],
+      "states": [
+        "GA",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -14483,6 +15180,85 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1427589357",
+      "npi": "1427589357",
+      "name": "HOA NGUYEN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "676 N SAINT CLAIR ST STE 950, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-694-7337",
+      "locations": [
+        {
+          "address": "676 N SAINT CLAIR ST STE 950, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-694-7337"
+        },
+        {
+          "address": "1906 BELLEVIEW AVE SE, ROANOKE, VA 24014",
+          "city": "ROANOKE",
+          "state": "VA",
+          "zip": "24014",
+          "phone": "540-981-7000"
+        },
+        {
+          "address": "75 BEEKMAN ST, PLATTSBURGH, NY 12901",
+          "city": "PLATTSBURGH",
+          "state": "NY",
+          "zip": "12901",
+          "phone": "518-561-2000"
+        },
+        {
+          "address": "111 COLCHESTER AVE, BURLINGTON, VT 05401",
+          "city": "BURLINGTON",
+          "state": "VT",
+          "zip": "05401",
+          "phone": "802-847-0000"
+        },
+        {
+          "address": "130 FISHER RD, BERLIN, VT 05602",
+          "city": "BERLIN",
+          "state": "VT",
+          "zip": "05602",
+          "phone": "802-371-4100"
+        }
+      ],
+      "zips": [
+        "60611",
+        "24014",
+        "12901",
+        "05401",
+        "05602"
+      ],
+      "states": [
+        "IL",
+        "VA",
+        "NY",
+        "VT"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1811511363",
       "npi": "1811511363",
       "name": "JESSICA DAI, MD",
@@ -14622,6 +15398,112 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1952861726",
+      "npi": "1952861726",
+      "name": "CLAUDIA PAYA TEN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2650 RIDGE AVE STE 1304, EVANSTON, IL 60201",
+      "city": "EVANSTON",
+      "state": "IL",
+      "zip": "60201",
+      "phone": "847-570-2520",
+      "locations": [
+        {
+          "address": "2650 RIDGE AVE STE 1304, EVANSTON, IL 60201",
+          "city": "EVANSTON",
+          "state": "IL",
+          "zip": "60201",
+          "phone": "847-570-2520"
+        },
+        {
+          "address": "4500 PARSONS BLVD, FLUSHING, NY 11355",
+          "city": "FLUSHING",
+          "state": "NY",
+          "zip": "11355",
+          "phone": "718-670-5000"
+        }
+      ],
+      "zips": [
+        "60201",
+        "11355"
+      ],
+      "states": [
+        "IL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1952715898",
+      "npi": "1952715898",
+      "name": "JOSEPH PINCUS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2650 RIDGE AVE STE 1304, EVANSTON, IL 60201",
+      "city": "EVANSTON",
+      "state": "IL",
+      "zip": "60201",
+      "phone": "847-570-2000",
+      "locations": [
+        {
+          "address": "2650 RIDGE AVE STE 1304, EVANSTON, IL 60201",
+          "city": "EVANSTON",
+          "state": "IL",
+          "zip": "60201",
+          "phone": "847-570-2000"
+        },
+        {
+          "address": "1300 MORRIS PARK AVE, BRONX, NY 10461",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10461",
+          "phone": "718-430-4192"
+        }
+      ],
+      "zips": [
+        "60201",
+        "10461"
+      ],
+      "states": [
+        "IL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1932180130",
       "npi": "1932180130",
       "name": "ASHIMA MEHTA, MD",
@@ -14722,6 +15604,59 @@
       "endo_confidence": 0.99,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1730574807",
+      "npi": "1730574807",
+      "name": "NANI MOSS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "9600 GROSS POINT RD, SKOKIE, IL 60076",
+      "city": "SKOKIE",
+      "state": "IL",
+      "zip": "60076",
+      "phone": "224-251-2374",
+      "locations": [
+        {
+          "address": "9600 GROSS POINT RD, SKOKIE, IL 60076",
+          "city": "SKOKIE",
+          "state": "IL",
+          "zip": "60076",
+          "phone": "224-251-2374"
+        },
+        {
+          "address": "47 NEW SCOTLAND AVE, ALBANY, NY 12208",
+          "city": "ALBANY",
+          "state": "NY",
+          "zip": "12208",
+          "phone": "518-264-5026"
+        }
+      ],
+      "zips": [
+        "60076",
+        "12208"
+      ],
+      "states": [
+        "IL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1205966538",
@@ -16508,6 +17443,116 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1134650344",
+      "npi": "1134650344",
+      "name": "CRISTINA ZOTTOLA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1493 CAMBRIDGE ST, CAMBRIDGE, MA 02139",
+      "city": "CAMBRIDGE",
+      "state": "MA",
+      "zip": "02139",
+      "phone": "212-665-2800",
+      "locations": [
+        {
+          "address": "1493 CAMBRIDGE ST, CAMBRIDGE, MA 02139",
+          "city": "CAMBRIDGE",
+          "state": "MA",
+          "zip": "02139",
+          "phone": "212-665-2800"
+        },
+        {
+          "address": "14 PROSPECT ST, MILFORD, MA 01757",
+          "city": "MILFORD",
+          "state": "MA",
+          "zip": "01757",
+          "phone": "508-473-1190"
+        },
+        {
+          "address": "100 E 77TH ST, NEW YORK, NY 10075",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10075",
+          "phone": "212-434-2160"
+        }
+      ],
+      "zips": [
+        "02139",
+        "01757",
+        "10075"
+      ],
+      "states": [
+        "MA",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1720406879",
+      "npi": "1720406879",
+      "name": "ANILA JHA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "27 BOYLSTON ST STE 320, CHESTNUT HILL, MA 02467",
+      "city": "CHESTNUT HILL",
+      "state": "MA",
+      "zip": "02467",
+      "phone": "617-731-3400",
+      "locations": [
+        {
+          "address": "27 BOYLSTON ST STE 320, CHESTNUT HILL, MA 02467",
+          "city": "CHESTNUT HILL",
+          "state": "MA",
+          "zip": "02467",
+          "phone": "617-731-3400"
+        },
+        {
+          "address": "115 E 23RD ST, NEW YORK, NY 10010",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10010",
+          "phone": "212-982-8383"
+        }
+      ],
+      "zips": [
+        "02467",
+        "10010"
+      ],
+      "states": [
+        "MA",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1659347797",
       "npi": "1659347797",
       "name": "STEPHANIE MORRIS, M.D.",
@@ -16764,6 +17809,57 @@
       "endo_confidence": 0.99,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1003565276",
+      "npi": "1003565276",
+      "name": "RUCHITA PENDSE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4940 EASTERN AVE, BALTIMORE, MD 21224",
+      "city": "BALTIMORE",
+      "state": "MD",
+      "zip": "21224",
+      "phone": "410-550-5568",
+      "locations": [
+        {
+          "address": "4940 EASTERN AVE, BALTIMORE, MD 21224",
+          "city": "BALTIMORE",
+          "state": "MD",
+          "zip": "21224",
+          "phone": "410-550-5568"
+        },
+        {
+          "address": "111 E 210TH ST, BRONX, NY 10467",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10467",
+          "phone": "718-430-4031"
+        }
+      ],
+      "zips": [
+        "21224",
+        "10467"
+      ],
+      "states": [
+        "MD",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1801987649",
@@ -17081,6 +18177,57 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1609261999",
+      "npi": "1609261999",
+      "name": "ZHEN NI ZHOU, M.D., Ph.D.",
+      "credential": "M.D., Ph.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1500 E MEDICAL CENTER DR, ANN ARBOR, MI 48109",
+      "city": "ANN ARBOR",
+      "state": "MI",
+      "zip": "48109",
+      "phone": "734-936-4000",
+      "locations": [
+        {
+          "address": "1500 E MEDICAL CENTER DR, ANN ARBOR, MI 48109",
+          "city": "ANN ARBOR",
+          "state": "MI",
+          "zip": "48109",
+          "phone": "734-936-4000"
+        },
+        {
+          "address": "525 E 68TH ST, NEW YORK, NY 10065",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10065",
+          "phone": "212-746-3200"
+        }
+      ],
+      "zips": [
+        "48109",
+        "10065"
+      ],
+      "states": [
+        "MI",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1124225248",
@@ -18122,6 +19269,130 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1508217977",
+      "npi": "1508217977",
+      "name": "DIANA ENCALADA SOTO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "200 1ST ST SW, ROCHESTER, MN 55905",
+      "city": "ROCHESTER",
+      "state": "MN",
+      "zip": "55905",
+      "phone": "507-284-2511",
+      "locations": [
+        {
+          "address": "200 1ST ST SW, ROCHESTER, MN 55905",
+          "city": "ROCHESTER",
+          "state": "MN",
+          "zip": "55905",
+          "phone": "507-284-2511"
+        },
+        {
+          "address": "2 TAMPA GENERAL CIR, TAMPA, FL 33606",
+          "city": "TAMPA",
+          "state": "FL",
+          "zip": "33606",
+          "phone": "813-821-8038"
+        },
+        {
+          "address": "1650 GRAND CONCOURSE, BRONX, NY 10457",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10457",
+          "phone": "718-239-8375"
+        }
+      ],
+      "zips": [
+        "55905",
+        "33606",
+        "10457"
+      ],
+      "states": [
+        "MN",
+        "FL",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1043577448",
+      "npi": "1043577448",
+      "name": "DERRICK SANDERSON",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1122 W HIGHWAY 61, WINONA, MN 55987",
+      "city": "WINONA",
+      "state": "MN",
+      "zip": "55987",
+      "phone": "608-782-7300",
+      "locations": [
+        {
+          "address": "1122 W HIGHWAY 61, WINONA, MN 55987",
+          "city": "WINONA",
+          "state": "MN",
+          "zip": "55987",
+          "phone": "608-782-7300"
+        },
+        {
+          "address": "1540 MAPLE RD, WILLIAMSVILLE, NY 14221",
+          "city": "WILLIAMSVILLE",
+          "state": "NY",
+          "zip": "14221",
+          "phone": "716-568-3600"
+        },
+        {
+          "address": "4199 GATEWAY BLVD STE 3500, NEWBURGH, IN 47630",
+          "city": "NEWBURGH",
+          "state": "IN",
+          "zip": "47630",
+          "phone": "812-858-5950"
+        }
+      ],
+      "zips": [
+        "55987",
+        "14221",
+        "47630"
+      ],
+      "states": [
+        "MN",
+        "NY",
+        "IN"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1316197221",
       "npi": "1316197221",
       "name": "NANCY LO, MD",
@@ -19026,6 +20297,108 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1164001848",
+      "npi": "1164001848",
+      "name": "AUTUMN BREWER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "MEDICAL CENTER BLVD, WINSTON SALEM, NC 27157",
+      "city": "WINSTON SALEM",
+      "state": "NC",
+      "zip": "27157",
+      "phone": "336-716-4039",
+      "locations": [
+        {
+          "address": "MEDICAL CENTER BLVD, WINSTON SALEM, NC 27157",
+          "city": "WINSTON SALEM",
+          "state": "NC",
+          "zip": "27157",
+          "phone": "336-716-4039"
+        },
+        {
+          "address": "100 WOODS RD, VALHALLA, NY 10595",
+          "city": "VALHALLA",
+          "state": "NY",
+          "zip": "10595",
+          "phone": "914-493-7000"
+        }
+      ],
+      "zips": [
+        "27157",
+        "10595"
+      ],
+      "states": [
+        "NC",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295718328",
+      "npi": "1295718328",
+      "name": "LESLIE KAMMIRE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "500 SHEPHERD ST, WINSTON SALEM, NC 27103",
+      "city": "WINSTON SALEM",
+      "state": "NC",
+      "zip": "27103",
+      "phone": "336-716-2255",
+      "locations": [
+        {
+          "address": "500 SHEPHERD ST, WINSTON SALEM, NC 27103",
+          "city": "WINSTON SALEM",
+          "state": "NC",
+          "zip": "27103",
+          "phone": "336-716-2255"
+        },
+        {
+          "address": "800 AYRAULT RD, FAIRPORT, NY 14450",
+          "city": "FAIRPORT",
+          "state": "NY",
+          "zip": "14450",
+          "phone": "585-602-0440"
+        }
+      ],
+      "zips": [
+        "27103",
+        "14450"
+      ],
+      "states": [
+        "NC",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1245737030",
       "npi": "1245737030",
       "name": "NICHOLAS JESSE, MD",
@@ -19194,6 +20567,48 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1528082484",
+      "npi": "1528082484",
+      "name": "NICOLE DAVIS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "620 CRANBURY RD, EAST BRUNSWICK, NJ 08816",
+      "city": "EAST BRUNSWICK",
+      "state": "NJ",
+      "zip": "08816",
+      "phone": "732-967-0033",
+      "locations": [
+        {
+          "address": "620 CRANBURY RD, EAST BRUNSWICK, NJ 08816",
+          "city": "EAST BRUNSWICK",
+          "state": "NJ",
+          "zip": "08816",
+          "phone": "732-967-0033"
+        }
+      ],
+      "zips": [
+        "08816"
+      ],
+      "states": [
+        "NJ"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1497068423",
       "npi": "1497068423",
       "name": "MADHU BAGARIA, MD",
@@ -19269,6 +20684,179 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1811429319",
+      "npi": "1811429319",
+      "name": "DANIEL LIEBERMAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "350 ENGLE ST STE 6501, ENGLEWOOD, NJ 07631",
+      "city": "ENGLEWOOD",
+      "state": "NJ",
+      "zip": "07631",
+      "phone": "201-608-2800",
+      "locations": [
+        {
+          "address": "350 ENGLE ST STE 6501, ENGLEWOOD, NJ 07631",
+          "city": "ENGLEWOOD",
+          "state": "NJ",
+          "zip": "07631",
+          "phone": "201-608-2800"
+        },
+        {
+          "address": "400 E 85TH ST, NEW YORK, NY 10028",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10028",
+          "phone": "845-588-8865"
+        }
+      ],
+      "zips": [
+        "07631",
+        "10028"
+      ],
+      "states": [
+        "NJ",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1699207662",
+      "npi": "1699207662",
+      "name": "SMITA CARROLL, MD, MBA, MPH",
+      "credential": "MD, MBA, MPH",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "20 PROSPECT AVE, HACKENSACK, NJ 07601",
+      "city": "HACKENSACK",
+      "state": "NJ",
+      "zip": "07601",
+      "phone": "551-996-8400",
+      "locations": [
+        {
+          "address": "20 PROSPECT AVE, HACKENSACK, NJ 07601",
+          "city": "HACKENSACK",
+          "state": "NJ",
+          "zip": "07601",
+          "phone": "551-996-8400"
+        },
+        {
+          "address": "55 LAKE AVE N, WORCESTER, MA 01655",
+          "city": "WORCESTER",
+          "state": "MA",
+          "zip": "01655",
+          "phone": "508-334-1000"
+        },
+        {
+          "address": "100 E 77TH ST, NEW YORK, NY 10075",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10075",
+          "phone": "212-434-2000"
+        },
+        {
+          "address": "2211 LOMAS BLVD NE, ALBUQUERQUE, NM 87131",
+          "city": "ALBUQUERQUE",
+          "state": "NM",
+          "zip": "87131",
+          "phone": "505-272-0776"
+        }
+      ],
+      "zips": [
+        "07601",
+        "01655",
+        "10075",
+        "87131"
+      ],
+      "states": [
+        "NJ",
+        "MA",
+        "NY",
+        "NM"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1093120800",
+      "npi": "1093120800",
+      "name": "SHIVALI RAAV, M.D",
+      "credential": "M.D",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "111 MADISON AVE STE 305, MORRISTOWN, NJ 07960",
+      "city": "MORRISTOWN",
+      "state": "NJ",
+      "zip": "07960",
+      "phone": "973-683-1400",
+      "locations": [
+        {
+          "address": "111 MADISON AVE STE 305, MORRISTOWN, NJ 07960",
+          "city": "MORRISTOWN",
+          "state": "NJ",
+          "zip": "07960",
+          "phone": "973-683-1400"
+        },
+        {
+          "address": "22151 MOROSS RD, DETROIT, MI 48236",
+          "city": "DETROIT",
+          "state": "MI",
+          "zip": "48236",
+          "phone": "313-343-8306"
+        }
+      ],
+      "zips": [
+        "07960",
+        "48236"
+      ],
+      "states": [
+        "NJ",
+        "MI"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1386148773",
       "npi": "1386148773",
       "name": "GINA RANIERI, DO",
@@ -19328,6 +20916,323 @@
       "endo_confidence": 0.99,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1649447541",
+      "npi": "1649447541",
+      "name": "RACHAEL COHEN, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "16 CHAMBERS ST, PRINCETON, NJ 08542",
+      "city": "PRINCETON",
+      "state": "NJ",
+      "zip": "08542",
+      "phone": "855-563-2639",
+      "locations": [
+        {
+          "address": "16 CHAMBERS ST, PRINCETON, NJ 08542",
+          "city": "PRINCETON",
+          "state": "NJ",
+          "zip": "08542",
+          "phone": "855-563-2639"
+        },
+        {
+          "address": "333 S DESPLAINES ST STE 201, CHICAGO, IL 60661",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60661",
+          "phone": "773-435-9029"
+        },
+        {
+          "address": "6000 EXECUTIVE BLVD STE 500, NORTH BETHESDA, MD 20852",
+          "city": "NORTH BETHESDA",
+          "state": "MD",
+          "zip": "20852",
+          "phone": "301-363-0226"
+        },
+        {
+          "address": "102 5TH AVENUE, NEW YORK, NY 10011",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10011",
+          "phone": "347-778-2542"
+        },
+        {
+          "address": "16 E 40TH ST FL 2, NEW YORK, NY 10016",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10016",
+          "phone": "646-751-7755"
+        },
+        {
+          "address": "1414 WALNUT ST, PHILADELPHIA, PA 19102",
+          "city": "PHILADELPHIA",
+          "state": "PA",
+          "zip": "19102",
+          "phone": "215-770-6687"
+        },
+        {
+          "address": "1111 19TH ST NW STE 104, WASHINGTON, DC 20036",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "zip": "20036",
+          "phone": "202-301-3595"
+        },
+        {
+          "address": "1455 N MILWAUKEE AVE, CHICAGO, IL 60622",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60622",
+          "phone": "773-435-9036"
+        },
+        {
+          "address": "2246 WEBER RD, CREST HILL, IL 60403",
+          "city": "CREST HILL",
+          "state": "IL",
+          "zip": "60403",
+          "phone": "815-725-4161"
+        },
+        {
+          "address": "2172 BLACKBERRY DR STE 204, GENEVA, IL 60134",
+          "city": "GENEVA",
+          "state": "IL",
+          "zip": "60134",
+          "phone": "815-725-4341"
+        },
+        {
+          "address": "2501 COMPASS RD STE 135, GLENVIEW, IL 60026",
+          "city": "GLENVIEW",
+          "state": "IL",
+          "zip": "60026",
+          "phone": "224-404-2042"
+        },
+        {
+          "address": "6 BRONZE POINTE S, SWANSEA, IL 62226",
+          "city": "SWANSEA",
+          "state": "IL",
+          "zip": "62226",
+          "phone": "314-266-2062"
+        },
+        {
+          "address": "1585 N BARRINGTON RD STE 401, HOFFMAN ESTATES, IL 60169",
+          "city": "HOFFMAN ESTATES",
+          "state": "IL",
+          "zip": "60169",
+          "phone": "847-843-7090"
+        }
+      ],
+      "zips": [
+        "08542",
+        "60661",
+        "20852",
+        "10011",
+        "10016",
+        "19102",
+        "20036",
+        "60622",
+        "60403",
+        "60134",
+        "60026",
+        "62226",
+        "60169"
+      ],
+      "states": [
+        "NJ",
+        "IL",
+        "MD",
+        "NY",
+        "PA",
+        "DC"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1023057726",
+      "npi": "1023057726",
+      "name": "JOHN PELLIGRA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2164 HIGHWAY 35, SEA GIRT, NJ 08750",
+      "city": "SEA GIRT",
+      "state": "NJ",
+      "zip": "08750",
+      "phone": "732-974-0320",
+      "locations": [
+        {
+          "address": "2164 HIGHWAY 35, SEA GIRT, NJ 08750",
+          "city": "SEA GIRT",
+          "state": "NJ",
+          "zip": "08750",
+          "phone": "732-974-0320"
+        }
+      ],
+      "zips": [
+        "08750"
+      ],
+      "states": [
+        "NJ"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1770775470",
+      "npi": "1770775470",
+      "name": "LIOUDMILA LIPETSKAIA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "6102 MAIN STREET, VOORHEES, NJ 08043",
+      "city": "VOORHEES",
+      "state": "NJ",
+      "zip": "08043",
+      "phone": "856-325-6622",
+      "locations": [
+        {
+          "address": "6102 MAIN STREET, VOORHEES, NJ 08043",
+          "city": "VOORHEES",
+          "state": "NJ",
+          "zip": "08043",
+          "phone": "856-325-6622"
+        },
+        {
+          "address": "500 RED CREEK DR, ROCHESTER, NY 14623",
+          "city": "ROCHESTER",
+          "state": "NY",
+          "zip": "14623",
+          "phone": "585-487-3400"
+        }
+      ],
+      "zips": [
+        "08043",
+        "14623"
+      ],
+      "states": [
+        "NJ",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1982627253",
+      "npi": "1982627253",
+      "name": "RHONDA SANDERSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "27 MOUNTAIN BLVD STE 6, WARREN, NJ 07059",
+      "city": "WARREN",
+      "state": "NJ",
+      "zip": "07059",
+      "phone": "973-736-1100",
+      "locations": [
+        {
+          "address": "27 MOUNTAIN BLVD STE 6, WARREN, NJ 07059",
+          "city": "WARREN",
+          "state": "NJ",
+          "zip": "07059",
+          "phone": "973-736-1100"
+        },
+        {
+          "address": "8 MOUNTAIN BLVD, WARREN, NJ 07059",
+          "city": "WARREN",
+          "state": "NJ",
+          "zip": "07059",
+          "phone": "908-754-5775"
+        },
+        {
+          "address": "101 OLD SHORT HILLS RD STE 101, WEST ORANGE, NJ 07052",
+          "city": "WEST ORANGE",
+          "state": "NJ",
+          "zip": "07052",
+          "phone": "973-736-1100"
+        },
+        {
+          "address": "33 OVERLOOK RD STE 108, SUMMIT, NJ 07901",
+          "city": "SUMMIT",
+          "state": "NJ",
+          "zip": "07901",
+          "phone": "973-736-1100"
+        },
+        {
+          "address": "731 BROADWAY, BAYONNE, NJ 07002",
+          "city": "BAYONNE",
+          "state": "NJ",
+          "zip": "07002",
+          "phone": "973-736-1100"
+        },
+        {
+          "address": "340 MAIN ST STE 2, MADISON, NJ 07940",
+          "city": "MADISON",
+          "state": "NJ",
+          "zip": "07940",
+          "phone": "973-736-1100"
+        }
+      ],
+      "zips": [
+        "07059",
+        "07052",
+        "07901",
+        "07002",
+        "07940"
+      ],
+      "states": [
+        "NJ"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1508903881",
@@ -19544,6 +21449,136 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1104865294",
+      "npi": "1104865294",
+      "name": "TAECHIN YU, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2880 N TENAYA WAY STE 340, LAS VEGAS, NV 89128",
+      "city": "LAS VEGAS",
+      "state": "NV",
+      "zip": "89128",
+      "phone": "702-255-3547",
+      "locations": [
+        {
+          "address": "2880 N TENAYA WAY STE 340, LAS VEGAS, NV 89128",
+          "city": "LAS VEGAS",
+          "state": "NV",
+          "zip": "89128",
+          "phone": "702-255-3547"
+        },
+        {
+          "address": "6161 TRANSIT RD, EAST AMHERST, NY 14051",
+          "city": "EAST AMHERST",
+          "state": "NY",
+          "zip": "14051",
+          "phone": "716-636-8284"
+        },
+        {
+          "address": "1650 HUNTINGDON PIKE STE 118, MEADOWBROOK, PA 19046",
+          "city": "MEADOWBROOK",
+          "state": "PA",
+          "zip": "19046",
+          "phone": "215-938-2600"
+        },
+        {
+          "address": "1380 E MEDICAL CENTER DR STE 1600, ST GEORGE, UT 84790",
+          "city": "ST GEORGE",
+          "state": "UT",
+          "zip": "84790",
+          "phone": "435-251-4170"
+        }
+      ],
+      "zips": [
+        "89128",
+        "14051",
+        "19046",
+        "84790"
+      ],
+      "states": [
+        "NV",
+        "NY",
+        "PA",
+        "UT"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1417375742",
+      "npi": "1417375742",
+      "name": "KERAC FALK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1664 N VIRGINIA ST # MS 153, RENO, NV 89557",
+      "city": "RENO",
+      "state": "NV",
+      "zip": "89557",
+      "phone": "775-420-4044",
+      "locations": [
+        {
+          "address": "1664 N VIRGINIA ST # MS 153, RENO, NV 89557",
+          "city": "RENO",
+          "state": "NV",
+          "zip": "89557",
+          "phone": "775-420-4044"
+        },
+        {
+          "address": "1 GUSTAVE L LEVY PL, NEW YORK, NY 10029",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10029",
+          "phone": "212-241-6500"
+        },
+        {
+          "address": "901 E 2ND ST STE 307, RENO, NV 89502",
+          "city": "RENO",
+          "state": "NV",
+          "zip": "89502",
+          "phone": "775-982-5000"
+        }
+      ],
+      "zips": [
+        "89557",
+        "10029",
+        "89502"
+      ],
+      "states": [
+        "NV",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1407056005",
       "npi": "1407056005",
       "name": "CHANDRA JONES, MD",
@@ -19582,6 +21617,228 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1841425618",
+      "npi": "1841425618",
+      "name": "AMY COLLINS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "8836 ROUTE 434, APALACHIN, NY 13732",
+      "city": "APALACHIN",
+      "state": "NY",
+      "zip": "13732",
+      "phone": "607-625-5004",
+      "locations": [
+        {
+          "address": "8836 ROUTE 434, APALACHIN, NY 13732",
+          "city": "APALACHIN",
+          "state": "NY",
+          "zip": "13732",
+          "phone": "607-625-5004"
+        }
+      ],
+      "zips": [
+        "13732"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1912432402",
+      "npi": "1912432402",
+      "name": "ANASTASIYA HOLUBYEVA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "376 E MAIN ST FL 2, BAY SHORE, NY 11706",
+      "city": "BAY SHORE",
+      "state": "NY",
+      "zip": "11706",
+      "phone": "631-273-3080",
+      "locations": [
+        {
+          "address": "376 E MAIN ST FL 2, BAY SHORE, NY 11706",
+          "city": "BAY SHORE",
+          "state": "NY",
+          "zip": "11706",
+          "phone": "631-273-3080"
+        }
+      ],
+      "zips": [
+        "11706"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1063431922",
+      "npi": "1063431922",
+      "name": "ALAN SITRON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4277 HEMPSTEAD TPKE, BETHPAGE, NY 11714",
+      "city": "BETHPAGE",
+      "state": "NY",
+      "zip": "11714",
+      "phone": "516-796-4340",
+      "locations": [
+        {
+          "address": "4277 HEMPSTEAD TPKE, BETHPAGE, NY 11714",
+          "city": "BETHPAGE",
+          "state": "NY",
+          "zip": "11714",
+          "phone": "516-796-4340"
+        }
+      ],
+      "zips": [
+        "11714"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1760943690",
+      "npi": "1760943690",
+      "name": "ALEXANDER DELVLAHOS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1250 WATERS PL FL 29, BRONX, NY 10461",
+      "city": "BRONX",
+      "state": "NY",
+      "zip": "10461",
+      "phone": "718-944-3838",
+      "locations": [
+        {
+          "address": "1250 WATERS PL FL 29, BRONX, NY 10461",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10461",
+          "phone": "718-944-3838"
+        }
+      ],
+      "zips": [
+        "10461"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1841384161",
+      "npi": "1841384161",
+      "name": "ANDREW SILVERMAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2015 GRAND CONCOURSE, BRONX, NY 10453",
+      "city": "BRONX",
+      "state": "NY",
+      "zip": "10453",
+      "phone": "718-299-7295",
+      "locations": [
+        {
+          "address": "2015 GRAND CONCOURSE, BRONX, NY 10453",
+          "city": "BRONX",
+          "state": "NY",
+          "zip": "10453",
+          "phone": "718-299-7295"
+        },
+        {
+          "address": "40 SUNNYSIDE WAY, NEW ROCHELLE, NY 10804",
+          "city": "NEW ROCHELLE",
+          "state": "NY",
+          "zip": "10804",
+          "phone": "914-633-1554"
+        }
+      ],
+      "zips": [
+        "10453",
+        "10804"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -19665,6 +21922,234 @@
       "needsReview": true
     },
     {
+      "id": "1013962406",
+      "npi": "1013962406",
+      "name": "AFAMEFUNE ONEJEME, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "374 STOCKHOLM ST, BROOKLYN, NY 11237",
+      "city": "BROOKLYN",
+      "state": "NY",
+      "zip": "11237",
+      "phone": "718-963-6551",
+      "locations": [
+        {
+          "address": "374 STOCKHOLM ST, BROOKLYN, NY 11237",
+          "city": "BROOKLYN",
+          "state": "NY",
+          "zip": "11237",
+          "phone": "718-963-6551"
+        }
+      ],
+      "zips": [
+        "11237"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1457363186",
+      "npi": "1457363186",
+      "name": "ANNA CIOCZEK, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "7102 13TH AVE, BROOKLYN, NY 11228",
+      "city": "BROOKLYN",
+      "state": "NY",
+      "zip": "11228",
+      "phone": "718-492-5656",
+      "locations": [
+        {
+          "address": "7102 13TH AVE, BROOKLYN, NY 11228",
+          "city": "BROOKLYN",
+          "state": "NY",
+          "zip": "11228",
+          "phone": "718-492-5656"
+        }
+      ],
+      "zips": [
+        "11228"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1629469507",
+      "npi": "1629469507",
+      "name": "ANNA ROMANOVA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "480 BEDFORD RD, CHAPPAQUA, NY 10514",
+      "city": "CHAPPAQUA",
+      "state": "NY",
+      "zip": "10514",
+      "phone": "914-223-1747",
+      "locations": [
+        {
+          "address": "480 BEDFORD RD, CHAPPAQUA, NY 10514",
+          "city": "CHAPPAQUA",
+          "state": "NY",
+          "zip": "10514",
+          "phone": "914-223-1747"
+        }
+      ],
+      "zips": [
+        "10514"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669435962",
+      "npi": "1669435962",
+      "name": "ALLAN JACOBS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "146-01 45TH AVE, FLUSHING, NY 11355",
+      "city": "FLUSHING",
+      "state": "NY",
+      "zip": "11355",
+      "phone": "718-670-5792",
+      "locations": [
+        {
+          "address": "146-01 45TH AVE, FLUSHING, NY 11355",
+          "city": "FLUSHING",
+          "state": "NY",
+          "zip": "11355",
+          "phone": "718-670-5792"
+        }
+      ],
+      "zips": [
+        "11355"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1932362985",
+      "npi": "1932362985",
+      "name": "AMR ETMAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "18901 NORTHERN BLVD, FLUSHING, NY 11358",
+      "city": "FLUSHING",
+      "state": "NY",
+      "zip": "11358",
+      "phone": "917-410-6905",
+      "locations": [
+        {
+          "address": "18901 NORTHERN BLVD, FLUSHING, NY 11358",
+          "city": "FLUSHING",
+          "state": "NY",
+          "zip": "11358",
+          "phone": "917-410-6905"
+        },
+        {
+          "address": "200 W 57TH ST STE 307, NEW YORK, NY 10019",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10019",
+          "phone": "917-410-6905"
+        },
+        {
+          "address": "535 CLINTON AVE, BROOKLYN, NY 11238",
+          "city": "BROOKLYN",
+          "state": "NY",
+          "zip": "11238",
+          "phone": "917-410-6905"
+        }
+      ],
+      "zips": [
+        "11358",
+        "10019",
+        "11238"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1649705898",
       "npi": "1649705898",
       "name": "VERONICA GALAVIZ, MD",
@@ -19742,6 +22227,132 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1427442805",
+      "npi": "1427442805",
+      "name": "ANDREA BARBERIO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2825 JACKSON AVE FL 2, LONG ISLAND CITY, NY 11101",
+      "city": "LONG ISLAND CITY",
+      "state": "NY",
+      "zip": "11101",
+      "phone": "646-962-4900",
+      "locations": [
+        {
+          "address": "2825 JACKSON AVE FL 2, LONG ISLAND CITY, NY 11101",
+          "city": "LONG ISLAND CITY",
+          "state": "NY",
+          "zip": "11101",
+          "phone": "646-962-4900"
+        }
+      ],
+      "zips": [
+        "11101"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1023271004",
+      "npi": "1023271004",
+      "name": "ADEETI GUPTA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "7001 METROPOLITAN AVE, MIDDLE VILLAGE, NY 11379",
+      "city": "MIDDLE VILLAGE",
+      "state": "NY",
+      "zip": "11379",
+      "phone": "917-410-6905",
+      "locations": [
+        {
+          "address": "7001 METROPOLITAN AVE, MIDDLE VILLAGE, NY 11379",
+          "city": "MIDDLE VILLAGE",
+          "state": "NY",
+          "zip": "11379",
+          "phone": "917-410-6905"
+        }
+      ],
+      "zips": [
+        "11379"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1053405647",
+      "npi": "1053405647",
+      "name": "AMY NOVATT, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3712 US-44, MILLBROOK, NY 12545",
+      "city": "MILLBROOK",
+      "state": "NY",
+      "zip": "12545",
+      "phone": "845-516-4684",
+      "locations": [
+        {
+          "address": "3712 US-44, MILLBROOK, NY 12545",
+          "city": "MILLBROOK",
+          "state": "NY",
+          "zip": "12545",
+          "phone": "845-516-4684"
+        }
+      ],
+      "zips": [
+        "12545"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1013537562",
       "npi": "1013537562",
       "name": "ALIYAH ALI",
@@ -19795,6 +22406,90 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1447320601",
+      "npi": "1447320601",
+      "name": "ANITA GROVER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "105 S BEDFORD RD, MOUNT KISCO, NY 10549",
+      "city": "MOUNT KISCO",
+      "state": "NY",
+      "zip": "10549",
+      "phone": "914-666-5125",
+      "locations": [
+        {
+          "address": "105 S BEDFORD RD, MOUNT KISCO, NY 10549",
+          "city": "MOUNT KISCO",
+          "state": "NY",
+          "zip": "10549",
+          "phone": "914-666-5125"
+        }
+      ],
+      "zips": [
+        "10549"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1124247192",
+      "npi": "1124247192",
+      "name": "ANITA AMIDON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "600 FRENCH RD, NEW HARTFORD, NY 13413",
+      "city": "NEW HARTFORD",
+      "state": "NY",
+      "zip": "13413",
+      "phone": "315-738-1662",
+      "locations": [
+        {
+          "address": "600 FRENCH RD, NEW HARTFORD, NY 13413",
+          "city": "NEW HARTFORD",
+          "state": "NY",
+          "zip": "13413",
+          "phone": "315-738-1662"
+        }
+      ],
+      "zips": [
+        "13413"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1306289145",
@@ -20392,6 +23087,479 @@
       "needsReview": true
     },
     {
+      "id": "1952418568",
+      "npi": "1952418568",
+      "name": "ADINA ROSENZVEIG, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "38 E 32ND ST 9TH FL, NEW YORK, NY 10016",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10016",
+      "phone": "212-725-2660",
+      "locations": [
+        {
+          "address": "38 E 32ND ST 9TH FL, NEW YORK, NY 10016",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10016",
+          "phone": "212-725-2660"
+        }
+      ],
+      "zips": [
+        "10016"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1629002720",
+      "npi": "1629002720",
+      "name": "ADRIENNE SIMONE, m.d",
+      "credential": "m.d",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "161 AVENUE OF THE AMERICAS, NEW YORK, NY 10013",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10013",
+      "phone": "212-627-1222",
+      "locations": [
+        {
+          "address": "161 AVENUE OF THE AMERICAS, NEW YORK, NY 10013",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10013",
+          "phone": "212-627-1222"
+        }
+      ],
+      "zips": [
+        "10013"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1891788931",
+      "npi": "1891788931",
+      "name": "ALAN GARELY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "5 E 98TH ST, NEW YORK, NY 10029",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10029",
+      "phone": "212-241-7952",
+      "locations": [
+        {
+          "address": "5 E 98TH ST, NEW YORK, NY 10029",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10029",
+          "phone": "212-241-7952"
+        }
+      ],
+      "zips": [
+        "10029"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1831203330",
+      "npi": "1831203330",
+      "name": "ALAN MORRIS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "103 E 80TH ST, NEW YORK, NY 10021",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10021",
+      "phone": "212-744-8272",
+      "locations": [
+        {
+          "address": "103 E 80TH ST, NEW YORK, NY 10021",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10021",
+          "phone": "212-744-8272"
+        }
+      ],
+      "zips": [
+        "10021"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1497198394",
+      "npi": "1497198394",
+      "name": "ALFRED FIELDS, M.D., MPH",
+      "credential": "M.D., MPH",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "8 E 83RD ST, NEW YORK, NY 10028",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10028",
+      "phone": "212-472-4400",
+      "locations": [
+        {
+          "address": "8 E 83RD ST, NEW YORK, NY 10028",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10028",
+          "phone": "212-472-4400"
+        }
+      ],
+      "zips": [
+        "10028"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669606208",
+      "npi": "1669606208",
+      "name": "ALYAA ELASSAR, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "693 5TH AVE, NEW YORK, NY 10022",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10022",
+      "phone": "800-853-7595",
+      "locations": [
+        {
+          "address": "693 5TH AVE, NEW YORK, NY 10022",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10022",
+          "phone": "800-853-7595"
+        }
+      ],
+      "zips": [
+        "10022"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1235523416",
+      "npi": "1235523416",
+      "name": "AMANDA CHU, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "535 5TH AVE FL 29, NEW YORK, NY 10017",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10017",
+      "phone": "646-844-9602",
+      "locations": [
+        {
+          "address": "535 5TH AVE FL 29, NEW YORK, NY 10017",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10017",
+          "phone": "646-844-9602"
+        },
+        {
+          "address": "779 NORTH ST, GREENWICH, CT 06831",
+          "city": "GREENWICH",
+          "state": "CT",
+          "zip": "06831",
+          "phone": "646-844-9602"
+        }
+      ],
+      "zips": [
+        "10017",
+        "06831"
+      ],
+      "states": [
+        "NY",
+        "CT"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1841243730",
+      "npi": "1841243730",
+      "name": "AMOS GRUNEBAUM, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "525 E 68TH ST, NEW YORK, NY 10021",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10021",
+      "phone": "212-746-3000",
+      "locations": [
+        {
+          "address": "525 E 68TH ST, NEW YORK, NY 10021",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10021",
+          "phone": "212-746-3000"
+        }
+      ],
+      "zips": [
+        "10021"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1861533887",
+      "npi": "1861533887",
+      "name": "ANDREA CAPALBO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "161 MADISON AVE, NEW YORK, NY 10016",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10016",
+      "phone": "212-725-1390",
+      "locations": [
+        {
+          "address": "161 MADISON AVE, NEW YORK, NY 10016",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10016",
+          "phone": "212-725-1390"
+        }
+      ],
+      "zips": [
+        "10016"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1720152366",
+      "npi": "1720152366",
+      "name": "ANDREW STIBER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "220 EAST 30 STREET, NEW YORK, NY 10016",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10016",
+      "phone": "212-686-0499",
+      "locations": [
+        {
+          "address": "220 EAST 30 STREET, NEW YORK, NY 10016",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10016",
+          "phone": "212-686-0499"
+        }
+      ],
+      "zips": [
+        "10016"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1306920608",
+      "npi": "1306920608",
+      "name": "ANGELA MEIKLE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "12108 HILLSIDE AVE, RICHMOND HILL, NY 11418",
+      "city": "RICHMOND HILL",
+      "state": "NY",
+      "zip": "11418",
+      "phone": "718-924-2240",
+      "locations": [
+        {
+          "address": "12108 HILLSIDE AVE, RICHMOND HILL, NY 11418",
+          "city": "RICHMOND HILL",
+          "state": "NY",
+          "zip": "11418",
+          "phone": "718-924-2240"
+        }
+      ],
+      "zips": [
+        "11418"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1659735322",
       "npi": "1659735322",
       "name": "EMILY REDMAN, MD",
@@ -20576,6 +23744,263 @@
       "needsReview": true
     },
     {
+      "id": "1295744969",
+      "npi": "1295744969",
+      "name": "AMY BENJAMIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "500 RED CREEK DR, ROCHESTER, NY 14623",
+      "city": "ROCHESTER",
+      "state": "NY",
+      "zip": "14623",
+      "phone": "585-487-3420",
+      "locations": [
+        {
+          "address": "500 RED CREEK DR, ROCHESTER, NY 14623",
+          "city": "ROCHESTER",
+          "state": "NY",
+          "zip": "14623",
+          "phone": "585-487-3420"
+        }
+      ],
+      "zips": [
+        "14623"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1558387266",
+      "npi": "1558387266",
+      "name": "ANN BARBACCIA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2000 N VILLAGE AVE, ROCKVILLE CENTRE, NY 11570",
+      "city": "ROCKVILLE CENTRE",
+      "state": "NY",
+      "zip": "11570",
+      "phone": "516-678-4222",
+      "locations": [
+        {
+          "address": "2000 N VILLAGE AVE, ROCKVILLE CENTRE, NY 11570",
+          "city": "ROCKVILLE CENTRE",
+          "state": "NY",
+          "zip": "11570",
+          "phone": "516-678-4222"
+        }
+      ],
+      "zips": [
+        "11570"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1447349295",
+      "npi": "1447349295",
+      "name": "ANITA SADATY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "55 BRYANT AVE STE 6, ROSLYN, NY 11576",
+      "city": "ROSLYN",
+      "state": "NY",
+      "zip": "11576",
+      "phone": "516-801-1313",
+      "locations": [
+        {
+          "address": "55 BRYANT AVE STE 6, ROSLYN, NY 11576",
+          "city": "ROSLYN",
+          "state": "NY",
+          "zip": "11576",
+          "phone": "516-801-1313"
+        }
+      ],
+      "zips": [
+        "11576"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1366491128",
+      "npi": "1366491128",
+      "name": "ALLAN WARSHOWSKY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "150 PURCHASE ST, RYE, NY 10580",
+      "city": "RYE",
+      "state": "NY",
+      "zip": "10580",
+      "phone": "914-967-1630",
+      "locations": [
+        {
+          "address": "150 PURCHASE ST, RYE, NY 10580",
+          "city": "RYE",
+          "state": "NY",
+          "zip": "10580",
+          "phone": "914-967-1630"
+        }
+      ],
+      "zips": [
+        "10580"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1356376313",
+      "npi": "1356376313",
+      "name": "ADAM GRIFFIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4510 MAIN STREET, SNYDER, NY 14226",
+      "city": "SNYDER",
+      "state": "NY",
+      "zip": "14226",
+      "phone": "716-839-3057",
+      "locations": [
+        {
+          "address": "4510 MAIN STREET, SNYDER, NY 14226",
+          "city": "SNYDER",
+          "state": "NY",
+          "zip": "14226",
+          "phone": "716-839-3057"
+        }
+      ],
+      "zips": [
+        "14226"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.buffaloivf.com/team-dr_adam_griffin.html",
+      "endo_quote": "leader in the use of the da Vinci robotic surgical system for the management of uterine fibroids, endometriosis, tubal factor infertility",
+      "endo_confidence": 0.7,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1023195419",
+      "npi": "1023195419",
+      "name": "ALLEN OTT, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "595 HAMPTON RD, SOUTHAMPTON, NY 11968",
+      "city": "SOUTHAMPTON",
+      "state": "NY",
+      "zip": "11968",
+      "phone": "631-283-0918",
+      "locations": [
+        {
+          "address": "595 HAMPTON RD, SOUTHAMPTON, NY 11968",
+          "city": "SOUTHAMPTON",
+          "state": "NY",
+          "zip": "11968",
+          "phone": "631-283-0918"
+        }
+      ],
+      "zips": [
+        "11968"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1053992461",
       "npi": "1053992461",
       "name": "TIFFANI-AMBER MILLER",
@@ -20638,6 +24063,92 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1093158081",
+      "npi": "1093158081",
+      "name": "ANDRE PLAIR, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "STONY BROOK UNIVERSITY MEDICAL CTR, STONY BROOK, NY 11794",
+      "city": "STONY BROOK",
+      "state": "NY",
+      "zip": "11794",
+      "phone": "631-444-4686",
+      "locations": [
+        {
+          "address": "STONY BROOK UNIVERSITY MEDICAL CTR, STONY BROOK, NY 11794",
+          "city": "STONY BROOK",
+          "state": "NY",
+          "zip": "11794",
+          "phone": "631-444-4686"
+        }
+      ],
+      "zips": [
+        "11794"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1730272220",
+      "npi": "1730272220",
+      "name": "AMY COUSINS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "149 VESTAL PARKWAY WEST, VESTAL, NY 13850",
+      "city": "VESTAL",
+      "state": "NY",
+      "zip": "13850",
+      "phone": "607-785-4171",
+      "locations": [
+        {
+          "address": "149 VESTAL PARKWAY WEST, VESTAL, NY 13850",
+          "city": "VESTAL",
+          "state": "NY",
+          "zip": "13850",
+          "phone": "607-785-4171"
+        }
+      ],
+      "zips": [
+        "13850"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1003311242",
@@ -20706,6 +24217,92 @@
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1164484523",
+      "npi": "1164484523",
+      "name": "ANGELICA HERNANDEZ, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "320 MONTAUK HWY, WEST ISLIP, NY 11795",
+      "city": "WEST ISLIP",
+      "state": "NY",
+      "zip": "11795",
+      "phone": "631-587-2500",
+      "locations": [
+        {
+          "address": "320 MONTAUK HWY, WEST ISLIP, NY 11795",
+          "city": "WEST ISLIP",
+          "state": "NY",
+          "zip": "11795",
+          "phone": "631-587-2500"
+        }
+      ],
+      "zips": [
+        "11795"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1578839676",
+      "npi": "1578839676",
+      "name": "ANN TRAN",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "27 BARKER AVE APT 404, WHITE PLAINS, NY 10601",
+      "city": "WHITE PLAINS",
+      "state": "NY",
+      "zip": "10601",
+      "phone": "917-929-1468",
+      "locations": [
+        {
+          "address": "27 BARKER AVE APT 404, WHITE PLAINS, NY 10601",
+          "city": "WHITE PLAINS",
+          "state": "NY",
+          "zip": "10601",
+          "phone": "917-929-1468"
+        }
+      ],
+      "zips": [
+        "10601"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1578561635",
