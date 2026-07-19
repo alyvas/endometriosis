@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 768,
+  "count": 823,
   "providers": [
     {
       "id": "1558866061",
@@ -3843,6 +3843,65 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1306839840",
+      "npi": "1306839840",
+      "name": "ELLEN CLAXTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "340 S WILLARD ST STE 101, COTTONWOOD, AZ 86326",
+      "city": "COTTONWOOD",
+      "state": "AZ",
+      "zip": "86326",
+      "phone": "928-634-2015",
+      "locations": [
+        {
+          "address": "340 S WILLARD ST STE 101, COTTONWOOD, AZ 86326",
+          "city": "COTTONWOOD",
+          "state": "AZ",
+          "zip": "86326",
+          "phone": "928-634-2015"
+        },
+        {
+          "address": "2920 N 4TH ST, FLAGSTAFF, AZ 86004",
+          "city": "FLAGSTAFF",
+          "state": "AZ",
+          "zip": "86004",
+          "phone": "928-213-6100"
+        },
+        {
+          "address": "1818 COLE ST, ENUMCLAW, WA 98022",
+          "city": "ENUMCLAW",
+          "state": "WA",
+          "zip": "98022",
+          "phone": "360-802-5760"
+        }
+      ],
+      "zips": [
+        "86326",
+        "86004",
+        "98022"
+      ],
+      "states": [
+        "AZ",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -8090,6 +8149,57 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1861456139",
+      "npi": "1861456139",
+      "name": "LEASA LOWY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1300 UNIVERSITY DR STE 8, MENLO PARK, CA 94025",
+      "city": "MENLO PARK",
+      "state": "CA",
+      "zip": "94025",
+      "phone": "888-731-8991",
+      "locations": [
+        {
+          "address": "1300 UNIVERSITY DR STE 8, MENLO PARK, CA 94025",
+          "city": "MENLO PARK",
+          "state": "CA",
+          "zip": "94025",
+          "phone": "888-731-8991"
+        },
+        {
+          "address": "4545 CORDATA PKWY, BELLINGHAM, WA 98226",
+          "city": "BELLINGHAM",
+          "state": "WA",
+          "zip": "98226",
+          "phone": "360-738-2200"
+        }
+      ],
+      "zips": [
+        "94025",
+        "98226"
+      ],
+      "states": [
+        "CA",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1457577801",
       "npi": "1457577801",
       "name": "ANNA ANDERSON, MD",
@@ -8469,6 +8579,59 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1881936862",
+      "npi": "1881936862",
+      "name": "OLIVIA CHANG, M.D., M.P.H.",
+      "credential": "M.D., M.P.H.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "101 THE CITY DR S, ORANGE, CA 92868",
+      "city": "ORANGE",
+      "state": "CA",
+      "zip": "92868",
+      "phone": "714-880-7812",
+      "locations": [
+        {
+          "address": "101 THE CITY DR S, ORANGE, CA 92868",
+          "city": "ORANGE",
+          "state": "CA",
+          "zip": "92868",
+          "phone": "714-880-7812"
+        },
+        {
+          "address": "1959 NE PACIFIC ST, SEATTLE, WA 98195",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98195",
+          "phone": "206-520-5000"
+        }
+      ],
+      "zips": [
+        "92868",
+        "98195"
+      ],
+      "states": [
+        "CA",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -10031,6 +10194,57 @@
       "states": [
         "CA",
         "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1750458873",
+      "npi": "1750458873",
+      "name": "FREDERICA LOFQUIST, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "3838 CALIFORNIA ST, SAN FRANCISCO, CA 94118",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94118",
+      "phone": "415-379-9600",
+      "locations": [
+        {
+          "address": "3838 CALIFORNIA ST, SAN FRANCISCO, CA 94118",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94118",
+          "phone": "415-379-9600"
+        },
+        {
+          "address": "834 SHERIDAN ST, PORT TOWNSEND, WA 98368",
+          "city": "PORT TOWNSEND",
+          "state": "WA",
+          "zip": "98368",
+          "phone": "360-344-0403"
+        }
+      ],
+      "zips": [
+        "94118",
+        "98368"
+      ],
+      "states": [
+        "CA",
+        "WA"
       ],
       "insurance": [],
       "specialty": "obgyn",
@@ -20638,6 +20852,48 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1235285842",
+      "npi": "1235285842",
+      "name": "SARA MAZZONI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4701 SANGAMORE RD STE N100, BETHESDA, MD 20816",
+      "city": "BETHESDA",
+      "state": "MD",
+      "zip": "20816",
+      "phone": "914-919-9200",
+      "locations": [
+        {
+          "address": "4701 SANGAMORE RD STE N100, BETHESDA, MD 20816",
+          "city": "BETHESDA",
+          "state": "MD",
+          "zip": "20816",
+          "phone": "914-919-9200"
+        }
+      ],
+      "zips": [
+        "20816"
+      ],
+      "states": [
+        "MD"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1801987649",
       "npi": "1801987649",
       "name": "JAMES ROBINSON, MD",
@@ -22609,6 +22865,57 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1902852536",
+      "npi": "1902852536",
+      "name": "KATHRYN PONTO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1500 CANNON ST, HELENA, MT 59601",
+      "city": "HELENA",
+      "state": "MT",
+      "zip": "59601",
+      "phone": "406-422-1236",
+      "locations": [
+        {
+          "address": "1500 CANNON ST, HELENA, MT 59601",
+          "city": "HELENA",
+          "state": "MT",
+          "zip": "59601",
+          "phone": "406-422-1236"
+        },
+        {
+          "address": "13030 121ST WAY NE, KIRKLAND, WA 98034",
+          "city": "KIRKLAND",
+          "state": "WA",
+          "zip": "98034",
+          "phone": "425-821-2020"
+        }
+      ],
+      "zips": [
+        "59601",
+        "98034"
+      ],
+      "states": [
+        "MT",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1467689752",
@@ -37322,6 +37629,126 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1134578594",
+      "npi": "1134578594",
+      "name": "FEI CAI",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "3181 SW SAM JACKSON PARK RD, PORTLAND, OR 97239",
+      "city": "PORTLAND",
+      "state": "OR",
+      "zip": "97239",
+      "phone": "503-418-4500",
+      "locations": [
+        {
+          "address": "3181 SW SAM JACKSON PARK RD, PORTLAND, OR 97239",
+          "city": "PORTLAND",
+          "state": "OR",
+          "zip": "97239",
+          "phone": "503-418-4500"
+        },
+        {
+          "address": "101 DUDLEY ST, PROVIDENCE, RI 02905",
+          "city": "PROVIDENCE",
+          "state": "RI",
+          "zip": "02905",
+          "phone": "401-274-1100"
+        },
+        {
+          "address": "3400 SPRUCE ST FL 2, PHILADELPHIA, PA 19104",
+          "city": "PHILADELPHIA",
+          "state": "PA",
+          "zip": "19104",
+          "phone": "215-313-0656"
+        },
+        {
+          "address": "505 NE 87TH AVE, VANCOUVER, WA 98664",
+          "city": "VANCOUVER",
+          "state": "WA",
+          "zip": "98664",
+          "phone": "360-514-1060"
+        }
+      ],
+      "zips": [
+        "97239",
+        "02905",
+        "19104",
+        "98664"
+      ],
+      "states": [
+        "OR",
+        "RI",
+        "PA",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1033113055",
+      "npi": "1033113055",
+      "name": "JONATHAN PUGMIRE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "633 JASON ST NE, SALEM, OR 97301",
+      "city": "SALEM",
+      "state": "OR",
+      "zip": "97301",
+      "phone": "503-581-8636",
+      "locations": [
+        {
+          "address": "633 JASON ST NE, SALEM, OR 97301",
+          "city": "SALEM",
+          "state": "OR",
+          "zip": "97301",
+          "phone": "503-581-8636"
+        },
+        {
+          "address": "505 NE 87TH AVE STE 160, VANCOUVER, WA 98664",
+          "city": "VANCOUVER",
+          "state": "WA",
+          "zip": "98664",
+          "phone": "360-514-1060"
+        }
+      ],
+      "zips": [
+        "97301",
+        "98664"
+      ],
+      "states": [
+        "OR",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1386141943",
       "npi": "1386141943",
       "name": "WILLIAM NOLAN",
@@ -38286,6 +38713,64 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1558524140",
+      "npi": "1558524140",
+      "name": "CRYSTAL HOULTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "171 ASHLEY AVE, CHARLESTON, SC 29425",
+      "city": "CHARLESTON",
+      "state": "SC",
+      "zip": "29425",
+      "phone": "843-792-1414",
+      "locations": [
+        {
+          "address": "171 ASHLEY AVE, CHARLESTON, SC 29425",
+          "city": "CHARLESTON",
+          "state": "SC",
+          "zip": "29425",
+          "phone": "843-792-1414"
+        },
+        {
+          "address": "1229 MADISON ST, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-386-9500"
+        },
+        {
+          "address": "1124 COLUMBIA ST STE 600, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-386-3660"
+        }
+      ],
+      "zips": [
+        "29425",
+        "98104"
+      ],
+      "states": [
+        "SC",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1013442458",
       "npi": "1013442458",
       "name": "LAURA KENT, M.D.",
@@ -38571,6 +39056,66 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1861663056",
+      "npi": "1861663056",
+      "name": "RYAN HEITMANN, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "3601 THE VANDERBILT CLINIC, NASHVILLE, TN 37232",
+      "city": "NASHVILLE",
+      "state": "TN",
+      "zip": "37232",
+      "phone": "615-322-5000",
+      "locations": [
+        {
+          "address": "3601 THE VANDERBILT CLINIC, NASHVILLE, TN 37232",
+          "city": "NASHVILLE",
+          "state": "TN",
+          "zip": "37232",
+          "phone": "615-322-5000"
+        },
+        {
+          "address": "BLDG 9040, FITZSIMMONS DRIVE, TACOMA, WA 98431",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98431",
+          "phone": "253-968-3574"
+        },
+        {
+          "address": "1322 PINEVIEW DR, MORGANTOWN, WV 26505",
+          "city": "MORGANTOWN",
+          "state": "WV",
+          "zip": "26505",
+          "phone": "304-598-3100"
+        }
+      ],
+      "zips": [
+        "37232",
+        "98431",
+        "26505"
+      ],
+      "states": [
+        "TN",
+        "WA",
+        "WV"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -39610,6 +40155,74 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1548898877",
+      "npi": "1548898877",
+      "name": "MONICA SOSA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "5121 S COTTONWOOD ST STE 130, MURRAY, UT 84107",
+      "city": "MURRAY",
+      "state": "UT",
+      "zip": "84107",
+      "phone": "801-507-7400",
+      "locations": [
+        {
+          "address": "5121 S COTTONWOOD ST STE 130, MURRAY, UT 84107",
+          "city": "MURRAY",
+          "state": "UT",
+          "zip": "84107",
+          "phone": "801-507-7400"
+        },
+        {
+          "address": "3500 GASTON AVE, DALLAS, TX 75246",
+          "city": "DALLAS",
+          "state": "TX",
+          "zip": "75246",
+          "phone": "214-820-6727"
+        },
+        {
+          "address": "1959 NE PACIFIC ST, SEATTLE, WA 98195",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98195",
+          "phone": "206-598-5500"
+        },
+        {
+          "address": "30 N MARIO CAPECCHI DR 5S152, SALT LAKE CITY, UT 84112",
+          "city": "SALT LAKE CITY",
+          "state": "UT",
+          "zip": "84112",
+          "phone": "801-581-2121"
+        }
+      ],
+      "zips": [
+        "84107",
+        "75246",
+        "98195",
+        "84112"
+      ],
+      "states": [
+        "UT",
+        "TX",
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1265967442",
       "npi": "1265967442",
       "name": "ADEBAYO ADESOMO, MD",
@@ -39972,6 +40585,804 @@
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1538159587",
+      "npi": "1538159587",
+      "name": "SANDIA BREKKE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "828 HEALTHY WAY STE 330, VIRGINIA BEACH, VA 23462",
+      "city": "VIRGINIA BEACH",
+      "state": "VA",
+      "zip": "23462",
+      "phone": "206-895-4249",
+      "locations": [
+        {
+          "address": "828 HEALTHY WAY STE 330, VIRGINIA BEACH, VA 23462",
+          "city": "VIRGINIA BEACH",
+          "state": "VA",
+          "zip": "23462",
+          "phone": "206-895-4249"
+        }
+      ],
+      "zips": [
+        "23462"
+      ],
+      "states": [
+        "VA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1962408039",
+      "npi": "1962408039",
+      "name": "BRENDA SMITH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "500 BIRCHWOOD AVE, BELLINGHAM, WA 98225",
+      "city": "BELLINGHAM",
+      "state": "WA",
+      "zip": "98225",
+      "phone": "360-738-7030",
+      "locations": [
+        {
+          "address": "500 BIRCHWOOD AVE, BELLINGHAM, WA 98225",
+          "city": "BELLINGHAM",
+          "state": "WA",
+          "zip": "98225",
+          "phone": "360-738-7030"
+        }
+      ],
+      "zips": [
+        "98225"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1801871108",
+      "npi": "1801871108",
+      "name": "CHERYL KELLERT, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4545 CORDATA PKWY, BELLINGHAM, WA 98226",
+      "city": "BELLINGHAM",
+      "state": "WA",
+      "zip": "98226",
+      "phone": "360-738-2200",
+      "locations": [
+        {
+          "address": "4545 CORDATA PKWY, BELLINGHAM, WA 98226",
+          "city": "BELLINGHAM",
+          "state": "WA",
+          "zip": "98226",
+          "phone": "360-738-2200"
+        }
+      ],
+      "zips": [
+        "98226"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1124082037",
+      "npi": "1124082037",
+      "name": "DOUGLAS MADSEN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4545 CORDATA PKWY, BELLINGHAM, WA 98226",
+      "city": "BELLINGHAM",
+      "state": "WA",
+      "zip": "98226",
+      "phone": "360-738-2200",
+      "locations": [
+        {
+          "address": "4545 CORDATA PKWY, BELLINGHAM, WA 98226",
+          "city": "BELLINGHAM",
+          "state": "WA",
+          "zip": "98226",
+          "phone": "360-738-2200"
+        }
+      ],
+      "zips": [
+        "98226"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1558625897",
+      "npi": "1558625897",
+      "name": "DUONG THAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1000 S SCHEUBER RD, CENTRALIA, WA 98531",
+      "city": "CENTRALIA",
+      "state": "WA",
+      "zip": "98531",
+      "phone": "360-330-8950",
+      "locations": [
+        {
+          "address": "1000 S SCHEUBER RD, CENTRALIA, WA 98531",
+          "city": "CENTRALIA",
+          "state": "WA",
+          "zip": "98531",
+          "phone": "360-330-8950"
+        },
+        {
+          "address": "675 N 5TH ST STE 200, LEBANON, OR 97355",
+          "city": "LEBANON",
+          "state": "OR",
+          "zip": "97355",
+          "phone": "541-451-6282"
+        }
+      ],
+      "zips": [
+        "98531",
+        "97355"
+      ],
+      "states": [
+        "WA",
+        "OR"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1376866590",
+      "npi": "1376866590",
+      "name": "DONALD NORMAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1119 HIGHLAND AVE, CLARKSTON, WA 99403",
+      "city": "CLARKSTON",
+      "state": "WA",
+      "zip": "99403",
+      "phone": "509-254-2722",
+      "locations": [
+        {
+          "address": "1119 HIGHLAND AVE, CLARKSTON, WA 99403",
+          "city": "CLARKSTON",
+          "state": "WA",
+          "zip": "99403",
+          "phone": "509-254-2722"
+        }
+      ],
+      "zips": [
+        "99403"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669575163",
+      "npi": "1669575163",
+      "name": "DWIGHT POEHLMANN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "34503 9TH AVE S, FEDERAL WAY, WA 98003",
+      "city": "FEDERAL WAY",
+      "state": "WA",
+      "zip": "98003",
+      "phone": "253-838-3695",
+      "locations": [
+        {
+          "address": "34503 9TH AVE S, FEDERAL WAY, WA 98003",
+          "city": "FEDERAL WAY",
+          "state": "WA",
+          "zip": "98003",
+          "phone": "253-838-3695"
+        }
+      ],
+      "zips": [
+        "98003"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1154412146",
+      "npi": "1154412146",
+      "name": "ESTELLE YAMAKI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2319 SW 320TH ST, FEDERAL WAY, WA 98023",
+      "city": "FEDERAL WAY",
+      "state": "WA",
+      "zip": "98023",
+      "phone": "253-838-8733",
+      "locations": [
+        {
+          "address": "2319 SW 320TH ST, FEDERAL WAY, WA 98023",
+          "city": "FEDERAL WAY",
+          "state": "WA",
+          "zip": "98023",
+          "phone": "253-838-8733"
+        }
+      ],
+      "zips": [
+        "98023"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1467544460",
+      "npi": "1467544460",
+      "name": "CYNTHIA MOSBRUCKER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "11505 BURNHAM DRIVE, GIG HARBOR, WA 98332",
+      "city": "GIG HARBOR",
+      "state": "WA",
+      "zip": "98332",
+      "phone": "253-313-5997",
+      "locations": [
+        {
+          "address": "11505 BURNHAM DRIVE, GIG HARBOR, WA 98332",
+          "city": "GIG HARBOR",
+          "state": "WA",
+          "zip": "98332",
+          "phone": "253-313-5997"
+        }
+      ],
+      "zips": [
+        "98332"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1154438463",
+      "npi": "1154438463",
+      "name": "CHARLES HEFFRON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "12303 NE 130TH LN, KIRKLAND, WA 98034",
+      "city": "KIRKLAND",
+      "state": "WA",
+      "zip": "98034",
+      "phone": "425-899-6400",
+      "locations": [
+        {
+          "address": "12303 NE 130TH LN, KIRKLAND, WA 98034",
+          "city": "KIRKLAND",
+          "state": "WA",
+          "zip": "98034",
+          "phone": "425-899-6400"
+        }
+      ],
+      "zips": [
+        "98034"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669584199",
+      "npi": "1669584199",
+      "name": "GEORGE MCCLURE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "11410 MADERA CIR SW, LAKEWOOD, WA 98499",
+      "city": "LAKEWOOD",
+      "state": "WA",
+      "zip": "98499",
+      "phone": "253-820-7212",
+      "locations": [
+        {
+          "address": "11410 MADERA CIR SW, LAKEWOOD, WA 98499",
+          "city": "LAKEWOOD",
+          "state": "WA",
+          "zip": "98499",
+          "phone": "253-820-7212"
+        },
+        {
+          "address": "9040 JACKSON AVE, TACOMA, WA 98431",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98431",
+          "phone": "253-968-1110"
+        },
+        {
+          "address": "3425 ENSIGN RD NE STE 220, OLYMPIA, WA 98506",
+          "city": "OLYMPIA",
+          "state": "WA",
+          "zip": "98506",
+          "phone": "360-493-4015"
+        }
+      ],
+      "zips": [
+        "98499",
+        "98431",
+        "98506"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1861484396",
+      "npi": "1861484396",
+      "name": "AUGUST KING, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "605 S COOLIDGE ST, MOSES LAKE, WA 98837",
+      "city": "MOSES LAKE",
+      "state": "WA",
+      "zip": "98837",
+      "phone": "509-765-0674",
+      "locations": [
+        {
+          "address": "605 S COOLIDGE ST, MOSES LAKE, WA 98837",
+          "city": "MOSES LAKE",
+          "state": "WA",
+          "zip": "98837",
+          "phone": "509-765-0674"
+        }
+      ],
+      "zips": [
+        "98837"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1083811186",
+      "npi": "1083811186",
+      "name": "ANNA PILZEK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1400 E KINCAID ST, MOUNT VERNON, WA 98274",
+      "city": "MOUNT VERNON",
+      "state": "WA",
+      "zip": "98274",
+      "phone": "360-428-6471",
+      "locations": [
+        {
+          "address": "1400 E KINCAID ST, MOUNT VERNON, WA 98274",
+          "city": "MOUNT VERNON",
+          "state": "WA",
+          "zip": "98274",
+          "phone": "360-428-6471"
+        }
+      ],
+      "zips": [
+        "98274"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1679548341",
+      "npi": "1679548341",
+      "name": "AMY O'BOYLE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "149 LILLY RD NE, OLYMPIA, WA 98506",
+      "city": "OLYMPIA",
+      "state": "WA",
+      "zip": "98506",
+      "phone": "360-486-6772",
+      "locations": [
+        {
+          "address": "149 LILLY RD NE, OLYMPIA, WA 98506",
+          "city": "OLYMPIA",
+          "state": "WA",
+          "zip": "98506",
+          "phone": "360-486-6772"
+        },
+        {
+          "address": "3425 ENSIGN RD NE STE 220, OLYMPIA, WA 98506",
+          "city": "OLYMPIA",
+          "state": "WA",
+          "zip": "98506",
+          "phone": "360-493-4015"
+        }
+      ],
+      "zips": [
+        "98506"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1275538563",
+      "npi": "1275538563",
+      "name": "EDWARD TEMPLE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "5908 BEDFORD ST, PASCO, WA 99301",
+      "city": "PASCO",
+      "state": "WA",
+      "zip": "99301",
+      "phone": "509-547-4724",
+      "locations": [
+        {
+          "address": "5908 BEDFORD ST, PASCO, WA 99301",
+          "city": "PASCO",
+          "state": "WA",
+          "zip": "99301",
+          "phone": "509-547-4724"
+        }
+      ],
+      "zips": [
+        "99301"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1871737130",
+      "npi": "1871737130",
+      "name": "ELMA DELEON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "7425 WRIGLEY DR, PASCO, WA 99301",
+      "city": "PASCO",
+      "state": "WA",
+      "zip": "99301",
+      "phone": "509-545-6220",
+      "locations": [
+        {
+          "address": "7425 WRIGLEY DR, PASCO, WA 99301",
+          "city": "PASCO",
+          "state": "WA",
+          "zip": "99301",
+          "phone": "509-545-6220"
+        }
+      ],
+      "zips": [
+        "99301"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1568478337",
+      "npi": "1568478337",
+      "name": "BARRY STEWART, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "14410 SE PETROVITSKY RD, RENTON, WA 98058",
+      "city": "RENTON",
+      "state": "WA",
+      "zip": "98058",
+      "phone": "425-656-4242",
+      "locations": [
+        {
+          "address": "14410 SE PETROVITSKY RD, RENTON, WA 98058",
+          "city": "RENTON",
+          "state": "WA",
+          "zip": "98058",
+          "phone": "425-656-4242"
+        }
+      ],
+      "zips": [
+        "98058"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1902895816",
+      "npi": "1902895816",
+      "name": "CYNTHIA LEWIS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "4033 TALBOT RD S, RENTON, WA 98055",
+      "city": "RENTON",
+      "state": "WA",
+      "zip": "98055",
+      "phone": "425-656-4110",
+      "locations": [
+        {
+          "address": "4033 TALBOT RD S, RENTON, WA 98055",
+          "city": "RENTON",
+          "state": "WA",
+          "zip": "98055",
+          "phone": "425-656-4110"
+        }
+      ],
+      "zips": [
+        "98055"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1346745957",
@@ -40357,6 +41768,759 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1174783427",
+      "npi": "1174783427",
+      "name": "AEUMURO LAKE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "801 BROADWAY STE 707, SEATTLE, WA 98122",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98122",
+      "phone": "206-386-3605",
+      "locations": [
+        {
+          "address": "801 BROADWAY STE 707, SEATTLE, WA 98122",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98122",
+          "phone": "206-386-3605"
+        }
+      ],
+      "zips": [
+        "98122"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1598853285",
+      "npi": "1598853285",
+      "name": "ALAN ROTHBLATT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1100 9TH AVE, SEATTLE, WA 98101",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98101",
+      "phone": "206-223-6600",
+      "locations": [
+        {
+          "address": "1100 9TH AVE, SEATTLE, WA 98101",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98101",
+          "phone": "206-223-6600"
+        }
+      ],
+      "zips": [
+        "98101"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295784569",
+      "npi": "1295784569",
+      "name": "ALLEN SOUTH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1229 MADISON ST, SEATTLE, WA 98104",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98104",
+      "phone": "206-709-8600",
+      "locations": [
+        {
+          "address": "1229 MADISON ST, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-709-8600"
+        }
+      ],
+      "zips": [
+        "98104"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1508814104",
+      "npi": "1508814104",
+      "name": "AMIE HOLLARD, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1959 NE PACIFIC ST, SEATTLE, WA 98195",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98195",
+      "phone": "206-520-5000",
+      "locations": [
+        {
+          "address": "1959 NE PACIFIC ST, SEATTLE, WA 98195",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98195",
+          "phone": "206-520-5000"
+        }
+      ],
+      "zips": [
+        "98195"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1861464950",
+      "npi": "1861464950",
+      "name": "ANNA DANIEL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1101 MADISON ST, SEATTLE, WA 98104",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98104",
+      "phone": "206-682-5800",
+      "locations": [
+        {
+          "address": "1101 MADISON ST, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-682-5800"
+        }
+      ],
+      "zips": [
+        "98104"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1831394568",
+      "npi": "1831394568",
+      "name": "ANNA KIRBY, M.D",
+      "credential": "M.D",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1959 NE PACIFIC ST, SEATTLE, WA 98195",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98195",
+      "phone": "206-598-4294",
+      "locations": [
+        {
+          "address": "1959 NE PACIFIC ST, SEATTLE, WA 98195",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98195",
+          "phone": "206-598-4294"
+        }
+      ],
+      "zips": [
+        "98195"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1194091074",
+      "npi": "1194091074",
+      "name": "BIRTE WOLFF, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "600 BROADWAY, SEATTLE, WA 98122",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98122",
+      "phone": "206-215-9071",
+      "locations": [
+        {
+          "address": "600 BROADWAY, SEATTLE, WA 98122",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98122",
+          "phone": "206-215-9071"
+        }
+      ],
+      "zips": [
+        "98122"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1477705168",
+      "npi": "1477705168",
+      "name": "BLAIR WASHINGTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1550 N 115TH ST, SEATTLE, WA 98133",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98133",
+      "phone": "206-520-5000",
+      "locations": [
+        {
+          "address": "1550 N 115TH ST, SEATTLE, WA 98133",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98133",
+          "phone": "206-520-5000"
+        }
+      ],
+      "zips": [
+        "98133"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1083860753",
+      "npi": "1083860753",
+      "name": "BROOKE WINNER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "6204 8TH AVE NW UNIT A, SEATTLE, WA 98107",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98107",
+      "phone": "206-455-4491",
+      "locations": [
+        {
+          "address": "6204 8TH AVE NW UNIT A, SEATTLE, WA 98107",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98107",
+          "phone": "206-455-4491"
+        }
+      ],
+      "zips": [
+        "98107"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": true,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.fullspectrumgyn.com/dr-brooke-winner",
+      "endo_quote": "including laparoscopic excision of endometriosis, laparoscopic myomectomy, and laparoscopic hysterectomy",
+      "endo_confidence": 0.98,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1689685406",
+      "npi": "1689685406",
+      "name": "CAROLYN MARTIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1101 MADISON ST STE 950, SEATTLE, WA 98104",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98104",
+      "phone": "206-682-5800",
+      "locations": [
+        {
+          "address": "1101 MADISON ST STE 950, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-682-5800"
+        }
+      ],
+      "zips": [
+        "98104"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669450342",
+      "npi": "1669450342",
+      "name": "CHAUSU OU, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "10330 MERIDIAN AVE N, SEATTLE, WA 98133",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98133",
+      "phone": "206-368-6175",
+      "locations": [
+        {
+          "address": "10330 MERIDIAN AVE N, SEATTLE, WA 98133",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98133",
+          "phone": "206-368-6175"
+        }
+      ],
+      "zips": [
+        "98133"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1982947149",
+      "npi": "1982947149",
+      "name": "DEIRDRE KNOBELOCH, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1560 N 115TH ST STE 101, SEATTLE, WA 98133",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98133",
+      "phone": "206-668-6806",
+      "locations": [
+        {
+          "address": "1560 N 115TH ST STE 101, SEATTLE, WA 98133",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98133",
+          "phone": "206-668-6806"
+        },
+        {
+          "address": "10143 PERRIN RD, MASCOUTAH, IL 62258",
+          "city": "MASCOUTAH",
+          "state": "IL",
+          "zip": "62258",
+          "phone": "618-972-3045"
+        }
+      ],
+      "zips": [
+        "98133",
+        "62258"
+      ],
+      "states": [
+        "WA",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1114016177",
+      "npi": "1114016177",
+      "name": "ELIZABETH STRICKLAND, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1100 9TH AVE, SEATTLE, WA 98101",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98101",
+      "phone": "206-223-6600",
+      "locations": [
+        {
+          "address": "1100 9TH AVE, SEATTLE, WA 98101",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98101",
+          "phone": "206-223-6600"
+        }
+      ],
+      "zips": [
+        "98101"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1659549236",
+      "npi": "1659549236",
+      "name": "EVE BERNSTEIN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1550 N 115TH ST, SEATTLE, WA 98133",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98133",
+      "phone": "206-520-5000",
+      "locations": [
+        {
+          "address": "1550 N 115TH ST, SEATTLE, WA 98133",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98133",
+          "phone": "206-520-5000"
+        }
+      ],
+      "zips": [
+        "98133"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1255419610",
+      "npi": "1255419610",
+      "name": "GRETCHEN LENTZ",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "UNIVERSITY OF WASHINGTON MEDICAL CTR, SEATTLE, WA 98195",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98195",
+      "phone": "206-598-4294",
+      "locations": [
+        {
+          "address": "UNIVERSITY OF WASHINGTON MEDICAL CTR, SEATTLE, WA 98195",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98195",
+          "phone": "206-598-4294"
+        }
+      ],
+      "zips": [
+        "98195"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1902122385",
+      "npi": "1902122385",
+      "name": "HANH COTTRELL",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1101 MADISON ST STE 1050, SEATTLE, WA 98104",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98104",
+      "phone": "206-515-0000",
+      "locations": [
+        {
+          "address": "1101 MADISON ST STE 1050, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-515-0000"
+        },
+        {
+          "address": "41000 WOODWARD AVE STE 100, BLOOMFIELD HILLS, MI 48304",
+          "city": "BLOOMFIELD HILLS",
+          "state": "MI",
+          "zip": "48304",
+          "phone": "248-593-6990"
+        },
+        {
+          "address": "1500 E MEDICAL CENTER DR, ANN ARBOR, MI 48109",
+          "city": "ANN ARBOR",
+          "state": "MI",
+          "zip": "48109",
+          "phone": "734-936-4000"
+        }
+      ],
+      "zips": [
+        "98104",
+        "48304",
+        "48109"
+      ],
+      "states": [
+        "WA",
+        "MI"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1205041225",
+      "npi": "1205041225",
+      "name": "ASHA KAMNANI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1800 NW MYHRE RD, SILVERDALE, WA 98383",
+      "city": "SILVERDALE",
+      "state": "WA",
+      "zip": "98383",
+      "phone": "360-337-8800",
+      "locations": [
+        {
+          "address": "1800 NW MYHRE RD, SILVERDALE, WA 98383",
+          "city": "SILVERDALE",
+          "state": "WA",
+          "zip": "98383",
+          "phone": "360-337-8800"
+        }
+      ],
+      "zips": [
+        "98383"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1609413459",
       "npi": "1609413459",
       "name": "FLEUR MAK, MD",
@@ -40410,6 +42574,408 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1629500483",
+      "npi": "1629500483",
+      "name": "ANGIE HAMOUIE, MD, MPH",
+      "credential": "MD, MPH",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "311 S L ST, TACOMA, WA 98405",
+      "city": "TACOMA",
+      "state": "WA",
+      "zip": "98405",
+      "phone": "253-403-7350",
+      "locations": [
+        {
+          "address": "311 S L ST, TACOMA, WA 98405",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98405",
+          "phone": "253-403-7350"
+        }
+      ],
+      "zips": [
+        "98405"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.multicare.org/provider/angie-hamouie/",
+      "endo_quote": "The conditions Dr. Hamouie treats include: Congenital anomalies of the female genital tract Sexual development disorders Endometriosis Chronic pelvic pain",
+      "endo_confidence": 0.85,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1437111747",
+      "npi": "1437111747",
+      "name": "ARTHUR MASLOW, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1608 S J ST FL 1, TACOMA, WA 98405",
+      "city": "TACOMA",
+      "state": "WA",
+      "zip": "98405",
+      "phone": "253-274-7501",
+      "locations": [
+        {
+          "address": "1608 S J ST FL 1, TACOMA, WA 98405",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98405",
+          "phone": "253-274-7501"
+        }
+      ],
+      "zips": [
+        "98405"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1053367144",
+      "npi": "1053367144",
+      "name": "CARRIE WONG, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2202 SOUTH CEDAR ST #300/#200, TACOMA, WA 98405",
+      "city": "TACOMA",
+      "state": "WA",
+      "zip": "98405",
+      "phone": "253-301-5280",
+      "locations": [
+        {
+          "address": "2202 SOUTH CEDAR ST #300/#200, TACOMA, WA 98405",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98405",
+          "phone": "253-301-5280"
+        }
+      ],
+      "zips": [
+        "98405"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1982134367",
+      "npi": "1982134367",
+      "name": "CHRISTOPHER HEUER, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "9040 JACKSON AVE, TACOMA, WA 98431",
+      "city": "TACOMA",
+      "state": "WA",
+      "zip": "98431",
+      "phone": "253-968-1406",
+      "locations": [
+        {
+          "address": "9040 JACKSON AVE, TACOMA, WA 98431",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98431",
+          "phone": "253-968-1406"
+        }
+      ],
+      "zips": [
+        "98431"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1659484103",
+      "npi": "1659484103",
+      "name": "DANIEL SZEKELY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "9040 JACKSON AVENUE, TACOMA, WA 98431",
+      "city": "TACOMA",
+      "state": "WA",
+      "zip": "98431",
+      "phone": "253-968-2885",
+      "locations": [
+        {
+          "address": "9040 JACKSON AVENUE, TACOMA, WA 98431",
+          "city": "TACOMA",
+          "state": "WA",
+          "zip": "98431",
+          "phone": "253-968-2885"
+        }
+      ],
+      "zips": [
+        "98431"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1447357587",
+      "npi": "1447357587",
+      "name": "BARBARA FORSYTHE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "406C SE 131ST AVE, VANCOUVER, WA 98683",
+      "city": "VANCOUVER",
+      "state": "WA",
+      "zip": "98683",
+      "phone": "360-892-4024",
+      "locations": [
+        {
+          "address": "406C SE 131ST AVE, VANCOUVER, WA 98683",
+          "city": "VANCOUVER",
+          "state": "WA",
+          "zip": "98683",
+          "phone": "360-892-4024"
+        }
+      ],
+      "zips": [
+        "98683"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1700866084",
+      "npi": "1700866084",
+      "name": "CYNTHIA MCNALLY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1306 MAIN ST, VANCOUVER, WA 98660",
+      "city": "VANCOUVER",
+      "state": "WA",
+      "zip": "98660",
+      "phone": "360-314-2384",
+      "locations": [
+        {
+          "address": "1306 MAIN ST, VANCOUVER, WA 98660",
+          "city": "VANCOUVER",
+          "state": "WA",
+          "zip": "98660",
+          "phone": "360-314-2384"
+        }
+      ],
+      "zips": [
+        "98660"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1386887313",
+      "npi": "1386887313",
+      "name": "BRIDGET KAMEN, M.D",
+      "credential": "M.D",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "820 N CHELAN AVE, WENATCHEE, WA 98801",
+      "city": "WENATCHEE",
+      "state": "WA",
+      "zip": "98801",
+      "phone": "509-663-8711",
+      "locations": [
+        {
+          "address": "820 N CHELAN AVE, WENATCHEE, WA 98801",
+          "city": "WENATCHEE",
+          "state": "WA",
+          "zip": "98801",
+          "phone": "509-663-8711"
+        }
+      ],
+      "zips": [
+        "98801"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1598956591",
+      "npi": "1598956591",
+      "name": "ALEXANDRIA HILL, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "5109 SUMMITVIEW AVE, YAKIMA, WA 98908",
+      "city": "YAKIMA",
+      "state": "WA",
+      "zip": "98908",
+      "phone": "509-907-6300",
+      "locations": [
+        {
+          "address": "5109 SUMMITVIEW AVE, YAKIMA, WA 98908",
+          "city": "YAKIMA",
+          "state": "WA",
+          "zip": "98908",
+          "phone": "509-907-6300"
+        },
+        {
+          "address": "1326 PINE ST, ABILENE, TX 79601",
+          "city": "ABILENE",
+          "state": "TX",
+          "zip": "79601",
+          "phone": "325-261-8883"
+        },
+        {
+          "address": "2401 S 31ST ST, TEMPLE, TX 76508",
+          "city": "TEMPLE",
+          "state": "TX",
+          "zip": "76508",
+          "phone": "254-724-2111"
+        }
+      ],
+      "zips": [
+        "98908",
+        "79601",
+        "76508"
+      ],
+      "states": [
+        "WA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1588051916",
