@@ -19,7 +19,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { normalizeNppes, ENDO_TAXONOMY_CODES, SPECIALTY, isPhysicianOrBlank } from './fetch-providers.mjs';
+import { normalizeNppes, ENDO_TAXONOMY_CODES, SPECIALTY, isMdOrDo } from './fetch-providers.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
@@ -50,7 +50,7 @@ for (const f of stateFiles) {
     const norm = normalizeNppes(rec);
     if (!norm.zip || !norm.state) continue;
     if (!ENDO_TAXONOMY_CODES.has(norm.taxonomyCode)) continue;
-    if (!isPhysicianOrBlank(norm.credential)) continue;
+    if (!isMdOrDo(norm.credential)) continue;
     if (have.has(norm.id) || seen.has(norm.id)) continue;
     seen.add(norm.id);
     candidates.push(norm);

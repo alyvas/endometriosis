@@ -52,8 +52,9 @@ Three-tier signal model, **free / public-domain / no-ToS sources only**:
 
 **NPPES base** (`fetch-providers.mjs`): pulls OB/GYN physicians from the public-domain
 NPPES NPI registry, keeps primary taxonomy `207V00000X` (OB/GYN) · `207VG0400X` (Gyn) ·
-`207VF0040X` (Urogyn/FPMRS) and MD/DO (or blank) credentials, drops Gyn-Onc / Repro-Endo /
-non-physicians. NPPES has **no endometriosis taxonomy and no websites** — it's only the
+`207VF0040X` (Urogyn/FPMRS) and **MD/DO credentials only** (owner directive 2026-07-19 — the
+strict `isMdOrDo` gate, period/space-insensitive so `M.D.`/`M. D.`/`MD, FACOG` pass; blanks and
+nurse/PA creds NP/CNM/PA-C/ARNP/DNP excluded), drops Gyn-Onc / Repro-Endo / non-physicians. NPPES has **no endometriosis taxonomy and no websites** — it's only the
 base; the endo signal comes from bio confirmation. NPPES `skip` caps at 1000 (~1200 records
 /query) → dense states are **sharded by ZIP3 postal prefix** (`postal_code=NNN*`), derived by
 inverting `zip-prefix-to-state.json`, recursively sub-sharding metros (100xx/900xx) by a 4th

@@ -95,6 +95,18 @@ export function isPhysicianOrBlank(cred) {
   return !t.some((x) => NON_PHYSICIAN_CREDS.has(x));
 }
 
+// STRICT MD/DO gate (owner directive 2026-07-19: accept ONLY MD or DO physicians;
+// blanks and nurse/PA credentials are dropped). Period/space/comma-insensitive so
+// "M.D.", "M. D.", "M D", "MD, FACOG", "M.D.,M.P.H." and "Medical Doctor" all pass;
+// "Doctor of Nursing Practice", ARNP/DNP/CNM/PA-C, MBBS, and blank do not.
+export function isMdOrDo(cred) {
+  const c = String(cred || '').toUpperCase().replace(/[^A-Z]/g, '');
+  if (!c) return false;
+  if (c === 'MEDICALDOCTOR') return true;
+  if (/^DOCTOROF/.test(c)) return false; // "Doctor of Nursing Practice" etc.
+  return /^(MD|DO)/.test(c);
+}
+
 // ---------- args ----------
 function parseArgs(argv) {
   const args = {};
@@ -416,7 +428,7 @@ async function main() {
     const norm = normalizeNppes(rec);
     if (!norm.zip || !norm.state) continue;
     if (!ENDO_TAXONOMY_CODES.has(norm.taxonomyCode)) { skippedTaxonomy++; continue; }
-    if (!isPhysicianOrBlank(norm.credential)) { skippedNonPhysician++; continue; }
+    if (!isMdOrDo(norm.credential)) { skippedNonPhysician++; continue; }
     seen.add(norm.id);
     const before = prev.get(norm.id);
     let status;
