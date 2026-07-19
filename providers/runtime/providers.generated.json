@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 528,
+  "count": 568,
   "providers": [
     {
       "id": "1558866061",
@@ -501,6 +501,132 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1215019815",
+      "npi": "1215019815",
+      "name": "JAMES BELYEU, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "644 2ND ST NE, ALABASTER, AL 35007",
+      "city": "ALABASTER",
+      "state": "AL",
+      "zip": "35007",
+      "phone": "205-664-0442",
+      "locations": [
+        {
+          "address": "644 2ND ST NE, ALABASTER, AL 35007",
+          "city": "ALABASTER",
+          "state": "AL",
+          "zip": "35007",
+          "phone": "205-664-0442"
+        }
+      ],
+      "zips": [
+        "35007"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1679545131",
+      "npi": "1679545131",
+      "name": "JAMES HAMILTON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "44 ALIANT PKWY, ALEXANDER CITY, AL 35010",
+      "city": "ALEXANDER CITY",
+      "state": "AL",
+      "zip": "35010",
+      "phone": "256-234-4131",
+      "locations": [
+        {
+          "address": "44 ALIANT PKWY, ALEXANDER CITY, AL 35010",
+          "city": "ALEXANDER CITY",
+          "state": "AL",
+          "zip": "35010",
+          "phone": "256-234-4131"
+        }
+      ],
+      "zips": [
+        "35010"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1821057845",
+      "npi": "1821057845",
+      "name": "KATHARINE COOPER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3368 HIGHWAY 280, ALEXANDER CITY, AL 35010",
+      "city": "ALEXANDER CITY",
+      "state": "AL",
+      "zip": "35010",
+      "phone": "256-234-2464",
+      "locations": [
+        {
+          "address": "3368 HIGHWAY 280, ALEXANDER CITY, AL 35010",
+          "city": "ALEXANDER CITY",
+          "state": "AL",
+          "zip": "35010",
+          "phone": "256-234-2464"
+        }
+      ],
+      "zips": [
+        "35010"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1063699965",
       "npi": "1063699965",
       "name": "ALBERT ST. JOHN, M.D.",
@@ -619,6 +745,90 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1205925096",
+      "npi": "1205925096",
+      "name": "ROBERT MARINO, MD, MHA",
+      "credential": "MD, MHA",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2375 CHAMPIONS BLVD, AUBURN, AL 36830",
+      "city": "AUBURN",
+      "state": "AL",
+      "zip": "36830",
+      "phone": "334-745-6447",
+      "locations": [
+        {
+          "address": "2375 CHAMPIONS BLVD, AUBURN, AL 36830",
+          "city": "AUBURN",
+          "state": "AL",
+          "zip": "36830",
+          "phone": "334-745-6447"
+        }
+      ],
+      "zips": [
+        "36830"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1851331490",
+      "npi": "1851331490",
+      "name": "ROBERT SMITH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2375 CHAMPIONS BLVD, AUBURN, AL 36830",
+      "city": "AUBURN",
+      "state": "AL",
+      "zip": "36830",
+      "phone": "334-745-6447",
+      "locations": [
+        {
+          "address": "2375 CHAMPIONS BLVD, AUBURN, AL 36830",
+          "city": "AUBURN",
+          "state": "AL",
+          "zip": "36830",
+          "phone": "334-745-6447"
+        }
+      ],
+      "zips": [
+        "36830"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1578586798",
       "npi": "1578586798",
       "name": "GEORGE FAHY, M.D.",
@@ -651,6 +861,56 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1588759633",
+      "npi": "1588759633",
+      "name": "KIMBERLY COX, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "975 9TH AVE SW STE 310, BESSEMER, AL 35022",
+      "city": "BESSEMER",
+      "state": "AL",
+      "zip": "35022",
+      "phone": "205-277-2358",
+      "locations": [
+        {
+          "address": "975 9TH AVE SW STE 310, BESSEMER, AL 35022",
+          "city": "BESSEMER",
+          "state": "AL",
+          "zip": "35022",
+          "phone": "205-277-2358"
+        },
+        {
+          "address": "2114 GAULT AVE N, FORT PAYNE, AL 35967",
+          "city": "FORT PAYNE",
+          "state": "AL",
+          "zip": "35967",
+          "phone": "256-845-4000"
+        }
+      ],
+      "zips": [
+        "35022",
+        "35967"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -1386,9 +1646,828 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1083649727",
+      "npi": "1083649727",
+      "name": "HOLLY RICHTER",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1717 6TH AVE S, BIRMINGHAM, AL 35233",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35233",
+      "phone": "800-822-8816",
+      "locations": [
+        {
+          "address": "1717 6TH AVE S, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "800-822-8816"
+        },
+        {
+          "address": "176 FACILITY BUILDING, BIRMINGHAM, AL 35249",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35249",
+          "phone": "205-996-3130"
+        }
+      ],
+      "zips": [
+        "35233",
+        "35249"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1588059257",
+      "npi": "1588059257",
+      "name": "JACLYN WALL, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "806 SAINT VINCENTS DR STE 500, BIRMINGHAM, AL 35205",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35205",
+      "phone": "205-930-1800",
+      "locations": [
+        {
+          "address": "806 SAINT VINCENTS DR STE 500, BIRMINGHAM, AL 35205",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35205",
+          "phone": "205-930-1800"
+        },
+        {
+          "address": "212 4TH AVE SE STE 200, CULLMAN, AL 35055",
+          "city": "CULLMAN",
+          "state": "AL",
+          "zip": "35055",
+          "phone": "205-930-1800"
+        },
+        {
+          "address": "1001 E LEIGH ST, RICHMOND, VA 23298",
+          "city": "RICHMOND",
+          "state": "VA",
+          "zip": "23298",
+          "phone": "804-828-9080"
+        },
+        {
+          "address": "1250 E MARSHALL ST, RICHMOND, VA 23298",
+          "city": "RICHMOND",
+          "state": "VA",
+          "zip": "23298",
+          "phone": "804-828-9080"
+        },
+        {
+          "address": "11958 W BROAD ST, HENRICO, VA 23233",
+          "city": "HENRICO",
+          "state": "VA",
+          "zip": "23233",
+          "phone": "804-364-1007"
+        },
+        {
+          "address": "9105 STONY POINT DR, RICHMOND, VA 23235",
+          "city": "RICHMOND",
+          "state": "VA",
+          "zip": "23235",
+          "phone": "804-828-4409"
+        },
+        {
+          "address": "3400 HAYDENPARK LN, RICHMOND, VA 23233",
+          "city": "RICHMOND",
+          "state": "VA",
+          "zip": "23233",
+          "phone": "804-364-3071"
+        }
+      ],
+      "zips": [
+        "35205",
+        "35055",
+        "23298",
+        "23233",
+        "23235"
+      ],
+      "states": [
+        "AL",
+        "VA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1003920430",
+      "npi": "1003920430",
+      "name": "JAMES DOLLAR, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "48 MEDICAL PARK DR E, BIRMINGHAM, AL 35235",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35235",
+      "phone": "205-838-3036",
+      "locations": [
+        {
+          "address": "48 MEDICAL PARK DR E, BIRMINGHAM, AL 35235",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35235",
+          "phone": "205-838-3036"
+        }
+      ],
+      "zips": [
+        "35235"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1427137959",
+      "npi": "1427137959",
+      "name": "JAMES UPCHURCH, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1310 ALFORD AVENUE, BIRMINGHAM, AL 35226",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35226",
+      "phone": "205-822-7306",
+      "locations": [
+        {
+          "address": "1310 ALFORD AVENUE, BIRMINGHAM, AL 35226",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35226",
+          "phone": "205-822-7306"
+        }
+      ],
+      "zips": [
+        "35226"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1881708287",
+      "npi": "1881708287",
+      "name": "JOHN DAVIDSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "48 MEDICAL PARK DR E, BIRMINGHAM, AL 35235",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35235",
+      "phone": "205-838-3036",
+      "locations": [
+        {
+          "address": "48 MEDICAL PARK DR E, BIRMINGHAM, AL 35235",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35235",
+          "phone": "205-838-3036"
+        }
+      ],
+      "zips": [
+        "35235"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1417511171",
+      "npi": "1417511171",
+      "name": "KATELYN DONALDSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2000 6TH AVE S, BIRMINGHAM, AL 35233",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35233",
+      "phone": "205-934-9999",
+      "locations": [
+        {
+          "address": "2000 6TH AVE S, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "205-934-9999"
+        },
+        {
+          "address": "171 ASHLEY AVE, CHARLESTON, SC 29425",
+          "city": "CHARLESTON",
+          "state": "SC",
+          "zip": "29425",
+          "phone": "843-792-2300"
+        },
+        {
+          "address": "135 CANNON ST FL 2, CHARLESTON, SC 29425",
+          "city": "CHARLESTON",
+          "state": "SC",
+          "zip": "29425",
+          "phone": "843-792-5300"
+        }
+      ],
+      "zips": [
+        "35233",
+        "29425"
+      ],
+      "states": [
+        "AL",
+        "SC"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1174580062",
+      "npi": "1174580062",
+      "name": "LEWIS FOWLKES, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "800 SAINT VINCENTS DR, BIRMINGHAM, AL 35205",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35205",
+      "phone": "205-933-8334",
+      "locations": [
+        {
+          "address": "800 SAINT VINCENTS DR, BIRMINGHAM, AL 35205",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35205",
+          "phone": "205-933-8334"
+        }
+      ],
+      "zips": [
+        "35205"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1740817733",
+      "npi": "1740817733",
+      "name": "MARTHA COGHLAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "619 19TH ST S, BIRMINGHAM, AL 35233",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35233",
+      "phone": "205-297-9411",
+      "locations": [
+        {
+          "address": "619 19TH ST S, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "205-297-9411"
+        },
+        {
+          "address": "UMMC OB/GYN, BALTIMORE, MD 21201",
+          "city": "BALTIMORE",
+          "state": "MD",
+          "zip": "21201",
+          "phone": "410-328-5959"
+        }
+      ],
+      "zips": [
+        "35233",
+        "21201"
+      ],
+      "states": [
+        "AL",
+        "MD"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1174554422",
+      "npi": "1174554422",
+      "name": "RICHARD GRIFFIN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "832 PRINCETON AVENUE, BIRMINGHAM, AL 35211",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35211",
+      "phone": "205-206-8477",
+      "locations": [
+        {
+          "address": "832 PRINCETON AVENUE, BIRMINGHAM, AL 35211",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35211",
+          "phone": "205-206-8477"
+        }
+      ],
+      "zips": [
+        "35211"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1144257007",
+      "npi": "1144257007",
+      "name": "ROBERT HOLLEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "619 19TH STREET SOUTH, BIRMINGHAM, AL 35233",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35233",
+      "phone": "205-934-6600",
+      "locations": [
+        {
+          "address": "619 19TH STREET SOUTH, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "205-934-6600"
+        }
+      ],
+      "zips": [
+        "35233"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1144244005",
+      "npi": "1144244005",
+      "name": "ROBERT VARNER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "619 19TH STREET SOUTH, BIRMINGHAM, AL 35233",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35233",
+      "phone": "205-934-6600",
+      "locations": [
+        {
+          "address": "619 19TH STREET SOUTH, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "205-934-6600"
+        }
+      ],
+      "zips": [
+        "35233"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1790723484",
+      "npi": "1790723484",
+      "name": "ROWELL ASHFORD, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1526 5TH AVE S, BIRMINGHAM, AL 35233",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35233",
+      "phone": "205-279-2860",
+      "locations": [
+        {
+          "address": "1526 5TH AVE S, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "205-279-2860"
+        }
+      ],
+      "zips": [
+        "35233"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1366837247",
+      "npi": "1366837247",
+      "name": "RUBYMEL KNUPP, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1500 6TH AVE S, BIRMINGHAM, AL 35294",
+      "city": "BIRMINGHAM",
+      "state": "AL",
+      "zip": "35294",
+      "phone": "205-934-2170",
+      "locations": [
+        {
+          "address": "1500 6TH AVE S, BIRMINGHAM, AL 35294",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35294",
+          "phone": "205-934-2170"
+        },
+        {
+          "address": "653-1 W 8TH ST, JACKSONVILLE, FL 32209",
+          "city": "JACKSONVILLE",
+          "state": "FL",
+          "zip": "32209",
+          "phone": "904-383-1037"
+        },
+        {
+          "address": "1700 6TH AVENUE SOUTH STREET, BIRMINGHAM, AL 35233",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35233",
+          "phone": "205-934-5612"
+        },
+        {
+          "address": "619 19TH ST S, BIRMINGHAM, AL 35249",
+          "city": "BIRMINGHAM",
+          "state": "AL",
+          "zip": "35249",
+          "phone": "205-934-4011"
+        }
+      ],
+      "zips": [
+        "35294",
+        "32209",
+        "35233",
+        "35249"
+      ],
+      "states": [
+        "AL",
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1922154061",
+      "npi": "1922154061",
+      "name": "PATRICIA SANDERS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1006 LAY DAM RD, CLANTON, AL 35045",
+      "city": "CLANTON",
+      "state": "AL",
+      "zip": "35045",
+      "phone": "205-280-3360",
+      "locations": [
+        {
+          "address": "1006 LAY DAM RD, CLANTON, AL 35045",
+          "city": "CLANTON",
+          "state": "AL",
+          "zip": "35045",
+          "phone": "205-280-3360"
+        }
+      ],
+      "zips": [
+        "35045"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1164489498",
       "npi": "1164489498",
       "name": "BEN MARTIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4300 WEST MAIN STREET, DOTHAN, AL 36305",
+      "city": "DOTHAN",
+      "state": "AL",
+      "zip": "36305",
+      "phone": "334-793-6511",
+      "locations": [
+        {
+          "address": "4300 WEST MAIN STREET, DOTHAN, AL 36305",
+          "city": "DOTHAN",
+          "state": "AL",
+          "zip": "36305",
+          "phone": "334-793-6511"
+        }
+      ],
+      "zips": [
+        "36305"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1356309942",
+      "npi": "1356309942",
+      "name": "HERBERT GANNON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4300 WEST MAIN STREET, DOTHAN, AL 36305",
+      "city": "DOTHAN",
+      "state": "AL",
+      "zip": "36305",
+      "phone": "334-793-6511",
+      "locations": [
+        {
+          "address": "4300 WEST MAIN STREET, DOTHAN, AL 36305",
+          "city": "DOTHAN",
+          "state": "AL",
+          "zip": "36305",
+          "phone": "334-793-6511"
+        }
+      ],
+      "zips": [
+        "36305"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295711760",
+      "npi": "1295711760",
+      "name": "KIRBY HART, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2431 W MAIN ST, DOTHAN, AL 36301",
+      "city": "DOTHAN",
+      "state": "AL",
+      "zip": "36301",
+      "phone": "334-793-9222",
+      "locations": [
+        {
+          "address": "2431 W MAIN ST, DOTHAN, AL 36301",
+          "city": "DOTHAN",
+          "state": "AL",
+          "zip": "36301",
+          "phone": "334-793-9222"
+        }
+      ],
+      "zips": [
+        "36301"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1255398582",
+      "npi": "1255398582",
+      "name": "ROBERT HAGLER, MD",
       "credential": "MD",
       "practice": "",
       "taxonomyCode": "207VG0400X",
@@ -1479,6 +2558,48 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1659467363",
+      "npi": "1659467363",
+      "name": "RITA KIRCHLER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2407 HELTON DR, FLORENCE, AL 35630",
+      "city": "FLORENCE",
+      "state": "AL",
+      "zip": "35630",
+      "phone": "256-718-5900",
+      "locations": [
+        {
+          "address": "2407 HELTON DR, FLORENCE, AL 35630",
+          "city": "FLORENCE",
+          "state": "AL",
+          "zip": "35630",
+          "phone": "256-718-5900"
+        }
+      ],
+      "zips": [
+        "35630"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1770661753",
       "npi": "1770661753",
       "name": "ANNA JETER, M.D.",
@@ -1509,6 +2630,220 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1699845172",
+      "npi": "1699845172",
+      "name": "KYLE CHRISTENBERRY, m.d.",
+      "credential": "m.d.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "239 COLLEGE ST, GADSDEN, AL 35901",
+      "city": "GADSDEN",
+      "state": "AL",
+      "zip": "35901",
+      "phone": "256-492-5002",
+      "locations": [
+        {
+          "address": "239 COLLEGE ST, GADSDEN, AL 35901",
+          "city": "GADSDEN",
+          "state": "AL",
+          "zip": "35901",
+          "phone": "256-492-5002"
+        }
+      ],
+      "zips": [
+        "35901"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669409629",
+      "npi": "1669409629",
+      "name": "RAMANA PUPPALA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "300 N COLLEGE ST, GREENVILLE, AL 36037",
+      "city": "GREENVILLE",
+      "state": "AL",
+      "zip": "36037",
+      "phone": "334-382-1015",
+      "locations": [
+        {
+          "address": "300 N COLLEGE ST, GREENVILLE, AL 36037",
+          "city": "GREENVILLE",
+          "state": "AL",
+          "zip": "36037",
+          "phone": "334-382-1015"
+        }
+      ],
+      "zips": [
+        "36037"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1528338126",
+      "npi": "1528338126",
+      "name": "MARY HOLLEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2001 GUNTER AVE, GUNTERSVILLE, AL 35976",
+      "city": "GUNTERSVILLE",
+      "state": "AL",
+      "zip": "35976",
+      "phone": "256-264-0818",
+      "locations": [
+        {
+          "address": "2001 GUNTER AVE, GUNTERSVILLE, AL 35976",
+          "city": "GUNTERSVILLE",
+          "state": "AL",
+          "zip": "35976",
+          "phone": "256-264-0818"
+        }
+      ],
+      "zips": [
+        "35976"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1457745382",
+      "npi": "1457745382",
+      "name": "MEAGAN CRAMER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2006 BROOKWOOD MEDICAL CTR DR STE 402, HOMEWOOD, AL 35209",
+      "city": "HOMEWOOD",
+      "state": "AL",
+      "zip": "35209",
+      "phone": "205-397-9000",
+      "locations": [
+        {
+          "address": "2006 BROOKWOOD MEDICAL CTR DR STE 402, HOMEWOOD, AL 35209",
+          "city": "HOMEWOOD",
+          "state": "AL",
+          "zip": "35209",
+          "phone": "205-397-9000"
+        }
+      ],
+      "zips": [
+        "35209"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1508848540",
+      "npi": "1508848540",
+      "name": "KARI KUBIK, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2317 MEMORIAL PKWY SW STE 410, HUNTSVILLE, AL 35801",
+      "city": "HUNTSVILLE",
+      "state": "AL",
+      "zip": "35801",
+      "phone": "256-517-8861",
+      "locations": [
+        {
+          "address": "2317 MEMORIAL PKWY SW STE 410, HUNTSVILLE, AL 35801",
+          "city": "HUNTSVILLE",
+          "state": "AL",
+          "zip": "35801",
+          "phone": "256-517-8861"
+        }
+      ],
+      "zips": [
+        "35801"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -1691,6 +3026,184 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1154378495",
+      "npi": "1154378495",
+      "name": "IAN THORNEYCROFT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "21 HILLWOOD RD, MOBILE, AL 36608",
+      "city": "MOBILE",
+      "state": "AL",
+      "zip": "36608",
+      "phone": "516-484-3222",
+      "locations": [
+        {
+          "address": "21 HILLWOOD RD, MOBILE, AL 36608",
+          "city": "MOBILE",
+          "state": "AL",
+          "zip": "36608",
+          "phone": "516-484-3222"
+        }
+      ],
+      "zips": [
+        "36608"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1376034298",
+      "npi": "1376034298",
+      "name": "MARY CARLETON JOHNSTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1720 SPRING HILL AVE STE 400, MOBILE, AL 36604",
+      "city": "MOBILE",
+      "state": "AL",
+      "zip": "36604",
+      "phone": "251-435-7700",
+      "locations": [
+        {
+          "address": "1720 SPRING HILL AVE STE 400, MOBILE, AL 36604",
+          "city": "MOBILE",
+          "state": "AL",
+          "zip": "36604",
+          "phone": "251-435-7700"
+        }
+      ],
+      "zips": [
+        "36604"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1093391609",
+      "npi": "1093391609",
+      "name": "RACHEL LEVINE, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2451 UNIVERSITY HOSPITAL DR # 212, MOBILE, AL 36617",
+      "city": "MOBILE",
+      "state": "AL",
+      "zip": "36617",
+      "phone": "251-415-1496",
+      "locations": [
+        {
+          "address": "2451 UNIVERSITY HOSPITAL DR # 212, MOBILE, AL 36617",
+          "city": "MOBILE",
+          "state": "AL",
+          "zip": "36617",
+          "phone": "251-415-1496"
+        }
+      ],
+      "zips": [
+        "36617"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1932223526",
+      "npi": "1932223526",
+      "name": "ROBERT BROWN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "168 MOBILE INFIRMARY BLVD, MOBILE, AL 36607",
+      "city": "MOBILE",
+      "state": "AL",
+      "zip": "36607",
+      "phone": "251-433-1895",
+      "locations": [
+        {
+          "address": "168 MOBILE INFIRMARY BLVD, MOBILE, AL 36607",
+          "city": "MOBILE",
+          "state": "AL",
+          "zip": "36607",
+          "phone": "251-433-1895"
+        },
+        {
+          "address": "7540 CIPRIANO CT, FAIRHOPE, AL 36532",
+          "city": "FAIRHOPE",
+          "state": "AL",
+          "zip": "36532",
+          "phone": "251-990-1985"
+        }
+      ],
+      "zips": [
+        "36607",
+        "36532"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1053400382",
       "npi": "1053400382",
       "name": "ARTHUR BRITTON, M.D.",
@@ -1775,6 +3288,174 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1962591289",
+      "npi": "1962591289",
+      "name": "JAMES DOCKERY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "470 TAYLOR RD, MONTGOMERY, AL 36117",
+      "city": "MONTGOMERY",
+      "state": "AL",
+      "zip": "36117",
+      "phone": "334-281-1191",
+      "locations": [
+        {
+          "address": "470 TAYLOR RD, MONTGOMERY, AL 36117",
+          "city": "MONTGOMERY",
+          "state": "AL",
+          "zip": "36117",
+          "phone": "334-281-1191"
+        }
+      ],
+      "zips": [
+        "36117"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1245329556",
+      "npi": "1245329556",
+      "name": "JOE MCCLINTON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "470 TAYLOR RD, MONTGOMERY, AL 36117",
+      "city": "MONTGOMERY",
+      "state": "AL",
+      "zip": "36117",
+      "phone": "334-281-1191",
+      "locations": [
+        {
+          "address": "470 TAYLOR RD, MONTGOMERY, AL 36117",
+          "city": "MONTGOMERY",
+          "state": "AL",
+          "zip": "36117",
+          "phone": "334-281-1191"
+        }
+      ],
+      "zips": [
+        "36117"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1518980747",
+      "npi": "1518980747",
+      "name": "JOHN PORTER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1758 PARK PLACE, MONTGOMERY, AL 36106",
+      "city": "MONTGOMERY",
+      "state": "AL",
+      "zip": "36106",
+      "phone": "334-284-1500",
+      "locations": [
+        {
+          "address": "1758 PARK PLACE, MONTGOMERY, AL 36106",
+          "city": "MONTGOMERY",
+          "state": "AL",
+          "zip": "36106",
+          "phone": "334-284-1500"
+        }
+      ],
+      "zips": [
+        "36106"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1487743761",
+      "npi": "1487743761",
+      "name": "JUDI JEHLE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "470 TAYLOR RD, MONTGOMERY, AL 36117",
+      "city": "MONTGOMERY",
+      "state": "AL",
+      "zip": "36117",
+      "phone": "334-281-1191",
+      "locations": [
+        {
+          "address": "470 TAYLOR RD, MONTGOMERY, AL 36117",
+          "city": "MONTGOMERY",
+          "state": "AL",
+          "zip": "36117",
+          "phone": "334-281-1191"
+        }
+      ],
+      "zips": [
+        "36117"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1114127446",
       "npi": "1114127446",
       "name": "AGNES ORTEGA, MD",
@@ -1817,6 +3498,90 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1851348528",
+      "npi": "1851348528",
+      "name": "JOEL PITTARD, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "121 N 20TH ST, OPELIKA, AL 36801",
+      "city": "OPELIKA",
+      "state": "AL",
+      "zip": "36801",
+      "phone": "334-745-6447",
+      "locations": [
+        {
+          "address": "121 N 20TH ST, OPELIKA, AL 36801",
+          "city": "OPELIKA",
+          "state": "AL",
+          "zip": "36801",
+          "phone": "334-745-6447"
+        }
+      ],
+      "zips": [
+        "36801"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1467475947",
+      "npi": "1467475947",
+      "name": "KIMBERLY FIELDS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1711 PEPPERELL PKWY, OPELIKA, AL 36801",
+      "city": "OPELIKA",
+      "state": "AL",
+      "zip": "36801",
+      "phone": "334-756-2496",
+      "locations": [
+        {
+          "address": "1711 PEPPERELL PKWY, OPELIKA, AL 36801",
+          "city": "OPELIKA",
+          "state": "AL",
+          "zip": "36801",
+          "phone": "334-756-2496"
+        }
+      ],
+      "zips": [
+        "36801"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1609858174",
       "npi": "1609858174",
       "name": "EDUARDO SANTIAGO, M.D.",
@@ -1839,6 +3604,48 @@
       ],
       "zips": [
         "35653"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1881661130",
+      "npi": "1881661130",
+      "name": "JERRY GURLEY, M. D.",
+      "credential": "M. D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "724 STONE AVE, TALLADEGA, AL 35160",
+      "city": "TALLADEGA",
+      "state": "AL",
+      "zip": "35160",
+      "phone": "256-362-1410",
+      "locations": [
+        {
+          "address": "724 STONE AVE, TALLADEGA, AL 35160",
+          "city": "TALLADEGA",
+          "state": "AL",
+          "zip": "35160",
+          "phone": "256-362-1410"
+        }
+      ],
+      "zips": [
+        "35160"
       ],
       "states": [
         "AL"
