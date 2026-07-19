@@ -1,25 +1,26 @@
 // Central design tokens so the app reads as one system across web, iOS, and Android.
 //
-// Theme: "Ink & Bloom" — warm ivory ground, near-black ink, a single restrained
-// sage accent, a high-contrast serif for display and a refined sans for text.
-// Generous whitespace, hairline rules, near-sharp corners, no drop shadows.
-// (No botanical illustrations — the "bloom" is in the palette and typography.)
+// Theme: "Viridian" — cool near-white ground, near-black ink, a single restrained
+// viridian (blue-green) accent, a high-contrast serif for display and a refined
+// sans for text. Generous whitespace, hairline rules, near-sharp corners, no drop
+// shadows, no illustrations.
 export const colors = {
-  bg: '#FBF9F3',        // warm ivory
+  bg: '#F5F7F6',        // cool near-white
   surface: '#FFFFFF',
-  surfaceAlt: '#F1EEE3', // ivory tint (chips, fills)
-  border: '#E4DFD2',     // hairline
-  primary: '#5C6B4A',    // sage — the single restrained accent
-  primaryDark: '#46523A',
-  primarySoft: '#E9EBDD', // sage tint
-  text: '#1B1A15',        // warm near-black
-  textMuted: '#5E5A50',
-  textFaint: '#8E897C',
+  surfaceAlt: '#E9F0EE', // viridian-tinted fill (chips)
+  border: '#DFE7E5',     // hairline
+  primary: '#14776B',    // viridian — the single restrained accent
+  primaryDark: '#0F5C53',
+  primarySoft: '#D6EDE7', // viridian tint
+  text: '#12181A',        // near-black
+  textMuted: '#566060',
+  textFaint: '#8A9391',
   white: '#FFFFFF',
 
-  // Risk levels (semantic — deliberately separate from the sage accent).
-  riskLow: '#3F7A57',
-  riskLowBg: '#E7F0E7',
+  // Risk levels (semantic). Low is a viridian-family green so endo badges + the
+  // low-risk band harmonize with the accent; the rest stay warm for contrast.
+  riskLow: '#0F7A63',
+  riskLowBg: '#D8F0E7',
   riskModerate: '#9C7A22',
   riskModerateBg: '#F5EDD6',
   riskHigh: '#B15A2A',
@@ -27,9 +28,9 @@ export const colors = {
   riskVeryHigh: '#A73B37',
   riskVeryHighBg: '#F3E1DF',
 
-  warningBg: '#F6F0DC',
-  warningBorder: '#E1D2A2',
-  warningText: '#6E5A22',
+  warningBg: '#F3F0E2',
+  warningBorder: '#DFD7B8',
+  warningText: '#6B5A28',
 };
 
 export const spacing = {
