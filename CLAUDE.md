@@ -26,11 +26,19 @@ _Working branch: `draft` (all commits land here)._
 
 ## Current state
 
-**Coverage: 103 endo-confirmed providers, 30 states** (CA 14, FL 11, MA 8, NY 8, AZ 7,
-TX 7 …) in `providers.generated.json` (448 total records; the rest are OB/GYNs not yet
-confirmed and are hidden by the search filter). Each confirmed provider carries an endo
-flag (`endometriosis_focus` / `performs_endometriosis_excision` / `endometriosis_center_of_excellence`)
-set from their own institutional bio, plus `endo_source` (the bio URL) and `endo_quote`.
+**Coverage: 122 endo-confirmed providers** in `providers.generated.json` (~608 total
+records; the rest are OB/GYNs bio-checked-no-endo or not-yet-processed, all hidden by the
+search filter). Each confirmed provider carries an endo flag (`endometriosis_focus` /
+`performs_endometriosis_excision` / `endometriosis_center_of_excellence`) set from their own
+institutional bio, plus `endo_source` (the bio URL) and `endo_quote`.
+
+**National sweep IN PROGRESS** (roadmap 1). The full US NPPES pull is cached (gitignored) at
+`providers/temp/nppes-cache/<state>.json` — 21,151 raw OB/GYN-taxonomy records, 56
+states/territories, ZIP3-sharded so dense states aren't truncated (CA 2158, NY 1719, FL 1622,
+TX 1385 all recovered past the 1200 ceiling). After the pipeline's physician + endo-taxonomy
+filter that's **~5,844 net-new candidate physicians** beyond the original 448. Candidates are
+folded into the directory in batches (see below); base-rate confirmation is ~1–2 per 40
+(most OB/GYNs are generalists), so full coverage spans multiple nights.
 
 **The app is shipped and driven-verified** (build → `tests/serve.mjs` → Playwright, 21/21).
 
@@ -46,8 +54,12 @@ Three-tier signal model, **free / public-domain / no-ToS sources only**:
 NPPES NPI registry, keeps primary taxonomy `207V00000X` (OB/GYN) · `207VG0400X` (Gyn) ·
 `207VF0040X` (Urogyn/FPMRS) and MD/DO (or blank) credentials, drops Gyn-Onc / Repro-Endo /
 non-physicians. NPPES has **no endometriosis taxonomy and no websites** — it's only the
-base; the endo signal comes from bio confirmation. `skip` caps at 1000 → dense states must
-be **sharded by city/postal** (not yet built — needed for the national sweep below).
+base; the endo signal comes from bio confirmation. NPPES `skip` caps at 1000 (~1200 records
+/query) → dense states are **sharded by ZIP3 postal prefix** (`postal_code=NNN*`), derived by
+inverting `zip-prefix-to-state.json`, recursively sub-sharding metros (100xx/900xx) by a 4th
+digit. `--states=ALL --cache-only` stages the whole country to `providers/temp/nppes-cache/`
+(gitignored) without rewriting `generated.json`; territories (PR/VI/GU/AS/MP) use a plain
+per-state query. Fast path: one un-sharded state query, ZIP3 fallback only on truncation.
 
 **LEAN bio pipeline — the method (ZERO Codex, cheap, deterministic middle).** Three stages:
 1. **discover** — one Sonnet agent finds each doctor's own institutional bio URL →
@@ -109,19 +121,35 @@ propagate app-wide; `radius`/`fonts`/`shadow` are also tokens.
 
 ## Roadmap / next up
 
-**1 — National OB/GYN sweep (the big one).** Build the full US + territories directory:
-find bio URLs for **every MD/DO OB/GYN in the US + territories**, Playwright-fetch their bio
-text, extract endo confirmation, then write the final `providers-included` / `providers-excluded`.
-- Start from a **clean NPPES NPI run**: pull all OB/GYN physician NPIs nationwide (needs the
-  city/postal **sharding** for dense states — build it into `fetch-providers.mjs`). Fold in
-  the existing 448 (incl. the broad Ohio base — **don't drop it**; delete only clearly
-  irrelevant/duplicate records) and **dedupe NPIs**.
-- Run the lean pipeline in **batches** (Sonnet discovery ≤~40 doctors/agent → `fetch-bios.mjs`
-  → Sonnet extract → `apply-bio-extract.mjs`), resumable via the `bio-text/` cache.
-- **`build-registries.mjs`** writes the final registries; **`tests/data-integrity.mjs`** must
-  pass: NPIs valid + unique within each file + no overlap across files, every included has a
-  bio_url + required fields, valid exclusion reasons, and every registry NPI exists in
-  `providers.generated.json`. Add further checks as the data reveals needs.
+**1 — National OB/GYN sweep (the big one) — IN PROGRESS, machinery built & proven.**
+Goal: bio-confirm/exclude **every MD/DO OB/GYN in the US + territories**. The NPPES pull,
+ZIP3 sharding, national cache, and incremental candidate injection are all built; what
+remains is grinding the ~5,844 candidates through the lean pipeline over multiple nights
+(base-rate ~1–2 confirmed / 40; the rest become bio-evidenced exclusions).
+
+**The resumable per-batch loop** (each stage is idempotent; `bio-text/<npi>.txt` is the resume key):
+```
+node providers/pipeline/add-candidates.mjs --limit=40 [--state=CA]   # fold national cache → generated.json (proportional growth)
+node providers/pipeline/prep-batch.mjs --limit=40 [--state=CA]       # next unprocessed → bio-targets.json (MIGS-first)
+#  → spawn ONE sonnet agent: bio-targets.json → bio-urls-batchN.json (institutional only; null if none)
+node providers/pipeline/merge-batch.mjs providers/temp/bio-urls.json providers/temp/bio-urls-batchN.json
+node providers/pipeline/fetch-bios.mjs                               # Playwright render → bio-text/ (only new URLs)
+node providers/pipeline/pre-extract.mjs                              # batch NPIs with text & no extract → extract-todo.json
+#  → spawn ONE sonnet agent: reads bio-text/<npi>.txt → bio-extract-batchN.json (name_matches + verbatim endo quote)
+node providers/pipeline/apply-extract-batch.mjs N                    # merge name-matched; PURGE wrong/blocked pages → re-enter discovery (item 2g)
+node providers/pipeline/apply-bio-extract.mjs                        # set endo flags, gated + deterministic quote check
+node providers/pipeline/build-registries.mjs && node tests/data-integrity.mjs   # must pass
+git add providers/runtime/providers.generated.json providers/providers-included.json && git commit
+```
+Discovery/extract agents run **Sonnet** (`CLAUDE_CODE_SUBAGENT_MODEL` + explicit `model: sonnet`).
+Wrong-person / blocked renders (`name_matches:false`) are quarantined to `bio-mismatch.json`
+and their cache purged so a later batch retries them — never poisoning the directory.
+- **`add-candidates`** grows `generated.json` only by what we bio-process (not all 5,844 at
+  once); `--count` reports remaining. Existing 448 (incl. the Ohio base) are already folded &
+  deduped by NPI. To refresh raw cache: `fetch-providers.mjs --states=ALL --cache-only`.
+- **`data-integrity.mjs`** must pass every batch: NPIs valid + unique within each file + no
+  cross-file overlap, every included has an https bio_url, valid exclusion reasons, and every
+  registry NPI exists in `providers.generated.json`.
 
 **2 — Finder UX rework.** Map view of providers; a **ZIP / state / map toggle**; **write-in
 (autocomplete) state** field instead of the long dropdown. (Playwright E2E now guards regressions.)
@@ -148,7 +176,10 @@ Simplified Chinese first, professionally translated).
   (Playwright, needs `dist/`). Data checks: `node tests/data-integrity.mjs`.
 - Pipeline (all under `providers/pipeline/`, cache in `providers/temp/`):
   `fetch-providers.mjs --states=OH,NY` (live NPPES; needs outbound HTTPS to
-  `npiregistry.cms.hhs.gov`) — Sonnet discovery agent → `fetch-bios.mjs` → Sonnet extract →
-  `apply-bio-extract.mjs` → `build-registries.mjs`.
+  `npiregistry.cms.hhs.gov`; `--states=ALL --cache-only` stages the national raw cache;
+  `--refresh` re-pulls a cached state). National sweep loop: `add-candidates.mjs` →
+  `prep-batch.mjs` → Sonnet discovery agent → `merge-batch.mjs` → `fetch-bios.mjs` →
+  `pre-extract.mjs` → Sonnet extract agent → `apply-extract-batch.mjs N` →
+  `apply-bio-extract.mjs` → `build-registries.mjs` → `data-integrity.mjs` (see Roadmap 1).
 - Enrichment/discovery subagents default to **Sonnet** via `.claude/settings.local.json`
   (git-ignored: `{"env":{"CLAUDE_CODE_SUBAGENT_MODEL":"claude-sonnet-5"}}`) — recreate after a fresh clone.
