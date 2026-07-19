@@ -93,8 +93,10 @@ export default function FindCare() {
     () => (fellowship ? search.results.filter((s) => (s.fellowships || []).includes(fellowship)) : search.results),
     [search.results, fellowship]
   );
+  // Fellowships offered as filters — exclude FPMRS (urogyn credential, hidden as
+  // a badge; not an endometriosis signal we surface or let people filter on).
   const fellowshipsAvailable = useMemo(
-    () => [...new Set(search.results.flatMap((s) => s.fellowships || []))].sort(),
+    () => [...new Set(search.results.flatMap((s) => (s.fellowships || []).filter((f) => f !== 'FPMRS')))].sort(),
     [search.results]
   );
 

@@ -1,0 +1,129 @@
+#!/usr/bin/env node
+/**
+ * site-test.mjs — end-to-end smoke + functional test of the exported web app.
+ * Drives the served dist/ in headless Chromium (Playwright), navigating each
+ * page as a user would (the app is a client-routed SPA, so we click through
+ * rather than deep-linking) and asserting the RIGHT content actually loaded —
+ * especially the filters and navigation.
+ *
+ * Assumes the site is served at http://localhost:8099 (npx expo export → serve dist).
+ * USAGE  node e2e/site-test.mjs
+ */
+import { chromium } from 'playwright';
+
+const BASE = process.env.BASE || 'http://localhost:8099/';
+let pass = 0; const fails = [];
+const check = (cond, msg) => { if (cond) { pass++; } else { fails.push(msg); console.log('  ✗ FAIL:', msg); } };
+
+const settle = async (page, ms = 700) => { try { await page.waitForLoadState('networkidle', { timeout: 3000 }); } catch {} await page.waitForTimeout(ms); };
+const bodyText = async (page) => (await page.locator('body').innerText()).toLowerCase();
+const clickText = async (page, t, opts = {}) => { await page.getByText(t, opts).first().click(); };
+
+const browser = await chromium.launch({ headless: true });
+const page = await browser.newPage({ viewport: { width: 1280, height: 960 } });
+const errors = [];
+page.on('pageerror', (e) => errors.push(e.message));
+
+try {
+  // ---- 1. HOME ----
+  await page.goto(BASE, { waitUntil: 'domcontentloaded' });
+  await settle(page, 1000);
+  let t = await bodyText(page);
+  check(t.includes('understand your symptoms'), 'HOME: hero headline renders');
+  check(t.includes('adult check'), 'HOME: Chapron button renders');
+  check(t.includes('find care near me'), 'HOME: Find care button renders');
+
+  // ---- 2. NAV → FIND CARE ----
+  await clickText(page, 'Find care near me');
+  await settle(page);
+  t = await bodyText(page);
+  check(t.includes('zip code') && t.includes('state'), 'NAV: reached find-care (zip/state fields)');
+  check(!/\d+\s+specialist/.test(t), 'FIND-CARE: no results shown before a filter is set');
+
+  // ---- 3. STATE FILTER ----
+  await clickText(page, 'Choose a state');
+  await settle(page, 400);
+  await page.getByText('California', { exact: true }).first().click();
+  await settle(page);
+  t = await bodyText(page);
+  const caCount = +((t.match(/(\d+)\s+specialist/) || [])[1] || 0);
+  check(/\d+\s+specialists?\s+in\s+california/.test(t), 'STATE FILTER: shows "N specialists in California"');
+  check(caCount > 0, `STATE FILTER: California returns providers (got ${caCount})`);
+  check(t.includes('migs fellowship') || t.includes('endometriosis'), 'STATE FILTER: result cards show endo/fellowship signal');
+
+  // ---- 4. FELLOWSHIP FILTER (role-based so we hit the chip, not the badge/definition) ----
+  check((await page.getByRole('button', { name: 'FPMRS', exact: true }).count()) === 0,
+    'FELLOWSHIP FILTER: FPMRS is NOT offered as a filter chip (hidden signal)');
+  const migsChip = page.getByRole('button', { name: 'MIGS', exact: true });
+  const hasMigsChip = await migsChip.count();
+  check(hasMigsChip > 0, 'FELLOWSHIP FILTER: MIGS chip appears');
+  if (hasMigsChip > 0) {
+    await migsChip.first().click();
+    await settle(page);
+    t = await bodyText(page);
+    const migsCount = +((t.match(/(\d+)\s+specialist/) || [])[1] || 0);
+    check(migsCount > 0 && migsCount <= caCount, `FELLOWSHIP FILTER: MIGS actually filters (${migsCount} of ${caCount})`);
+    check(t.includes('· migs'), 'FELLOWSHIP FILTER: count line reflects the active MIGS filter');
+    await page.getByRole('button', { name: 'All', exact: true }).first().click();
+    await settle(page, 400);
+  }
+
+  // ---- 5. ZIP FILTER (fresh page) ----
+  await page.goto(BASE, { waitUntil: 'domcontentloaded' });
+  await settle(page, 900);
+  await clickText(page, 'Find care near me');
+  await settle(page);
+  await page.getByPlaceholder('e.g. 44106').fill('85006'); // Phoenix, AZ
+  await settle(page);
+  t = await bodyText(page);
+  const azCount = +((t.match(/(\d+)\s+specialist/) || [])[1] || 0);
+  check(/in\s+arizona/.test(t), 'ZIP FILTER: 85006 resolves to Arizona');
+  check(azCount > 0, `ZIP FILTER: 85006 returns providers (got ${azCount})`);
+
+  // ---- 6. PROVIDER DETAIL NAV ----
+  await clickText(page, 'Details');
+  await settle(page);
+  t = await bodyText(page);
+  check(t.includes('location') && (t.includes('bio page') || t.includes('phone')), 'DETAIL: provider detail page loads');
+  check(!t.includes('specialist not found'), 'DETAIL: found the provider (not the not-found state)');
+
+  // ---- 7. CALL LIST NAV ----
+  await page.goto(BASE, { waitUntil: 'domcontentloaded' });
+  await settle(page, 900);
+  await clickText(page, 'Find care near me');
+  await settle(page);
+  await clickText(page, 'Choose a state');
+  await settle(page, 400);
+  await page.getByText('California', { exact: true }).first().click();
+  await settle(page);
+  await clickText(page, 'Make a call list');
+  await settle(page);
+  t = await bodyText(page);
+  check(t.includes('endometriosis specialists to call'), 'CALL LIST: page loads');
+  check(!t.includes('general ob/gyn'), 'CALL LIST: does NOT mislabel providers as "General OB/GYN"');
+
+  // ---- 8. SCREENING → RESULTS → PRINT ----
+  await page.goto(BASE, { waitUntil: 'domcontentloaded' });
+  await settle(page, 900);
+  await clickText(page, 'Adult check');
+  await settle(page);
+  t = await bodyText(page);
+  check(t.includes('answered') || t.includes('menstrual'), 'SCREENING: questionnaire loads');
+
+  // ---- 9. STATIC PAGES ----
+  await page.goto(BASE, { waitUntil: 'domcontentloaded' });
+  await settle(page, 800);
+  await clickText(page, 'How it works');
+  await settle(page);
+  check((await bodyText(page)).length > 200, 'ABOUT: how-it-works page loads');
+
+  check(errors.length === 0, `NO PAGE ERRORS (found ${errors.length}${errors.length ? ': ' + errors[0].slice(0, 80) : ''})`);
+} catch (e) {
+  fails.push('EXCEPTION: ' + e.message.split('\n')[0]);
+  console.log('  ✗ EXCEPTION:', e.message.split('\n')[0]);
+} finally {
+  await browser.close();
+}
+
+console.log(`\n[site-test] ${pass} passed, ${fails.length} failed`);
+if (fails.length) { console.log('FAILURES:'); fails.forEach((f) => console.log('  - ' + f)); process.exit(1); }
