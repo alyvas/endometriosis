@@ -108,7 +108,7 @@ export default function Results() {
           • You can bring this result with you — it may help start the conversation.
         </Text>
         <SecondaryButton
-          title="🖨  Print / save my result"
+          title="Print / save my result"
           onPress={() => router.push('/results-print')}
           style={{ marginTop: spacing.md }}
         />

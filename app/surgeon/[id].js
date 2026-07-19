@@ -83,20 +83,39 @@ export default function SurgeonDetail() {
           </>
         ) : null}
 
-        {surgeon.website ? (
+        {(surgeon.endo_source || surgeon.website) ? (
           <>
             <View style={styles.divider} />
-            <Text style={styles.infoLabel}>Website</Text>
+            <Text style={styles.infoLabel}>Bio page</Text>
             <Pressable
-              onPress={() => openUrl(surgeon.website)}
+              onPress={() => openUrl(surgeon.endo_source || surgeon.website)}
               accessibilityRole="button"
-              accessibilityLabel={`Open website for ${surgeon.name}`}
+              accessibilityLabel={`Open the bio page for ${surgeon.name}`}
             >
-              <Text style={styles.infoLink}>{surgeon.website.replace(/^https?:\/\//, '')}</Text>
+              <Text style={styles.infoLink}>{(surgeon.endo_source || surgeon.website).replace(/^https?:\/\//, '')}</Text>
             </Pressable>
+            {surgeon.endo_quote ? <Text style={styles.quoteText}>“{surgeon.endo_quote}”</Text> : null}
           </>
         ) : null}
       </Card>
+
+      {(surgeon.fellowships || []).length ? (
+        <Card style={styles.infoCard}>
+          <Text style={styles.infoLabel}>About the training</Text>
+          {(surgeon.fellowships || []).includes('MIGS') ? (
+            <Text style={styles.defText}>
+              <Text style={styles.defTerm}>MIGS</Text> — Minimally Invasive Gynecologic Surgery: advanced fellowship
+              training in laparoscopic and robotic surgery, including endometriosis excision.
+            </Text>
+          ) : null}
+          {(surgeon.fellowships || []).includes('FPMRS') ? (
+            <Text style={styles.defText}>
+              <Text style={styles.defTerm}>FPMRS</Text> — Female Pelvic Medicine &amp; Reconstructive Surgery
+              (urogynecology): pelvic-floor disorders.
+            </Text>
+          ) : null}
+        </Card>
+      ) : null}
 
       {Array.isArray(surgeon.locations) && surgeon.locations.length > 1 ? (
         <Card style={styles.infoCard}>
@@ -185,6 +204,9 @@ const styles = StyleSheet.create({
   },
   infoValue: { color: colors.text, fontSize: font.body, lineHeight: 22 },
   infoLink: { color: colors.primary, fontSize: font.body, fontWeight: '700' },
+  quoteText: { color: colors.textMuted, fontSize: font.small, fontStyle: 'italic', lineHeight: 20, marginTop: spacing.sm },
+  defText: { color: colors.textMuted, fontSize: font.small, lineHeight: 20, marginTop: 2 },
+  defTerm: { color: colors.text, fontWeight: '800' },
   actionRow: { marginTop: spacing.xs },
   actionText: { color: colors.primary, fontWeight: '700', fontSize: font.small },
   divider: {

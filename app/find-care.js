@@ -19,7 +19,6 @@ import {
   stateName,
   providerBadges,
 } from '../providers/runtime/surgeons';
-import { INSURERS } from '../providers/runtime/insurers';
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;
@@ -79,19 +78,25 @@ export default function FindCare() {
   const insets = useSafeAreaInsets();
   const [zip, setZip] = useState('');
   const [state, setState] = useState('');
-  const [insurance, setInsurance] = useState('');
-  const [submitted, setSubmitted] = useState(false);
+  const [fellowship, setFellowship] = useState('');
 
   const zipEntered = /^\d{5}$/.test(zip);
   const canSearch = zipEntered || !!state;
 
   const search = useMemo(
-    () => searchSurgeons({ zip: zipEntered ? zip : '', state, insurance }),
-    [zip, zipEntered, state, insurance]
+    () => searchSurgeons({ zip: zipEntered ? zip : '', state }),
+    [zip, zipEntered, state]
   );
 
-  const reset = () => setSubmitted(false);
-  const results = search.results;
+  // Live results — no "search" button; narrow by fellowship if one is picked.
+  const results = useMemo(
+    () => (fellowship ? search.results.filter((s) => (s.fellowships || []).includes(fellowship)) : search.results),
+    [search.results, fellowship]
+  );
+  const fellowshipsAvailable = useMemo(
+    () => [...new Set(search.results.flatMap((s) => s.fellowships || []))].sort(),
+    [search.results]
+  );
 
   return (
     <ScrollView
@@ -101,15 +106,15 @@ export default function FindCare() {
     >
       <Text style={styles.intro}>
         Find endometriosis specialists. Search by <Text style={styles.bold}>ZIP code</Text> or,
-        if you’re in a rural area, by <Text style={styles.bold}>state</Text> — and optionally
-        filter by insurance.
+        if you’re in a rural area, by <Text style={styles.bold}>state</Text> — results appear as
+        you type.
       </Text>
 
       <Card style={styles.searchCard}>
         <SectionLabel>ZIP code</SectionLabel>
         <TextInput
           value={zip}
-          onChangeText={(t) => { setZip(t.replace(/[^0-9]/g, '').slice(0, 5)); reset(); }}
+          onChangeText={(t) => setZip(t.replace(/[^0-9]/g, '').slice(0, 5))}
           placeholder="e.g. 44106"
           placeholderTextColor={colors.textFaint}
           keyboardType="number-pad"
@@ -121,62 +126,46 @@ export default function FindCare() {
 
         <Text style={styles.orRow}>or</Text>
 
-        <SectionLabel>State</SectionLabel>
-        <StatePicker value={state} onChange={(v) => { setState(v); reset(); }} />
-
-        <SectionLabel style={{ marginTop: spacing.md }}>Insurance (optional)</SectionLabel>
-        <View style={styles.chips}>
-          <Chip label="Any" selected={insurance === ''} onPress={() => setInsurance('')} />
-          {INSURERS.map((ins) => (
-            <Chip
-              key={ins}
-              label={ins}
-              selected={insurance === ins}
-              onPress={() => setInsurance(insurance === ins ? '' : ins)}
-            />
-          ))}
+        <View style={{ marginTop: spacing.md }}>
+          <SectionLabel>State</SectionLabel>
+          <StatePicker value={state} onChange={setState} />
         </View>
 
-        <Pressable
-          onPress={() => setSubmitted(true)}
-          disabled={!canSearch}
-          style={({ pressed }) => [
-            styles.searchBtn,
-            !canSearch && styles.searchBtnDisabled,
-            pressed && canSearch && styles.searchBtnPressed,
-          ]}
-          accessibilityRole="button"
-          accessibilityLabel="Search specialists"
-          accessibilityState={{ disabled: !canSearch }}
-        >
-          <Text style={styles.searchBtnText}>Search specialists</Text>
-        </Pressable>
+        {canSearch && fellowshipsAvailable.length ? (
+          <View style={{ marginTop: spacing.lg }}>
+            <SectionLabel>Filter by fellowship</SectionLabel>
+            <View style={styles.chips}>
+              <Chip label="All" selected={fellowship === ''} onPress={() => setFellowship('')} />
+              {fellowshipsAvailable.map((f) => (
+                <Chip key={f} label={f} selected={fellowship === f} onPress={() => setFellowship(fellowship === f ? '' : f)} />
+              ))}
+            </View>
+          </View>
+        ) : null}
+
         {!canSearch && (zip.length > 0 || state) ? (
           <Text style={styles.hint}>Enter a 5-digit ZIP code or choose a state.</Text>
         ) : null}
       </Card>
 
-      {submitted ? (
+      {canSearch ? (
         <View style={styles.results}>
           <Text style={styles.resultCount}>
             {results.length} specialist{results.length === 1 ? '' : 's'}
             {search.stateUsed ? ` in ${stateName(search.stateUsed)}` : ''}
-            {insurance ? ` · ${insurance}` : ''}
+            {fellowship ? ` · ${fellowship}` : ''}
           </Text>
 
           {results.length > 0 ? (
             <Pressable
               onPress={() =>
-                router.push({
-                  pathname: '/call-list',
-                  params: { zip: zipEntered ? zip : '', state, insurance },
-                })
+                router.push({ pathname: '/call-list', params: { zip: zipEntered ? zip : '', state, fellowship } })
               }
-              style={({ pressed }) => [styles.callListBtn, pressed && styles.searchBtnPressed]}
+              style={({ pressed }) => [styles.callListBtn, pressed && styles.callListBtnPressed]}
               accessibilityRole="button"
               accessibilityLabel="Make a printable call list of these providers"
             >
-              <Text style={styles.callListBtnText}>📋  Make a call list</Text>
+              <Text style={styles.callListBtnText}>Make a call list</Text>
             </Pressable>
           ) : null}
 
@@ -184,69 +173,79 @@ export default function FindCare() {
             <Card>
               <Text style={styles.noticeText}>
                 {search.stateUsed
-                  ? `No verified specialists are listed in ${stateName(search.stateUsed)} yet. This directory is still growing — try a neighboring state, ask your primary care provider for a referral, or ask any specialist about telehealth.`
-                  : 'No specialists matched your filters. Try removing the insurance filter or searching by state.'}
+                  ? `No confirmed endometriosis specialists are listed in ${stateName(search.stateUsed)} yet. This directory is still growing — try a neighboring state, ask your primary care provider for a referral, or ask any specialist about telehealth.`
+                  : 'No specialists matched. Try a different ZIP or search by state.'}
               </Text>
             </Card>
           ) : (
-            results.map((s) => (
-              <Card key={s.id} style={styles.surgeonCard}>
-                <View style={styles.surgeonHeader}>
-                  <Text style={styles.surgeonName}>{s.name}</Text>
-                  {typeof s.distance === 'number' ? (
-                    <Text style={styles.distance}>{Math.round(s.distance)} mi</Text>
-                  ) : null}
-                </View>
+            results.map((s) => {
+              const bioUrl = s.endo_source || s.website;
+              return (
+                <Card key={s.id} style={styles.surgeonCard}>
+                  <View style={styles.surgeonHeader}>
+                    <Text style={styles.surgeonName}>{s.name}</Text>
+                    {typeof s.distance === 'number' ? (
+                      <Text style={styles.distance}>{Math.round(s.distance)} mi</Text>
+                    ) : null}
+                  </View>
 
-                <View style={styles.badgeRow}>
-                  {providerBadges(s).map((b) => (
-                    <View key={b.label} style={[styles.badge, badgeStyle(b.kind)]}>
-                      <Text style={[styles.badgeText, badgeTextStyle(b.kind)]}>{b.label}</Text>
-                    </View>
-                  ))}
-                </View>
+                  {/* Fellowship / signal on its own line; other details below. */}
+                  <View style={styles.badgeRow}>
+                    {providerBadges(s).map((b) => (
+                      <View key={b.label} style={[styles.badge, badgeStyle(b.kind)]}>
+                        <Text style={[styles.badgeText, badgeTextStyle(b.kind)]}>{b.label}</Text>
+                      </View>
+                    ))}
+                  </View>
 
-                {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
-                <Text style={styles.specialty}>{s.specialtyLabel || s.specialty}</Text>
-                <Text style={styles.location}>
-                  {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
-                  {s.locationCount > 1 ? `  ·  ${s.locationCount} locations` : ''}
-                </Text>
-                {insurance ? <Text style={styles.acceptsText}>✓ Accepts {insurance}</Text> : null}
+                  {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
+                  <Text style={styles.specialty}>{s.specialtyLabel || s.specialty}</Text>
+                  <Text style={styles.location}>
+                    {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
+                    {s.locationCount > 1 ? `  ·  ${s.locationCount} locations` : ''}
+                  </Text>
 
-                <View style={styles.actionRow}>
-                  {s.phone ? (
+                  <View style={styles.actionRow}>
+                    {s.phone ? (
+                      <Pressable
+                        onPress={() => openUrl(telHref(s.phone))}
+                        style={styles.actionBtn}
+                        accessibilityRole="button"
+                        accessibilityLabel={`Call ${s.name} at ${s.phone}`}
+                      >
+                        <Text style={styles.actionBtnText}>{s.phone}</Text>
+                      </Pressable>
+                    ) : null}
+                    {bioUrl ? (
+                      <Pressable
+                        onPress={() => openUrl(bioUrl)}
+                        style={styles.actionBtnAlt}
+                        accessibilityRole="button"
+                        accessibilityLabel={`Open the bio page for ${s.name}`}
+                      >
+                        <Text style={styles.actionBtnAltText}>View bio</Text>
+                      </Pressable>
+                    ) : null}
                     <Pressable
-                      onPress={() => openUrl(telHref(s.phone))}
-                      style={styles.actionBtn}
-                      accessibilityRole="button"
-                      accessibilityLabel={`Call ${s.name} at ${s.phone}`}
-                    >
-                      <Text style={styles.actionBtnText}>📞 {s.phone}</Text>
-                    </Pressable>
-                  ) : null}
-                  {s.website ? (
-                    <Pressable
-                      onPress={() => openUrl(s.website)}
+                      onPress={() => router.push(`/surgeon/${s.id}`)}
                       style={styles.actionBtnAlt}
                       accessibilityRole="button"
-                      accessibilityLabel={`Open website for ${s.name}`}
+                      accessibilityLabel={`See details for ${s.name}`}
                     >
-                      <Text style={styles.actionBtnAltText}>🌐 Website</Text>
+                      <Text style={styles.actionBtnAltText}>Details</Text>
                     </Pressable>
-                  ) : null}
-                  <Pressable
-                    onPress={() => router.push(`/surgeon/${s.id}`)}
-                    style={styles.actionBtnAlt}
-                    accessibilityRole="button"
-                    accessibilityLabel={`See details for ${s.name}`}
-                  >
-                    <Text style={styles.actionBtnAltText}>Details ›</Text>
-                  </Pressable>
-                </View>
-              </Card>
-            ))
+                  </View>
+                </Card>
+              );
+            })
           )}
+
+          {results.length > 0 ? (
+            <Text style={styles.fellowshipDefs}>
+              <Text style={styles.bold}>MIGS</Text> — Minimally Invasive Gynecologic Surgery: advanced laparoscopic/robotic fellowship training, including endometriosis excision.{'\n'}
+              <Text style={styles.bold}>FPMRS</Text> — Female Pelvic Medicine & Reconstructive Surgery (urogynecology): pelvic-floor disorders.
+            </Text>
+          ) : null}
         </View>
       ) : null}
 
@@ -335,6 +334,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   callListBtnText: { color: colors.primaryDark, fontWeight: '800', fontSize: font.body },
+  callListBtnPressed: { opacity: 0.85 },
+  fellowshipDefs: { color: colors.textFaint, fontSize: font.tiny, lineHeight: 18, marginTop: spacing.sm },
   noticeText: { color: colors.textMuted, fontSize: font.small, lineHeight: 21 },
   surgeonCard: { gap: 4 },
   surgeonHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },

@@ -12,10 +12,12 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../src/components/ui';
 import { colors, spacing, radius, font } from '../src/theme';
-import { searchSurgeons, stateName, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
+import { searchSurgeons, stateName, providerBadges, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;
+// The provider's actual signal (fellowship + endometriosis flags) on one line.
+const signalLabels = (s) => providerBadges(s).map((b) => b.label).join(' · ') || 'Endometriosis specialist';
 
 // Build a clean printable HTML document for native PDF export (expo-print).
 function buildHtml(providers, subtitle) {
@@ -26,12 +28,11 @@ function buildHtml(providers, subtitle) {
         <div class="row"><span class="num">${i + 1}.</span>
           <span class="name">${s.name}</span>
           <span class="called">called ☐</span></div>
-        <div class="badge">${s.verified ? 'Verified endometriosis specialist' : 'General OB/GYN — confirm they treat endometriosis'}</div>
-        ${s.practice ? `<div class="line">${s.practice}</div>` : ''}
-        <div class="line">${s.specialtyLabel || s.specialty}</div>
+        <div class="badge">${signalLabels(s)}</div>
+        <div class="line">${s.specialtyLabel || s.specialty}${s.practice ? ' · ' + s.practice : ''}</div>
         <div class="line">${[s.city, s.state].filter(Boolean).join(', ')} ${s.zip}</div>
-        ${s.phone ? `<div class="phone">☎ ${s.phone}</div>` : ''}
-        ${s.website ? `<div class="line">${s.website.replace(/^https?:\/\//, '')}</div>` : ''}
+        ${s.phone ? `<div class="phone">${s.phone}</div>` : ''}
+        ${(s.endo_source || s.website) ? `<div class="line">${(s.endo_source || s.website).replace(/^https?:\/\//, '')}</div>` : ''}
         <div class="notes">Notes: ________________________________________________</div>
       </div>`
     )
@@ -63,14 +64,17 @@ function buildHtml(providers, subtitle) {
 export default function CallList() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { zip = '', state = '', insurance = '' } = useLocalSearchParams();
+  const { zip = '', state = '', fellowship = '' } = useLocalSearchParams();
   const [busy, setBusy] = useState(false);
 
   const search = useMemo(
-    () => searchSurgeons({ zip: String(zip), state: String(state), insurance: String(insurance) }),
-    [zip, state, insurance]
+    () => searchSurgeons({ zip: String(zip), state: String(state) }),
+    [zip, state]
   );
-  const providers = search.results;
+  const providers = useMemo(
+    () => (fellowship ? search.results.filter((s) => (s.fellowships || []).includes(String(fellowship))) : search.results),
+    [search.results, fellowship]
+  );
 
   // Web: inject print CSS once so only the sheet prints (hide app chrome + controls).
   useEffect(() => {
@@ -85,7 +89,7 @@ export default function CallList() {
 
   const subtitle =
     (search.stateUsed ? `${stateName(search.stateUsed)}` : 'Your area') +
-    (insurance ? ` · ${insurance}` : '');
+    (fellowship ? ` · ${fellowship}` : '');
 
   const onPrint = async () => {
     if (Platform.OS === 'web') {
@@ -129,7 +133,7 @@ export default function CallList() {
           accessibilityLabel={Platform.OS === 'web' ? 'Print or save this call list as PDF' : 'Save this call list as a PDF'}
         >
           <Text style={styles.printBtnText}>
-            {Platform.OS === 'web' ? '🖨  Print / Save as PDF' : '📄  Save as PDF'}
+            {Platform.OS === 'web' ? 'Print / Save as PDF' : 'Save as PDF'}
           </Text>
         </Pressable>
         <Pressable onPress={() => router.back()} style={styles.backBtn} accessibilityRole="button">
@@ -162,13 +166,10 @@ export default function CallList() {
                 <Text style={styles.name}>{s.name}</Text>
                 <Text style={styles.called}>called ☐</Text>
               </View>
-              <Text style={s.verified ? styles.badgeV : styles.badgeU}>
-                {s.verified
-                  ? '✓ Verified endometriosis specialist'
-                  : 'General OB/GYN — confirm they treat endometriosis'}
+              <Text style={styles.badgeV}>{signalLabels(s)}</Text>
+              <Text style={styles.line}>
+                {s.specialtyLabel || s.specialty}{s.practice ? ` · ${s.practice}` : ''}
               </Text>
-              {s.practice ? <Text style={styles.line}>{s.practice}</Text> : null}
-              <Text style={styles.line}>{s.specialtyLabel || s.specialty}</Text>
               <Text style={styles.line}>
                 {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
               </Text>
@@ -178,17 +179,16 @@ export default function CallList() {
                   accessibilityRole="button"
                   accessibilityLabel={`Call ${s.name} at ${s.phone}`}
                 >
-                  <Text style={styles.phone}>☎ {s.phone}</Text>
+                  <Text style={styles.phone}>{s.phone}</Text>
                 </Pressable>
               ) : (
-                <Text style={styles.noPhone}>No phone on file — see website</Text>
+                <Text style={styles.noPhone}>No phone on file — see bio</Text>
               )}
-              {s.website ? (
-                <Pressable onPress={() => openUrl(s.website)} accessibilityRole="button" accessibilityLabel={`Website for ${s.name}`}>
-                  <Text style={styles.web}>{s.website.replace(/^https?:\/\//, '')}</Text>
+              {(s.endo_source || s.website) ? (
+                <Pressable onPress={() => openUrl(s.endo_source || s.website)} accessibilityRole="button" accessibilityLabel={`Bio page for ${s.name}`}>
+                  <Text style={styles.web}>{(s.endo_source || s.website).replace(/^https?:\/\//, '')}</Text>
                 </Pressable>
               ) : null}
-              {insurance ? <Text style={styles.line}>Accepts: {insurance}</Text> : null}
               <Text style={styles.notes}>Notes: ________________________________</Text>
             </Card>
           ))

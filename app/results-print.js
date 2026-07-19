@@ -117,7 +117,7 @@ export default function ResultsPrint() {
           accessibilityLabel={Platform.OS === 'web' ? 'Print or save your result as PDF' : 'Save your result as a PDF'}
         >
           <Text style={styles.printBtnText}>
-            {Platform.OS === 'web' ? '🖨  Print / Save as PDF' : '📄  Save as PDF'}
+            {Platform.OS === 'web' ? 'Print / Save as PDF' : 'Save as PDF'}
           </Text>
         </Pressable>
         <Pressable onPress={() => router.back()} style={styles.backBtn} accessibilityRole="button">
