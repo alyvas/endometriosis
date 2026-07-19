@@ -45,7 +45,7 @@ const ROOT = resolve(__dirname, '../..');
 const CURATED_PATH = resolve(ROOT, 'providers/pipeline/data/providers.curated.json');
 const OUT_PATH = resolve(ROOT, 'providers/runtime/providers.generated.json');
 const CENTROIDS_PATH = resolve(ROOT, 'providers/pipeline/data/zip-centroids.json'); // optional metro coords
-const MIGS_SEED_PATH = resolve(ROOT, 'providers/pipeline/data/migs-seed.json'); // MIGS-fellowship Tier-B overlay
+const MIGS_SEED_PATH = resolve(ROOT, 'providers/temp/migs-seed.json'); // MIGS-fellowship Tier-B overlay
 
 const MIGS_MIN_CONFIDENCE = 0.6; // gate: only merge MIGS matches at/above this NPPES-match confidence
 

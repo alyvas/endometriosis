@@ -22,9 +22,9 @@ import { isInstitutionalUrl, hostOf } from './migs-lib.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
-const URLS_PATH = resolve(ROOT, 'providers/pipeline/data/bio-urls.json');
-const TEXT_DIR = resolve(ROOT, 'providers/pipeline/data/bio-text');
-const STATUS_PATH = resolve(ROOT, 'providers/pipeline/data/bio-fetch-status.json');
+const URLS_PATH = resolve(ROOT, 'providers/temp/bio-urls.json');
+const TEXT_DIR = resolve(ROOT, 'providers/temp/bio-text');
+const STATUS_PATH = resolve(ROOT, 'providers/temp/bio-fetch-status.json');
 
 const args = Object.fromEntries(process.argv.slice(2).map((x) => {
   const m = x.match(/^--([^=]+)=(.*)$/); return m ? [m[1], m[2]] : [x.replace(/^--/, ''), true];

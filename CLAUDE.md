@@ -8,9 +8,19 @@ file-based via **Expo Router** (`app/`). Screening runs entirely on-device.
 
 _Last updated: 2026-07-18 · working branch: `draft` (all commits land here)._
 
-**All provider code now lives under `providers/`** — `providers/runtime/` (app-facing:
-`surgeons.js`, `insurers.js`, `providers.generated.json`, `zip-prefix-to-state.json`) and
-`providers/pipeline/` (Node scripts + `data/`). The three screening scores stay in `src/data/`.
+**Repo layout (reorganized 2026-07-18 to keep intermediate cache out of git):**
+- `app/` + `src/` — the Expo static-site app (screens + shared UI/scores/theme). Stays at repo
+  root because Expo Router resolves `app/` from the project root.
+- `providers/runtime/` — app-facing: `surgeons.js`, `insurers.js`, `providers.generated.json`,
+  `zip-prefix-to-state.json`.
+- `providers/pipeline/` — all the scraping/pipeline `*.mjs` + `data/` (COMMITTED reference only:
+  curated overlay, `cbgf-programs.json`).
+- `providers/providers-included.json` — COMMITTED registry (`{npi, bio_url}` for endo-confirmed).
+- `providers/temp/` — **GITIGNORED regenerable cache**: all intermediate JSON + crawl records +
+  `bio-text/` + `providers-excluded.json`. Rebuild with the pipeline scripts; nothing here is
+  authoritative. `build-registries.mjs` regenerates both registries.
+- `tests/` — Playwright E2E (`site-test.mjs`) + `serve.mjs` (no-store + SPA-fallback static server).
+- The three screening scores stay in `src/data/`.
 
 **Done and shipped on `draft`:**
 - All three screening scores (Chapron / SAFE / Fauconnier) — exact, validated, with
@@ -39,7 +49,7 @@ list from `aagl.org`, crawled 53 US programs with **Codex `gpt-5.6-luna` xhigh**
 agents (institutional pages only), verified each crawl (served-model check + institutional
 sources + on-page name re-fetch incl. PDF/JS), cross-matched 268 fellows to NPPES (OB/GYN
 taxonomy hard gate + rare-surname bonus), and merged the 219 that cleared the ≥0.6 confidence
-gate. 48 low-confidence/no-match names parked in `providers/pipeline/data/migs-review.json`
+gate. 48 low-confidence/no-match names parked in `providers/temp/migs-review.json`
 (honest, not dropped). Pipeline: `migs-crawl.mjs` → `verify-crawl.mjs` → `nppes-match.mjs` →
 `build-migs-seed.mjs` → `fetch-providers.mjs --migs`.
 

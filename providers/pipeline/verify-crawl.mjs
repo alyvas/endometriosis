@@ -22,7 +22,7 @@
  *
  * A program PASSES only if MODEL + SCHEMA + SOURCES pass and no name is
  * positively contradicted (present-check fails). Verdicts are written to
- * providers/pipeline/data/migs-crawl/_verdicts.json and printed.
+ * providers/temp/migs-crawl/_verdicts.json and printed.
  *
  * USAGE  node providers/pipeline/verify-crawl.mjs [--slugs=a,b]
  */
@@ -35,7 +35,7 @@ import { isInstitutionalUrl, isBlockedHost, parseName, hostOf } from './migs-lib
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
-const CRAWL_DIR = resolve(ROOT, 'providers/pipeline/data/migs-crawl');
+const CRAWL_DIR = resolve(ROOT, 'providers/temp/migs-crawl');
 // Approved web-crawl models (owner directive: a Codex gpt-5.6 model at xhigh).
 // The verifier asserts the ACTUALLY-SERVED model equals what the crawl RECORD
 // requested (no silent fallback) AND that the requested model is on this list.

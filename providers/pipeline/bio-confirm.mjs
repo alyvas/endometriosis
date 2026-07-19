@@ -14,7 +14,7 @@
  *   node providers/pipeline/bio-confirm.mjs --all                          # all MIGS
  *   node providers/pipeline/bio-confirm.mjs --all --concurrency=6
  *
- * Writes one JSON per provider to providers/pipeline/data/bio-confirm/<npi>.json.
+ * Writes one JSON per provider to providers/temp/bio-confirm/<npi>.json.
  */
 import { spawn } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -26,7 +26,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
 const GEN_PATH = resolve(ROOT, 'providers/runtime/providers.generated.json');
 const SCHEMA_PATH = resolve(ROOT, 'providers/pipeline/bio-confirm.schema.json');
-const OUT_DIR = resolve(ROOT, 'providers/pipeline/data/bio-confirm');
+const OUT_DIR = resolve(ROOT, 'providers/temp/bio-confirm');
 
 const APPROVED_MODELS = new Set(['gpt-5.6-terra', 'gpt-5.6-luna']);
 const args = Object.fromEntries(process.argv.slice(2).map((x) => {

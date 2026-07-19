@@ -17,7 +17,7 @@
  *   node providers/pipeline/migs-crawl.mjs --all                    # all US programs
  *   node providers/pipeline/migs-crawl.mjs --all --concurrency=4
  *
- * Writes one JSON per program to providers/pipeline/data/migs-crawl/<slug>.json:
+ * Writes one JSON per program to providers/temp/migs-crawl/<slug>.json:
  *   { program, index, requested_model, requested_effort, thread_id, rollout_path,
  *     exit_code, extract:<schema-valid object|null>, raw_last_message, error }
  */
@@ -31,7 +31,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
 const PROGRAMS_PATH = resolve(ROOT, 'providers/pipeline/data/cbgf-programs.json');
 const SCHEMA_PATH = resolve(ROOT, 'providers/pipeline/migs-extract.schema.json');
-const OUT_DIR = resolve(ROOT, 'providers/pipeline/data/migs-crawl');
+const OUT_DIR = resolve(ROOT, 'providers/temp/migs-crawl');
 
 // Web-crawl model. Owner directive is a Codex gpt-5.6 model at xhigh effort only.
 // gpt-5.6-luna and gpt-5.6-terra are both approved (luna: ~15x faster + dodges the

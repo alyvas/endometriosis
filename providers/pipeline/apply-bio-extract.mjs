@@ -24,10 +24,10 @@ import { isInstitutionalUrl, hostOf } from './migs-lib.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
 const GEN_PATH = resolve(ROOT, 'providers/runtime/providers.generated.json');
-const EXTRACT_PATH = resolve(ROOT, 'providers/pipeline/data/bio-extract.json');
-const URLS_PATH = resolve(ROOT, 'providers/pipeline/data/bio-urls.json');
-const TEXT_DIR = resolve(ROOT, 'providers/pipeline/data/bio-text');
-const REVIEW_PATH = resolve(ROOT, 'providers/pipeline/data/bio-extract-review.json');
+const EXTRACT_PATH = resolve(ROOT, 'providers/temp/bio-extract.json');
+const URLS_PATH = resolve(ROOT, 'providers/temp/bio-urls.json');
+const TEXT_DIR = resolve(ROOT, 'providers/temp/bio-text');
+const REVIEW_PATH = resolve(ROOT, 'providers/temp/bio-extract-review.json');
 const MIN_CONF = 0.6;
 
 const args = Object.fromEntries(process.argv.slice(2).map((x) => {
