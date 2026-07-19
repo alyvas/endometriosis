@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 488,
+  "count": 528,
   "providers": [
     {
       "id": "1558866061",
@@ -1847,6 +1847,145 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1043624232",
+      "npi": "1043624232",
+      "name": "JENNIFER COOPER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "5 SAINT VINCENT CIR STE 300, LITTLE ROCK, AR 72205",
+      "city": "LITTLE ROCK",
+      "state": "AR",
+      "zip": "72205",
+      "phone": "501-552-8800",
+      "locations": [
+        {
+          "address": "5 SAINT VINCENT CIR STE 300, LITTLE ROCK, AR 72205",
+          "city": "LITTLE ROCK",
+          "state": "AR",
+          "zip": "72205",
+          "phone": "501-552-8800"
+        }
+      ],
+      "zips": [
+        "72205"
+      ],
+      "states": [
+        "AR"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1871025676",
+      "npi": "1871025676",
+      "name": "JUN SONG, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "4301 W MARKHAM ST # 540, LITTLE ROCK, AR 72205",
+      "city": "LITTLE ROCK",
+      "state": "AR",
+      "zip": "72205",
+      "phone": "501-686-8000",
+      "locations": [
+        {
+          "address": "4301 W MARKHAM ST # 540, LITTLE ROCK, AR 72205",
+          "city": "LITTLE ROCK",
+          "state": "AR",
+          "zip": "72205",
+          "phone": "501-686-8000"
+        },
+        {
+          "address": "4502 MEDICAL DR, SAN ANTONIO, TX 78229",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "zip": "78229",
+          "phone": "210-358-3582"
+        }
+      ],
+      "zips": [
+        "72205",
+        "78229"
+      ],
+      "states": [
+        "AR",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1710482757",
+      "npi": "1710482757",
+      "name": "JASMINE TIBON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "3333 S PINNACLE HILLS PKWY STE 300A, ROGERS, AR 72758",
+      "city": "ROGERS",
+      "state": "AR",
+      "zip": "72758",
+      "phone": "479-271-7077",
+      "locations": [
+        {
+          "address": "3333 S PINNACLE HILLS PKWY STE 300A, ROGERS, AR 72758",
+          "city": "ROGERS",
+          "state": "AR",
+          "zip": "72758",
+          "phone": "479-271-7077"
+        }
+      ],
+      "zips": [
+        "72758"
+      ],
+      "states": [
+        "AR"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -4640,6 +4779,138 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1831534429",
+      "npi": "1831534429",
+      "name": "SHARRON MANUEL, M.D., Ph.D.",
+      "credential": "M.D., Ph.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1127 WILSHIRE BLVD, LOS ANGELES, CA 90017",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90017",
+      "phone": "213-975-9900",
+      "locations": [
+        {
+          "address": "1127 WILSHIRE BLVD, LOS ANGELES, CA 90017",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90017",
+          "phone": "213-975-9900"
+        },
+        {
+          "address": "250 E SUPERIOR ST, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-472-0800"
+        },
+        {
+          "address": "2000 TRANSMOUNTAIN RD STE B, EL PASO, TX 79911",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79911",
+          "phone": "915-215-8400"
+        },
+        {
+          "address": "125 W HAGUE RD STE 340, EL PASO, TX 79902",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79902",
+          "phone": "915-215-5800"
+        }
+      ],
+      "zips": [
+        "90017",
+        "60611",
+        "79911",
+        "79902"
+      ],
+      "states": [
+        "CA",
+        "IL",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.keckmedicine.org/provider/sharron-lachelle-manuel/",
+      "endo_quote": "expertise in fertility preservation, LGBTQ+ family building, third-party reproduction, recurrent pregnancy loss, polycystic ovary syndrome, endometriosis, premature ovarian insufficiency",
+      "endo_confidence": 0.7,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1306183660",
+      "npi": "1306183660",
+      "name": "SHADI REZAI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "VALLEY COMMUNITY HEALTHCARE, NORTH HOLLYWOOD, CA 91605",
+      "city": "NORTH HOLLYWOOD",
+      "state": "CA",
+      "zip": "91605",
+      "phone": "818-763-8836",
+      "locations": [
+        {
+          "address": "VALLEY COMMUNITY HEALTHCARE, NORTH HOLLYWOOD, CA 91605",
+          "city": "NORTH HOLLYWOOD",
+          "state": "CA",
+          "zip": "91605",
+          "phone": "818-763-8836"
+        },
+        {
+          "address": "1200 DISCOVERY PLAZA, BAKERSFIELD, CA 93309",
+          "city": "BAKERSFIELD",
+          "state": "CA",
+          "zip": "93309",
+          "phone": "877-524-7373"
+        },
+        {
+          "address": "BAYLOR COLLEGE OF MEDICINE, DEPARTMENT OF OB/GYN, HOUSTON, TX 77030",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77030",
+          "phone": "832-826-7371"
+        }
+      ],
+      "zips": [
+        "91605",
+        "93309",
+        "77030"
+      ],
+      "states": [
+        "CA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1467619122",
       "npi": "1467619122",
       "name": "EMILY BIRENBAUM, M.D.",
@@ -4887,6 +5158,57 @@
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1003047515",
+      "npi": "1003047515",
+      "name": "ALEXANDRIAH ALAS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4725 1ST ST STE 100, PLEASANTON, CA 94566",
+      "city": "PLEASANTON",
+      "state": "CA",
+      "zip": "94566",
+      "phone": "925-734-3333",
+      "locations": [
+        {
+          "address": "4725 1ST ST STE 100, PLEASANTON, CA 94566",
+          "city": "PLEASANTON",
+          "state": "CA",
+          "zip": "94566",
+          "phone": "925-734-3333"
+        },
+        {
+          "address": "8300 FLOYD CURL DR FL 5, SAN ANTONIO, TX 78229",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "zip": "78229",
+          "phone": "210-450-9500"
+        }
+      ],
+      "zips": [
+        "94566",
+        "78229"
+      ],
+      "states": [
+        "CA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1447697206",
@@ -5335,6 +5657,71 @@
       "endo_confidence": 0.98,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1548529746",
+      "npi": "1548529746",
+      "name": "LISA CHAO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "300 PASTEUR DR, STANFORD, CA 94305",
+      "city": "STANFORD",
+      "state": "CA",
+      "zip": "94305",
+      "phone": "650-723-4000",
+      "locations": [
+        {
+          "address": "300 PASTEUR DR, STANFORD, CA 94305",
+          "city": "STANFORD",
+          "state": "CA",
+          "zip": "94305",
+          "phone": "650-723-4000"
+        },
+        {
+          "address": "300 HALKET ST, PITTSBURGH, PA 15213",
+          "city": "PITTSBURGH",
+          "state": "PA",
+          "zip": "15213",
+          "phone": "412-641-6412"
+        },
+        {
+          "address": "5323 HARRY HINES BLVD, DALLAS, TX 75390",
+          "city": "DALLAS",
+          "state": "TX",
+          "zip": "75390",
+          "phone": "214-648-7211"
+        }
+      ],
+      "zips": [
+        "94305",
+        "15213",
+        "75390"
+      ],
+      "states": [
+        "CA",
+        "PA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://stanfordhealthcare.org/doctors/c/lisa-chao.html",
+      "endo_quote": "complex pelvic surgery for benign gynecologic conditions including endometriosis, pelvic pain, uterine fibroids, abnormal uterine bleeding",
+      "endo_confidence": 0.75,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1841456027",
@@ -5876,6 +6263,119 @@
       "missCount": 0,
       "firstSeen": "2026-07-18",
       "lastSeen": "2026-07-18"
+    },
+    {
+      "id": "1063675056",
+      "npi": "1063675056",
+      "name": "DENNIS MAURICIO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "20 YORK ST, NEW HAVEN, CT 06510",
+      "city": "NEW HAVEN",
+      "state": "CT",
+      "zip": "06510",
+      "phone": "203-688-4242",
+      "locations": [
+        {
+          "address": "20 YORK ST, NEW HAVEN, CT 06510",
+          "city": "NEW HAVEN",
+          "state": "CT",
+          "zip": "06510",
+          "phone": "203-688-4242"
+        },
+        {
+          "address": "1818 COLE ST, ENUMCLAW, WA 98022",
+          "city": "ENUMCLAW",
+          "state": "WA",
+          "zip": "98022",
+          "phone": "360-802-5760"
+        },
+        {
+          "address": "1000 MONTAUK HWY, WEST ISLIP, NY 11795",
+          "city": "WEST ISLIP",
+          "state": "NY",
+          "zip": "11795",
+          "phone": "631-376-4163"
+        },
+        {
+          "address": "4801 ALBERTA AVE, EL PASO, TX 79905",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79905",
+          "phone": "915-215-5000"
+        }
+      ],
+      "zips": [
+        "06510",
+        "98022",
+        "11795",
+        "79905"
+      ],
+      "states": [
+        "CT",
+        "WA",
+        "NY",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1346506482",
+      "npi": "1346506482",
+      "name": "ELISHA JACKSON, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "333 CEDAR ST, NEW HAVEN, CT 06510",
+      "city": "NEW HAVEN",
+      "state": "CT",
+      "zip": "06510",
+      "phone": "203-432-4771",
+      "locations": [
+        {
+          "address": "333 CEDAR ST, NEW HAVEN, CT 06510",
+          "city": "NEW HAVEN",
+          "state": "CT",
+          "zip": "06510",
+          "phone": "203-432-4771"
+        }
+      ],
+      "zips": [
+        "06510"
+      ],
+      "states": [
+        "CT"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1740696186",
@@ -6507,6 +7007,91 @@
       "endo_confidence": 0.99,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1780615856",
+      "npi": "1780615856",
+      "name": "TIKI BAKHSHI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4445 KINGS BARN CT UNIT 403, FORT MYERS, FL 33916",
+      "city": "FORT MYERS",
+      "state": "FL",
+      "zip": "33916",
+      "phone": "910-364-4007",
+      "locations": [
+        {
+          "address": "4445 KINGS BARN CT UNIT 403, FORT MYERS, FL 33916",
+          "city": "FORT MYERS",
+          "state": "FL",
+          "zip": "33916",
+          "phone": "910-364-4007"
+        },
+        {
+          "address": "207 W GORE ST STE 300, ORLANDO, FL 32806",
+          "city": "ORLANDO",
+          "state": "FL",
+          "zip": "32806",
+          "phone": "321-841-8555"
+        },
+        {
+          "address": "2000 TRANSMOUNTAIN RD STE B, EL PASO, TX 79911",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79911",
+          "phone": "915-215-8400"
+        },
+        {
+          "address": "5761 S. FORT APACHE RD., LAS VEGAS, NV 89148",
+          "city": "LAS VEGAS",
+          "state": "NV",
+          "zip": "89148",
+          "phone": "702-341-6610"
+        },
+        {
+          "address": "8111 S EMERSON AVE, INDIANAPOLIS, IN 46237",
+          "city": "INDIANAPOLIS",
+          "state": "IN",
+          "zip": "46237",
+          "phone": "317-528-2661"
+        },
+        {
+          "address": "125 W HAGUE RD STE 340, EL PASO, TX 79902",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79902",
+          "phone": "915-215-5800"
+        }
+      ],
+      "zips": [
+        "33916",
+        "32806",
+        "79911",
+        "89148",
+        "46237",
+        "79902"
+      ],
+      "states": [
+        "FL",
+        "TX",
+        "NV",
+        "IN"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1013981406",
@@ -7168,6 +7753,59 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1649653924",
+      "npi": "1649653924",
+      "name": "MATEO LEON LEON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "4500 SAN PABLO RD S, JACKSONVILLE, FL 32224",
+      "city": "JACKSONVILLE",
+      "state": "FL",
+      "zip": "32224",
+      "phone": "904-953-2000",
+      "locations": [
+        {
+          "address": "4500 SAN PABLO RD S, JACKSONVILLE, FL 32224",
+          "city": "JACKSONVILLE",
+          "state": "FL",
+          "zip": "32224",
+          "phone": "904-953-2000"
+        },
+        {
+          "address": "6410 FANNIN ST STE 350, HOUSTON, TX 77030",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77030",
+          "phone": "904-953-2000"
+        }
+      ],
+      "zips": [
+        "32224",
+        "77030"
+      ],
+      "states": [
+        "FL",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1053707356",
       "npi": "1053707356",
       "name": "STEPHANIE DELGADO, M.D.",
@@ -7336,6 +7974,57 @@
       "endo_confidence": 0.75,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1841654159",
+      "npi": "1841654159",
+      "name": "ANAM KHAJA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "25 W KALEY ST STE 200, ORLANDO, FL 32806",
+      "city": "ORLANDO",
+      "state": "FL",
+      "zip": "32806",
+      "phone": "321-841-8855",
+      "locations": [
+        {
+          "address": "25 W KALEY ST STE 200, ORLANDO, FL 32806",
+          "city": "ORLANDO",
+          "state": "FL",
+          "zip": "32806",
+          "phone": "321-841-8855"
+        },
+        {
+          "address": "6621 FANNIN ST, HOUSTON, TX 77030",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77030",
+          "phone": "832-824-1000"
+        }
+      ],
+      "zips": [
+        "32806",
+        "77030"
+      ],
+      "states": [
+        "FL",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1285014514",
@@ -8174,6 +8863,57 @@
       "needsReview": true
     },
     {
+      "id": "1629337241",
+      "npi": "1629337241",
+      "name": "SANA ANSARI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1315 JESSE JEWELL PKWY NE STE 201, GAINESVILLE, GA 30501",
+      "city": "GAINESVILLE",
+      "state": "GA",
+      "zip": "30501",
+      "phone": "770-219-8765",
+      "locations": [
+        {
+          "address": "1315 JESSE JEWELL PKWY NE STE 201, GAINESVILLE, GA 30501",
+          "city": "GAINESVILLE",
+          "state": "GA",
+          "zip": "30501",
+          "phone": "770-219-8765"
+        },
+        {
+          "address": "5656 KELLEY ST, HOUSTON, TX 77026",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77026",
+          "phone": "713-500-7780"
+        }
+      ],
+      "zips": [
+        "30501",
+        "77026"
+      ],
+      "states": [
+        "GA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1508090549",
       "npi": "1508090549",
       "name": "TERESA WALSH, MD",
@@ -8618,6 +9358,126 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1760942189",
+      "npi": "1760942189",
+      "name": "NKECHINYELUM OGU",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "251 E HURON ST, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-926-2000",
+      "locations": [
+        {
+          "address": "251 E HURON ST, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-926-2000"
+        },
+        {
+          "address": "675 N SAINT CLAIR ST STE 14-200, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-695-7382"
+        },
+        {
+          "address": "6410 FANNIN ST STE 210, HOUSTON, TX 77030",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77030",
+          "phone": "832-325-7288"
+        }
+      ],
+      "zips": [
+        "60611",
+        "77030"
+      ],
+      "states": [
+        "IL",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1487151205",
+      "npi": "1487151205",
+      "name": "TRIEU DO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1725 W HARRISON ST STE 964, CHICAGO, IL 60612",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60612",
+      "phone": "312-563-0005",
+      "locations": [
+        {
+          "address": "1725 W HARRISON ST STE 964, CHICAGO, IL 60612",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60612",
+          "phone": "312-563-0005"
+        },
+        {
+          "address": "3990 JOHN R ST, DETROIT, MI 48201",
+          "city": "DETROIT",
+          "state": "MI",
+          "zip": "48201",
+          "phone": "313-745-5146"
+        },
+        {
+          "address": "250 BLOSSOM DR, WEBSTER, TX 77062",
+          "city": "WEBSTER",
+          "state": "TX",
+          "zip": "77062",
+          "phone": "913-579-2079"
+        }
+      ],
+      "zips": [
+        "60612",
+        "48201",
+        "77062"
+      ],
+      "states": [
+        "IL",
+        "MI",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1811511363",
       "npi": "1811511363",
       "name": "JESSICA DAI, MD",
@@ -8755,6 +9615,48 @@
       "endo_confidence": 0.9,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1932180130",
+      "npi": "1932180130",
+      "name": "ASHIMA MEHTA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "675 W NORTH AVE, MELROSE PARK, IL 60160",
+      "city": "MELROSE PARK",
+      "state": "IL",
+      "zip": "60160",
+      "phone": "708-450-4540",
+      "locations": [
+        {
+          "address": "675 W NORTH AVE, MELROSE PARK, IL 60160",
+          "city": "MELROSE PARK",
+          "state": "IL",
+          "zip": "60160",
+          "phone": "708-450-4540"
+        }
+      ],
+      "zips": [
+        "60160"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1194821843",
@@ -9468,6 +10370,65 @@
       "lastSeen": "2026-07-18"
     },
     {
+      "id": "1922307727",
+      "npi": "1922307727",
+      "name": "MEELI GANDHI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4864 JACKSON ST, MONROE, LA 71202",
+      "city": "MONROE",
+      "state": "LA",
+      "zip": "71202",
+      "phone": "318-330-7000",
+      "locations": [
+        {
+          "address": "4864 JACKSON ST, MONROE, LA 71202",
+          "city": "MONROE",
+          "state": "LA",
+          "zip": "71202",
+          "phone": "318-330-7000"
+        },
+        {
+          "address": "5825 AIRLINE HWY, BATON ROUGE, LA 70805",
+          "city": "BATON ROUGE",
+          "state": "LA",
+          "zip": "70805",
+          "phone": "225-358-2206"
+        },
+        {
+          "address": "10710 MCPHERSON RD STE 304, LAREDO, TX 78045",
+          "city": "LAREDO",
+          "state": "TX",
+          "zip": "78045",
+          "phone": "956-489-5050"
+        }
+      ],
+      "zips": [
+        "71202",
+        "70805",
+        "78045"
+      ],
+      "states": [
+        "LA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1528257888",
       "npi": "1528257888",
       "name": "DANI ZOOROB, MD",
@@ -9529,6 +10490,48 @@
       "missCount": 0,
       "firstSeen": "2026-07-18",
       "lastSeen": "2026-07-18"
+    },
+    {
+      "id": "1932182557",
+      "npi": "1932182557",
+      "name": "GISELE MCKINNEY-HAWKINS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "100 KINGSTON RD, SULPHUR, LA 70663",
+      "city": "SULPHUR",
+      "state": "LA",
+      "zip": "70663",
+      "phone": "337-625-5843",
+      "locations": [
+        {
+          "address": "100 KINGSTON RD, SULPHUR, LA 70663",
+          "city": "SULPHUR",
+          "state": "LA",
+          "zip": "70663",
+          "phone": "337-625-5843"
+        }
+      ],
+      "zips": [
+        "70663"
+      ],
+      "states": [
+        "LA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1881012946",
@@ -10449,6 +11452,57 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1598129967",
+      "npi": "1598129967",
+      "name": "SAVITA JOGLEKAR, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "41 MALL RD, BURLINGTON, MA 01805",
+      "city": "BURLINGTON",
+      "state": "MA",
+      "zip": "01805",
+      "phone": "781-744-8560",
+      "locations": [
+        {
+          "address": "41 MALL RD, BURLINGTON, MA 01805",
+          "city": "BURLINGTON",
+          "state": "MA",
+          "zip": "01805",
+          "phone": "781-744-8560"
+        },
+        {
+          "address": "5323 HARRY HINES BLVD, DALLAS, TX 75390",
+          "city": "DALLAS",
+          "state": "TX",
+          "zip": "75390",
+          "phone": "214-648-4866"
+        }
+      ],
+      "zips": [
+        "01805",
+        "75390"
+      ],
+      "states": [
+        "MA",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1659347797",
       "npi": "1659347797",
       "name": "STEPHANIE MORRIS, M.D.",
@@ -11024,6 +12078,129 @@
       "needsReview": true
     },
     {
+      "id": "1124225248",
+      "npi": "1124225248",
+      "name": "ALI ALHOUSSEINI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "18181 OAKWOOD BLVD STE 306, DEARBORN, MI 48124",
+      "city": "DEARBORN",
+      "state": "MI",
+      "zip": "48124",
+      "phone": "313-593-7521",
+      "locations": [
+        {
+          "address": "18181 OAKWOOD BLVD STE 306, DEARBORN, MI 48124",
+          "city": "DEARBORN",
+          "state": "MI",
+          "zip": "48124",
+          "phone": "313-593-7521"
+        },
+        {
+          "address": "706 HOSPITAL DR, CARRIZO SPRINGS, TX 78834",
+          "city": "CARRIZO SPRINGS",
+          "state": "TX",
+          "zip": "78834",
+          "phone": "832-715-4824"
+        },
+        {
+          "address": "44199 DEQUINDRE RD STE 415, TROY, MI 48085",
+          "city": "TROY",
+          "state": "MI",
+          "zip": "48085",
+          "phone": "289-964-5129"
+        },
+        {
+          "address": "17400 W 13 MILE RD, BEVERLY HILLS, MI 48025",
+          "city": "BEVERLY HILLS",
+          "state": "MI",
+          "zip": "48025",
+          "phone": "248-712-4120"
+        },
+        {
+          "address": "3601 W 13 MILE RD, ROYAL OAK, MI 48073",
+          "city": "ROYAL OAK",
+          "state": "MI",
+          "zip": "48073",
+          "phone": "248-898-2070"
+        },
+        {
+          "address": "1000 N OAK AVE, MARSHFIELD, WI 54449",
+          "city": "MARSHFIELD",
+          "state": "WI",
+          "zip": "54449",
+          "phone": "715-387-5511"
+        },
+        {
+          "address": "16815 E JEFFERSON AVE STE 240, GROSSE POINTE, MI 48230",
+          "city": "GROSSE POINTE",
+          "state": "MI",
+          "zip": "48230",
+          "phone": "313-473-4690"
+        },
+        {
+          "address": "18181 OAKWOOD BLVD STE 410, DEARBORN, MI 48124",
+          "city": "DEARBORN",
+          "state": "MI",
+          "zip": "48124",
+          "phone": "313-982-5430"
+        },
+        {
+          "address": "28100 GRAND RIVER AVE STE 306, FARMINGTON HILLS, MI 48336",
+          "city": "FARMINGTON HILLS",
+          "state": "MI",
+          "zip": "48336",
+          "phone": "947-521-2649"
+        },
+        {
+          "address": "28050 GRAND RIVER AVE, FARMINGTON HILLS, MI 48336",
+          "city": "FARMINGTON HILLS",
+          "state": "MI",
+          "zip": "48336",
+          "phone": "947-521-8000"
+        },
+        {
+          "address": "1625 N CAMPBELL AVE, TUCSON, AZ 85719",
+          "city": "TUCSON",
+          "state": "AZ",
+          "zip": "85719",
+          "phone": "520-694-0111"
+        }
+      ],
+      "zips": [
+        "48124",
+        "78834",
+        "48085",
+        "48025",
+        "48073",
+        "54449",
+        "48230",
+        "48336",
+        "85719"
+      ],
+      "states": [
+        "MI",
+        "TX",
+        "WI",
+        "AZ"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1912299058",
       "npi": "1912299058",
       "name": "CHRISTOPHER KLIETHERMES, M.D.",
@@ -11200,6 +12377,57 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1689930786",
+      "npi": "1689930786",
+      "name": "NAIMA KHAMSI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2799 W GRAND BOULEVARD, DETROIT, MI 48267",
+      "city": "DETROIT",
+      "state": "MI",
+      "zip": "48267",
+      "phone": "313-916-2000",
+      "locations": [
+        {
+          "address": "2799 W GRAND BOULEVARD, DETROIT, MI 48267",
+          "city": "DETROIT",
+          "state": "MI",
+          "zip": "48267",
+          "phone": "313-916-2000"
+        },
+        {
+          "address": "631 N RESLER DR # A-102, EL PASO, TX 79912",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79912",
+          "phone": "915-265-5900"
+        }
+      ],
+      "zips": [
+        "48267",
+        "79912"
+      ],
+      "states": [
+        "MI",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1477816890",
@@ -11950,6 +13178,91 @@
       "lastSeen": "2026-07-18"
     },
     {
+      "id": "1992777957",
+      "npi": "1992777957",
+      "name": "CARRIE CARDA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2340 KATY LN, POPLAR BLUFF, MO 63901",
+      "city": "POPLAR BLUFF",
+      "state": "MO",
+      "zip": "63901",
+      "phone": "573-776-7393",
+      "locations": [
+        {
+          "address": "2340 KATY LN, POPLAR BLUFF, MO 63901",
+          "city": "POPLAR BLUFF",
+          "state": "MO",
+          "zip": "63901",
+          "phone": "573-776-7393"
+        },
+        {
+          "address": "1141 BUTLER ST, POPLAR BLUFF, MO 63901",
+          "city": "POPLAR BLUFF",
+          "state": "MO",
+          "zip": "63901",
+          "phone": "573-778-3250"
+        },
+        {
+          "address": "8700 US HIGHWAY 380 STE 300, CROSSROADS, TX 76227",
+          "city": "CROSSROADS",
+          "state": "TX",
+          "zip": "76227",
+          "phone": "940-365-9001"
+        },
+        {
+          "address": "893 VANDERBILT BEACH RD, NAPLES, FL 34108",
+          "city": "NAPLES",
+          "state": "FL",
+          "zip": "34108",
+          "phone": "239-325-9645"
+        },
+        {
+          "address": "15301 VENTURA BLVD STE U2, SHERMAN OAKS, CA 91403",
+          "city": "SHERMAN OAKS",
+          "state": "CA",
+          "zip": "91403",
+          "phone": "619-200-0000"
+        },
+        {
+          "address": "875 N BROADWAY, MASSAPEQUA, NY 11758",
+          "city": "MASSAPEQUA",
+          "state": "NY",
+          "zip": "11758",
+          "phone": "516-862-4136"
+        }
+      ],
+      "zips": [
+        "63901",
+        "76227",
+        "34108",
+        "91403",
+        "11758"
+      ],
+      "states": [
+        "MO",
+        "TX",
+        "FL",
+        "CA",
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1467986950",
       "npi": "1467986950",
       "name": "DEBORAH LEVY, M.D.",
@@ -12244,6 +13557,67 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1467689752",
+      "npi": "1467689752",
+      "name": "KATHRYN WILLIAMS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "210 ASHVILLE AVE, CARY, NC 27518",
+      "city": "CARY",
+      "state": "NC",
+      "zip": "27518",
+      "phone": "919-235-6509",
+      "locations": [
+        {
+          "address": "210 ASHVILLE AVE, CARY, NC 27518",
+          "city": "CARY",
+          "state": "NC",
+          "zip": "27518",
+          "phone": "919-235-6509"
+        },
+        {
+          "address": "3006 HOUSTON AVE, HOUSTON, TX 77009",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77009",
+          "phone": "919-740-3229"
+        },
+        {
+          "address": "10880 DURANT RD, RALEIGH, NC 27614",
+          "city": "RALEIGH",
+          "state": "NC",
+          "zip": "27614",
+          "phone": "919-235-6509"
+        }
+      ],
+      "zips": [
+        "27518",
+        "77009",
+        "27614"
+      ],
+      "states": [
+        "NC",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1457471138",
@@ -12762,6 +14136,59 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1891175436",
+      "npi": "1891175436",
+      "name": "SEAN SPECTOR, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1 COOPER PLZ, CAMDEN, NJ 08103",
+      "city": "CAMDEN",
+      "state": "NJ",
+      "zip": "08103",
+      "phone": "800-826-6737",
+      "locations": [
+        {
+          "address": "1 COOPER PLZ, CAMDEN, NJ 08103",
+          "city": "CAMDEN",
+          "state": "NJ",
+          "zip": "08103",
+          "phone": "800-826-6737"
+        },
+        {
+          "address": "301 UNIVERSITY BLVD, GALVESTON, TX 77555",
+          "city": "GALVESTON",
+          "state": "TX",
+          "zip": "77555",
+          "phone": "409-747-4952"
+        }
+      ],
+      "zips": [
+        "08103",
+        "77555"
+      ],
+      "states": [
+        "NJ",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1497068423",
       "npi": "1497068423",
       "name": "MADHU BAGARIA, MD",
@@ -12957,6 +14384,210 @@
       "missCount": 0,
       "firstSeen": "2026-07-18",
       "lastSeen": "2026-07-18"
+    },
+    {
+      "id": "1386950277",
+      "npi": "1386950277",
+      "name": "TIENEKA BAKER, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2211 LOMAS BLVD NE, ALBUQUERQUE, NM 87106",
+      "city": "ALBUQUERQUE",
+      "state": "NM",
+      "zip": "87106",
+      "phone": "505-272-4051",
+      "locations": [
+        {
+          "address": "2211 LOMAS BLVD NE, ALBUQUERQUE, NM 87106",
+          "city": "ALBUQUERQUE",
+          "state": "NM",
+          "zip": "87106",
+          "phone": "505-272-4051"
+        },
+        {
+          "address": "3551 ROGER BROOKE DR DEPT OF, FORT SAM HOUSTON, TX 78234",
+          "city": "FORT SAM HOUSTON",
+          "state": "TX",
+          "zip": "78234",
+          "phone": "210-916-2168"
+        }
+      ],
+      "zips": [
+        "87106",
+        "78234"
+      ],
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1700881489",
+      "npi": "1700881489",
+      "name": "DEBORAH LEHMANN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "702 N 13TH ST, ARTESIA, NM 88210",
+      "city": "ARTESIA",
+      "state": "NM",
+      "zip": "88210",
+      "phone": "575-748-3333",
+      "locations": [
+        {
+          "address": "702 N 13TH ST, ARTESIA, NM 88210",
+          "city": "ARTESIA",
+          "state": "NM",
+          "zip": "88210",
+          "phone": "575-748-3333"
+        },
+        {
+          "address": "6420 SOUTHWEST BLVD, BENBROOK, TX 76109",
+          "city": "BENBROOK",
+          "state": "TX",
+          "zip": "76109",
+          "phone": "817-377-1311"
+        }
+      ],
+      "zips": [
+        "88210",
+        "76109"
+      ],
+      "states": [
+        "NM",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1265405526",
+      "npi": "1265405526",
+      "name": "TAM LE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "888 S RANCHO, LAS VEGAS, NV 89106",
+      "city": "LAS VEGAS",
+      "state": "NV",
+      "zip": "89106",
+      "phone": "702-877-5114",
+      "locations": [
+        {
+          "address": "888 S RANCHO, LAS VEGAS, NV 89106",
+          "city": "LAS VEGAS",
+          "state": "NV",
+          "zip": "89106",
+          "phone": "702-877-5114"
+        },
+        {
+          "address": "102 N MAGDALEN ST, SAN ANGELO, TX 76903",
+          "city": "SAN ANGELO",
+          "state": "TX",
+          "zip": "76903",
+          "phone": "325-747-1511"
+        }
+      ],
+      "zips": [
+        "89106",
+        "76903"
+      ],
+      "states": [
+        "NV",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1407056005",
+      "npi": "1407056005",
+      "name": "CHANDRA JONES, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "16 NEW SCOTLAND AVE, ALBANY, NY 12208",
+      "city": "ALBANY",
+      "state": "NY",
+      "zip": "12208",
+      "phone": "518-262-5013",
+      "locations": [
+        {
+          "address": "16 NEW SCOTLAND AVE, ALBANY, NY 12208",
+          "city": "ALBANY",
+          "state": "NY",
+          "zip": "12208",
+          "phone": "518-262-5013"
+        },
+        {
+          "address": "4801 ALBERTA AVE, EL PASO, TX 79905",
+          "city": "EL PASO",
+          "state": "TX",
+          "zip": "79905",
+          "phone": "915-215-5000"
+        }
+      ],
+      "zips": [
+        "12208",
+        "79905"
+      ],
+      "states": [
+        "NY",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1649686874",
@@ -23774,6 +25405,101 @@
       "lastSeen": "2026-07-18"
     },
     {
+      "id": "1982607982",
+      "npi": "1982607982",
+      "name": "RICHARD STAERKEL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "615 E OKLAHOMA, ENID, OK 73701",
+      "city": "ENID",
+      "state": "OK",
+      "zip": "73701",
+      "phone": "580-242-3870",
+      "locations": [
+        {
+          "address": "615 E OKLAHOMA, ENID, OK 73701",
+          "city": "ENID",
+          "state": "OK",
+          "zip": "73701",
+          "phone": "580-242-3870"
+        }
+      ],
+      "zips": [
+        "73701"
+      ],
+      "states": [
+        "OK"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1013659226",
+      "npi": "1013659226",
+      "name": "ILINA TERZIYSKI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "800 STANTON L YOUNG BLVD, OKLAHOMA CITY, OK 73104",
+      "city": "OKLAHOMA CITY",
+      "state": "OK",
+      "zip": "73104",
+      "phone": "405-271-8469",
+      "locations": [
+        {
+          "address": "800 STANTON L YOUNG BLVD, OKLAHOMA CITY, OK 73104",
+          "city": "OKLAHOMA CITY",
+          "state": "OK",
+          "zip": "73104",
+          "phone": "405-271-8469"
+        },
+        {
+          "address": "1400 8TH AVE, FORT WORTH, TX 76104",
+          "city": "FORT WORTH",
+          "state": "TX",
+          "zip": "76104",
+          "phone": "817-922-4534"
+        }
+      ],
+      "zips": [
+        "73104",
+        "76104"
+      ],
+      "states": [
+        "OK",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1376996751",
       "npi": "1376996751",
       "name": "MICHELLE ICHIKAWA, MD",
@@ -23904,6 +25630,57 @@
       "missCount": 0,
       "firstSeen": "2026-07-18",
       "lastSeen": "2026-07-18"
+    },
+    {
+      "id": "1053534313",
+      "npi": "1053534313",
+      "name": "AMY BARNES, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2875 NE STUCKI AVE, HILLSBORO, OR 97124",
+      "city": "HILLSBORO",
+      "state": "OR",
+      "zip": "97124",
+      "phone": "800-813-2000",
+      "locations": [
+        {
+          "address": "2875 NE STUCKI AVE, HILLSBORO, OR 97124",
+          "city": "HILLSBORO",
+          "state": "OR",
+          "zip": "97124",
+          "phone": "800-813-2000"
+        },
+        {
+          "address": "204 E OAKVIEW PL, SAN ANTONIO, TX 78209",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "zip": "78209",
+          "phone": "210-822-2496"
+        }
+      ],
+      "zips": [
+        "97124",
+        "78209"
+      ],
+      "states": [
+        "OR",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1801391198",
@@ -25131,6 +26908,134 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1013442458",
+      "npi": "1013442458",
+      "name": "LAURA KENT, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "48 CENTENNIAL WAY, GREENVILLE, SC 29605",
+      "city": "GREENVILLE",
+      "state": "SC",
+      "zip": "29605",
+      "phone": "864-522-8000",
+      "locations": [
+        {
+          "address": "48 CENTENNIAL WAY, GREENVILLE, SC 29605",
+          "city": "GREENVILLE",
+          "state": "SC",
+          "zip": "29605",
+          "phone": "864-522-8000"
+        },
+        {
+          "address": "1301 W 38TH ST STE 705, AUSTIN, TX 78705",
+          "city": "AUSTIN",
+          "state": "TX",
+          "zip": "78705",
+          "phone": "817-304-2950"
+        }
+      ],
+      "zips": [
+        "29605",
+        "78705"
+      ],
+      "states": [
+        "SC",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1942267208",
+      "npi": "1942267208",
+      "name": "SHERRY SIAREZI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1195 OLD HICKORY BLVD STE 101, BRENTWOOD, TN 37027",
+      "city": "BRENTWOOD",
+      "state": "TN",
+      "zip": "37027",
+      "phone": "629-230-1988",
+      "locations": [
+        {
+          "address": "1195 OLD HICKORY BLVD STE 101, BRENTWOOD, TN 37027",
+          "city": "BRENTWOOD",
+          "state": "TN",
+          "zip": "37027",
+          "phone": "629-230-1988"
+        },
+        {
+          "address": "2011 MURPHY AVE STE 601, NASHVILLE, TN 37203",
+          "city": "NASHVILLE",
+          "state": "TN",
+          "zip": "37203",
+          "phone": "615-284-4070"
+        },
+        {
+          "address": "3950 N A W GRIMES BLVD, ROUND ROCK, TX 78665",
+          "city": "ROUND ROCK",
+          "state": "TX",
+          "zip": "78665",
+          "phone": "877-800-5722"
+        },
+        {
+          "address": "1113 MURFREESBORO RD STE 319, FRANKLIN, TN 37064",
+          "city": "FRANKLIN",
+          "state": "TN",
+          "zip": "37064",
+          "phone": "615-790-0567"
+        },
+        {
+          "address": "122 E COMMERCE ST, LEWISBURG, TN 37091",
+          "city": "LEWISBURG",
+          "state": "TN",
+          "zip": "37091",
+          "phone": "615-790-0567"
+        }
+      ],
+      "zips": [
+        "37027",
+        "37203",
+        "78665",
+        "37064",
+        "37091"
+      ],
+      "states": [
+        "TN",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1255852604",
       "npi": "1255852604",
       "name": "HANNAH FRENCH, MD",
@@ -25248,6 +27153,57 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1922637974",
+      "npi": "1922637974",
+      "name": "TEALE MUIR",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3601 THE VANDERBILT CLINIC, NASHVILLE, TN 37232",
+      "city": "NASHVILLE",
+      "state": "TN",
+      "zip": "37232",
+      "phone": "615-322-5000",
+      "locations": [
+        {
+          "address": "3601 THE VANDERBILT CLINIC, NASHVILLE, TN 37232",
+          "city": "NASHVILLE",
+          "state": "TN",
+          "zip": "37232",
+          "phone": "615-322-5000"
+        },
+        {
+          "address": "5323 HARRY HINES BLVD, DALLAS, TX 75390",
+          "city": "DALLAS",
+          "state": "TX",
+          "zip": "75390",
+          "phone": "214-648-3111"
+        }
+      ],
+      "zips": [
+        "37232",
+        "75390"
+      ],
+      "states": [
+        "TN",
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1932519204",
@@ -25503,6 +27459,142 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1649565706",
+      "npi": "1649565706",
+      "name": "AARON FIELDEN, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "3551 ROGER BROOKE DR, FORT SAM HOUSTON, TX 78234",
+      "city": "FORT SAM HOUSTON",
+      "state": "TX",
+      "zip": "78234",
+      "phone": "210-539-9582",
+      "locations": [
+        {
+          "address": "3551 ROGER BROOKE DR, FORT SAM HOUSTON, TX 78234",
+          "city": "FORT SAM HOUSTON",
+          "state": "TX",
+          "zip": "78234",
+          "phone": "210-539-9582"
+        },
+        {
+          "address": "1100 WILFORD HALL LOOP BLDG 4554, JBSA LACKLAND, TX 78236",
+          "city": "JBSA LACKLAND",
+          "state": "TX",
+          "zip": "78236",
+          "phone": "210-916-1392"
+        }
+      ],
+      "zips": [
+        "78234",
+        "78236"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1104042464",
+      "npi": "1104042464",
+      "name": "AIMEE NGUYEN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "3140 LEGACY DR, FRISCO, TX 75034",
+      "city": "FRISCO",
+      "state": "TX",
+      "zip": "75034",
+      "phone": "469-234-8888",
+      "locations": [
+        {
+          "address": "3140 LEGACY DR, FRISCO, TX 75034",
+          "city": "FRISCO",
+          "state": "TX",
+          "zip": "75034",
+          "phone": "469-234-8888"
+        }
+      ],
+      "zips": [
+        "75034"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1366543621",
+      "npi": "1366543621",
+      "name": "ALAN UNELL, m.d.",
+      "credential": "m.d.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4375 BOOTH CALLOWAY RD, FT WORTH, TX 76180",
+      "city": "FT WORTH",
+      "state": "TX",
+      "zip": "76180",
+      "phone": "817-595-2522",
+      "locations": [
+        {
+          "address": "4375 BOOTH CALLOWAY RD, FT WORTH, TX 76180",
+          "city": "FT WORTH",
+          "state": "TX",
+          "zip": "76180",
+          "phone": "817-595-2522"
+        }
+      ],
+      "zips": [
+        "76180"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1497333538",
@@ -25934,6 +28026,92 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1154612760",
+      "npi": "1154612760",
+      "name": "ADANNA UKAZU, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "12000 RICHMOND AVE STE 215, HOUSTON, TX 77082",
+      "city": "HOUSTON",
+      "state": "TX",
+      "zip": "77082",
+      "phone": "979-267-0368",
+      "locations": [
+        {
+          "address": "12000 RICHMOND AVE STE 215, HOUSTON, TX 77082",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77082",
+          "phone": "979-267-0368"
+        }
+      ],
+      "zips": [
+        "77082"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1023514031",
+      "npi": "1023514031",
+      "name": "ADEKOREWALE ODULATE-WILLIAMS",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "915 GESSNER RD STE 400, HOUSTON, TX 77024",
+      "city": "HOUSTON",
+      "state": "TX",
+      "zip": "77024",
+      "phone": "713-486-6160",
+      "locations": [
+        {
+          "address": "915 GESSNER RD STE 400, HOUSTON, TX 77024",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77024",
+          "phone": "713-486-6160"
+        }
+      ],
+      "zips": [
+        "77024"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1679004519",
       "npi": "1679004519",
       "name": "ABIGAIL CAIN, MD",
@@ -26008,6 +28186,50 @@
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1164681987",
+      "npi": "1164681987",
+      "name": "ALEJANDRO TRESZEZAMSKY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "540 MADISON OAK DR STE 500, SAN ANTONIO, TX 78258",
+      "city": "SAN ANTONIO",
+      "state": "TX",
+      "zip": "78258",
+      "phone": "210-402-3700",
+      "locations": [
+        {
+          "address": "540 MADISON OAK DR STE 500, SAN ANTONIO, TX 78258",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "zip": "78258",
+          "phone": "210-402-3700"
+        }
+      ],
+      "zips": [
+        "78258"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1265967442",
