@@ -44,8 +44,16 @@
   "bio_url": "https://www.scripps.org/physicians/6787-lily-tsai"
  },
  {
+  "npi": "1871859843",
+  "bio_url": "https://mydoctor.kaiserpermanente.org/ncal/doctor/marronwong"
+ },
+ {
   "npi": "1043497860",
   "bio_url": "https://www.drzadeh.com/da-vinci-surgery/"
+ },
+ {
+  "npi": "1265964092",
+  "bio_url": "https://providers.ucsd.edu/details/1265964092/obstetrics-&-gynecology"
  },
  {
   "npi": "1124512330",
@@ -68,8 +76,20 @@
   "bio_url": "https://www.cedars-sinai.org/provider/katharine-ciesielski-4320802.html"
  },
  {
+  "npi": "1073044624",
+  "bio_url": "https://www.cedars-sinai.org/provider/diamond-goodwin-3977894.html"
+ },
+ {
+  "npi": "1184079261",
+  "bio_url": "https://mydoctor.kaiserpermanente.org/ncal/doctor/nuriagarcia-ruiz"
+ },
+ {
   "npi": "1447697206",
   "bio_url": "https://medschoolnews.ucr.edu/articles/2024/10/03/janet-cruz-profile"
+ },
+ {
+  "npi": "1427687680",
+  "bio_url": "https://www.ucrhealth.org/provider/natalie-rivera-md/"
  },
  {
   "npi": "1427340082",
@@ -146,6 +166,10 @@
  {
   "npi": "1194813493",
   "bio_url": "https://www.toplinemd.com/north-florida-gynecology-specialists/mary-ellen-wechter/"
+ },
+ {
+  "npi": "1043326689",
+  "bio_url": "https://med.ucf.edu/person/georgine-lamvu-md-mph-cpe/"
  },
  {
   "npi": "1093178774",

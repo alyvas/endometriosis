@@ -1465,7 +1465,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "94110,94538|5102483000",
@@ -1482,7 +1482,12 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://mydoctor.kaiserpermanente.org/ncal/doctor/marronwong",
+      "endo_quote": "My current work includes a focus on the medical and surgical care of endometriosis, which is a chronic, multifaceted condition.",
+      "endo_confidence": 0.95,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1043497860",
@@ -1690,7 +1695,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "90095,92024,92037,92103,92127,98032|8009268273",
@@ -1707,7 +1712,12 @@
         "source_url": "https://www.uclahealth.org/sites/default/files/documents/f3/obgyn-housestaff-roster-24-25.pdf?f=daaac474"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://providers.ucsd.edu/details/1265964092/obstetrics-&-gynecology",
+      "endo_quote": "This has led to a special focus on patients with pelvic pain, uterine fibroids, adenomyosis, endometriosis, ovarian cysts, cesarean scar defects, and more.",
+      "endo_confidence": 0.95,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1144288127",
@@ -2825,7 +2835,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "27514,90048|3104236600",
@@ -2842,7 +2852,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.cedars-sinai.org/provider/diamond-goodwin-3977894.html",
+      "endo_quote": "Mild Endometriosis",
+      "endo_confidence": 0.75,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1467619122",
@@ -3067,9 +3082,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "33331,94566|9257343333",
@@ -3086,7 +3101,12 @@
         "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://mydoctor.kaiserpermanente.org/ncal/doctor/nuriagarcia-ruiz",
+      "endo_quote": "For endometriosis patients, this may include diagnostic surgery, excision of implants from the bladder, pelvic sidewalls and other locations",
+      "endo_confidence": 0.97,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1447697206",
@@ -3199,7 +3219,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "92508|8448278000",
@@ -3216,7 +3236,12 @@
         "source_url": "https://www.ucrhealth.org/provider/natalie-rivera-md/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.ucrhealth.org/provider/natalie-rivera-md/",
+      "endo_quote": "Chronic Pelvic Pain",
+      "endo_confidence": 0.65,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1548897770",
@@ -5508,7 +5533,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "32804|4073032780",
@@ -5525,7 +5550,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://med.ucf.edu/person/georgine-lamvu-md-mph-cpe/",
+      "endo_quote": "Treatment of pain associated with endometriosis.",
+      "endo_confidence": 0.75,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1285014514",
