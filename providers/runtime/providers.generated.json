@@ -16384,16 +16384,21 @@
         "FPMRS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "needsReview": true,
       "locationKey": "44195|2164446277",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "endo_source": "https://my.clevelandclinic.org/staff/7634-amy-park",
+      "endo_quote": "Laparoscopic Excision of Bladder Endometriosis",
+      "endo_confidence": 0.6,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1730614165",
@@ -21324,14 +21329,19 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "needsReview": true,
       "locationKey": "43081|6148901914",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "endo_source": "https://www.ohiohealth.com/find-a-doctor/profile/1538365846/amol-arora-md",
+      "endo_quote": "Chronic Pelvic Pain Contraceptive Care Endometrial Ablation Endometriosis Hysterectomy Hysteroscopy IUD Placement Laparoscopic Hysterectomy",
+      "endo_confidence": 0.7,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1245897578",
