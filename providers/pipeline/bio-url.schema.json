@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "bio_url": { "type": ["string", "null"] },
+    "source_host": { "type": ["string", "null"] },
+    "note": { "type": "string" },
+    "confidence": { "type": ["number", "null"] }
+  },
+  "required": ["bio_url", "source_host", "note", "confidence"],
+  "additionalProperties": false
+}
