@@ -28,7 +28,6 @@ const EXCLUDED = resolve(TEMP, 'providers-excluded.json');
 const readJson = (p, fb) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fb);
 
 const isEndo = (p) => !!(p.verified || p.endometriosis_focus || p.performs_endometriosis_excision || p.endometriosis_center_of_excellence);
-const isMigs = (p) => (p.fellowships || []).includes('MIGS');
 
 function main() {
   const gen = readJson(GEN, { providers: [] });
@@ -43,19 +42,21 @@ function main() {
     bc.set(String(r.npi), r.extract);
   }
 
+  // Exclusion reason is evidence-driven (works for the MIGS seed AND the national
+  // OB/GYN sweep alike): what the bio pipeline actually recorded for this NPI wins,
+  // and only providers that never entered the pipeline fall back to no_endo_signal.
   const included = [], excluded = [];
   for (const p of gen.providers) {
     const npi = String(p.npi);
     if (isEndo(p)) { included.push({ npi, bio_url: p.endo_source || p.website || null }); continue; }
+    const u = urls.get(npi), ex = extract.get(npi), b = bc.get(npi);
+    const hasText = existsSync(resolve(TEMP, 'bio-text', `${npi}.txt`));
     let reason;
-    if (!isMigs(p)) reason = 'no_endo_signal';                         // general OB/GYN base, never signalled
-    else {
-      const u = urls.get(npi), ex = extract.get(npi), b = bc.get(npi);
-      if ((ex && ex.treats_endometriosis === false) || (b && b.treats_endometriosis === false)) reason = 'bio_no_endo';
-      else if (u && !u.bio_url) reason = 'no_bio_found';
-      else if (u && u.bio_url && !existsSync(resolve(TEMP, 'bio-text', `${npi}.txt`)) && !ex) reason = 'render_blocked';
-      else reason = 'migs_unchecked';
-    }
+    if ((ex && ex.treats_endometriosis === false) || (b && b.treats_endometriosis === false)) reason = 'bio_no_endo'; // bio read, no endo
+    else if (u && !u.bio_url) reason = 'no_bio_found';                 // discovery found no institutional bio
+    else if (u && u.bio_url && !hasText && !ex) reason = 'render_blocked'; // had a URL, render failed
+    else if (u && u.bio_url && hasText && !ex) reason = 'migs_unchecked';  // fetched, extraction pending
+    else reason = 'no_endo_signal';                                    // never entered the pipeline
     excluded.push({ npi, name: (p.name || '').replace(/,.*$/, '').trim(), reason });
   }
 

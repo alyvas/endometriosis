@@ -65,14 +65,14 @@ const TAXONOMIES = ['Obstetrics & Gynecology'];
 // focus), Reproductive Endocrinology (fertility/IVF), Complex Family Planning.
 // NOTE: no NPPES taxonomy isolates endometriosis-excision surgeons — that signal
 // only comes from the enrichment/curated layer (see `fellowship`, `verified`).
-const ENDO_TAXONOMY_CODES = new Set([
+export const ENDO_TAXONOMY_CODES = new Set([
   '207V00000X', // Obstetrics & Gynecology (general)
   '207VG0400X', // Gynecology
   '207VF0040X', // Female Pelvic Medicine & Reconstructive Surgery / Urogynecology (FPMRS)
 ]);
 
 // Normalized specialty enum + display label, keyed by NUCC taxonomy code.
-const SPECIALTY = {
+export const SPECIALTY = {
   '207V00000X': { code: 'obgyn', label: 'OB/GYN' },
   '207VG0400X': { code: 'gyn', label: 'Gynecology' },
   '207VF0040X': { code: 'urogyn', label: 'Urogynecology (FPMRS)' },
@@ -88,7 +88,7 @@ const NON_PHYSICIAN_CREDS = new Set([
 function credentialTokens(cred) {
   return String(cred || '').toUpperCase().replace(/[^A-Z]/g, ' ').split(/\s+/).filter(Boolean);
 }
-function isPhysicianOrBlank(cred) {
+export function isPhysicianOrBlank(cred) {
   const t = credentialTokens(cred);
   if (t.length === 0) return true; // blank -> assume physician (taxonomy already gyn)
   if (t.includes('MD') || t.includes('DO')) return true;
@@ -387,6 +387,14 @@ async function main() {
       console.log(`[live] fetching NPPES for states: ${states.join(', ')}`);
       raw = await fetchAllLive(states, { refresh: !!args.refresh });
       console.log(`[live] fetched ${raw.length} raw records`);
+      // --cache-only: populate providers/temp/nppes-cache/<state>.json and STOP
+      // (no generated.json rewrite). This stages the national raw pull for the
+      // incremental, per-batch merge (add-candidates.mjs) so generated.json grows
+      // only with providers we actually bio-process — not tens of thousands at once.
+      if (args['cache-only']) {
+        console.log(`[cache-only] cached raw pull for ${states.includes('ALL') ? 'ALL states' : states.join(', ')}; skipping generated.json merge.`);
+        return;
+      }
       // Global age-out only for a full ALL sweep; otherwise scope to swept states.
       sweptStates = states.includes('ALL') ? null : new Set(states);
     } else {
