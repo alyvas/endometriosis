@@ -5741,16 +5741,21 @@
         "FPMRS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "needsReview": true,
       "locationKey": "33407,38801,39216,44195|5617642750",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "endo_source": "https://www.hcafloridaphysicians.com/physicians/profile/Dr-Miguel-Luna-Russo-MD",
+      "endo_quote": "Endometriosis\nGynecologic Surgery\nInflammatory Diseases Of Female Pelvic Organs\nMinimally Invasive Surgery\nOvarian Cyst Sx\nRobot Exc Endometriosis",
+      "endo_confidence": 0.95,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1801464136",
@@ -11427,14 +11432,19 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "needsReview": true,
       "locationKey": "10065,37204,44195|2127460714",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "endo_source": "https://weillcornell.org/cynthia-arvizo-md",
+      "endo_quote": "for the management of fibroids, polyps, adenomyosis, ovarian cysts, uterine septa, scar tissue in the uterus, and endometriosis",
+      "endo_confidence": 0.9,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1306257662",
