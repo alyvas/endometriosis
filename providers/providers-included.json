@@ -220,8 +220,16 @@
   "bio_url": "https://findadoctor.kansashealthsystem.com/provider/emily-m-olig/5807296"
  },
  {
+  "npi": "1912039306",
+  "bio_url": "https://www.kumc.edu/afindley.html"
+ },
+ {
   "npi": "1992017115",
   "bio_url": "https://pelvicrehabilitation.com/providers/tarek-toubia-md-mscr-facog/"
+ },
+ {
+  "npi": "1801384854",
+  "bio_url": "https://uoflhealth.org/provider/shivani-parikh-minimally-invasive-gynecologic-surgery/"
  },
  {
   "npi": "1215387980",
@@ -290,6 +298,14 @@
  {
   "npi": "1144713843",
   "bio_url": "https://www.slu.edu/medicine/obstetrics-gynecology/faculty/yu-lulu.php"
+ },
+ {
+  "npi": "1457471138",
+  "bio_url": "https://www.med.unc.edu/obgyn/people/erin-carey/"
+ },
+ {
+  "npi": "1215199526",
+  "bio_url": "https://www.med.unc.edu/obgyn/people/lauren-schiff/"
  },
  {
   "npi": "1619118650",

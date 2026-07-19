@@ -7254,9 +7254,9 @@
         "MIGS"
       ],
       "website": "",
-      "performs_endometriosis_excision": false,
+      "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "66160|9135886200",
@@ -7273,7 +7273,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.kumc.edu/afindley.html",
+      "endo_quote": "extensive experience performing endometriosis excision surgery, and is an advocate for quality surgical care for patients with endometriosis",
+      "endo_confidence": 0.97,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1003182270",
@@ -7610,7 +7615,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "40202,45220|5025884400",
@@ -7627,7 +7632,12 @@
         "source_url": "https://uoflhealth.org/provider/shivani-parikh-minimally-invasive-gynecologic-surgery/"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://uoflhealth.org/provider/shivani-parikh-minimally-invasive-gynecologic-surgery/",
+      "endo_quote": "Endometriosis | Fibroids | Minimally Invasive Gynecological Surgery | Obesity | Pelvic Pain",
+      "endo_confidence": 0.85,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1194749689",
@@ -10494,7 +10504,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "66160|9135882532",
@@ -10518,7 +10528,12 @@
         "source_url": "https://www.med.unc.edu/obgyn/education/fellowship/minimally-invasive-gynecologic-surgery-fellowship/past-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "endo_source": "https://www.med.unc.edu/obgyn/people/erin-carey/",
+      "endo_quote": "uterine fibroids, endometriosis and chronic pelvic pain",
+      "endo_confidence": 0.9,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1578917332",
@@ -10690,7 +10705,7 @@
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
-      "endometriosis_focus": false,
+      "endometriosis_focus": true,
       "verified": false,
       "status": "new",
       "locationKey": "27278|9842153050",
@@ -10707,7 +10722,12 @@
         "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/alumni"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "endo_source": "https://www.med.unc.edu/obgyn/people/lauren-schiff/",
+      "endo_quote": "dedicated to caring for women with fibroids, endometriosis, complex benign gynecologic surgical conditions, and pelvic pain disorders",
+      "endo_confidence": 0.9,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
     },
     {
       "id": "1467638791",
