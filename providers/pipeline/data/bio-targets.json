@@ -1,0 +1,672 @@
+[
+  {
+    "npi": "1003311242",
+    "name": "ANTHONY NGUYEN",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "WEST ISLIP",
+    "state": "NY",
+    "program": "Good Samaritan Hospital Medical Center"
+  },
+  {
+    "npi": "1013537562",
+    "name": "ALIYAH ALI",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "MINEOLA",
+    "state": "NY",
+    "program": "Stony Brook Medicine"
+  },
+  {
+    "npi": "1043609712",
+    "name": "JACQUELINE WONG",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PORTLAND",
+    "state": "OR",
+    "program": "University of North Carolina"
+  },
+  {
+    "npi": "1053657189",
+    "name": "KELLY BLAZEK",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "program": "Baylor College of Medicine"
+  },
+  {
+    "npi": "1053992461",
+    "name": "TIFFANI-AMBER MILLER",
+    "credential": "",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "STONY BROOK",
+    "state": "NY",
+    "program": "Stony Brook Medicine"
+  },
+  {
+    "npi": "1083009393",
+    "name": "TAMISA KOYTHONG",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "program": "Baylor College of Medicine"
+  },
+  {
+    "npi": "1083772461",
+    "name": "GRETCHEN MAKAI",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "YORK",
+    "state": "PA",
+    "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)"
+  },
+  {
+    "npi": "1093275794",
+    "name": "JESSICA CHAOUL",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "Columbia University Medical Center"
+  },
+  {
+    "npi": "1124604871",
+    "name": "ANNA NAJOR",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "Weill Cornell Medicine"
+  },
+  {
+    "npi": "1144888264",
+    "name": "COURTNEY POSTON",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "CHARLESTON",
+    "state": "SC",
+    "program": "Cleveland Clinic Florida"
+  },
+  {
+    "npi": "1164510533",
+    "name": "JACQUELINE ROHL",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "COLUMBUS",
+    "state": "OH",
+    "program": "University of North Carolina"
+  },
+  {
+    "npi": "1174152227",
+    "name": "CHRISTINE PANDO",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "PITTSBURGH",
+    "state": "PA",
+    "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine"
+  },
+  {
+    "npi": "1184681736",
+    "name": "CLAIRE GOULD",
+    "credential": "M.D.",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "PORTLAND",
+    "state": "OR",
+    "program": "Legacy Health Medical Group"
+  },
+  {
+    "npi": "1194188441",
+    "name": "LAUREN GRIEBEL",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "program": "Mayo Clinic Arizona"
+  },
+  {
+    "npi": "1205027323",
+    "name": "VICKI NG",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "program": "Baylor College of Medicine"
+  },
+  {
+    "npi": "1205144755",
+    "name": "MEGAN LORING",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "SEATTLE",
+    "state": "WA",
+    "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)"
+  },
+  {
+    "npi": "1205457306",
+    "name": "MARGARET FLINT",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HERSHEY",
+    "state": "PA",
+    "program": "Penn State Milton S. Hershey Medical Center"
+  },
+  {
+    "npi": "1215490446",
+    "name": "PARISA KHALIGHI",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "SEATTLE",
+    "state": "WA",
+    "program": "Virginia Mason Franciscan Health"
+  },
+  {
+    "npi": "1225560048",
+    "name": "ALEXANDRA FOXX",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "ROCHESTER",
+    "state": "NY",
+    "program": "University of Michigan Medical Center"
+  },
+  {
+    "npi": "1235661059",
+    "name": "HANNAH PALIN",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "NORFOLK",
+    "state": "VA",
+    "program": "Mayo Clinic Florida"
+  },
+  {
+    "npi": "1255852604",
+    "name": "HANNAH FRENCH",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NASHVILLE",
+    "state": "TN",
+    "program": "Newton Wellesley Hospital (Mass General Brigham-NWH)"
+  },
+  {
+    "npi": "1265091623",
+    "name": "SARAH THAPPA",
+    "credential": "DO",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "ROCHESTER",
+    "state": "NY",
+    "program": "Weill Cornell Medicine"
+  },
+  {
+    "npi": "1306257662",
+    "name": "KRISTEN PEPIN",
+    "credential": "MD, MPH",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "Brigham and Women’s Hospital"
+  },
+  {
+    "npi": "1306405527",
+    "name": "CAROLINE KWON",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "NEWTOWN SQUARE",
+    "state": "PA",
+    "program": "University of North Carolina"
+  },
+  {
+    "npi": "1346745957",
+    "name": "MICHELLE GRUTTADAURIA",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "Seattle",
+    "state": "WA",
+    "program": "Virginia Mason Franciscan Health"
+  },
+  {
+    "npi": "1376996751",
+    "name": "MICHELLE ICHIKAWA",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "CLACKAMAS",
+    "state": "OR",
+    "program": "Yale New Haven Health, Bridgeport Hospital"
+  },
+  {
+    "npi": "1386141943",
+    "name": "WILLIAM NOLAN",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "CAMP HILL",
+    "state": "PA",
+    "program": "University of Louisville School of Medicine"
+  },
+  {
+    "npi": "1386799583",
+    "name": "AMANDA YUNKER",
+    "credential": "DO",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NASHVILLE",
+    "state": "TN",
+    "program": "University of North Carolina"
+  },
+  {
+    "npi": "1386938918",
+    "name": "APARNA RAMANATHAN",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "SEATTLE",
+    "state": "WA",
+    "program": "MedStar Georgetown University Hospital, Washington Hospital Center"
+  },
+  {
+    "npi": "1396903514",
+    "name": "KUMARI HOBBS",
+    "credential": "M.D.",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "University of North Carolina"
+  },
+  {
+    "npi": "1407219900",
+    "name": "ANNA ZELIVIANSKAIA",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PHILADELPHIA",
+    "state": "PA",
+    "program": "MedStar Georgetown University Hospital, Washington Hospital Center"
+  },
+  {
+    "npi": "1437242807",
+    "name": "ARNOLD ADVINCULA",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "University of North Carolina"
+  },
+  {
+    "npi": "1487847927",
+    "name": "MARISA ADELMAN",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "SALT LAKE CITY",
+    "state": "UT",
+    "program": "Scripps Clinic"
+  },
+  {
+    "npi": "1497173678",
+    "name": "ISABEL EISNER",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PHILADELPHIA",
+    "state": "PA",
+    "program": "Good Samaritan Hospital Medical Center"
+  },
+  {
+    "npi": "1497333538",
+    "name": "DAVID PASTERNAK",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "program": "Baylor College of Medicine"
+  },
+  {
+    "npi": "1528590726",
+    "name": "BROOKE THIGPEN",
+    "credential": "M. D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "program": "Baylor College of Medicine"
+  },
+  {
+    "npi": "1578199048",
+    "name": "AARTI KUMAR",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "DALLAS",
+    "state": "TX",
+    "program": "University of Texas Southwestern Medical Center"
+  },
+  {
+    "npi": "1588051759",
+    "name": "JEFFREY WOO",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "Norfolk",
+    "state": "VA",
+    "program": "Scripps Clinic"
+  },
+  {
+    "npi": "1588051916",
+    "name": "SALVATORE PAOLILLO",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "Appleton",
+    "state": "WI",
+    "program": "Good Samaritan Hospital Medical Center"
+  },
+  {
+    "npi": "1609232602",
+    "name": "ASHLIE CARTER",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HERSHEY",
+    "state": "PA",
+    "program": "Penn State Milton S. Hershey Medical Center"
+  },
+  {
+    "npi": "1609413459",
+    "name": "FLEUR MAK",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "SPOKANE",
+    "state": "WA",
+    "program": "Dell Medical School – The University of Texas at Austin"
+  },
+  {
+    "npi": "1609430230",
+    "name": "SARA SPIELMAN",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PROVIDENCE",
+    "state": "RI",
+    "program": "Indiana University School of Medicine"
+  },
+  {
+    "npi": "1649686874",
+    "name": "TRACEY AKANBI",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "Brooklyn",
+    "state": "NY",
+    "program": "New York University (NYU) Langone Health"
+  },
+  {
+    "npi": "1649705898",
+    "name": "VERONICA GALAVIZ",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "HAWTHORNE",
+    "state": "NY",
+    "program": "Good Samaritan Hospital Medical Center"
+  },
+  {
+    "npi": "1649713058",
+    "name": "MEENAL MISAL",
+    "credential": "M.D.",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "WESTERVILLE",
+    "state": "OH",
+    "program": "Mayo Clinic Arizona"
+  },
+  {
+    "npi": "1669000501",
+    "name": "CAITLIN HAMILTON",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "SEATTLE",
+    "state": "WA",
+    "program": "Virginia Mason Franciscan Health"
+  },
+  {
+    "npi": "1679004519",
+    "name": "ABIGAIL CAIN",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "SAN ANTONIO",
+    "state": "TX",
+    "program": "Dell Medical School – The University of Texas at Austin"
+  },
+  {
+    "npi": "1679153712",
+    "name": "MONICA ALLEN",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "Columbia University Medical Center"
+  },
+  {
+    "npi": "1700405792",
+    "name": "NATALIA PARRA",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "Columbia University Medical Center"
+  },
+  {
+    "npi": "1720440746",
+    "name": "SHANTEL JIGGETTS",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "DALLAS",
+    "state": "TX",
+    "program": "Maimonides Medical Center"
+  },
+  {
+    "npi": "1720584667",
+    "name": "ANGELA QU",
+    "credential": "DO",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "Seattle",
+    "state": "WA",
+    "program": "Virginia Mason Franciscan Health"
+  },
+  {
+    "npi": "1750942264",
+    "name": "EMILY SENDUKAS",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HOUSTON",
+    "state": "TX",
+    "program": "Baylor College of Medicine"
+  },
+  {
+    "npi": "1770112203",
+    "name": "ISABEL JANMEY",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PITTSBURGH",
+    "state": "PA",
+    "program": "Magee-Women’s Hospital, University of Pittsburgh School of Medicine"
+  },
+  {
+    "npi": "1770945172",
+    "name": "LESLIE PALACIOS-HELGESON",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PORTLAND",
+    "state": "OR",
+    "program": "Legacy Health Medical Group"
+  },
+  {
+    "npi": "1790277671",
+    "name": "DANIELLE IKOMA",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "New York University (NYU) Langone Health"
+  },
+  {
+    "npi": "1801391198",
+    "name": "BROOKE ANDREWS",
+    "credential": "MD",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "PORTLAND",
+    "state": "OR",
+    "program": "Dell Medical School – The University of Texas at Austin"
+  },
+  {
+    "npi": "1821558693",
+    "name": "SHOBHA SRIDHAR",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "program": "Cleveland Clinic Ohio"
+  },
+  {
+    "npi": "1871118851",
+    "name": "CAROLINE MIN",
+    "credential": "MD, MPH",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "NEW YORK",
+    "state": "NY",
+    "program": "Columbia University Medical Center"
+  },
+  {
+    "npi": "1871989749",
+    "name": "ELIZABETH BRUNN",
+    "credential": "M.D.",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "ARLINGTON",
+    "state": "VA",
+    "program": "MedStar Georgetown University Hospital, Washington Hospital Center"
+  },
+  {
+    "npi": "1881221778",
+    "name": "ANNALESE WILLIAMS",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "HERSHEY",
+    "state": "PA",
+    "program": "Penn State Milton S. Hershey Medical Center"
+  },
+  {
+    "npi": "1891226981",
+    "name": "CAITLIN INGRAHAM",
+    "credential": "M.D.",
+    "specialty": "Gynecology",
+    "practice": "",
+    "city": "PHILADELPHIA",
+    "state": "PA",
+    "program": "Christiana Health Care System"
+  },
+  {
+    "npi": "1902240401",
+    "name": "ALI MCGREGOR",
+    "credential": "",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "program": "Cleveland Clinic Florida"
+  },
+  {
+    "npi": "1922538362",
+    "name": "ANGELINA CAREY-LOVE",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "program": "Cleveland Clinic Ohio"
+  },
+  {
+    "npi": "1932519204",
+    "name": "RACHAEL HAVERLAND",
+    "credential": "M.D.",
+    "specialty": "Urogynecology (FPMRS)",
+    "practice": "",
+    "city": "Dallas",
+    "state": "TX",
+    "program": "Mayo Clinic Arizona"
+  },
+  {
+    "npi": "1932603370",
+    "name": "SHADAE BEALE",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "DALLAS",
+    "state": "TX",
+    "program": "University of Texas Southwestern Medical Center"
+  },
+  {
+    "npi": "1942878152",
+    "name": "LISA BERKOWITZ",
+    "credential": "DO",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PHILADELPHIA",
+    "state": "PA",
+    "program": "Cleveland Clinic Ohio"
+  },
+  {
+    "npi": "1972997336",
+    "name": "RACHEL CULLIFER",
+    "credential": "MD",
+    "specialty": "OB/GYN",
+    "practice": "",
+    "city": "PITTSBURGH",
+    "state": "PA",
+    "program": "Christiana Health Care System"
+  }
+]

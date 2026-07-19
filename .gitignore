@@ -42,3 +42,7 @@ yarn-error.*
 
 # Claude Code local settings (personal, not committed)
 .claude/settings.local.json
+
+# lean bio pipeline: page-text cache (regenerable from bio-urls.json — per "no HTML cache" principle)
+providers/pipeline/data/bio-text/
+providers/pipeline/data/bio-fetch-status.json

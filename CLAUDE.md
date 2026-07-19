@@ -50,11 +50,21 @@ the "confirm they treat endometriosis" copy is gone. `searchSurgeons` filters on
 Codex **`gpt-5.6-luna` xhigh** crawl per MIGS provider (`bio-confirm.mjs` → `apply-bio-confirm.mjs`;
 reads the provider's own institutional bio, sets `endometriosis_focus`/`performs_endometriosis_excision`/
 `endometriosis_center_of_excellence` only on an explicit on-page confirmation, model+source+quote
-verified). Result: **72 confirmed** (34 excision, 6 center) across 22 states. **67 of 213 crawls
-returned empty because Codex usage depleted mid-run** (clustered entirely in the run's second half) —
-those are UNCHECKED, not negatives; re-run `bio-confirm.mjs --all` when usage refreshes (~half of the
-67 would likely confirm). 67 genuine "no endo on bio" + 7 that failed apply-verification are in
-`bio-confirm-review.json`.
+verified). Result: **72 confirmed** (34 excision, 6 center). 67 of 213 crawls returned empty because Codex
+usage depleted mid-run — those became the input to the leaner pipeline below.
+
+**LEAN bio pipeline — now the method (2026-07-18), ZERO Codex.** Codex web-search crawls were far
+too expensive (692k input tokens/crawl — the model *searching* to find each page). Replaced by a
+3-stage split: (1) **discover** — one Sonnet agent finds each doctor's institutional bio URL →
+`bio-urls.json` (~91k tokens for 67 doctors, vs 229k *per* doctor before); (2) **fetch** —
+`fetch-bios.mjs`, a DETERMINISTIC Playwright script that renders each URL headless (JS-capable),
+cleans text → `bio-text/<npi>.txt` (no tokens, idempotent/cached, gitignored per the no-HTML-cache
+principle); (3) **extract** — one Sonnet agent reads the saved text (no web) → `bio-extract.json`.
+Merge = `apply-bio-extract.mjs`: sets endo flags where confidence ≥0.6 and the quote's words appear
+in the saved text (deterministic, no re-fetch, no model-rollout check). Ran on the 67 unchecked →
+**+31 confirmed** (13 excision, 2 center). **Directory now = 103 endo-confirmed providers, 30 states**
+(CA 14, FL 11, MA 8, NY 8, AZ 7, TX 7 …). 8 of 67 still open (6 no URL found, 2 JS-blocked renders).
+Prefer this pipeline for all future bio work; the old `bio-confirm.mjs` (Codex) is deprecated.
 
 **UI: "Ink & Bloom" theme (2026-07-18).** `src/theme.js` rewritten — warm ivory ground, sage accent
 (no pink), near-sharp corners, flat hairline shadows, serif display (`fonts.serif`) + sans body
