@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 823,
+  "count": 878,
   "providers": [
     {
       "id": "1558866061",
@@ -3966,6 +3966,48 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1205831203",
+      "npi": "1205831203",
+      "name": "RONALD BURTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1432 S DOBSON RD, MESA, AZ 85202",
+      "city": "MESA",
+      "state": "AZ",
+      "zip": "85202",
+      "phone": "480-834-5111",
+      "locations": [
+        {
+          "address": "1432 S DOBSON RD, MESA, AZ 85202",
+          "city": "MESA",
+          "state": "AZ",
+          "zip": "85202",
+          "phone": "480-834-5111"
+        }
+      ],
+      "zips": [
+        "85202"
+      ],
+      "states": [
+        "AZ"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1083143473",
       "npi": "1083143473",
       "name": "NATASHA MAKAROVA, MD",
@@ -5497,6 +5539,57 @@
       ],
       "states": [
         "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1568994127",
+      "npi": "1568994127",
+      "name": "ROBERT STOWE, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "400 N PEPPER AVE, COLTON, CA 92324",
+      "city": "COLTON",
+      "state": "CA",
+      "zip": "92324",
+      "phone": "909-580-1000",
+      "locations": [
+        {
+          "address": "400 N PEPPER AVE, COLTON, CA 92324",
+          "city": "COLTON",
+          "state": "CA",
+          "zip": "92324",
+          "phone": "909-580-1000"
+        },
+        {
+          "address": "25 N WINFIELD RD, WINFIELD, IL 60190",
+          "city": "WINFIELD",
+          "state": "IL",
+          "zip": "60190",
+          "phone": "630-933-6091"
+        }
+      ],
+      "zips": [
+        "92324",
+        "60190"
+      ],
+      "states": [
+        "CA",
+        "IL"
       ],
       "insurance": [],
       "specialty": "obgyn",
@@ -8137,6 +8230,57 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1326094715",
+      "npi": "1326094715",
+      "name": "EDWARD STANFORD, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1262 E NORTH ST, MANTECA, CA 95336",
+      "city": "MANTECA",
+      "state": "CA",
+      "zip": "95336",
+      "phone": "209-823-7646",
+      "locations": [
+        {
+          "address": "1262 E NORTH ST, MANTECA, CA 95336",
+          "city": "MANTECA",
+          "state": "CA",
+          "zip": "95336",
+          "phone": "209-823-7646"
+        },
+        {
+          "address": "208 E 3RD ST, CENTRALIA, IL 62801",
+          "city": "CENTRALIA",
+          "state": "IL",
+          "zip": "62801",
+          "phone": "618-532-7891"
+        }
+      ],
+      "zips": [
+        "95336",
+        "62801"
+      ],
+      "states": [
+        "CA",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -10794,6 +10938,57 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1750756326",
+      "npi": "1750756326",
+      "name": "MELISSA MONTOYA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "300 PASTEUR DR, STANFORD, CA 94305",
+      "city": "STANFORD",
+      "state": "CA",
+      "zip": "94305",
+      "phone": "650-723-4000",
+      "locations": [
+        {
+          "address": "300 PASTEUR DR, STANFORD, CA 94305",
+          "city": "STANFORD",
+          "state": "CA",
+          "zip": "94305",
+          "phone": "650-723-4000"
+        },
+        {
+          "address": "240 E HURON ST, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-503-7075"
+        }
+      ],
+      "zips": [
+        "94305",
+        "60611"
+      ],
+      "states": [
+        "CA",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1144506643",
       "npi": "1144506643",
       "name": "RYAN CALLERY, M.D.",
@@ -11639,6 +11834,57 @@
       "endo_confidence": 0.98,
       "endo_onpage": "deferred",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1891916847",
+      "npi": "1891916847",
+      "name": "KIMBERLY CARTER, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1925 MOUNTAIN VIEW AVE, LONGMONT, CO 80501",
+      "city": "LONGMONT",
+      "state": "CO",
+      "zip": "80501",
+      "phone": "720-494-3130",
+      "locations": [
+        {
+          "address": "1925 MOUNTAIN VIEW AVE, LONGMONT, CO 80501",
+          "city": "LONGMONT",
+          "state": "CO",
+          "zip": "80501",
+          "phone": "720-494-3130"
+        },
+        {
+          "address": "3408 OFFICE PARK DR, MARION, IL 62959",
+          "city": "MARION",
+          "state": "IL",
+          "zip": "62959",
+          "phone": "618-997-5266"
+        }
+      ],
+      "zips": [
+        "80501",
+        "62959"
+      ],
+      "states": [
+        "CO",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1316325244",
@@ -12922,6 +13168,57 @@
       ],
       "states": [
         "DC"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1801216429",
+      "npi": "1801216429",
+      "name": "OLUWATOSIN ODUNSI",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1591 E MATISSE DR, MIDDLETOWN, DE 19709",
+      "city": "MIDDLETOWN",
+      "state": "DE",
+      "zip": "19709",
+      "phone": "716-994-6457",
+      "locations": [
+        {
+          "address": "1591 E MATISSE DR, MIDDLETOWN, DE 19709",
+          "city": "MIDDLETOWN",
+          "state": "DE",
+          "zip": "19709",
+          "phone": "716-994-6457"
+        },
+        {
+          "address": "8201 E RIVERSIDE BLVD, ROCKFORD, IL 61114",
+          "city": "ROCKFORD",
+          "state": "IL",
+          "zip": "61114",
+          "phone": "815-971-7000"
+        }
+      ],
+      "zips": [
+        "19709",
+        "61114"
+      ],
+      "states": [
+        "DE",
+        "IL"
       ],
       "insurance": [],
       "specialty": "obgyn",
@@ -14349,6 +14646,67 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1336147693",
+      "npi": "1336147693",
+      "name": "EARLE PESCATORE, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "61 MEMORIAL MEDICAL PKWY STE 3807, PALM COAST, FL 32164",
+      "city": "PALM COAST",
+      "state": "FL",
+      "zip": "32164",
+      "phone": "386-231-5386",
+      "locations": [
+        {
+          "address": "61 MEMORIAL MEDICAL PKWY STE 3807, PALM COAST, FL 32164",
+          "city": "PALM COAST",
+          "state": "FL",
+          "zip": "32164",
+          "phone": "386-231-5386"
+        },
+        {
+          "address": "2021 E COMMERCIAL BLVD, FT LAUDERDALE, FL 33308",
+          "city": "FT LAUDERDALE",
+          "state": "FL",
+          "zip": "33308",
+          "phone": "954-734-1298"
+        },
+        {
+          "address": "751 N RUTLEDGE ST, SPRINGFIELD, IL 62702",
+          "city": "SPRINGFIELD",
+          "state": "IL",
+          "zip": "62702",
+          "phone": "217-545-8000"
+        }
+      ],
+      "zips": [
+        "32164",
+        "33308",
+        "62702"
+      ],
+      "states": [
+        "FL",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1285014514",
       "npi": "1285014514",
       "name": "TAMMY NGUYEN, MD",
@@ -15238,6 +15596,57 @@
       "needsReview": true
     },
     {
+      "id": "1790076693",
+      "npi": "1790076693",
+      "name": "CANDACE GATES, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1800 PEACHTREE ST NW STE 500, ATLANTA, GA 30309",
+      "city": "ATLANTA",
+      "state": "GA",
+      "zip": "30309",
+      "phone": "770-702-0101",
+      "locations": [
+        {
+          "address": "1800 PEACHTREE ST NW STE 500, ATLANTA, GA 30309",
+          "city": "ATLANTA",
+          "state": "GA",
+          "zip": "30309",
+          "phone": "770-702-0101"
+        },
+        {
+          "address": "209 9TH ST, ROCKFORD, IL 61104",
+          "city": "ROCKFORD",
+          "state": "IL",
+          "zip": "61104",
+          "phone": "779-696-2750"
+        }
+      ],
+      "zips": [
+        "30309",
+        "61104"
+      ],
+      "states": [
+        "GA",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1538522776",
       "npi": "1538522776",
       "name": "IVROSE JOSEPH, M.D.",
@@ -15358,6 +15767,50 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1457880999",
+      "npi": "1457880999",
+      "name": "JASMIN NWACHOKOR, M.D",
+      "credential": "M.D",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "6325 HOSPITAL PKWY, DULUTH, GA 30097",
+      "city": "DULUTH",
+      "state": "GA",
+      "zip": "30097",
+      "phone": "708-216-2170",
+      "locations": [
+        {
+          "address": "6325 HOSPITAL PKWY, DULUTH, GA 30097",
+          "city": "DULUTH",
+          "state": "GA",
+          "zip": "30097",
+          "phone": "708-216-2170"
+        }
+      ],
+      "zips": [
+        "30097"
+      ],
+      "states": [
+        "GA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1629337241",
       "npi": "1629337241",
       "name": "SANA ANSARI, M.D.",
@@ -15396,6 +15849,57 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1871519330",
+      "npi": "1871519330",
+      "name": "HOLLY LOESCH, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "440 WASHINGTON ST SE, GAINESVILLE, GA 30501",
+      "city": "GAINESVILLE",
+      "state": "GA",
+      "zip": "30501",
+      "phone": "770-532-9250",
+      "locations": [
+        {
+          "address": "440 WASHINGTON ST SE, GAINESVILLE, GA 30501",
+          "city": "GAINESVILLE",
+          "state": "GA",
+          "zip": "30501",
+          "phone": "770-532-9250"
+        },
+        {
+          "address": "5716 W 95TH ST, OAK LAWN, IL 60453",
+          "city": "OAK LAWN",
+          "state": "IL",
+          "zip": "60453",
+          "phone": "708-499-9800"
+        }
+      ],
+      "zips": [
+        "30501",
+        "60453"
+      ],
+      "states": [
+        "GA",
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -15596,6 +16100,182 @@
       "endo_confidence": 0.98,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1932198041",
+      "npi": "1932198041",
+      "name": "AMY SHAPIRO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1051 W RAND RD, ARLINGTON HEIGHTS, IL 60004",
+      "city": "ARLINGTON HEIGHTS",
+      "state": "IL",
+      "zip": "60004",
+      "phone": "847-221-4900",
+      "locations": [
+        {
+          "address": "1051 W RAND RD, ARLINGTON HEIGHTS, IL 60004",
+          "city": "ARLINGTON HEIGHTS",
+          "state": "IL",
+          "zip": "60004",
+          "phone": "847-221-4900"
+        },
+        {
+          "address": "15 S MCHENRY RD, BUFFALO GROVE, IL 60089",
+          "city": "BUFFALO GROVE",
+          "state": "IL",
+          "zip": "60089",
+          "phone": "847-221-4900"
+        }
+      ],
+      "zips": [
+        "60004",
+        "60089"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1194770933",
+      "npi": "1194770933",
+      "name": "DWIGHT O'DELL, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4550 MEMORIAL DR, BELLEVILLE, IL 62226",
+      "city": "BELLEVILLE",
+      "state": "IL",
+      "zip": "62226",
+      "phone": "618-233-5998",
+      "locations": [
+        {
+          "address": "4550 MEMORIAL DR, BELLEVILLE, IL 62226",
+          "city": "BELLEVILLE",
+          "state": "IL",
+          "zip": "62226",
+          "phone": "618-233-5998"
+        }
+      ],
+      "zips": [
+        "62226"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1093950941",
+      "npi": "1093950941",
+      "name": "AMANDA BUSH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1700 HENRY LUCKOW LN, BELVIDERE, IL 61008",
+      "city": "BELVIDERE",
+      "state": "IL",
+      "zip": "61008",
+      "phone": "779-696-8650",
+      "locations": [
+        {
+          "address": "1700 HENRY LUCKOW LN, BELVIDERE, IL 61008",
+          "city": "BELVIDERE",
+          "state": "IL",
+          "zip": "61008",
+          "phone": "779-696-8650"
+        }
+      ],
+      "zips": [
+        "61008"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1720157977",
+      "npi": "1720157977",
+      "name": "ALFONSO DELGRANADO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "13000 MAPLE AVE, BLUE ISLAND, IL 60406",
+      "city": "BLUE ISLAND",
+      "state": "IL",
+      "zip": "60406",
+      "phone": "708-385-6100",
+      "locations": [
+        {
+          "address": "13000 MAPLE AVE, BLUE ISLAND, IL 60406",
+          "city": "BLUE ISLAND",
+          "state": "IL",
+          "zip": "60406",
+          "phone": "708-385-6100"
+        }
+      ],
+      "zips": [
+        "60406"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1659953172",
@@ -16105,6 +16785,921 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1508899311",
+      "npi": "1508899311",
+      "name": "ABRAHAM SHASHOUA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "3000 N HALSTED ST, CHICAGO, IL 60657",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60657",
+      "phone": "773-296-7300",
+      "locations": [
+        {
+          "address": "3000 N HALSTED ST, CHICAGO, IL 60657",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60657",
+          "phone": "773-296-7300"
+        }
+      ],
+      "zips": [
+        "60657"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.chicagourogynecologist.com/about-our-doctors/abraham-r-shashoua-m-d/",
+      "endo_quote": "advanced laparoscopy for the management of chronic pelvic pain, pelvic organ prolapse, incontinence, uterine fibroids, endometriosis, and heavy menstrual bleeding",
+      "endo_confidence": 0.8,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1659387538",
+      "npi": "1659387538",
+      "name": "ADRIENNE RAY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "625 N MICHIGAN AVE, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-670-2530",
+      "locations": [
+        {
+          "address": "625 N MICHIGAN AVE, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-670-2530"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1265871867",
+      "npi": "1265871867",
+      "name": "AKIRA GILLINGHAM, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "250 E SUPERIOR ST # 5-2370, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-472-3874",
+      "locations": [
+        {
+          "address": "250 E SUPERIOR ST # 5-2370, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-472-3874"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1710095823",
+      "npi": "1710095823",
+      "name": "ALBERT CHAMS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4200 W PETERSON AVE, CHICAGO, IL 60646",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60646",
+      "phone": "773-283-3404",
+      "locations": [
+        {
+          "address": "4200 W PETERSON AVE, CHICAGO, IL 60646",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60646",
+          "phone": "773-283-3404"
+        }
+      ],
+      "zips": [
+        "60646"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1043871676",
+      "npi": "1043871676",
+      "name": "ALLISON SALK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1620 W HARRISON ST, CHICAGO, IL 60612",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60612",
+      "phone": "312-942-5000",
+      "locations": [
+        {
+          "address": "1620 W HARRISON ST, CHICAGO, IL 60612",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60612",
+          "phone": "312-942-5000"
+        },
+        {
+          "address": "5140 N CALIFORNIA AVE STE 605, CHICAGO, IL 60625",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60625",
+          "phone": "773-878-7787"
+        }
+      ],
+      "zips": [
+        "60612",
+        "60625"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1700273448",
+      "npi": "1700273448",
+      "name": "AMY CALDWELL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "5841 S MARYLAND AVE # MC2050, CHICAGO, IL 60637",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60637",
+      "phone": "773-834-0598",
+      "locations": [
+        {
+          "address": "5841 S MARYLAND AVE # MC2050, CHICAGO, IL 60637",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60637",
+          "phone": "773-834-0598"
+        },
+        {
+          "address": "5515 W 38TH ST, INDIANAPOLIS, IN 46254",
+          "city": "INDIANAPOLIS",
+          "state": "IN",
+          "zip": "46254",
+          "phone": "317-880-3838"
+        },
+        {
+          "address": "550 UNIVERSITY BLVD STE 2041, INDIANAPOLIS, IN 46202",
+          "city": "INDIANAPOLIS",
+          "state": "IN",
+          "zip": "46202",
+          "phone": "317-944-8231"
+        },
+        {
+          "address": "1701 N SENATE BLVD, INDIANAPOLIS, IN 46202",
+          "city": "INDIANAPOLIS",
+          "state": "IN",
+          "zip": "46202",
+          "phone": "888-484-3258"
+        }
+      ],
+      "zips": [
+        "60637",
+        "46254",
+        "46202"
+      ],
+      "states": [
+        "IL",
+        "IN"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1699874560",
+      "npi": "1699874560",
+      "name": "ANITA BLANCHARD, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "5841SOUTH MARYLAND AVENUE, CHICAGO, IL 60637",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60637",
+      "phone": "773-702-6127",
+      "locations": [
+        {
+          "address": "5841SOUTH MARYLAND AVENUE, CHICAGO, IL 60637",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60637",
+          "phone": "773-702-6127"
+        }
+      ],
+      "zips": [
+        "60637"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1982043998",
+      "npi": "1982043998",
+      "name": "ANKITA GUPTA, M.D., M.P.H",
+      "credential": "M.D., M.P.H",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2525 S MICHIGAN AVE, CHICAGO, IL 60616",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60616",
+      "phone": "312-567-5552",
+      "locations": [
+        {
+          "address": "2525 S MICHIGAN AVE, CHICAGO, IL 60616",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60616",
+          "phone": "312-567-5552"
+        }
+      ],
+      "zips": [
+        "60616"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1174101869",
+      "npi": "1174101869",
+      "name": "CAITLYN MURDOCK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "680 N LAKE SHORE DR STE 824, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-943-3300",
+      "locations": [
+        {
+          "address": "680 N LAKE SHORE DR STE 824, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-943-3300"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1700146826",
+      "npi": "1700146826",
+      "name": "CAROL BRETSCHNEIDER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "676 N SAINT CLAIR ST STE 950, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-694-7337",
+      "locations": [
+        {
+          "address": "676 N SAINT CLAIR ST STE 950, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-694-7337"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1629231816",
+      "npi": "1629231816",
+      "name": "CATHERINE BRANKIN, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "5140 N CALIFORNIA AVE, CHICAGO, IL 60625",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60625",
+      "phone": "773-878-8200",
+      "locations": [
+        {
+          "address": "5140 N CALIFORNIA AVE, CHICAGO, IL 60625",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60625",
+          "phone": "773-878-8200"
+        },
+        {
+          "address": "1447 MEDICAL PARK BLVD STE 300, WELLINGTON, FL 33414",
+          "city": "WELLINGTON",
+          "state": "FL",
+          "zip": "33414",
+          "phone": "561-790-5990"
+        }
+      ],
+      "zips": [
+        "60625",
+        "33414"
+      ],
+      "states": [
+        "IL",
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1194844019",
+      "npi": "1194844019",
+      "name": "CHRISTINA LEWICKY-GAUPP, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "676 N SAINT CLAIR ST, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "773-472-3874",
+      "locations": [
+        {
+          "address": "676 N SAINT CLAIR ST, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "773-472-3874"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1881924942",
+      "npi": "1881924942",
+      "name": "DAWN-MARIA WARREN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3401 S CALUMET AVE, CHICAGO, IL 60616",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60616",
+      "phone": "312-326-0195",
+      "locations": [
+        {
+          "address": "3401 S CALUMET AVE, CHICAGO, IL 60616",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60616",
+          "phone": "312-326-0195"
+        }
+      ],
+      "zips": [
+        "60616"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1083827810",
+      "npi": "1083827810",
+      "name": "DESLYN BROWNE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1431 N WESTERN AVE STE 203, CHICAGO, IL 60622",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60622",
+      "phone": "773-278-1222",
+      "locations": [
+        {
+          "address": "1431 N WESTERN AVE STE 203, CHICAGO, IL 60622",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60622",
+          "phone": "773-278-1222"
+        },
+        {
+          "address": "80 TEMPLETON DRIVE, OSWEGO, IL 60543",
+          "city": "OSWEGO",
+          "state": "IL",
+          "zip": "60543",
+          "phone": "630-554-3456"
+        }
+      ],
+      "zips": [
+        "60622",
+        "60543"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1427379221",
+      "npi": "1427379221",
+      "name": "DIANNE GLASS",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "5841 S MARYLAND AVE, CHICAGO, IL 60637",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60637",
+      "phone": "888-824-0200",
+      "locations": [
+        {
+          "address": "5841 S MARYLAND AVE, CHICAGO, IL 60637",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60637",
+          "phone": "888-824-0200"
+        }
+      ],
+      "zips": [
+        "60637"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1093931677",
+      "npi": "1093931677",
+      "name": "DIANNE SAWYER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "680 N. LAKE SHORE DRIVE, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-943-3300",
+      "locations": [
+        {
+          "address": "680 N. LAKE SHORE DRIVE, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-943-3300"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1720273311",
+      "npi": "1720273311",
+      "name": "DOROTHY LUCAS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "8346 S RHODES AVE, CHICAGO, IL 60619",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60619",
+      "phone": "773-874-1776",
+      "locations": [
+        {
+          "address": "8346 S RHODES AVE, CHICAGO, IL 60619",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60619",
+          "phone": "773-874-1776"
+        }
+      ],
+      "zips": [
+        "60619"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1629468244",
+      "npi": "1629468244",
+      "name": "DOUGLAS LUCHRISTT",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "676 N SAINT CLAIR ST STE 950, CHICAGO, IL 60611",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60611",
+      "phone": "312-694-7337",
+      "locations": [
+        {
+          "address": "676 N SAINT CLAIR ST STE 950, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-694-7337"
+        },
+        {
+          "address": "240 E HURON ST, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-503-7975"
+        }
+      ],
+      "zips": [
+        "60611"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1427132950",
+      "npi": "1427132950",
+      "name": "EDWARD LICHTENBERG, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "5086 N ELSTON AVE, CHICAGO, IL 60630",
+      "city": "CHICAGO",
+      "state": "IL",
+      "zip": "60630",
+      "phone": "773-725-0200",
+      "locations": [
+        {
+          "address": "5086 N ELSTON AVE, CHICAGO, IL 60630",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60630",
+          "phone": "773-725-0200"
+        }
+      ],
+      "zips": [
+        "60630"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1285851584",
+      "npi": "1285851584",
+      "name": "CHARANJIT KALSI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1200 S YORK RD, ELMHURST, IL 60126",
+      "city": "ELMHURST",
+      "state": "IL",
+      "zip": "60126",
+      "phone": "630-758-8750",
+      "locations": [
+        {
+          "address": "1200 S YORK RD, ELMHURST, IL 60126",
+          "city": "ELMHURST",
+          "state": "IL",
+          "zip": "60126",
+          "phone": "630-758-8750"
+        }
+      ],
+      "zips": [
+        "60126"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1811511363",
       "npi": "1811511363",
       "name": "JESSICA DAI, MD",
@@ -16350,6 +17945,183 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1346319167",
+      "npi": "1346319167",
+      "name": "DAPHNE MOLONEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "636 CHURCH ST #603, EVANSTON, IL 60201",
+      "city": "EVANSTON",
+      "state": "IL",
+      "zip": "60201",
+      "phone": "847-864-6100",
+      "locations": [
+        {
+          "address": "636 CHURCH ST #603, EVANSTON, IL 60201",
+          "city": "EVANSTON",
+          "state": "IL",
+          "zip": "60201",
+          "phone": "847-864-6100"
+        }
+      ],
+      "zips": [
+        "60201"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1588873756",
+      "npi": "1588873756",
+      "name": "DJAMILIA KRYUKOV, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1555 BARRINGTON RD STE 425, HOFFMAN ESTATES, IL 60169",
+      "city": "HOFFMAN ESTATES",
+      "state": "IL",
+      "zip": "60169",
+      "phone": "847-755-1111",
+      "locations": [
+        {
+          "address": "1555 BARRINGTON RD STE 425, HOFFMAN ESTATES, IL 60169",
+          "city": "HOFFMAN ESTATES",
+          "state": "IL",
+          "zip": "60169",
+          "phone": "847-755-1111"
+        },
+        {
+          "address": "2799 W GRAND BLVD, DETROIT, MI 48202",
+          "city": "DETROIT",
+          "state": "MI",
+          "zip": "48202",
+          "phone": "313-916-1023"
+        }
+      ],
+      "zips": [
+        "60169",
+        "48202"
+      ],
+      "states": [
+        "IL",
+        "MI"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1407910565",
+      "npi": "1407910565",
+      "name": "ADNAN ATTAR, MD FACOG PC",
+      "credential": "MD FACOG PC",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "712 FLORSHEIM, LIBERTYVILLE, IL 60048",
+      "city": "LIBERTYVILLE",
+      "state": "IL",
+      "zip": "60048",
+      "phone": "847-362-1144",
+      "locations": [
+        {
+          "address": "712 FLORSHEIM, LIBERTYVILLE, IL 60048",
+          "city": "LIBERTYVILLE",
+          "state": "IL",
+          "zip": "60048",
+          "phone": "847-362-1144"
+        }
+      ],
+      "zips": [
+        "60048"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1306825856",
+      "npi": "1306825856",
+      "name": "CHRISTINA MIDKIFF, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2023 VADALABENE DR, MARYVILLE, IL 62062",
+      "city": "MARYVILLE",
+      "state": "IL",
+      "zip": "62062",
+      "phone": "618-288-7408",
+      "locations": [
+        {
+          "address": "2023 VADALABENE DR, MARYVILLE, IL 62062",
+          "city": "MARYVILLE",
+          "state": "IL",
+          "zip": "62062",
+          "phone": "618-288-7408"
+        }
+      ],
+      "zips": [
+        "62062"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1932180130",
       "npi": "1932180130",
       "name": "ASHIMA MEHTA, MD",
@@ -16379,6 +18151,302 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1114010097",
+      "npi": "1114010097",
+      "name": "CHARLES MILLER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "120 PAM DAVIS DRIVE, NAPERVILLE, IL 60540",
+      "city": "NAPERVILLE",
+      "state": "IL",
+      "zip": "60540",
+      "phone": "630-428-2229",
+      "locations": [
+        {
+          "address": "120 PAM DAVIS DRIVE, NAPERVILLE, IL 60540",
+          "city": "NAPERVILLE",
+          "state": "IL",
+          "zip": "60540",
+          "phone": "630-428-2229"
+        }
+      ],
+      "zips": [
+        "60540"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1104137702",
+      "npi": "1104137702",
+      "name": "AMANDA TOWER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3001 GREEN BAY RD, NORTH CHICAGO, IL 60064",
+      "city": "NORTH CHICAGO",
+      "state": "IL",
+      "zip": "60064",
+      "phone": "224-610-7605",
+      "locations": [
+        {
+          "address": "3001 GREEN BAY RD, NORTH CHICAGO, IL 60064",
+          "city": "NORTH CHICAGO",
+          "state": "IL",
+          "zip": "60064",
+          "phone": "224-610-7605"
+        }
+      ],
+      "zips": [
+        "60064"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1821073339",
+      "npi": "1821073339",
+      "name": "CAROL MEYNEN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "310 HAPP RD, NORTHFIELD, IL 60093",
+      "city": "NORTHFIELD",
+      "state": "IL",
+      "zip": "60093",
+      "phone": "847-446-4370",
+      "locations": [
+        {
+          "address": "310 HAPP RD, NORTHFIELD, IL 60093",
+          "city": "NORTHFIELD",
+          "state": "IL",
+          "zip": "60093",
+          "phone": "847-446-4370"
+        }
+      ],
+      "zips": [
+        "60093"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1962497461",
+      "npi": "1962497461",
+      "name": "ARTHUR SMITH, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "800 E HIGHWAY 50, O FALLON, IL 62269",
+      "city": "O FALLON",
+      "state": "IL",
+      "zip": "62269",
+      "phone": "618-632-3518",
+      "locations": [
+        {
+          "address": "800 E HIGHWAY 50, O FALLON, IL 62269",
+          "city": "O FALLON",
+          "state": "IL",
+          "zip": "62269",
+          "phone": "618-632-3518"
+        }
+      ],
+      "zips": [
+        "62269"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1821087669",
+      "npi": "1821087669",
+      "name": "DENISE POULOS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "5851 W 95TH ST, OAK LAWN, IL 60453",
+      "city": "OAK LAWN",
+      "state": "IL",
+      "zip": "60453",
+      "phone": "708-499-9800",
+      "locations": [
+        {
+          "address": "5851 W 95TH ST, OAK LAWN, IL 60453",
+          "city": "OAK LAWN",
+          "state": "IL",
+          "zip": "60453",
+          "phone": "708-499-9800"
+        }
+      ],
+      "zips": [
+        "60453"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1609148303",
+      "npi": "1609148303",
+      "name": "ARCHIMEDES DIAMANTE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "949 N EUCLID AVE, OAK PARK, IL 60302",
+      "city": "OAK PARK",
+      "state": "IL",
+      "zip": "60302",
+      "phone": "708-383-7393",
+      "locations": [
+        {
+          "address": "949 N EUCLID AVE, OAK PARK, IL 60302",
+          "city": "OAK PARK",
+          "state": "IL",
+          "zip": "60302",
+          "phone": "708-383-7393"
+        }
+      ],
+      "zips": [
+        "60302"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1578582979",
+      "npi": "1578582979",
+      "name": "BERTHA LOPEZ, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1 ERIE CT, OAK PARK, IL 60302",
+      "city": "OAK PARK",
+      "state": "IL",
+      "zip": "60302",
+      "phone": "708-386-1390",
+      "locations": [
+        {
+          "address": "1 ERIE CT, OAK PARK, IL 60302",
+          "city": "OAK PARK",
+          "state": "IL",
+          "zip": "60302",
+          "phone": "708-386-1390"
+        }
+      ],
+      "zips": [
+        "60302"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -16433,6 +18501,325 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1386654408",
+      "npi": "1386654408",
+      "name": "BRETT VASSALLO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1875 DEMPSTER ST, PARK RIDGE, IL 60068",
+      "city": "PARK RIDGE",
+      "state": "IL",
+      "zip": "60068",
+      "phone": "847-825-1590",
+      "locations": [
+        {
+          "address": "1875 DEMPSTER ST, PARK RIDGE, IL 60068",
+          "city": "PARK RIDGE",
+          "state": "IL",
+          "zip": "60068",
+          "phone": "847-825-1590"
+        }
+      ],
+      "zips": [
+        "60068"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1568907632",
+      "npi": "1568907632",
+      "name": "CARSON WOODBURY, MD, MPhil",
+      "credential": "MD, MPhil",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1875 DEMPSTER ST STE 665, PARK RIDGE, IL 60068",
+      "city": "PARK RIDGE",
+      "state": "IL",
+      "zip": "60068",
+      "phone": "847-825-1590",
+      "locations": [
+        {
+          "address": "1875 DEMPSTER ST STE 665, PARK RIDGE, IL 60068",
+          "city": "PARK RIDGE",
+          "state": "IL",
+          "zip": "60068",
+          "phone": "847-825-1590"
+        },
+        {
+          "address": "2160 S 1ST AVE, MAYWOOD, IL 60153",
+          "city": "MAYWOOD",
+          "state": "IL",
+          "zip": "60153",
+          "phone": "708-216-4533"
+        }
+      ],
+      "zips": [
+        "60068",
+        "60153"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1376160846",
+      "npi": "1376160846",
+      "name": "BASSEL ABOUZEID, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "530 NE GLEN OAK AVE, PEORIA, IL 61637",
+      "city": "PEORIA",
+      "state": "IL",
+      "zip": "61637",
+      "phone": "309-655-4163",
+      "locations": [
+        {
+          "address": "530 NE GLEN OAK AVE, PEORIA, IL 61637",
+          "city": "PEORIA",
+          "state": "IL",
+          "zip": "61637",
+          "phone": "309-655-4163"
+        }
+      ],
+      "zips": [
+        "61637"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1952423881",
+      "npi": "1952423881",
+      "name": "CAMERON MOURO, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "6708 N. KNOXVILLE AVE, PEORIA, IL 61614",
+      "city": "PEORIA",
+      "state": "IL",
+      "zip": "61614",
+      "phone": "309-692-6838",
+      "locations": [
+        {
+          "address": "6708 N. KNOXVILLE AVE, PEORIA, IL 61614",
+          "city": "PEORIA",
+          "state": "IL",
+          "zip": "61614",
+          "phone": "309-692-6838"
+        }
+      ],
+      "zips": [
+        "61614"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.couricenter.com/staff/cameron-mouro-md-facog/",
+      "endo_quote": "developed expertise in robotic and laparoscopic surgical treatments for various gynecologic conditions, including uterine fibroids and endometriosis",
+      "endo_confidence": 0.75,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1902224074",
+      "npi": "1902224074",
+      "name": "DANIEL CHAN, MD, PhD",
+      "credential": "MD, PhD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1001 MAIN ST STE 400, PEORIA, IL 61606",
+      "city": "PEORIA",
+      "state": "IL",
+      "zip": "61606",
+      "phone": "309-308-3350",
+      "locations": [
+        {
+          "address": "1001 MAIN ST STE 400, PEORIA, IL 61606",
+          "city": "PEORIA",
+          "state": "IL",
+          "zip": "61606",
+          "phone": "309-308-3350"
+        }
+      ],
+      "zips": [
+        "61606"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1790873016",
+      "npi": "1790873016",
+      "name": "DAVID SCHLEICHER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1253 N ALPINE RD, ROCKFORD, IL 61107",
+      "city": "ROCKFORD",
+      "state": "IL",
+      "zip": "61107",
+      "phone": "779-696-9201",
+      "locations": [
+        {
+          "address": "1253 N ALPINE RD, ROCKFORD, IL 61107",
+          "city": "ROCKFORD",
+          "state": "IL",
+          "zip": "61107",
+          "phone": "779-696-9201"
+        },
+        {
+          "address": "209 9TH ST STE 200, ROCKFORD, IL 61104",
+          "city": "ROCKFORD",
+          "state": "IL",
+          "zip": "61104",
+          "phone": "779-696-2750"
+        }
+      ],
+      "zips": [
+        "61107",
+        "61104"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1467028738",
+      "npi": "1467028738",
+      "name": "DAVID ROBINSON",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1525 LEXINGTON CIR, SCHAUMBURG, IL 60173",
+      "city": "SCHAUMBURG",
+      "state": "IL",
+      "zip": "60173",
+      "phone": "224-353-3127",
+      "locations": [
+        {
+          "address": "1525 LEXINGTON CIR, SCHAUMBURG, IL 60173",
+          "city": "SCHAUMBURG",
+          "state": "IL",
+          "zip": "60173",
+          "phone": "224-353-3127"
+        }
+      ],
+      "zips": [
+        "60173"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -16546,6 +18933,141 @@
       "fellowships": [
         "FPMRS"
       ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1275704256",
+      "npi": "1275704256",
+      "name": "ADAM GAFNI-KANE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "9650 GROSS POINT RD STE 3900, SKOKIE, IL 60076",
+      "city": "SKOKIE",
+      "state": "IL",
+      "zip": "60076",
+      "phone": "224-251-2374",
+      "locations": [
+        {
+          "address": "9650 GROSS POINT RD STE 3900, SKOKIE, IL 60076",
+          "city": "SKOKIE",
+          "state": "IL",
+          "zip": "60076",
+          "phone": "224-251-2374"
+        }
+      ],
+      "zips": [
+        "60076"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1700814126",
+      "npi": "1700814126",
+      "name": "ANNA BONADONNA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "9650 GROSS POINT RD STE 3900, SKOKIE, IL 60076",
+      "city": "SKOKIE",
+      "state": "IL",
+      "zip": "60076",
+      "phone": "847-677-1400",
+      "locations": [
+        {
+          "address": "9650 GROSS POINT RD STE 3900, SKOKIE, IL 60076",
+          "city": "SKOKIE",
+          "state": "IL",
+          "zip": "60076",
+          "phone": "847-677-1400"
+        },
+        {
+          "address": "9700 KENTON AVE, SKOKIE, IL 60076",
+          "city": "SKOKIE",
+          "state": "IL",
+          "zip": "60076",
+          "phone": "847-677-1400"
+        }
+      ],
+      "zips": [
+        "60076"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1841377074",
+      "npi": "1841377074",
+      "name": "ADAM RAMSEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "6803 KINGERY HWY, WILLOWBROOK, IL 60527",
+      "city": "WILLOWBROOK",
+      "state": "IL",
+      "zip": "60527",
+      "phone": "630-323-0430",
+      "locations": [
+        {
+          "address": "6803 KINGERY HWY, WILLOWBROOK, IL 60527",
+          "city": "WILLOWBROOK",
+          "state": "IL",
+          "zip": "60527",
+          "phone": "630-323-0430"
+        }
+      ],
+      "zips": [
+        "60527"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
