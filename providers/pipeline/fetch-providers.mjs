@@ -118,7 +118,10 @@ function writeJson(path, data) {
 }
 
 // ---------- NPPES ----------
-async function fetchNppesPage({ state, taxonomy, skip }) {
+// postalPrefix (optional) narrows a query to a ZIP prefix via NPPES's wildcard
+// match (`postal_code=NNN*`) — the core of city/postal SHARDING for dense states
+// where one state+taxonomy query would exceed the 1200-record pagination ceiling.
+async function fetchNppesPage({ state, taxonomy, skip, postalPrefix }) {
   const params = new URLSearchParams({
     version: '2.1',
     enumeration_type: 'NPI-1',
@@ -128,8 +131,10 @@ async function fetchNppesPage({ state, taxonomy, skip }) {
     limit: '200',
     skip: String(skip),
   });
+  if (postalPrefix) params.set('postal_code', `${postalPrefix}*`);
   const url = `https://npiregistry.cms.hhs.gov/api/?${params}`;
-  const json = await fetchJsonWithRetry(url, `${state}/${taxonomy}@${skip}`);
+  const label = `${state}/${taxonomy}${postalPrefix ? `/${postalPrefix}` : ''}@${skip}`;
+  const json = await fetchJsonWithRetry(url, label);
   return json.results || [];
 }
 
@@ -161,38 +166,104 @@ async function fetchJsonWithRetry(url, label, attempt = 0) {
   }
 }
 
-// 50 states + DC + Puerto Rico (US territory; providers are in NPPES, care is scarce).
-const ALL_STATES = [
+// 50 states + DC, plus US territories with their own NPPES `state` codes.
+// Territories are low-volume — a single un-sharded query stays under the ceiling.
+const STATES_50_DC = [
   'AL','AK','AZ','AR','CA','CO','CT','DE','DC','FL','GA','HI','ID','IL','IN','IA',
   'KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM',
   'NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA',
-  'WV','WI','WY','PR',
+  'WV','WI','WY',
 ];
+const TERRITORIES = ['PR','VI','GU','AS','MP']; // Puerto Rico, USVI, Guam, Am. Samoa, N. Marianas
+const ALL_STATES = [...STATES_50_DC, ...TERRITORIES];
 
-// Pull every NPPES record for the given states (paged, sharded by taxonomy),
-// rate-limited and de-duplicated by NPI. NPPES caps skip at 1000 (max 1200
-// records per state+taxonomy); if a shard hits that ceiling we warn — dense
-// states would need finer sharding by city/postal code (see CLAUDE.md).
-async function fetchAllLive(states) {
+// Invert the committed ZIP3→state range map into the set of 3-digit ZIP prefixes
+// assigned to each state. These are the deterministic SHARDS: querying NPPES with
+// `postal_code=NNN*` per prefix keeps almost every shard well under the 1200-record
+// ceiling, and the rare dense metro (100xx NYC, 900xx LA) sub-shards by a 4th digit.
+const ZIP_RANGES = readJson(resolve(ROOT, 'providers/runtime/zip-prefix-to-state.json'), { ranges: [] }).ranges || [];
+function zip3PrefixesForState(state) {
+  const out = [];
+  for (const [lo, hi, st] of ZIP_RANGES) {
+    if (st !== state) continue;
+    for (let n = lo; n <= hi; n++) out.push(String(n).padStart(3, '0'));
+  }
+  return out;
+}
+
+const RAW_CACHE_DIR = resolve(ROOT, 'providers/temp/nppes-cache');
+
+// Page one (state, taxonomy, postalPrefix) shard fully. Returns { records, truncated }
+// where truncated=true means the shard hit the 1200 ceiling and must be sub-sharded.
+async function fetchShardPages({ state, taxonomy, postalPrefix }) {
+  const records = [];
+  let truncated = false;
+  for (let skip = 0; skip <= 1000; skip += 200) {
+    const page = await fetchNppesPage({ state, taxonomy, skip, postalPrefix });
+    records.push(...page);
+    await sleep(120); // be polite to the free gov API
+    if (page.length < 200) break; // last page
+    if (skip === 1000) truncated = true; // full page at the ceiling → more remain
+  }
+  return { records, truncated };
+}
+
+// Recursively shard a ZIP prefix until every leaf is under the ceiling. A prefix
+// like "100" that truncates splits into "1000".."1009"; NPPES accepts wildcard on
+// any prefix length. Depth is bounded (ZIP is 5 digits) so recursion terminates.
+async function fetchPrefixRecursive({ state, taxonomy, prefix, byNpi }) {
+  const { records, truncated } = await fetchShardPages({ state, taxonomy, postalPrefix: prefix });
+  for (const rec of records) byNpi.set(String(rec.number), rec);
+  if (truncated && prefix.length < 5) {
+    console.warn(`    ↳ ${state} ${prefix}* truncated (${records.length}) — sub-sharding to ${prefix}0–${prefix}9`);
+    for (let d = 0; d <= 9; d++) {
+      await fetchPrefixRecursive({ state, taxonomy, prefix: prefix + d, byNpi });
+    }
+  } else if (truncated) {
+    console.warn(`    ⚠ ${state} ${prefix}* still truncated at ZIP5 depth — possible undercount.`);
+  }
+}
+
+// Fetch every NPPES record for one state, de-duplicated by NPI. Fast path: one
+// un-sharded state query; if it truncates, fall back to exhaustive ZIP3 sharding
+// (the fast-path partial is a harmless subset — same Map). Result is cached to
+// providers/temp/nppes-cache/<state>.json so a resumed national sweep skips it.
+async function fetchState(state, { refresh } = {}) {
+  const cachePath = resolve(RAW_CACHE_DIR, `${state}.json`);
+  if (!refresh && existsSync(cachePath)) {
+    const cached = readJson(cachePath, []);
+    console.log(`  ${state}: ${cached.length} raw records (cached)`);
+    return cached;
+  }
+  const byNpi = new Map();
+  const isTerritory = TERRITORIES.includes(state);
+  for (const taxonomy of TAXONOMIES) {
+    if (isTerritory) {
+      const { records } = await fetchShardPages({ state, taxonomy });
+      for (const rec of records) byNpi.set(String(rec.number), rec);
+      continue;
+    }
+    const { records, truncated } = await fetchShardPages({ state, taxonomy });
+    for (const rec of records) byNpi.set(String(rec.number), rec);
+    if (!truncated) continue;
+    console.warn(`  ⚠ ${state}/${taxonomy} exceeded 1200 — sharding by ZIP3 prefix`);
+    for (const prefix of zip3PrefixesForState(state)) {
+      await fetchPrefixRecursive({ state, taxonomy, prefix, byNpi });
+    }
+  }
+  const records = [...byNpi.values()];
+  mkdirSync(RAW_CACHE_DIR, { recursive: true });
+  writeFileSync(cachePath, JSON.stringify(records, null, 0) + '\n');
+  console.log(`  ${state}: ${records.length} raw records → cached`);
+  return records;
+}
+
+// Pull every NPPES record for the given states, de-duplicated by NPI across states.
+async function fetchAllLive(states, opts = {}) {
   const expanded = states.includes('ALL') ? ALL_STATES : states;
   const byNpi = new Map();
   for (const state of expanded) {
-    let stateCount = 0;
-    for (const taxonomy of TAXONOMIES) {
-      let got = 0;
-      for (let skip = 0; skip <= 1000; skip += 200) {
-        const page = await fetchNppesPage({ state, taxonomy, skip });
-        for (const rec of page) byNpi.set(String(rec.number), rec);
-        got += page.length;
-        await sleep(150); // be polite to the free gov API
-        if (page.length < 200) break; // last page
-        if (skip === 1000) {
-          console.warn(`  ⚠ ${state}/${taxonomy} hit the 1200-record ceiling — results truncated; shard by city.`);
-        }
-      }
-      stateCount += got;
-    }
-    console.log(`  ${state}: ${stateCount} raw records`);
+    for (const rec of await fetchState(state, opts)) byNpi.set(String(rec.number), rec);
   }
   return [...byNpi.values()];
 }
@@ -314,7 +385,7 @@ async function main() {
     }
     if (states.length) {
       console.log(`[live] fetching NPPES for states: ${states.join(', ')}`);
-      raw = await fetchAllLive(states);
+      raw = await fetchAllLive(states, { refresh: !!args.refresh });
       console.log(`[live] fetched ${raw.length} raw records`);
       // Global age-out only for a full ALL sweep; otherwise scope to swept states.
       sweptStates = states.includes('ALL') ? null : new Set(states);
