@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-19",
   "source": "NPPES + curated",
-  "count": 568,
+  "count": 638,
   "providers": [
     {
       "id": "1558866061",
@@ -3805,6 +3805,57 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1417299199",
+      "npi": "1417299199",
+      "name": "YUSRIA MALIK, M.D., M.P.H.",
+      "credential": "M.D., M.P.H.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1739 E BEVERLY AVE STE 200, KINGMAN, AZ 86409",
+      "city": "KINGMAN",
+      "state": "AZ",
+      "zip": "86409",
+      "phone": "702-671-2385",
+      "locations": [
+        {
+          "address": "1739 E BEVERLY AVE STE 200, KINGMAN, AZ 86409",
+          "city": "KINGMAN",
+          "state": "AZ",
+          "zip": "86409",
+          "phone": "702-671-2385"
+        },
+        {
+          "address": "2185 CITRACADO PKWY, ESCONDIDO, CA 92029",
+          "city": "ESCONDIDO",
+          "state": "CA",
+          "zip": "92029",
+          "phone": "864-908-3530"
+        }
+      ],
+      "zips": [
+        "86409",
+        "92029"
+      ],
+      "states": [
+        "AZ",
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1083143473",
       "npi": "1083143473",
       "name": "NATASHA MAKAROVA, MD",
@@ -4516,6 +4567,90 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1902009251",
+      "npi": "1902009251",
+      "name": "MARIO CASTELLANOS",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "500 W THOMAS RD, PHOENIX, AZ 85013",
+      "city": "PHOENIX",
+      "state": "AZ",
+      "zip": "85013",
+      "phone": "602-406-6017",
+      "locations": [
+        {
+          "address": "500 W THOMAS RD, PHOENIX, AZ 85013",
+          "city": "PHOENIX",
+          "state": "AZ",
+          "zip": "85013",
+          "phone": "602-406-6017"
+        }
+      ],
+      "zips": [
+        "85013"
+      ],
+      "states": [
+        "AZ"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1992817969",
+      "npi": "1992817969",
+      "name": "MICHAEL HIBNER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "500 W THOMAS RD, PHOENIX, AZ 85013",
+      "city": "PHOENIX",
+      "state": "AZ",
+      "zip": "85013",
+      "phone": "602-406-6017",
+      "locations": [
+        {
+          "address": "500 W THOMAS RD, PHOENIX, AZ 85013",
+          "city": "PHOENIX",
+          "state": "AZ",
+          "zip": "85013",
+          "phone": "602-406-6017"
+        }
+      ],
+      "zips": [
+        "85013"
+      ],
+      "states": [
+        "AZ"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1538363148",
       "npi": "1538363148",
       "name": "BELINDA BECK, M.D.",
@@ -4955,6 +5090,218 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1649374638",
+      "npi": "1649374638",
+      "name": "ANH NGO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "480 S. BEACH BLVD, ANAHEIM, CA 92804",
+      "city": "ANAHEIM",
+      "state": "CA",
+      "zip": "92804",
+      "phone": "714-879-4963",
+      "locations": [
+        {
+          "address": "480 S. BEACH BLVD, ANAHEIM, CA 92804",
+          "city": "ANAHEIM",
+          "state": "CA",
+          "zip": "92804",
+          "phone": "714-879-4963"
+        }
+      ],
+      "zips": [
+        "92804"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1689827404",
+      "npi": "1689827404",
+      "name": "ANNETTE HOLLINGSWORTH-MOORE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "18523 CORWIN RD STE E, APPLE VALLEY, CA 92307",
+      "city": "APPLE VALLEY",
+      "state": "CA",
+      "zip": "92307",
+      "phone": "760-813-3699",
+      "locations": [
+        {
+          "address": "18523 CORWIN RD STE E, APPLE VALLEY, CA 92307",
+          "city": "APPLE VALLEY",
+          "state": "CA",
+          "zip": "92307",
+          "phone": "760-813-3699"
+        }
+      ],
+      "zips": [
+        "92307"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1265506893",
+      "npi": "1265506893",
+      "name": "AUGUST ACCETTA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "9730 BRIMHALL RD STE 1, BAKERSFIELD, CA 93312",
+      "city": "BAKERSFIELD",
+      "state": "CA",
+      "zip": "93312",
+      "phone": "661-663-0818",
+      "locations": [
+        {
+          "address": "9730 BRIMHALL RD STE 1, BAKERSFIELD, CA 93312",
+          "city": "BAKERSFIELD",
+          "state": "CA",
+          "zip": "93312",
+          "phone": "661-663-0818"
+        }
+      ],
+      "zips": [
+        "93312"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1326115247",
+      "npi": "1326115247",
+      "name": "ADRIENNE ZAZZI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "9400 ROSECRANS AVE, BELLFLOWER, CA 90706",
+      "city": "BELLFLOWER",
+      "state": "CA",
+      "zip": "90706",
+      "phone": "562-461-3000",
+      "locations": [
+        {
+          "address": "9400 ROSECRANS AVE, BELLFLOWER, CA 90706",
+          "city": "BELLFLOWER",
+          "state": "CA",
+          "zip": "90706",
+          "phone": "562-461-3000"
+        }
+      ],
+      "zips": [
+        "90706"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1437248937",
+      "npi": "1437248937",
+      "name": "AMY HUIBONHOA, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2999 REGENT ST, BERKELEY, CA 94705",
+      "city": "BERKELEY",
+      "state": "CA",
+      "zip": "94705",
+      "phone": "510-204-0965",
+      "locations": [
+        {
+          "address": "2999 REGENT ST, BERKELEY, CA 94705",
+          "city": "BERKELEY",
+          "state": "CA",
+          "zip": "94705",
+          "phone": "510-204-0965"
+        }
+      ],
+      "zips": [
+        "94705"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1710182779",
       "npi": "1710182779",
       "name": "MATTHEW SIEDHOFF, MD",
@@ -5013,6 +5360,48 @@
       "endo_confidence": 0.99,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1265538912",
+      "npi": "1265538912",
+      "name": "ALLAN WU, M.D., C.T.B.S.",
+      "credential": "M.D., C.T.B.S.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "233 W COLE BLVD, CALEXICO, CA 92231",
+      "city": "CALEXICO",
+      "state": "CA",
+      "zip": "92231",
+      "phone": "760-344-9951",
+      "locations": [
+        {
+          "address": "233 W COLE BLVD, CALEXICO, CA 92231",
+          "city": "CALEXICO",
+          "state": "CA",
+          "zip": "92231",
+          "phone": "760-344-9951"
+        }
+      ],
+      "zips": [
+        "92231"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1316436306",
@@ -5088,6 +5477,90 @@
       "needsReview": true
     },
     {
+      "id": "1326346065",
+      "npi": "1326346065",
+      "name": "ANA TERGAS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1500 DUARTE RD, DUARTE, CA 91010",
+      "city": "DUARTE",
+      "state": "CA",
+      "zip": "91010",
+      "phone": "626-256-4673",
+      "locations": [
+        {
+          "address": "1500 DUARTE RD, DUARTE, CA 91010",
+          "city": "DUARTE",
+          "state": "CA",
+          "zip": "91010",
+          "phone": "626-256-4673"
+        }
+      ],
+      "zips": [
+        "91010"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1205857281",
+      "npi": "1205857281",
+      "name": "AARATHI CHOLKERI-SINGH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2151 E GRAND AVE, EL SEGUNDO, CA 90245",
+      "city": "EL SEGUNDO",
+      "state": "CA",
+      "zip": "90245",
+      "phone": "310-426-4627",
+      "locations": [
+        {
+          "address": "2151 E GRAND AVE, EL SEGUNDO, CA 90245",
+          "city": "EL SEGUNDO",
+          "state": "CA",
+          "zip": "90245",
+          "phone": "310-426-4627"
+        }
+      ],
+      "zips": [
+        "90245"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1184633638",
       "npi": "1184633638",
       "name": "LILY TSAI, MD",
@@ -5146,6 +5619,48 @@
       "endo_confidence": 0.99,
       "endo_onpage": "deferred",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1417341439",
+      "npi": "1417341439",
+      "name": "ALLYSON WANG, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "9961 SIERRA AVE, FONTANA, CA 92335",
+      "city": "FONTANA",
+      "state": "CA",
+      "zip": "92335",
+      "phone": "562-787-8027",
+      "locations": [
+        {
+          "address": "9961 SIERRA AVE, FONTANA, CA 92335",
+          "city": "FONTANA",
+          "state": "CA",
+          "zip": "92335",
+          "phone": "562-787-8027"
+        }
+      ],
+      "zips": [
+        "92335"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1871859843",
@@ -5214,6 +5729,275 @@
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1124280581",
+      "npi": "1124280581",
+      "name": "BENJAMIN STEINBERG, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "7050 N RECREATION AVE STE 105, FRESNO, CA 93720",
+      "city": "FRESNO",
+      "state": "CA",
+      "zip": "93720",
+      "phone": "559-321-2930",
+      "locations": [
+        {
+          "address": "7050 N RECREATION AVE STE 105, FRESNO, CA 93720",
+          "city": "FRESNO",
+          "state": "CA",
+          "zip": "93720",
+          "phone": "559-321-2930"
+        }
+      ],
+      "zips": [
+        "93720"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1346201696",
+      "npi": "1346201696",
+      "name": "BAN DOAN, M.D",
+      "credential": "M.D",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "9191 WESTMINSTER AVE STE 203, GARDEN GROVE, CA 92844",
+      "city": "GARDEN GROVE",
+      "state": "CA",
+      "zip": "92844",
+      "phone": "714-899-2000",
+      "locations": [
+        {
+          "address": "9191 WESTMINSTER AVE STE 203, GARDEN GROVE, CA 92844",
+          "city": "GARDEN GROVE",
+          "state": "CA",
+          "zip": "92844",
+          "phone": "714-899-2000"
+        }
+      ],
+      "zips": [
+        "92844"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1265708655",
+      "npi": "1265708655",
+      "name": "ALDENE ZENO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1560 E CHEVY CHASE DR STE 450, GLENDALE, CA 91206",
+      "city": "GLENDALE",
+      "state": "CA",
+      "zip": "91206",
+      "phone": "818-660-2200",
+      "locations": [
+        {
+          "address": "1560 E CHEVY CHASE DR STE 450, GLENDALE, CA 91206",
+          "city": "GLENDALE",
+          "state": "CA",
+          "zip": "91206",
+          "phone": "818-660-2200"
+        }
+      ],
+      "zips": [
+        "91206"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1184914046",
+      "npi": "1184914046",
+      "name": "BEAU PARK, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "100A DRAKES LANDING RD, GREENBRAE, CA 94904",
+      "city": "GREENBRAE",
+      "state": "CA",
+      "zip": "94904",
+      "phone": "415-461-7800",
+      "locations": [
+        {
+          "address": "100A DRAKES LANDING RD, GREENBRAE, CA 94904",
+          "city": "GREENBRAE",
+          "state": "CA",
+          "zip": "94904",
+          "phone": "415-461-7800"
+        }
+      ],
+      "zips": [
+        "94904"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1598260846",
+      "npi": "1598260846",
+      "name": "ABRAHAM KHAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1025 N DOUTY ST, HANFORD, CA 93230",
+      "city": "HANFORD",
+      "state": "CA",
+      "zip": "93230",
+      "phone": "559-537-0170",
+      "locations": [
+        {
+          "address": "1025 N DOUTY ST, HANFORD, CA 93230",
+          "city": "HANFORD",
+          "state": "CA",
+          "zip": "93230",
+          "phone": "559-537-0170"
+        },
+        {
+          "address": "2059 HILLMAN ST, TULARE, CA 93274",
+          "city": "TULARE",
+          "state": "CA",
+          "zip": "93274",
+          "phone": "559-605-0090"
+        }
+      ],
+      "zips": [
+        "93230",
+        "93274"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://doctors.adventisthealth.org/provider/abraham-khan/3052618",
+      "endo_quote": "specialized expertise in comprehensive endometriosis excision surgery",
+      "endo_confidence": 0.95,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1427491430",
+      "npi": "1427491430",
+      "name": "ALAN BOUCHER, M,D,",
+      "credential": "M,D,",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "16861 MARINA BAY DRIVE, HUNTINGTON BEACH, CA 92649",
+      "city": "HUNTINGTON BEACH",
+      "state": "CA",
+      "zip": "92649",
+      "phone": "562-754-3885",
+      "locations": [
+        {
+          "address": "16861 MARINA BAY DRIVE, HUNTINGTON BEACH, CA 92649",
+          "city": "HUNTINGTON BEACH",
+          "state": "CA",
+          "zip": "92649",
+          "phone": "562-754-3885"
+        }
+      ],
+      "zips": [
+        "92649"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1043497860",
@@ -5444,6 +6228,184 @@
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
       "endo_confirmed_at": "2026-07-19"
+    },
+    {
+      "id": "1184629859",
+      "npi": "1184629859",
+      "name": "BARBARA LEVY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1485 DEER HILL CT, LA JOLLA, CA 92037",
+      "city": "LA JOLLA",
+      "state": "CA",
+      "zip": "92037",
+      "phone": "253-740-7350",
+      "locations": [
+        {
+          "address": "1485 DEER HILL CT, LA JOLLA, CA 92037",
+          "city": "LA JOLLA",
+          "state": "CA",
+          "zip": "92037",
+          "phone": "253-740-7350"
+        }
+      ],
+      "zips": [
+        "92037"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1144275264",
+      "npi": "1144275264",
+      "name": "ANDREA MENDELSSOHN, MD, FACOG, FABIHM",
+      "credential": "MD, FACOG, FABIHM",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "970 DEWING AVE STE 203, LAFAYETTE, CA 94549",
+      "city": "LAFAYETTE",
+      "state": "CA",
+      "zip": "94549",
+      "phone": "925-299-9001",
+      "locations": [
+        {
+          "address": "970 DEWING AVE STE 203, LAFAYETTE, CA 94549",
+          "city": "LAFAYETTE",
+          "state": "CA",
+          "zip": "94549",
+          "phone": "925-299-9001"
+        },
+        {
+          "address": "19845 LAKE CHABOT RD, CASTRO VALLEY, CA 94546",
+          "city": "CASTRO VALLEY",
+          "state": "CA",
+          "zip": "94546",
+          "phone": "510-581-0800"
+        }
+      ],
+      "zips": [
+        "94549",
+        "94546"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1629501622",
+      "npi": "1629501622",
+      "name": "ADRIENNE WERTH",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2888 LONG BEACH BLVD STE 325, LONG BEACH, CA 90806",
+      "city": "LONG BEACH",
+      "state": "CA",
+      "zip": "90806",
+      "phone": "562-426-4904",
+      "locations": [
+        {
+          "address": "2888 LONG BEACH BLVD STE 325, LONG BEACH, CA 90806",
+          "city": "LONG BEACH",
+          "state": "CA",
+          "zip": "90806",
+          "phone": "562-426-4904"
+        }
+      ],
+      "zips": [
+        "90806"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295960508",
+      "npi": "1295960508",
+      "name": "ANNA GEVORGYAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3650 ATLANTIC AVE, LONG BEACH, CA 90807",
+      "city": "LONG BEACH",
+      "state": "CA",
+      "zip": "90807",
+      "phone": "562-426-5630",
+      "locations": [
+        {
+          "address": "3650 ATLANTIC AVE, LONG BEACH, CA 90807",
+          "city": "LONG BEACH",
+          "state": "CA",
+          "zip": "90807",
+          "phone": "562-426-5630"
+        }
+      ],
+      "zips": [
+        "90807"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1144288127",
@@ -6659,6 +7621,448 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1376643361",
+      "npi": "1376643361",
+      "name": "AMY ROSENMAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "200 MEDICAL PLAZA, LOS ANGELES, CA 90045",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90045",
+      "phone": "310-794-7274",
+      "locations": [
+        {
+          "address": "200 MEDICAL PLAZA, LOS ANGELES, CA 90045",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90045",
+          "phone": "310-794-7274"
+        },
+        {
+          "address": "1245 16TH ST STE 202, SANTA MONICA, CA 90404",
+          "city": "SANTA MONICA",
+          "state": "CA",
+          "zip": "90404",
+          "phone": "310-794-7274"
+        }
+      ],
+      "zips": [
+        "90045",
+        "90404"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1922307123",
+      "npi": "1922307123",
+      "name": "ANDREY PETRIKOVETS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "3312 GLENDALE BLVD, LOS ANGELES, CA 90039",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90039",
+      "phone": "888-487-6496",
+      "locations": [
+        {
+          "address": "3312 GLENDALE BLVD, LOS ANGELES, CA 90039",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90039",
+          "phone": "888-487-6496"
+        },
+        {
+          "address": "1513 S GRAND AVE STE 400, LOS ANGELES, CA 90015",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90015",
+          "phone": "213-742-6400"
+        }
+      ],
+      "zips": [
+        "90039",
+        "90015"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1881090710",
+      "npi": "1881090710",
+      "name": "ARTHUR ULENE",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "6511 MOORE DR, LOS ANGELES, CA 90048",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90048",
+      "phone": "323-930-9001",
+      "locations": [
+        {
+          "address": "6511 MOORE DR, LOS ANGELES, CA 90048",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90048",
+          "phone": "323-930-9001"
+        }
+      ],
+      "zips": [
+        "90048"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1932395258",
+      "npi": "1932395258",
+      "name": "ASKIL GHOZLAND, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "8474 W 3RD ST, LOS ANGELES, CA 90048",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90048",
+      "phone": "323-655-6554",
+      "locations": [
+        {
+          "address": "8474 W 3RD ST, LOS ANGELES, CA 90048",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90048",
+          "phone": "323-655-6554"
+        }
+      ],
+      "zips": [
+        "90048"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1558725275",
+      "npi": "1558725275",
+      "name": "ATIEH NOVIN",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "14445 OLIVE VIEW MEDICAL CENTER, LOS ANGELES, CA 91342",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "91342",
+      "phone": "323-783-4223",
+      "locations": [
+        {
+          "address": "14445 OLIVE VIEW MEDICAL CENTER, LOS ANGELES, CA 91342",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "91342",
+          "phone": "323-783-4223"
+        }
+      ],
+      "zips": [
+        "91342"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1770625378",
+      "npi": "1770625378",
+      "name": "BARBARA WEISS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1440 REEVES ST APT 207, LOS ANGELES, CA 90035",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90035",
+      "phone": "310-556-2272",
+      "locations": [
+        {
+          "address": "1440 REEVES ST APT 207, LOS ANGELES, CA 90035",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90035",
+          "phone": "310-556-2272"
+        }
+      ],
+      "zips": [
+        "90035"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1396753596",
+      "npi": "1396753596",
+      "name": "BEGUM OZEL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1520 SAN PABLO ST, LOS ANGELES, CA 90033",
+      "city": "LOS ANGELES",
+      "state": "CA",
+      "zip": "90033",
+      "phone": "323-865-3979",
+      "locations": [
+        {
+          "address": "1520 SAN PABLO ST, LOS ANGELES, CA 90033",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90033",
+          "phone": "323-865-3979"
+        }
+      ],
+      "zips": [
+        "90033"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1114187556",
+      "npi": "1114187556",
+      "name": "AZIN SHAHRYARINEJAD, M.D., M.P.H.",
+      "credential": "M.D., M.P.H.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1600 ROSECRANS AVE # 4B, MANHATTAN BEACH, CA 90266",
+      "city": "MANHATTAN BEACH",
+      "state": "CA",
+      "zip": "90266",
+      "phone": "310-893-7046",
+      "locations": [
+        {
+          "address": "1600 ROSECRANS AVE # 4B, MANHATTAN BEACH, CA 90266",
+          "city": "MANHATTAN BEACH",
+          "state": "CA",
+          "zip": "90266",
+          "phone": "310-893-7046"
+        }
+      ],
+      "zips": [
+        "90266"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1457577801",
+      "npi": "1457577801",
+      "name": "ANNA ANDERSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "701 E EL CAMINO REAL, MOUNTAIN VIEW, CA 94040",
+      "city": "MOUNTAIN VIEW",
+      "state": "CA",
+      "zip": "94040",
+      "phone": "650-934-7616",
+      "locations": [
+        {
+          "address": "701 E EL CAMINO REAL, MOUNTAIN VIEW, CA 94040",
+          "city": "MOUNTAIN VIEW",
+          "state": "CA",
+          "zip": "94040",
+          "phone": "650-934-7616"
+        }
+      ],
+      "zips": [
+        "94040"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1417955741",
+      "npi": "1417955741",
+      "name": "BARBARA PETERS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2490 HOSPITAL DR, MOUNTAIN VIEW, CA 94040",
+      "city": "MOUNTAIN VIEW",
+      "state": "CA",
+      "zip": "94040",
+      "phone": "650-691-4840",
+      "locations": [
+        {
+          "address": "2490 HOSPITAL DR, MOUNTAIN VIEW, CA 94040",
+          "city": "MOUNTAIN VIEW",
+          "state": "CA",
+          "zip": "94040",
+          "phone": "650-691-4840"
+        }
+      ],
+      "zips": [
+        "94040"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1306183660",
       "npi": "1306183660",
       "name": "SHADI REZAI, M.D.",
@@ -6705,6 +8109,296 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1457450439",
+      "npi": "1457450439",
+      "name": "ARA POLADIAN, M.D., F.A.C.O.G.",
+      "credential": "M.D., F.A.C.O.G.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "10876 RIVERSIDE DR, NORTH HOLLYWOOD, CA 91602",
+      "city": "NORTH HOLLYWOOD",
+      "state": "CA",
+      "zip": "91602",
+      "phone": "818-763-2992",
+      "locations": [
+        {
+          "address": "10876 RIVERSIDE DR, NORTH HOLLYWOOD, CA 91602",
+          "city": "NORTH HOLLYWOOD",
+          "state": "CA",
+          "zip": "91602",
+          "phone": "818-763-2992"
+        }
+      ],
+      "zips": [
+        "91602"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1861552606",
+      "npi": "1861552606",
+      "name": "ALBERTINE OMANI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "350 30TH ST, OAKLAND, CA 94609",
+      "city": "OAKLAND",
+      "state": "CA",
+      "zip": "94609",
+      "phone": "510-444-0790",
+      "locations": [
+        {
+          "address": "350 30TH ST, OAKLAND, CA 94609",
+          "city": "OAKLAND",
+          "state": "CA",
+          "zip": "94609",
+          "phone": "510-444-0790"
+        }
+      ],
+      "zips": [
+        "94609"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1205369790",
+      "npi": "1205369790",
+      "name": "AMY ALAGH, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "275 W MACARTHUR BLVD, OAKLAND, CA 94611",
+      "city": "OAKLAND",
+      "state": "CA",
+      "zip": "94611",
+      "phone": "510-752-4235",
+      "locations": [
+        {
+          "address": "275 W MACARTHUR BLVD, OAKLAND, CA 94611",
+          "city": "OAKLAND",
+          "state": "CA",
+          "zip": "94611",
+          "phone": "510-752-4235"
+        }
+      ],
+      "zips": [
+        "94611"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1104956408",
+      "npi": "1104956408",
+      "name": "ANNA FRICK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "350 30TH ST, OAKLAND, CA 94609",
+      "city": "OAKLAND",
+      "state": "CA",
+      "zip": "94609",
+      "phone": "510-204-1844",
+      "locations": [
+        {
+          "address": "350 30TH ST, OAKLAND, CA 94609",
+          "city": "OAKLAND",
+          "state": "CA",
+          "zip": "94609",
+          "phone": "510-204-1844"
+        },
+        {
+          "address": "12 CAMINO ENCINAS, ORINDA, CA 94563",
+          "city": "ORINDA",
+          "state": "CA",
+          "zip": "94563",
+          "phone": "510-204-8180"
+        },
+        {
+          "address": "20101 LAKE CHABOT RD FL 3, CASTRO VALLEY, CA 94546",
+          "city": "CASTRO VALLEY",
+          "state": "CA",
+          "zip": "94546",
+          "phone": "510-886-1844"
+        },
+        {
+          "address": "3687 MT DIABLO BLVD STE 200, LAFAYETTE, CA 94549",
+          "city": "LAFAYETTE",
+          "state": "CA",
+          "zip": "94549",
+          "phone": "866-681-0745"
+        }
+      ],
+      "zips": [
+        "94609",
+        "94563",
+        "94546",
+        "94549"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1295189470",
+      "npi": "1295189470",
+      "name": "ANJALI HARI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "101 THE CITY DR S, ORANGE, CA 92868",
+      "city": "ORANGE",
+      "state": "CA",
+      "zip": "92868",
+      "phone": "714-880-7812",
+      "locations": [
+        {
+          "address": "101 THE CITY DR S, ORANGE, CA 92868",
+          "city": "ORANGE",
+          "state": "CA",
+          "zip": "92868",
+          "phone": "714-880-7812"
+        },
+        {
+          "address": "757 WESTWOOD PLZ RM B-711, LOS ANGELES, CA 90095",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90095",
+          "phone": "310-825-9945"
+        }
+      ],
+      "zips": [
+        "92868",
+        "90095"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1396760120",
+      "npi": "1396760120",
+      "name": "AZIZEH ASGARI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "16040 W SUNSET BLVD, PACIFIC PALISADES, CA 90272",
+      "city": "PACIFIC PALISADES",
+      "state": "CA",
+      "zip": "90272",
+      "phone": "818-613-6046",
+      "locations": [
+        {
+          "address": "16040 W SUNSET BLVD, PACIFIC PALISADES, CA 90272",
+          "city": "PACIFIC PALISADES",
+          "state": "CA",
+          "zip": "90272",
+          "phone": "818-613-6046"
+        }
+      ],
+      "zips": [
+        "90272"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
       "fellowships": [],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -6788,6 +8482,117 @@
       "lastSeen": "2026-07-18"
     },
     {
+      "id": "1881804235",
+      "npi": "1881804235",
+      "name": "ALIREZA ABDOLLAH SHAMSHIRSAZ, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "725 WELCH RD, PALO ALTO, CA 94304",
+      "city": "PALO ALTO",
+      "state": "CA",
+      "zip": "94304",
+      "phone": "650-497-8000",
+      "locations": [
+        {
+          "address": "725 WELCH RD, PALO ALTO, CA 94304",
+          "city": "PALO ALTO",
+          "state": "CA",
+          "zip": "94304",
+          "phone": "650-497-8000"
+        },
+        {
+          "address": "200 HAWKINS DR, IOWA CITY, IA 52242",
+          "city": "IOWA CITY",
+          "state": "IA",
+          "zip": "52242",
+          "phone": "319-356-1616"
+        },
+        {
+          "address": "300 LONGWOOD AVE, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-355-6000"
+        }
+      ],
+      "zips": [
+        "94304",
+        "52242",
+        "02115"
+      ],
+      "states": [
+        "CA",
+        "IA",
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1881795763",
+      "npi": "1881795763",
+      "name": "ANDREA GLADSTEIN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "195 PAGE MILL RD STE 103, PALO ALTO, CA 94306",
+      "city": "PALO ALTO",
+      "state": "CA",
+      "zip": "94306",
+      "phone": "888-731-8994",
+      "locations": [
+        {
+          "address": "195 PAGE MILL RD STE 103, PALO ALTO, CA 94306",
+          "city": "PALO ALTO",
+          "state": "CA",
+          "zip": "94306",
+          "phone": "888-731-8994"
+        },
+        {
+          "address": "3010 SANTA FE CT FL 1, MISSOULA, MT 59808",
+          "city": "MISSOULA",
+          "state": "MT",
+          "zip": "59808",
+          "phone": "888-731-8994"
+        }
+      ],
+      "zips": [
+        "94306",
+        "59808"
+      ],
+      "states": [
+        "CA",
+        "MT"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1962064097",
       "npi": "1962064097",
       "name": "SARAH SIMKO, MD, MPH",
@@ -6841,6 +8646,57 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1952545220",
+      "npi": "1952545220",
+      "name": "ALEXIS KIMBLE, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "542 S FAIR OAKS AVE FL 2, PASADENA, CA 91105",
+      "city": "PASADENA",
+      "state": "CA",
+      "zip": "91105",
+      "phone": "626-535-0832",
+      "locations": [
+        {
+          "address": "542 S FAIR OAKS AVE FL 2, PASADENA, CA 91105",
+          "city": "PASADENA",
+          "state": "CA",
+          "zip": "91105",
+          "phone": "626-535-0832"
+        },
+        {
+          "address": "50 ALESSANDRO PL STE 420, PASADENA, CA 91105",
+          "city": "PASADENA",
+          "state": "CA",
+          "zip": "91105",
+          "phone": "626-793-1710"
+        }
+      ],
+      "zips": [
+        "91105"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1942475710",
@@ -7018,6 +8874,98 @@
       "lastSeen": "2026-07-19"
     },
     {
+      "id": "1306051511",
+      "npi": "1306051511",
+      "name": "ALAN BLANK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "6416 EL SICAMORO, RANCHO SANTA FE, CA 92067",
+      "city": "RANCHO SANTA FE",
+      "state": "CA",
+      "zip": "92067",
+      "phone": "858-756-2917",
+      "locations": [
+        {
+          "address": "6416 EL SICAMORO, RANCHO SANTA FE, CA 92067",
+          "city": "RANCHO SANTA FE",
+          "state": "CA",
+          "zip": "92067",
+          "phone": "858-756-2917"
+        }
+      ],
+      "zips": [
+        "92067"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1225699580",
+      "npi": "1225699580",
+      "name": "ANGIE TSUEI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "570 PRICE AVE STE 100, REDWOOD CITY, CA 94063",
+      "city": "REDWOOD CITY",
+      "state": "CA",
+      "zip": "94063",
+      "phone": "650-701-1882",
+      "locations": [
+        {
+          "address": "570 PRICE AVE STE 100, REDWOOD CITY, CA 94063",
+          "city": "REDWOOD CITY",
+          "state": "CA",
+          "zip": "94063",
+          "phone": "650-701-1882"
+        },
+        {
+          "address": "1775 WOODSIDE RD STE 202212, REDWOOD CITY, CA 94061",
+          "city": "REDWOOD CITY",
+          "state": "CA",
+          "zip": "94061",
+          "phone": "650-327-8778"
+        }
+      ],
+      "zips": [
+        "94063",
+        "94061"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1447697206",
       "npi": "1447697206",
       "name": "JANET CRUZ, MD",
@@ -7153,6 +9101,220 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1730267469",
+      "npi": "1730267469",
+      "name": "ANDREW WALTER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1600 EUREKA RD, ROSEVILLE, CA 95661",
+      "city": "ROSEVILLE",
+      "state": "CA",
+      "zip": "95661",
+      "phone": "916-784-4000",
+      "locations": [
+        {
+          "address": "1600 EUREKA RD, ROSEVILLE, CA 95661",
+          "city": "ROSEVILLE",
+          "state": "CA",
+          "zip": "95661",
+          "phone": "916-784-4000"
+        }
+      ],
+      "zips": [
+        "95661"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1477753457",
+      "npi": "1477753457",
+      "name": "AMY GEORGE, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "4860 Y ST, SACRAMENTO, CA 95817",
+      "city": "SACRAMENTO",
+      "state": "CA",
+      "zip": "95817",
+      "phone": "916-734-6900",
+      "locations": [
+        {
+          "address": "4860 Y ST, SACRAMENTO, CA 95817",
+          "city": "SACRAMENTO",
+          "state": "CA",
+          "zip": "95817",
+          "phone": "916-734-6900"
+        }
+      ],
+      "zips": [
+        "95817"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1326330416",
+      "npi": "1326330416",
+      "name": "ARTHUR MCCAUSLAND, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "571 MILLS RD, SACRAMENTO, CA 95864",
+      "city": "SACRAMENTO",
+      "state": "CA",
+      "zip": "95864",
+      "phone": "916-485-5067",
+      "locations": [
+        {
+          "address": "571 MILLS RD, SACRAMENTO, CA 95864",
+          "city": "SACRAMENTO",
+          "state": "CA",
+          "zip": "95864",
+          "phone": "916-485-5067"
+        }
+      ],
+      "zips": [
+        "95864"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1255636825",
+      "npi": "1255636825",
+      "name": "AVITA PAHWA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "4860 Y ST STE 2500, SACRAMENTO, CA 95817",
+      "city": "SACRAMENTO",
+      "state": "CA",
+      "zip": "95817",
+      "phone": "916-734-8827",
+      "locations": [
+        {
+          "address": "4860 Y ST STE 2500, SACRAMENTO, CA 95817",
+          "city": "SACRAMENTO",
+          "state": "CA",
+          "zip": "95817",
+          "phone": "916-734-8827"
+        }
+      ],
+      "zips": [
+        "95817"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1669677837",
+      "npi": "1669677837",
+      "name": "ALI KHAZAEI NEZHAD, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "742 W HIGHLAND AVE, SAN BERNARDINO, CA 92405",
+      "city": "SAN BERNARDINO",
+      "state": "CA",
+      "zip": "92405",
+      "phone": "312-953-9909",
+      "locations": [
+        {
+          "address": "742 W HIGHLAND AVE, SAN BERNARDINO, CA 92405",
+          "city": "SAN BERNARDINO",
+          "state": "CA",
+          "zip": "92405",
+          "phone": "312-953-9909"
+        }
+      ],
+      "zips": [
+        "92405"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1548897770",
       "npi": "1548897770",
       "name": "ALEXANDRA NUTAITIS, DO",
@@ -7283,6 +9445,56 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1902862121",
+      "npi": "1902862121",
+      "name": "ANDREW HULL, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "200 W ARBOR DR, SAN DIEGO, CA 92103",
+      "city": "SAN DIEGO",
+      "state": "CA",
+      "zip": "92103",
+      "phone": "858-657-8745",
+      "locations": [
+        {
+          "address": "200 W ARBOR DR, SAN DIEGO, CA 92103",
+          "city": "SAN DIEGO",
+          "state": "CA",
+          "zip": "92103",
+          "phone": "858-657-8745"
+        },
+        {
+          "address": "39000 BOB HOPE DR, RANCHO MIRAGE, CA 92270",
+          "city": "RANCHO MIRAGE",
+          "state": "CA",
+          "zip": "92270",
+          "phone": "760-340-3911"
+        }
+      ],
+      "zips": [
+        "92103",
+        "92270"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1528452661",
       "npi": "1528452661",
       "name": "WENJIA ZHANG, M.D.",
@@ -7343,6 +9555,286 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1891080784",
+      "npi": "1891080784",
+      "name": "ABIGAIL SHATKIN-MARGOLIS, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1500 OWENS ST STE 380, SAN FRANCISCO, CA 94158",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94158",
+      "phone": "415-885-7788",
+      "locations": [
+        {
+          "address": "1500 OWENS ST STE 380, SAN FRANCISCO, CA 94158",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94158",
+          "phone": "415-885-7788"
+        },
+        {
+          "address": "280 W MACARTHUR BLVD, OAKLAND, CA 94611",
+          "city": "OAKLAND",
+          "state": "CA",
+          "zip": "94611",
+          "phone": "510-752-1080"
+        }
+      ],
+      "zips": [
+        "94158",
+        "94611"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1912934886",
+      "npi": "1912934886",
+      "name": "ABNER KORN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1001 POTRERO AVENUE, SAN FRANCISCO, CA 94110",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94110",
+      "phone": "415-206-5679",
+      "locations": [
+        {
+          "address": "1001 POTRERO AVENUE, SAN FRANCISCO, CA 94110",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94110",
+          "phone": "415-206-5679"
+        },
+        {
+          "address": "2823 FRESNO ST, FRESNO, CA 93721",
+          "city": "FRESNO",
+          "state": "CA",
+          "zip": "93721",
+          "phone": "559-443-2682"
+        }
+      ],
+      "zips": [
+        "94110",
+        "93721"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1407998164",
+      "npi": "1407998164",
+      "name": "ALEXANDRA HAESSLER, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1100 VAN NESS AVE, SAN FRANCISCO, CA 94109",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94109",
+      "phone": "415-600-0910",
+      "locations": [
+        {
+          "address": "1100 VAN NESS AVE, SAN FRANCISCO, CA 94109",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94109",
+          "phone": "415-600-0910"
+        },
+        {
+          "address": "165 ROWLAND WAY STE 201, NOVATO, CA 94945",
+          "city": "NOVATO",
+          "state": "CA",
+          "zip": "94945",
+          "phone": "415-600-0190"
+        },
+        {
+          "address": "3838 CALIFORNIA ST, SAN FRANCISCO, CA 94118",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94118",
+          "phone": "415-367-9500"
+        },
+        {
+          "address": "1580 VALENCIA ST STE 802, SAN FRANCISCO, CA 94110",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94110",
+          "phone": "415-600-0910"
+        },
+        {
+          "address": "12 CAMINO ENCINAS, ORINDA, CA 94563",
+          "city": "ORINDA",
+          "state": "CA",
+          "zip": "94563",
+          "phone": "510-204-8180"
+        },
+        {
+          "address": "350 30TH ST STE 100, OAKLAND, CA 94609",
+          "city": "OAKLAND",
+          "state": "CA",
+          "zip": "94609",
+          "phone": "510-204-8290"
+        }
+      ],
+      "zips": [
+        "94109",
+        "94945",
+        "94118",
+        "94110",
+        "94563",
+        "94609"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1255836078",
+      "npi": "1255836078",
+      "name": "ALEXANDRA METCALF, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1375 SUTTER ST STE 105, SAN FRANCISCO, CA 94109",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94109",
+      "phone": "415-379-9794",
+      "locations": [
+        {
+          "address": "1375 SUTTER ST STE 105, SAN FRANCISCO, CA 94109",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94109",
+          "phone": "415-379-9794"
+        }
+      ],
+      "zips": [
+        "94109"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1851335624",
+      "npi": "1851335624",
+      "name": "AMY AUTRY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2356 SUTTER ST, SAN FRANCISCO, CA 94115",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "zip": "94115",
+      "phone": "415-885-7788",
+      "locations": [
+        {
+          "address": "2356 SUTTER ST, SAN FRANCISCO, CA 94115",
+          "city": "SAN FRANCISCO",
+          "state": "CA",
+          "zip": "94115",
+          "phone": "415-885-7788"
+        },
+        {
+          "address": "2823 FRESNO ST, FRESNO, CA 93721",
+          "city": "FRESNO",
+          "state": "CA",
+          "zip": "93721",
+          "phone": "559-443-2682"
+        }
+      ],
+      "zips": [
+        "94115",
+        "93721"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1003376831",
       "npi": "1003376831",
       "name": "EVANGELIA LAZARIS, MD",
@@ -7396,6 +9888,216 @@
       },
       "match_confidence": 0.7,
       "needsReview": true
+    },
+    {
+      "id": "1326185448",
+      "npi": "1326185448",
+      "name": "ANDREA JELKS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "751 S BASCOM AVE, SAN JOSE, CA 95128",
+      "city": "SAN JOSE",
+      "state": "CA",
+      "zip": "95128",
+      "phone": "408-885-5000",
+      "locations": [
+        {
+          "address": "751 S BASCOM AVE, SAN JOSE, CA 95128",
+          "city": "SAN JOSE",
+          "state": "CA",
+          "zip": "95128",
+          "phone": "408-885-5000"
+        }
+      ],
+      "zips": [
+        "95128"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1760534820",
+      "npi": "1760534820",
+      "name": "ANN TOMMEY, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "960 AMBROSIA CT, SAN LUIS OBISPO, CA 93401",
+      "city": "SAN LUIS OBISPO",
+      "state": "CA",
+      "zip": "93401",
+      "phone": "805-703-0753",
+      "locations": [
+        {
+          "address": "960 AMBROSIA CT, SAN LUIS OBISPO, CA 93401",
+          "city": "SAN LUIS OBISPO",
+          "state": "CA",
+          "zip": "93401",
+          "phone": "805-703-0753"
+        }
+      ],
+      "zips": [
+        "93401"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1790787174",
+      "npi": "1790787174",
+      "name": "ARTHUR SEGAL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "184 CASA ST, SAN LUIS OBISPO, CA 93405",
+      "city": "SAN LUIS OBISPO",
+      "state": "CA",
+      "zip": "93405",
+      "phone": "805-544-4883",
+      "locations": [
+        {
+          "address": "184 CASA ST, SAN LUIS OBISPO, CA 93405",
+          "city": "SAN LUIS OBISPO",
+          "state": "CA",
+          "zip": "93405",
+          "phone": "805-544-4883"
+        }
+      ],
+      "zips": [
+        "93405"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1740332832",
+      "npi": "1740332832",
+      "name": "ANNE-MARIE JACKSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1505 SOQUEL DR STE 7, SANTA CRUZ, CA 95065",
+      "city": "SANTA CRUZ",
+      "state": "CA",
+      "zip": "95065",
+      "phone": "831-465-5440",
+      "locations": [
+        {
+          "address": "1505 SOQUEL DR STE 7, SANTA CRUZ, CA 95065",
+          "city": "SANTA CRUZ",
+          "state": "CA",
+          "zip": "95065",
+          "phone": "831-465-5440"
+        }
+      ],
+      "zips": [
+        "95065"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1790039733",
+      "npi": "1790039733",
+      "name": "AHMED ABDELAZIZ, md",
+      "credential": "md",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1418 E MAIN ST, SANTA MARIA, CA 93454",
+      "city": "SANTA MARIA",
+      "state": "CA",
+      "zip": "93454",
+      "phone": "805-928-3678",
+      "locations": [
+        {
+          "address": "1418 E MAIN ST, SANTA MARIA, CA 93454",
+          "city": "SANTA MARIA",
+          "state": "CA",
+          "zip": "93454",
+          "phone": "805-928-3678"
+        }
+      ],
+      "zips": [
+        "93454"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1164953030",
@@ -7466,6 +10168,90 @@
       "endo_confirmed_at": "2026-07-18"
     },
     {
+      "id": "1053483065",
+      "npi": "1053483065",
+      "name": "ANDREA STEIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1301 - 20TH, SUITE 100, SANTA MONICA, CA 90404",
+      "city": "SANTA MONICA",
+      "state": "CA",
+      "zip": "90404",
+      "phone": "310-453-4600",
+      "locations": [
+        {
+          "address": "1301 - 20TH, SUITE 100, SANTA MONICA, CA 90404",
+          "city": "SANTA MONICA",
+          "state": "CA",
+          "zip": "90404",
+          "phone": "310-453-4600"
+        }
+      ],
+      "zips": [
+        "90404"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1770598534",
+      "npi": "1770598534",
+      "name": "BAHAREH FAZILAT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4940 VAN NUYS BLVD STE 302, SHERMAN OAKS, CA 91403",
+      "city": "SHERMAN OAKS",
+      "state": "CA",
+      "zip": "91403",
+      "phone": "310-507-7748",
+      "locations": [
+        {
+          "address": "4940 VAN NUYS BLVD STE 302, SHERMAN OAKS, CA 91403",
+          "city": "SHERMAN OAKS",
+          "state": "CA",
+          "zip": "91403",
+          "phone": "310-507-7748"
+        }
+      ],
+      "zips": [
+        "91403"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1548529746",
       "npi": "1548529746",
       "name": "LISA CHAO, MD",
@@ -7531,6 +10317,140 @@
       "endo_confirmed_at": "2026-07-19"
     },
     {
+      "id": "1487708871",
+      "npi": "1487708871",
+      "name": "AMY VOEDISCH, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "300 PASTEUR DR, STANFORD, CA 94305",
+      "city": "STANFORD",
+      "state": "CA",
+      "zip": "94305",
+      "phone": "650-723-4000",
+      "locations": [
+        {
+          "address": "300 PASTEUR DR, STANFORD, CA 94305",
+          "city": "STANFORD",
+          "state": "CA",
+          "zip": "94305",
+          "phone": "650-723-4000"
+        },
+        {
+          "address": "710 LAWRENCE EXPY, SANTA CLARA, CA 95051",
+          "city": "SANTA CLARA",
+          "state": "CA",
+          "zip": "95051",
+          "phone": "408-236-5845"
+        }
+      ],
+      "zips": [
+        "94305",
+        "95051"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1629179932",
+      "npi": "1629179932",
+      "name": "ARIEH BERGMAN, M.D.,",
+      "credential": "M.D.,",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "18411 CLARK ST, TARZANA, CA 91356",
+      "city": "TARZANA",
+      "state": "CA",
+      "zip": "91356",
+      "phone": "818-881-8999",
+      "locations": [
+        {
+          "address": "18411 CLARK ST, TARZANA, CA 91356",
+          "city": "TARZANA",
+          "state": "CA",
+          "zip": "91356",
+          "phone": "818-881-8999"
+        }
+      ],
+      "zips": [
+        "91356"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1245300268",
+      "npi": "1245300268",
+      "name": "BERT SCHOENKERMAN, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2100 LYNN RD STE 120, THOUSAND OAKS, CA 91360",
+      "city": "THOUSAND OAKS",
+      "state": "CA",
+      "zip": "91360",
+      "phone": "805-495-2161",
+      "locations": [
+        {
+          "address": "2100 LYNN RD STE 120, THOUSAND OAKS, CA 91360",
+          "city": "THOUSAND OAKS",
+          "state": "CA",
+          "zip": "91360",
+          "phone": "805-495-2161"
+        }
+      ],
+      "zips": [
+        "91360"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
       "id": "1841456027",
       "npi": "1841456027",
       "name": "MICHELLE PARK, M.D.",
@@ -7584,6 +10504,116 @@
       },
       "match_confidence": 1,
       "needsReview": false
+    },
+    {
+      "id": "1104859164",
+      "npi": "1104859164",
+      "name": "ARAM BONNI, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "14550 HAYNES ST, VAN NUYS, CA 91411",
+      "city": "VAN NUYS",
+      "state": "CA",
+      "zip": "91411",
+      "phone": "657-888-3008",
+      "locations": [
+        {
+          "address": "14550 HAYNES ST, VAN NUYS, CA 91411",
+          "city": "VAN NUYS",
+          "state": "CA",
+          "zip": "91411",
+          "phone": "657-888-3008"
+        },
+        {
+          "address": "307 E 1ST ST, SANTA ANA, CA 92701",
+          "city": "SANTA ANA",
+          "state": "CA",
+          "zip": "92701",
+          "phone": "714-839-8676"
+        },
+        {
+          "address": "1015 GAYLEY AVE STE 105, LOS ANGELES, CA 90024",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90024",
+          "phone": "657-888-3008"
+        },
+        {
+          "address": "1711 W TEMPLE ST, LOS ANGELES, CA 90026",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "zip": "90026",
+          "phone": "657-888-3008"
+        }
+      ],
+      "zips": [
+        "91411",
+        "92701",
+        "90024",
+        "90026"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology (FPMRS)",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1942249388",
+      "npi": "1942249388",
+      "name": "BABAK EDRAKI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1479 YGNACIO VALLEY RD STE 100, WALNUT CREEK, CA 94598",
+      "city": "WALNUT CREEK",
+      "state": "CA",
+      "zip": "94598",
+      "phone": "925-627-3440",
+      "locations": [
+        {
+          "address": "1479 YGNACIO VALLEY RD STE 100, WALNUT CREEK, CA 94598",
+          "city": "WALNUT CREEK",
+          "state": "CA",
+          "zip": "94598",
+          "phone": "925-627-3440"
+        }
+      ],
+      "zips": [
+        "94598"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1396996294",
@@ -7644,6 +10674,174 @@
       "endo_confidence": 0.98,
       "endo_onpage": "confirmed",
       "endo_confirmed_at": "2026-07-18"
+    },
+    {
+      "id": "1629137427",
+      "npi": "1629137427",
+      "name": "AKBAR OMAR, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "222 N SUNSET AVE, WEST COVINA, CA 91790",
+      "city": "WEST COVINA",
+      "state": "CA",
+      "zip": "91790",
+      "phone": "626-338-7359",
+      "locations": [
+        {
+          "address": "222 N SUNSET AVE, WEST COVINA, CA 91790",
+          "city": "WEST COVINA",
+          "state": "CA",
+          "zip": "91790",
+          "phone": "626-338-7359"
+        }
+      ],
+      "zips": [
+        "91790"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1437247400",
+      "npi": "1437247400",
+      "name": "ARTHUR ESCAMILLO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1433 W MERCED AVE, WEST COVINA, CA 91790",
+      "city": "WEST COVINA",
+      "state": "CA",
+      "zip": "91790",
+      "phone": "626-337-8000",
+      "locations": [
+        {
+          "address": "1433 W MERCED AVE, WEST COVINA, CA 91790",
+          "city": "WEST COVINA",
+          "state": "CA",
+          "zip": "91790",
+          "phone": "626-337-8000"
+        }
+      ],
+      "zips": [
+        "91790"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1396737003",
+      "npi": "1396737003",
+      "name": "AZADEH NEZHAT, M.D.",
+      "credential": "M.D.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1775 WOODSIDE RD STE 202, WOODSIDE, CA 94061",
+      "city": "WOODSIDE",
+      "state": "CA",
+      "zip": "94061",
+      "phone": "650-327-8778",
+      "locations": [
+        {
+          "address": "1775 WOODSIDE RD STE 202, WOODSIDE, CA 94061",
+          "city": "WOODSIDE",
+          "state": "CA",
+          "zip": "94061",
+          "phone": "650-327-8778"
+        }
+      ],
+      "zips": [
+        "94061"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
+    },
+    {
+      "id": "1679624191",
+      "npi": "1679624191",
+      "name": "ANDRE KASKO, D.O.",
+      "credential": "D.O.",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "57445 29 PALMS HWY, YUCCA VALLEY, CA 92284",
+      "city": "YUCCA VALLEY",
+      "state": "CA",
+      "zip": "92284",
+      "phone": "760-365-2800",
+      "locations": [
+        {
+          "address": "57445 29 PALMS HWY, YUCCA VALLEY, CA 92284",
+          "city": "YUCCA VALLEY",
+          "state": "CA",
+          "zip": "92284",
+          "phone": "760-365-2800"
+        }
+      ],
+      "zips": [
+        "92284"
+      ],
+      "states": [
+        "CA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19"
     },
     {
       "id": "1861815151",
