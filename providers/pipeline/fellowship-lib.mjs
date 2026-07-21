@@ -27,8 +27,10 @@ export const FELLOWSHIP_PATTERNS = {
       'fellowship in minimally invasive',
       'fellowship-trained in minimally invasive',
       'advanced minimally invasive gynecologic',
+      'aagl fellowship',          // AAGL runs the FMIGS fellowship
+      'fellowship of the aagl',
     ],
-    acronyms: ['migs', 'fmigs'],
+    acronyms: ['migs', 'fmigs'], // bare "AAGL" excluded — that's often just membership
   },
   REI: {
     label: 'REI',
@@ -64,8 +66,13 @@ export const FELLOWSHIP_PATTERNS = {
   },
   CFP: {
     label: 'CFP',
-    phrases: ['complex family planning'],
+    phrases: ['complex family planning', 'family planning fellowship', 'fellowship in family planning'],
     acronyms: [],
+  },
+  PAG: {
+    label: 'PAG',
+    phrases: ['pediatric and adolescent gynecology', 'pediatric & adolescent gynecology', 'pediatric adolescent gynecology'],
+    acronyms: ['pag'],
   },
 };
 
@@ -91,4 +98,4 @@ export function detectFellowships(text) {
 // Fellowship tags that, on their own, are NOT an endometriosis signal (the app
 // treats FPMRS this way — a urogyn credential, not endo). Kept for display/filter
 // but never used to infer endo treatment.
-export const NON_ENDO_FELLOWSHIPS = new Set(['FPMRS', 'GYN_ONC', 'MFM', 'CFP']);
+export const NON_ENDO_FELLOWSHIPS = new Set(['FPMRS', 'GYN_ONC', 'MFM', 'CFP', 'PAG']);

@@ -9593,7 +9593,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "PAG"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -9620,7 +9621,9 @@
       "endo_quote": "Chronic Pelvic Pain",
       "endo_confidence": 0.65,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-21"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "PAG: pediatric and adolescent gynecology"
     },
     {
       "id": "1730267469",
@@ -29428,7 +29431,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "PAG"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -29455,7 +29459,9 @@
       "endo_quote": "-Endometriosis",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-21"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "PAG: pediatric and adolescent gynecology"
     },
     {
       "id": "1265091623",
@@ -32606,7 +32612,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "PAG"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -32617,7 +32625,9 @@
       "locationKey": "45229,48109|5136369400",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "PAG: pediatric and adolescent gynecology"
     },
     {
       "id": "1982698858",
@@ -45363,7 +45373,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "PAG"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -45378,7 +45390,9 @@
       "endo_quote": "The conditions Dr. Hamouie treats include: Congenital anomalies of the female genital tract Sexual development disorders Endometriosis Chronic pelvic pain",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-21"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "PAG: pediatric and adolescent gynecology"
     },
     {
       "id": "1437111747",
