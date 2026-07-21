@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-19",
+  "generatedAt": "2026-07-21",
   "source": "NPPES + curated",
   "count": 878,
   "providers": [
@@ -952,7 +952,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
@@ -967,7 +969,9 @@
       "endo_quote": "Endometriosis excision surgery, interstitial cystitis, and pudendal neuralgia",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1831307388",
@@ -1305,7 +1309,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "CFP"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -1315,7 +1321,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "CFP: complex family planning"
     },
     {
       "id": "1568665552",
@@ -1633,7 +1641,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -1643,7 +1653,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1083649727",
@@ -2049,7 +2061,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -2059,7 +2073,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1174554422",
@@ -5931,7 +5947,7 @@
       "endo_quote": "My current work includes a focus on the medical and surgical care of endometriosis, which is a chronic, multifaceted condition.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1124280581",
@@ -6143,7 +6159,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": false,
@@ -6158,7 +6176,9 @@
       "endo_quote": "specialized expertise in comprehensive endometriosis excision surgery",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1427491430",
@@ -6430,7 +6450,7 @@
       "endo_quote": "This has led to a special focus on patients with pelvic pain, uterine fibroids, adenomyosis, endometriosis, ovarian cysts, cesarean scar defects, and more.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1184629859",
@@ -6976,7 +6996,11 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS",
+        "GYN_ONC",
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -6987,7 +7011,9 @@
       "locationKey": "43212,90095,90292|3107947274",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; GYN_ONC: gynecologic oncology; MFM: maternal fetal medicine"
     },
     {
       "id": "1821675455",
@@ -7748,7 +7774,7 @@
       "endo_quote": "Mild Endometriosis",
       "endo_confidence": 0.75,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1831534429",
@@ -7806,7 +7832,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "REI"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -7821,7 +7849,9 @@
       "endo_quote": "expertise in fertility preservation, LGBTQ+ family building, third-party reproduction, recurrent pregnancy loss, polycystic ovary syndrome, endometriosis, premature ovarian insufficiency",
       "endo_confidence": 0.7,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "REI: reproductive endocrinology and infertility"
     },
     {
       "id": "1376643361",
@@ -7861,7 +7891,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -7871,7 +7903,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1922307123",
@@ -8722,7 +8756,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "GYN_ONC"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -8732,7 +8768,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "GYN_ONC: gynecologic oncology"
     },
     {
       "id": "1881936862",
@@ -8947,7 +8985,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -8957,7 +8997,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal fetal medicine"
     },
     {
       "id": "1881795763",
@@ -9262,7 +9304,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "GYN_ONC"
       ],
       "website": "",
       "performs_endometriosis_excision": true,
@@ -9289,7 +9332,9 @@
       "endo_quote": "For endometriosis patients, this may include diagnostic surgery, excision of implants from the bladder, pelvic sidewalls and other locations",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "GYN_ONC: gynecologic oncology"
     },
     {
       "id": "1003047515",
@@ -9330,7 +9375,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -9340,7 +9387,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1306051511",
@@ -9422,7 +9471,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -9432,7 +9483,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1447697206",
@@ -9567,7 +9620,7 @@
       "endo_quote": "Chronic Pelvic Pain",
       "endo_confidence": 0.65,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1730267469",
@@ -9599,7 +9652,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -9609,7 +9664,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1477753457",
@@ -9642,7 +9699,9 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "GYN_ONC",
+        "MFM"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -9653,7 +9712,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine"
     },
     {
       "id": "1326330416",
@@ -10062,7 +10123,8 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "MIGS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -10073,7 +10135,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1912934886",
@@ -10490,7 +10554,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -10500,7 +10566,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal fetal medicine"
     },
     {
       "id": "1760534820",
@@ -10658,7 +10726,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -10668,7 +10738,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1164953030",
@@ -10870,7 +10942,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -10885,7 +10959,9 @@
       "endo_quote": "complex pelvic surgery for benign gynecologic conditions including endometriosis, pelvic pain, uterine fibroids, abnormal uterine bleeding",
       "endo_confidence": 0.75,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1487708871",
@@ -10925,7 +11001,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "CFP"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -10935,7 +11013,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "CFP: complex family planning"
     },
     {
       "id": "1750756326",
@@ -11685,7 +11765,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -11696,7 +11778,9 @@
       "locationKey": "80027,80218|3033183830",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1154467793",
@@ -13690,7 +13774,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -13701,7 +13787,9 @@
       "locationKey": "32607|3523327222",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1184128662",
@@ -13891,7 +13979,8 @@
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
         "FPMRS",
-        "MIGS"
+        "MIGS",
+        "REI"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -13913,7 +14002,9 @@
         "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "REI: reproductive endocrinology"
     },
     {
       "id": "1841640786",
@@ -14550,7 +14641,7 @@
       "endo_quote": "Treatment of pain associated with endometriosis.",
       "endo_confidence": 0.75,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1841654159",
@@ -14940,7 +15031,8 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "MIGS"
       ],
       "website": "",
       "performs_endometriosis_excision": true,
@@ -14957,7 +15049,9 @@
       "endo_quote": "Endometriosis\nGynecologic Surgery\nInflammatory Diseases Of Female Pelvic Organs\nMinimally Invasive Surgery\nOvarian Cyst Sx\nRobot Exc Endometriosis",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1801464136",
@@ -15849,7 +15943,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -15859,7 +15955,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1871519330",
@@ -16831,7 +16929,7 @@
       "endo_quote": "advanced laparoscopy for the management of chronic pelvic pain, pelvic organ prolapse, incontinence, uterine fibroids, endometriosis, and heavy menstrual bleeding",
       "endo_confidence": 0.8,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1659387538",
@@ -17331,7 +17429,8 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "MIGS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -17342,7 +17441,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecological surgery; FPMRS: urogynecology"
     },
     {
       "id": "1881924942",
@@ -18695,7 +18796,7 @@
       "endo_quote": "developed expertise in robotic and laparoscopic surgical treatments for various gynecologic conditions, including uterine fibroids and endometriosis",
       "endo_confidence": 0.75,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1902224074",
@@ -18727,7 +18828,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "GYN_ONC"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -18737,7 +18840,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "GYN_ONC: gynecologic oncology"
     },
     {
       "id": "1790873016",
@@ -19378,7 +19483,7 @@
       "endo_quote": "extensive experience performing endometriosis excision surgery, and is an advocate for quality surgical care for patients with endometriosis",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1003182270",
@@ -19737,7 +19842,7 @@
       "endo_quote": "Endometriosis | Fibroids | Minimally Invasive Gynecological Surgery | Obesity | Pelvic Pain",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1194749689",
@@ -20769,7 +20874,8 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -20791,7 +20897,9 @@
         "source_url": "https://www.nwh.org/media/file/Fellowship%20Program%20in%20Minimally%20Invasive%20Gynecologic%20Surgery.pdf"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology"
     },
     {
       "id": "1972822575",
@@ -20960,7 +21068,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "CFP"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -20970,7 +21080,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "CFP: complex family planning"
     },
     {
       "id": "1467089250",
@@ -21044,7 +21156,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "CFP"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -21054,7 +21168,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "CFP: complex family planning"
     },
     {
       "id": "1952832180",
@@ -21412,7 +21528,7 @@
       "endo_quote": "Hysteroscopy, Menopause, Uterine fibroids, Endometriosis, Colposcopy",
       "endo_confidence": 0.75,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1467443770",
@@ -21444,7 +21560,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -21454,7 +21572,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1225195779",
@@ -22321,7 +22441,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -22331,7 +22453,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1659347797",
@@ -22480,7 +22604,7 @@
       "endo_quote": "Endometriosis Fibroids General Gynecology Minimally Invasive Surgery",
       "endo_confidence": 0.7,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1982864914",
@@ -22934,7 +23058,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -22944,7 +23070,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal-fetal medicine"
     },
     {
       "id": "1639133630",
@@ -23894,7 +24022,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -23904,7 +24034,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal fetal medicine"
     },
     {
       "id": "1912299058",
@@ -24123,7 +24255,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -24133,7 +24267,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal fetal medicine"
     },
     {
       "id": "1477816890",
@@ -24262,7 +24398,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -24273,7 +24411,9 @@
       "locationKey": "32610,43725,49503,75701|6163913681",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal fetal medicine"
     },
     {
       "id": "1194068197",
@@ -24306,7 +24446,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -24328,7 +24469,9 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/obgyn/education/fellowships/MIGS/Fellows.html"
       },
       "match_confidence": 1,
-      "needsReview": false
+      "needsReview": false,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1619350055",
@@ -25131,7 +25274,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -25142,7 +25287,9 @@
       "locationKey": "45219,63117|3149777455",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery"
     },
     {
       "id": "1447814702",
@@ -25573,7 +25720,7 @@
       "endo_quote": "uterine fibroids, endometriosis and chronic pelvic pain",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1578917332",
@@ -25767,7 +25914,7 @@
       "endo_quote": "dedicated to caring for women with fibroids, endometriosis, complex benign gynecologic surgical conditions, and pelvic pain disorders",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1467638791",
@@ -27495,7 +27642,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -27524,7 +27672,9 @@
         "source_url": "https://nyulangone.org/doctors/1649686874/tracey-o-akanbi"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology"
     },
     {
       "id": "1013962406",
@@ -27829,7 +27979,7 @@
       "endo_quote": "Veronica D. Galaviz, M.D., is a fellowship-trained minimally invasive gynecologic surgeon at Westchester Medical Center, specializing in the comprehensive care of complex benign gynecologic conditions, with advanced expertise in the surgical management of endometriosis, fibroids, and chronic pelvic pain.",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1427442805",
@@ -28144,7 +28294,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -28160,7 +28312,9 @@
       "endo_quote": "for the management of fibroids, polyps, adenomyosis, ovarian cysts, uterine septa, scar tissue in the uterus, and endometriosis",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1306257662",
@@ -28220,7 +28374,7 @@
       "endo_quote": "Dr. Kristen Pepin is a board-certified Obstetrician and Gynecologist. She is a specialist in Minimally Invasive Gynecologic Surgery with a passion for helping women with fibroids, adenomyosis, endometriosis, pelvic pain and infertility.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1679153712",
@@ -28390,7 +28544,7 @@
       "endo_quote": "Endometriosis",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1093275794",
@@ -28450,7 +28604,7 @@
       "endo_quote": "Endometriosis",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1790277671",
@@ -28519,7 +28673,7 @@
       "endo_quote": "I am adept in treating patients with a range of conditions, including abnormal pap test results, abnormal uterine bleeding, endometriosis, fibroids, lichen sclerosus, ovarian cysts, pelvic pain, polycystic ovary syndrome, postmenopausal bleeding, and vaginitis.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1437242807",
@@ -28579,7 +28733,7 @@
       "endo_quote": "Dr. Advincula has extensive experience in treating complex and challenging cases of endometriosis, uterine fibroids, and pelvic masses.",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1396903514",
@@ -28667,7 +28821,11 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS",
+        "GYN_ONC",
+        "MFM",
+        "CFP"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -28689,7 +28847,9 @@
         "source_url": "https://obgyn.weillcornell.org/anna-najor-md-mph-ms"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine; CFP: complex family planning"
     },
     {
       "id": "1952418568",
@@ -28763,7 +28923,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "GYN_ONC"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -28773,7 +28935,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "GYN_ONC: gynecologic oncology"
     },
     {
       "id": "1891788931",
@@ -28933,7 +29097,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "REI"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -28943,7 +29109,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "REI: reproductive endocrinologist"
     },
     {
       "id": "1235523416",
@@ -29212,7 +29380,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MFM"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -29223,7 +29393,9 @@
       "locationKey": "14626,15213,44109|5853684570",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MFM: maternal fetal medicine"
     },
     {
       "id": "1225560048",
@@ -29283,7 +29455,7 @@
       "endo_quote": "-Endometriosis",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1265091623",
@@ -29324,7 +29496,11 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS",
+        "GYN_ONC",
+        "MFM",
+        "CFP"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -29346,7 +29522,9 @@
         "source_url": "https://obgyn.weillcornell.org/sarah-thappa-do-ms"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine; CFP: complex family planning"
     },
     {
       "id": "1295744969",
@@ -29378,7 +29556,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -29388,7 +29568,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1558387266",
@@ -29546,7 +29728,10 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS",
+        "REI"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -29561,7 +29746,9 @@
       "endo_quote": "leader in the use of the da Vinci robotic surgical system for the management of uterine fibroids, endometriosis, tubal factor infertility",
       "endo_confidence": 0.7,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; REI: reproductive endocrinology and infertility"
     },
     {
       "id": "1023195419",
@@ -29821,7 +30008,7 @@
       "endo_quote": "His areas of expertise include endometriosis, infertility, chronic pelvic pain, fibroids, adenomyosis, abnormal uterine bleeding, cesarean scar defects, adnexal masses, ovarian cysts, polyps.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1164484523",
@@ -31605,7 +31792,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -31616,7 +31805,9 @@
       "locationKey": "45209|5138827006",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecological surgery"
     },
     {
       "id": "1427372184",
@@ -32194,7 +32385,7 @@
       "endo_quote": "Namaky Advanced Endometriosis Surgery is a concierge surgical practice focused on clarity in diagnosis, precision in treatment, and continuity of care.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1346269859",
@@ -33287,7 +33478,8 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "GYN_ONC"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -33299,7 +33491,9 @@
       "locationKey": "44106,44195|4403122229",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery; GYN_ONC: gynecologic oncology"
     },
     {
       "id": "1568826691",
@@ -33550,7 +33744,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -33561,7 +33757,9 @@
       "locationKey": "44195|2164446601",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1346265667",
@@ -33827,7 +34025,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "REI"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -33838,7 +34038,9 @@
       "locationKey": "44106|2168443941",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "REI: reproductive endocrinology"
     },
     {
       "id": "1376655266",
@@ -34004,7 +34206,8 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "MIGS"
       ],
       "website": "",
       "performs_endometriosis_excision": true,
@@ -34021,7 +34224,9 @@
       "endo_quote": "Laparoscopic Excision of Bladder Endometriosis",
       "endo_confidence": 0.6,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine & reconstructive surgery"
     },
     {
       "id": "1730614165",
@@ -35550,7 +35755,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -35577,7 +35783,9 @@
       "endo_quote": "Endometriosis",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine"
     },
     {
       "id": "1194720987",
@@ -38964,7 +39172,7 @@
       "endo_quote": "Chronic Pelvic Pain Contraceptive Care Endometrial Ablation Endometriosis Hysterectomy Hysteroscopy IUD Placement Laparoscopic Hysterectomy",
       "endo_confidence": 0.7,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1245897578",
@@ -39085,7 +39293,8 @@
       "specialty": "urogyn",
       "specialtyLabel": "Urogynecology (FPMRS)",
       "fellowships": [
-        "FPMRS"
+        "FPMRS",
+        "GYN_ONC"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -39097,7 +39306,9 @@
       "locationKey": "43081|6142934643",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery; GYN_ONC: gynecologic oncologist"
     },
     {
       "id": "1215017785",
@@ -39129,7 +39340,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "REI"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -39140,7 +39353,9 @@
       "locationKey": "43082|6148953333",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "REI: reproductive endocrinology"
     },
     {
       "id": "1306009170",
@@ -39288,7 +39503,7 @@
       "endo_quote": "The most common conditions I treat include endometriosis, fibroids, heavy or painful periods, ovarian cysts and pelvic pain.",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1437420668",
@@ -39378,7 +39593,9 @@
       "insurance": [],
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -39389,7 +39606,9 @@
       "locationKey": "45409,45433|9372571941",
       "missCount": 0,
       "firstSeen": "2026-07-18",
-      "lastSeen": "2026-07-18"
+      "lastSeen": "2026-07-18",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine"
     },
     {
       "id": "1942690060",
@@ -39947,7 +40166,7 @@
       "endo_quote": "She has special expertise in treating chronic pelvic pain, endometriosis, uterine fibroids, ovarian cysts, heavy bleeding and infertility-related conditions using both surgical and medical approaches.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1184681736",
@@ -39988,7 +40207,8 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -40015,7 +40235,9 @@
       "endo_quote": "My Areas of Focus: Alternatives to Hysterectomy, Myomectomy, Abnormal Bleeding (Management), Adolescent Gynecology, Endometriosis, Abnormal Bleeding (Management)",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1770945172",
@@ -40066,7 +40288,8 @@
       "specialty": "obgyn",
       "specialtyLabel": "OB/GYN",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -40088,7 +40311,9 @@
         "source_url": "https://www.legacyhealth.org/for-health-professionals/education-for-health-professionals/graduate-medical-education/fellowship-programs/complex-benign-gynecology/meet-the-faculty"
       },
       "match_confidence": 0.7,
-      "needsReview": true
+      "needsReview": true,
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1043609712",
@@ -40148,7 +40373,7 @@
       "endo_quote": "This includes the management of fibroids, endometriosis, pelvic cysts, Essure-related pain, transgender-affirming surgery, and complex pelvic and vulvar pain disorders.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1134578594",
@@ -40601,7 +40826,7 @@
       "endo_quote": "Endometriosis",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1891226981",
@@ -40634,7 +40859,8 @@
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
       "fellowships": [
-        "MIGS"
+        "MIGS",
+        "FPMRS"
       ],
       "website": "",
       "performs_endometriosis_excision": false,
@@ -40661,7 +40887,9 @@
       "endo_quote": "Her areas of expertise include management of endometriosis, adenomyosis, fibroids, and abnormal uterine bleeding.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecologic"
     },
     {
       "id": "1942878152",
@@ -40793,7 +41021,7 @@
       "endo_quote": "Endometriosis",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1407219900",
@@ -40853,7 +41081,7 @@
       "endo_quote": "Anna Zelivianskaia, MD, a minimally invasive gynecologic surgeon at Endeavor Health, provides specialized care for women experiencing pelvic pain, endometriosis, fibroids and abnormal uterine bleeding.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1972997336",
@@ -40922,7 +41150,7 @@
       "endo_quote": "surgical excision of ovarian endometriosis",
       "endo_confidence": 0.98,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1770112203",
@@ -41172,7 +41400,7 @@
       "endo_quote": "Dr. Spielman's interests include treating patients who have endometriosis, chronic pelvic pain, uterine fibroids, and other complex surgical needs.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1144888264",
@@ -41232,7 +41460,7 @@
       "endo_quote": "Dr. Poston's clinical expertise includes the comprehensive surgical and medical management of conditions like fibroids, endometriosis, adenomyosis, pelvic pain, heavy or irregular periods, ovarian cysts, and a range of other complex gynecologic conditions.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1558524140",
@@ -41724,7 +41952,7 @@
       "endo_quote": "Endometriosis Center of Excellence - Dallas",
       "endo_confidence": 0.65,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1720440746",
@@ -41784,7 +42012,7 @@
       "endo_quote": "She offers expertise in the medical and surgical treatment of pelvic pain, endometriosis, abnormal uterine bleeding, adnexal masses, fibroids, and adenomyosis.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1932603370",
@@ -42223,7 +42451,7 @@
       "endo_quote": "For endometriosis patients, this may include excision of implants from the bladder, pelvic sidewalls and other locations, lysis of adhesions/removal of scar tissue, hysterectomy, and for patients wanting to preserve fertility, assessment of fallopian tubes and as well as ovarian cystectomy with techniques to minimize impact to ovarian reserve.",
       "endo_confidence": 0.98,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1053657189",
@@ -42400,7 +42628,7 @@
       "endo_quote": "As a specialist in hysterectomy, endometriosis excision, and myomectomy, Dr. Thigpen is committed to providing the most minimally invasive surgical approach, including traditional laparoscopic surgery and robotic surgery.",
       "endo_confidence": 0.98,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1750942264",
@@ -42468,7 +42696,7 @@
       "endo_quote": "She is passionate about both the medical and surgical treatment of endometriosis and chronic pelvic pain.",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1154612760",
@@ -42630,7 +42858,7 @@
       "endo_quote": "Endometriosis",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1164681987",
@@ -43029,7 +43257,7 @@
       "endo_quote": "His clinical interests consist of complex gynecological surgery and second opinion for patients with severe endometriosis and fibroids.",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1235661059",
@@ -43106,7 +43334,7 @@
       "endo_quote": "Hannah Palin, MD, is a Complex Benign Gynecologist specializing in the surgical and medical management of fibroids, fertility-related conditions, hysteroscopy, endometriosis, and chronic pelvic pain and is an assistant professor of Obstetrics & Gynecology at Macon & Joan Brock Virginia Health Sciences Eastern Virginia Medical School at Old Dominion University.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1538159587",
@@ -44104,7 +44332,7 @@
       "endo_quote": "Dr. Ramanathan specializes in minimally invasive laparoscopic, robotic, and hysteroscopic surgeries including fertility-sparing myomectomy, excision of endometriosis, complex pelvic laparoscopy, and minimally invasive hysterectomy.",
       "endo_confidence": 0.97,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1205144755",
@@ -44172,7 +44400,7 @@
       "endo_quote": "Additionally, she specializes in operative hysteroscopy; endometriosis and pelvic pain; and fibroids and abnormal uterine bleeding.",
       "endo_confidence": 0.9,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1669000501",
@@ -44287,7 +44515,7 @@
       "endo_quote": "Patient-centered care is at the core of Dr. Khalighi's practice, with a particular emphasis on surgical and medical management of chronic pelvic pain, endometriosis, uterine fibroids, and abnormal uterine bleeding.",
       "endo_confidence": 0.95,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1174783427",
@@ -44575,7 +44803,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "FPMRS"
+      ],
       "website": "",
       "performs_endometriosis_excision": false,
       "endometriosis_center_of_excellence": false,
@@ -44585,7 +44815,9 @@
       "needsReview": true,
       "candidate_source": "nppes-national",
       "firstSeen": "2026-07-19",
-      "lastSeen": "2026-07-19"
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology"
     },
     {
       "id": "1477705168",
@@ -44661,7 +44893,9 @@
       "insurance": [],
       "specialty": "gyn",
       "specialtyLabel": "Gynecology",
-      "fellowships": [],
+      "fellowships": [
+        "MIGS"
+      ],
       "website": "",
       "performs_endometriosis_excision": true,
       "endometriosis_center_of_excellence": true,
@@ -44676,7 +44910,9 @@
       "endo_quote": "including laparoscopic excision of endometriosis, laparoscopic myomectomy, and laparoscopic hysterectomy",
       "endo_confidence": 0.98,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery"
     },
     {
       "id": "1689685406",
@@ -45142,7 +45378,7 @@
       "endo_quote": "The conditions Dr. Hamouie treats include: Congenital anomalies of the female genital tract Sexual development disorders Endometriosis Chronic pelvic pain",
       "endo_confidence": 0.85,
       "endo_method": "playwright+sonnet",
-      "endo_confirmed_at": "2026-07-19"
+      "endo_confirmed_at": "2026-07-21"
     },
     {
       "id": "1437111747",

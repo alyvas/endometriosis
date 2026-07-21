@@ -16,10 +16,11 @@
  *
  * USAGE  node providers/pipeline/apply-bio-extract.mjs [--date=YYYY-MM-DD] [--dry]
  */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isInstitutionalUrl, hostOf } from './migs-lib.mjs';
+import { detectFellowships } from './fellowship-lib.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
@@ -83,6 +84,32 @@ function main() {
     confirmed++;
     console.log(`  ✓ ${e.name || p.name} — ${e.performs_excision ? 'excision' : 'treats'} — conf ${e.confidence} — ${hostOf(src)}`);
   }
+
+  // ---- fellowship pass (deterministic, over ALL saved bio text) ----
+  // Fellowship training (MIGS/REI/FPMRS/…) is a first-class signal, orthogonal to
+  // endo confirmation (MIGS-trained ≠ treats-endo — that's why we still bio-confirm).
+  // Scans the saved bio text every provider was fetched from and unions detected
+  // fellowships into their record, so nationally-swept specialists keep their tags.
+  let fellowProviders = 0, newTags = 0;
+  if (existsSync(TEXT_DIR)) for (const f of readdirSync(TEXT_DIR)) {
+    if (!f.endsWith('.txt')) continue;
+    const p = byNpi.get(f.replace(/\.txt$/, ''));
+    if (!p) continue;
+    const tags = detectFellowships(readFileSync(resolve(TEXT_DIR, f), 'utf8'));
+    if (!tags.length) continue;
+    const set = new Set(p.fellowships || []);
+    const before = set.size;
+    for (const t of tags) set.add(t.label);
+    if (set.size === before) continue;
+    newTags += set.size - before;
+    fellowProviders++;
+    if (!args.dry) {
+      p.fellowships = [...set];
+      p.fellowship_source = 'bio-text';
+      p.fellowship_evidence = tags.map((t) => `${t.label}: ${t.evidence}`).join('; ');
+    }
+  }
+  console.log(`[apply-bio-extract] fellowships: ${fellowProviders} providers gained tags (+${newTags})${args.dry ? ' [DRY]' : ''}`);
 
   if (!args.dry) { gen.generatedAt = DATE; writeFileSync(GEN_PATH, JSON.stringify(gen, null, 2) + '\n'); }
   writeFileSync(REVIEW_PATH, JSON.stringify({ generatedAt: DATE, count: review.length, review }, null, 2) + '\n');
