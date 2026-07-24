@@ -44,6 +44,33 @@ export function isInstitutionalUrl(url) {
   return /^https?:\/\//i.test(url) && !isBlockedHost(url);
 }
 
+// ---- credential classification ---------------------------------------------
+
+// Positive evidence of a NON-physician (mid-level) credential. Kept tight to
+// credential tokens that only appear as post-nominals — bare "PA" is excluded
+// (it collides with the state abbreviation) except in explicit "Name, PA"
+// position. These must be weighed only against high-precision context (the
+// NPPES credential field, the name suffix, the page title / name headline) —
+// never deep body prose, which routinely names an MD's nurse-practitioner
+// colleagues and would false-positive.
+const NONPHYS_CRED_RE = /\bPA-?C\b|,\s*PA\b(?![A-Za-z])|physician assistant|nurse practitioner|\bA[RP]NP\b|\bAPRN\b|\bC[RF]NP\b|\bWHNP\b|\bFNP-?C?\b|\bPNP\b|\bCNM\b|certified nurse[-\s]?midwife|\bDNP\b|\bCRNA\b|\bLPN\b|\bMSN\b/i;
+const MDDO_CRED_RE = /\bM\.?\s?D\.?\b|\bD\.?\s?O\.?\b|medical doctor|osteopath|\bMBBS\b|\bMBChB\b/i;
+
+// Classify a provider as 'md_do' | 'non_physician' | 'unknown' from high-precision
+// signals only: NPPES credential field, name post-nominal, and the bio's title +
+// name headline (pass the first ~300 chars of the fetched text as `bioHead`).
+// MBBS counts as a physician degree here (foreign MD-equivalent) — flag separately
+// if strict MD/DO-only is required.
+export function classifyCredential({ credential = '', name = '', bioHead = '' } = {}) {
+  const fields = `${credential} || ${name}`;
+  const head = String(bioHead || '').slice(0, 300);
+  const mddo = MDDO_CRED_RE.test(fields) || MDDO_CRED_RE.test(head);
+  const nonphys = NONPHYS_CRED_RE.test(fields) || NONPHYS_CRED_RE.test(head);
+  if (nonphys && !mddo) return 'non_physician';
+  if (mddo) return 'md_do';
+  return 'unknown';
+}
+
 // ---- name parsing ----------------------------------------------------------
 
 const CRED_RE = /\b(MD|DO|MPH|MS|MSC|PHD|FACOG|MBA|MHS|MSCE|BS|BA|RN|MBBS|MSN|DipABLM|FACS|MSPH|MEng)\b/gi;

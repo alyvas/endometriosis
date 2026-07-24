@@ -1,22 +1,30 @@
 /**
  * Provider directory + geographic search.
  *
- * Providers are loaded from `providers.generated.json`, which is produced by
- * `scripts/fetch-providers.mjs` (NPPES base ∪ hand-curated overlay). Until that
- * script is run against NPPES, the generated file contains the curated overlay
- * only (a small set of hand-verified specialists).
+ * The app loads `providers.final.json` — the curated, DISPLAYABLE partition of the
+ * directory, produced by `providers/pipeline/build-final.mjs`. A provider is in it
+ * iff they actively treat endometriosis (verified / bio-confirmed endo flag) OR hold
+ * a MIGS fellowship with a working bio URL. The other three runtime files
+ * (`providers.urls.json` / `providers.error-urls.json` / `providers.no-url.json`)
+ * are the non-displayable pipeline pools and are never imported here.
  *
  * THIS SAMPLE DATA IS FOR DEMONSTRATION. Confirm every provider's credentials
  * and insurance participation directly with their office before relying on it.
  */
-import generated from './providers.generated.json';
+import generated from './providers.final.json';
+import centersData from './centers.json';
 import zipPrefixTable from './zip-prefix-to-state.json';
 
-// The app-facing provider list. Each record carries `verified` (confirmed
-// endometriosis/excision specialist) and `status` ('active' | 'moved' | ...).
+// The app-facing provider list — already curated to the displayable set by
+// build-final.mjs, so the search shows it as-is (no runtime endo filter needed).
 export const SURGEONS = generated.providers;
 
 export const PROVIDERS_UPDATED_AT = generated.generatedAt;
+
+// Accredited endometriosis / MIGS Centers of Excellence (AAGL/SRC COEMIG). These
+// are FACILITIES, surfaced as their own entries in search — not providers.
+export const CENTERS = centersData.centers || [];
+export const CENTERS_ACCREDITATION = centersData.accreditation || '';
 
 // US states + DC for the state picker.
 export const US_STATES = [
@@ -109,6 +117,33 @@ export const ZIP_CENTROIDS = {
   '90012': { lat: 34.0614, lng: -118.2385 },
 };
 
+/**
+ * Search accredited Centers of Excellence by ZIP/state, mirroring the provider
+ * search: filter to the effective state, and where a searched ZIP resolves to
+ * coordinates, distance-sort by the center's own ZIP centroid. Returns center
+ * records each optionally carrying `distance` (miles). Centers are shown as their
+ * own pinned section in the finder — a searcher in a center's state/metro sees it.
+ */
+export function searchCenters({ zip = '', state = '' } = {}) {
+  const effectiveState = (state || zipToState(zip) || '').toUpperCase();
+  if (!effectiveState) return [];
+  const origin = resolveZip(zip);
+  const list = CENTERS
+    .filter((c) => (c.state || '').toUpperCase() === effectiveState)
+    .map((c) => {
+      let distance;
+      if (origin) { const cc = resolveZip(c.zip); if (cc) distance = haversineMiles(origin, cc); }
+      return { ...c, distance };
+    });
+  list.sort((a, b) => {
+    const ad = typeof a.distance === 'number', bd = typeof b.distance === 'number';
+    if (ad && bd) return a.distance - b.distance;
+    if (ad !== bd) return ad ? -1 : 1;
+    return (a.city || '').localeCompare(b.city || '');
+  });
+  return list;
+}
+
 function toRad(deg) {
   return (deg * Math.PI) / 180;
 }
@@ -178,14 +213,21 @@ export function resolveZip(zip) {
  */
 export function providerBadges(s) {
   const b = [];
+  // Fellowship(s) FIRST — the training line sits directly under the provider's name.
+  // Data carries only {MIGS, FPMRS} (sanitize-fellowships.mjs), so a genuinely dual-trained
+  // surgeon shows both; the display order is MIGS then FPMRS.
+  for (const f of ['MIGS', 'FPMRS'].filter((f) => (s.fellowships || []).includes(f))) {
+    b.push({ label: `${f} fellowship`, kind: 'fellow' });
+  }
+  // Then the endometriosis signals.
   if (s.verified) b.push({ label: '✓ Verified specialist', kind: 'verified' });
   if (s.performs_endometriosis_excision) b.push({ label: 'Performs excision surgery', kind: 'endo' });
   if (s.endometriosis_center_of_excellence) b.push({ label: 'Endometriosis center', kind: 'endo' });
   if (s.endometriosis_focus) b.push({ label: 'Endometriosis focus', kind: 'endo' });
-  // FPMRS/urogynecology is not an endometriosis signal — don't surface it as a
-  // fellowship badge. Other fellowships (MIGS) still show.
-  for (const f of (s.fellowships || []).filter((f) => f !== 'FPMRS')) {
-    b.push({ label: `${f} fellowship`, kind: 'fellow' });
+  // Minimally-invasive surgery as a service sub-field — shown alongside the endo signals
+  // when the provider is NOT a MIGS fellow (a MIGS fellow's fellowship badge already implies it).
+  if (s.minimally_invasive_surgery && !(s.fellowships || []).includes('MIGS')) {
+    b.push({ label: 'Minimally invasive surgery', kind: 'endo' });
   }
   return b;
 }
@@ -200,6 +242,34 @@ export function treatsEndometriosis(s) {
     s.endometriosis_center_of_excellence ||
     s.endometriosis_focus
   );
+}
+
+// Relevance score — ranks providers by how strong their endometriosis signal is, so the
+// list leads with the most-relevant clinicians (e.g. MIGS + excision + center of excellence)
+// rather than by location alone. Higher = more relevant. All signals are bio-verified.
+export function relevanceScore(s) {
+  let n = 0;
+  // MIGS fellowship is the top priority — it alone outranks every combination of the other
+  // signals, so any MIGS fellow sorts above any non-MIGS provider (owner directive 2026-07-24).
+  if ((s.fellowships || []).includes('MIGS')) n += 100;
+  if (s.verified) n += 6;                              // hand-curated specialist
+  if (s.performs_endometriosis_excision) n += 5;       // excision surgery — the gold standard
+  if (s.endometriosis_center_of_excellence) n += 4;    // works at an endo center
+  if (s.minimally_invasive_surgery) n += 2;            // performs minimally invasive surgery (service)
+  if (s.endometriosis_focus) n += 1;                   // states an endo focus (weakest signal)
+  if (s.center_id) n += 1;                             // affiliated with an accredited center
+  return n;
+}
+
+// Displayed specialty. NPPES self-reported taxonomy is the source, but it lags reality: many
+// bio-confirmed endometriosis / MIGS surgeons are still coded "Urogynecology (FPMRS)" from an
+// old registration. Showing that subspecialty next to verified endo signals is misleading, so
+// for those providers we fall back to the accurate base — OB/GYN.
+export function displaySpecialty(s) {
+  if (s.specialty === 'urogyn' && (treatsEndometriosis(s) || (s.fellowships || []).includes('MIGS'))) {
+    return 'OB/GYN';
+  }
+  return s.specialtyLabel || s.specialty;
 }
 
 // A provider's practice sites. New records carry `locations`; fall back to the
@@ -236,9 +306,10 @@ export function searchSurgeons({ zip = '', state = '', insurance = '', radiusMil
   const stateSource = state ? 'explicit' : zipState ? 'zip' : null;
   const effectiveState = (state || zipState || '').toUpperCase();
 
-  // Only providers confirmed to treat endometriosis (curated or bio-confirmed).
-  // MIGS-trained / FPMRS providers without a bio confirmation are excluded.
-  let pool = SURGEONS.filter(treatsEndometriosis);
+  // SURGEONS is already the curated display set (providers.final.json): everyone in
+  // it has a working bio link AND is MIGS-trained or bio-confirmed to treat endo. No
+  // runtime endo gate — that decision is baked into the data by build-final.mjs.
+  let pool = SURGEONS;
 
   // Insurance filter.
   pool = pool.filter((s) => !insurance || (s.insurance || []).includes(insurance));
@@ -280,8 +351,11 @@ export function searchSurgeons({ zip = '', state = '', insurance = '', radiusMil
     results = results.filter((s) => s.distance == null || s.distance <= radiusMiles);
   }
 
-  // Location relevance ordering (not a quality ranking): exact ZIP → nearer → city.
+  // Ordering: strongest endometriosis signal FIRST (relevance), then location relevance
+  // (exact ZIP → nearer → city) as the tie-breaker within an equal signal tier.
   results.sort((a, b) => {
+    const ra = relevanceScore(a), rb = relevanceScore(b);
+    if (ra !== rb) return rb - ra;
     if (b.exactZip !== a.exactZip) return a.exactZip ? -1 : 1;
     const ad = a.distance == null ? Infinity : a.distance;
     const bd = b.distance == null ? Infinity : b.distance;

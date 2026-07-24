@@ -16,7 +16,7 @@ export default function Home() {
       style={styles.screen}
       contentContainerStyle={[
         styles.content,
-        { paddingTop: insets.top + spacing.xl, paddingBottom: insets.bottom + spacing.xxl },
+        { paddingTop: spacing.xl, paddingBottom: insets.bottom + spacing.xxl },
       ]}
     >
       <View style={styles.hero}>

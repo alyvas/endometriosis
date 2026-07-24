@@ -21,9 +21,9 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
-const MATCHES_PATH = resolve(ROOT, 'providers/temp/migs-matches.json');
-const SEED_PATH = resolve(ROOT, 'providers/temp/migs-seed.json');
-const REVIEW_PATH = resolve(ROOT, 'providers/temp/migs-review.json');
+const MATCHES_PATH = resolve(ROOT, 'providers/temp/migs/migs-matches.json');
+const SEED_PATH = resolve(ROOT, 'providers/temp/migs/migs-seed.json');
+const REVIEW_PATH = resolve(ROOT, 'providers/temp/migs/migs-review.json');
 
 const MIN_CONFIDENCE = 0.6;
 const ACCEPT_VERDICTS = new Set(['STRONG', 'LIKELY', 'AMBIGUOUS']);

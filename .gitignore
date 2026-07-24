@@ -1,6 +1,13 @@
 # provider pipeline intermediate cache (regenerable — see providers/pipeline/*.mjs)
 providers/temp/
 
+# provider pool files — NOT displayed by the app, regenerable via the pipeline.
+# Only providers.final.json (the displayable set) is tracked in git; the three pools
+# below are local working data, rebuilt by split-provider-files.mjs + build-final.mjs.
+providers/runtime/providers.urls.json
+providers/runtime/providers.error-urls.json
+providers/runtime/providers.no-url.json
+
 # dependencies
 node_modules/
 

@@ -18,6 +18,14 @@ const check = (cond, msg) => { if (cond) { pass++; } else { fails.push(msg); con
 const settle = async (page, ms = 700) => { try { await page.waitForLoadState('networkidle', { timeout: 3000 }); } catch {} await page.waitForTimeout(ms); };
 const bodyText = async (page) => (await page.locator('body').innerText()).toLowerCase();
 const clickText = async (page, t, opts = {}) => { await page.getByText(t, opts).first().click(); };
+// The state field is a write-in autocomplete: type, then pick the match.
+const selectState = async (page, name) => {
+  const input = page.getByPlaceholder('Type a state');
+  await input.click();
+  await input.fill(name.slice(0, 5));
+  await page.waitForTimeout(300);
+  await page.getByText(name, { exact: true }).first().click();
+};
 
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 1280, height: 960 } });
@@ -41,9 +49,7 @@ try {
   check(!/\d+\s+specialist/.test(t), 'FIND-CARE: no results shown before a filter is set');
 
   // ---- 3. STATE FILTER ----
-  await clickText(page, 'Choose a state');
-  await settle(page, 400);
-  await page.getByText('California', { exact: true }).first().click();
+  await selectState(page, 'California');
   await settle(page);
   t = await bodyText(page);
   const caCount = +((t.match(/(\d+)\s+specialist/) || [])[1] || 0);
@@ -52,11 +58,10 @@ try {
   check(t.includes('migs fellowship') || t.includes('endometriosis'), 'STATE FILTER: result cards show endo/fellowship signal');
 
   // ---- 4. FELLOWSHIP FILTER (role-based so we hit the chip, not the badge/definition) ----
-  check((await page.getByRole('button', { name: 'FPMRS', exact: true }).count()) === 0,
-    'FELLOWSHIP FILTER: FPMRS is NOT offered as a filter chip (hidden signal)');
-  const migsChip = page.getByRole('button', { name: 'MIGS', exact: true });
+  // Fellowship chips now use full names, e.g. "Minimally Invasive Gynecologic Surgery (MIGS)".
+  const migsChip = page.getByRole('button', { name: /Minimally Invasive Gynecologic Surgery \(MIGS\)/ });
   const hasMigsChip = await migsChip.count();
-  check(hasMigsChip > 0, 'FELLOWSHIP FILTER: MIGS chip appears');
+  check(hasMigsChip > 0, 'FELLOWSHIP FILTER: MIGS chip appears (full name)');
   if (hasMigsChip > 0) {
     await migsChip.first().click();
     await settle(page);
@@ -92,9 +97,7 @@ try {
   await settle(page, 900);
   await clickText(page, 'Find care near me');
   await settle(page);
-  await clickText(page, 'Choose a state');
-  await settle(page, 400);
-  await page.getByText('California', { exact: true }).first().click();
+  await selectState(page, 'California');
   await settle(page);
   await clickText(page, 'Make a call list');
   await settle(page);

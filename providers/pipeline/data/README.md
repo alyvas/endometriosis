@@ -1,53 +1,36 @@
-# Provider data pipeline
+# providers/pipeline/data — committed reference inputs
 
-The app reads `src/data/providers.generated.json`. That file is **generated** by
-`scripts/fetch-providers.mjs` from two inputs:
+Small, hand-maintained files the pipeline reads. Unlike `providers/temp/`, these are
+**committed** and not regenerable — they encode human curation.
 
-1. **NPPES** — the public-domain CMS NPI registry (the broad OB/GYN base, unverified).
-2. **`providers.curated.json`** — a hand-maintained overlay of *verified* endometriosis
-   specialists (real websites, phone numbers, `verified: true`, insurance). Overlay fields
-   always win over NPPES.
+| File | What |
+|---|---|
+| `providers.curated.json` | Tier-A overlay: hand-entered *verified* specialists (`verified:true`), with website / phone / appointment link. Overlay fields always win over NPPES. Entered by a human from public facts — **never scraped**. |
+| `providers.curated.example.json` | Format reference only. Fictional records (`example.com`, `555-01xx`) — **do not ship**. |
+| `cbgf-programs.json` | The 53 CBGF/FMIGS fellowship programs used to build the MIGS backbone (`build-migs-seed.mjs`). |
 
-On this `draft` branch both `providers.curated.json` and `providers.generated.json` are
-**empty on purpose** — so a real fetch produces real data only, with no placeholder
-providers mixed in. The old fictional sample set is preserved in
-`providers.curated.example.json` as a format reference (fake `example.com` sites and
-`555-01xx` phone numbers — do not ship it).
+## Where the output goes
 
-## Run it (needs outbound HTTPS to npiregistry.cms.hhs.gov)
+`fetch-providers.mjs` (in the parent directory) merges NPPES + this curated overlay into
+**`providers/runtime/providers.urls.json`** — the file the app imports. Providers with no
+discovered bio URL live in `providers/runtime/providers.no-url.json`. Those two files are the
+only provider data; see the root `CLAUDE.md`.
 
 ```bash
-# A few states:
-node scripts/fetch-providers.mjs --states=OH,NY,PA
-
-# Everything (all 50 states + DC) — large, see the size note below:
-node scripts/fetch-providers.mjs --states=ALL
-
-# Offline pipeline test (no network):
-node scripts/fetch-providers.mjs --mock=path/to/nppes-response.json
+node providers/pipeline/fetch-providers.mjs --states=OH,NY             # live NPPES fetch
+node providers/pipeline/fetch-providers.mjs --states=ALL --cache-only  # stage national cache
+node providers/pipeline/fetch-providers.mjs --mock=path/to.json        # offline test, no network
 ```
 
-This writes `src/data/providers.generated.json` (app data) and
-`scripts/data/providers.cache.json` (working cache, git-ignored).
+## Gotchas
 
-## Caching / diff
-
-A re-run reuses unchanged providers and reports a diff:
-`unchanged` (same address + phone → reuse) · `moved` (flagged for review) ·
-`new` (unverified) · `dropped` (missing from NPPES for 2 consecutive runs).
-
-## Notes / gotchas
-
-- **Proxies:** Node's built-in `fetch` ignores `HTTP(S)_PROXY`. On a proxied network,
-  configure an undici `ProxyAgent` global dispatcher, or run where egress is direct.
-- **NPPES limits:** `skip` caps at 1000 (≤1200 records per state+taxonomy). Dense states
-  will log a truncation warning — shard those by city/postal code.
-- **NPPES has no websites and no "endometriosis specialist" taxonomy.** The base is
-  general OB/GYN (marked `verified: false`); real specialist verification + websites come
-  from the curated overlay.
-- **Size:** a full `--states=ALL` OB/GYN pull is tens of thousands of records — too large to
-  bundle whole. Before shipping nationwide, split per-state (`src/data/providers/<ST>.json`,
-  lazy-loaded) or serve from a hosted endpoint (see root `CLAUDE.md`).
-- **Verify the first real run:** the pipeline is mock-tested, but the live NPPES response
-  shape and `taxonomy_description` matching haven't been exercised against the real API —
-  check the counts and a few records on the first run.
+- **Proxies:** Node's built-in `fetch` ignores `HTTP(S)_PROXY`. On a proxied network use an
+  undici `ProxyAgent` global dispatcher, or run where egress is direct.
+- **NPPES limits:** `skip` caps at 1000 (~1200 records per query), so dense states are sharded
+  by ZIP3 postal prefix automatically.
+- **NPPES has no websites and no "endometriosis specialist" taxonomy.** It supplies the general
+  OB/GYN base only (`verified:false`); the endo signal comes from bio confirmation, and verified
+  specialists + websites come from the curated overlay here.
+- **Bundle size:** `providers.urls.json` carries every provider with a URL (~3.8k records) but the
+  app only displays endo-confirmed ones. If the bundle becomes a problem, emit a slim
+  visible-only export at build time rather than adding another source-of-truth file.

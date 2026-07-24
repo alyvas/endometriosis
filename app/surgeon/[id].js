@@ -5,7 +5,8 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../../src/components/ui';
 import { Disclaimer } from '../../src/components/Disclaimer';
 import { colors, spacing, radius, font } from '../../src/theme';
-import { SURGEONS, providerBadges } from '../../providers/runtime/surgeons';
+import { SURGEONS, providerBadges, displaySpecialty } from '../../providers/runtime/surgeons';
+const bioLink = (s) => (s.bio_link_dead ? '' : (s.endo_source || s.bio_url || s.website) || '');
 
 function openUrl(url) {
   Linking.openURL(url).catch(() => {});
@@ -46,7 +47,7 @@ export default function SurgeonDetail() {
         <Text style={styles.name}>{surgeon.name}</Text>
         {surgeon.practice ? <Text style={styles.practice}>{surgeon.practice}</Text> : null}
         <View style={styles.specialtyPill}>
-          <Text style={styles.specialtyPillText}>{surgeon.specialtyLabel || surgeon.specialty}</Text>
+          <Text style={styles.specialtyPillText}>{displaySpecialty(surgeon)}</Text>
         </View>
         <View style={styles.badgeRow}>
           {providerBadges(surgeon).map((b) => (
@@ -69,6 +70,15 @@ export default function SurgeonDetail() {
           <Text style={styles.actionText}>Open in maps</Text>
         </Pressable>
 
+        {surgeon.center_name ? (
+          <>
+            <View style={styles.divider} />
+            <Text style={styles.infoLabel}>Center of Excellence</Text>
+            <Text style={styles.infoValue}>{surgeon.center_name}</Text>
+            <Text style={styles.infoHint}>AAGL/SRC-accredited Center of Excellence in Minimally Invasive Gynecology</Text>
+          </>
+        ) : null}
+
         {surgeon.phone ? (
           <>
             <View style={styles.divider} />
@@ -83,16 +93,16 @@ export default function SurgeonDetail() {
           </>
         ) : null}
 
-        {(surgeon.endo_source || surgeon.website) ? (
+        {bioLink(surgeon) ? (
           <>
             <View style={styles.divider} />
             <Text style={styles.infoLabel}>Bio page</Text>
             <Pressable
-              onPress={() => openUrl(surgeon.endo_source || surgeon.website)}
+              onPress={() => openUrl(bioLink(surgeon))}
               accessibilityRole="button"
               accessibilityLabel={`Open the bio page for ${surgeon.name}`}
             >
-              <Text style={styles.infoLink}>{(surgeon.endo_source || surgeon.website).replace(/^https?:\/\//, '')}</Text>
+              <Text style={styles.infoLink}>{bioLink(surgeon).replace(/^https?:\/\//, '')}</Text>
             </Pressable>
             {surgeon.endo_quote ? <Text style={styles.quoteText}>“{surgeon.endo_quote}”</Text> : null}
           </>
@@ -111,7 +121,7 @@ export default function SurgeonDetail() {
           {(surgeon.fellowships || []).includes('FPMRS') ? (
             <Text style={styles.defText}>
               <Text style={styles.defTerm}>FPMRS</Text> — Female Pelvic Medicine &amp; Reconstructive Surgery
-              (urogynecology): pelvic-floor disorders.
+              (urogynecology): pelvic-floor disorders; some MIGS surgeons are also dual-trained in it.
             </Text>
           ) : null}
         </Card>
@@ -203,6 +213,7 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
   },
   infoValue: { color: colors.text, fontSize: font.body, lineHeight: 22 },
+  infoHint: { color: colors.textFaint, fontSize: font.tiny, marginTop: 2 },
   infoLink: { color: colors.primary, fontSize: font.body, fontWeight: '700' },
   quoteText: { color: colors.textMuted, fontSize: font.small, fontStyle: 'italic', lineHeight: 20, marginTop: spacing.sm },
   defText: { color: colors.textMuted, fontSize: font.small, lineHeight: 20, marginTop: 2 },

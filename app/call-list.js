@@ -12,7 +12,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../src/components/ui';
 import { colors, spacing, radius, font } from '../src/theme';
-import { searchSurgeons, stateName, providerBadges, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
+import { searchSurgeons, stateName, providerBadges, displaySpecialty, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
+const bioLink = (s) => (s.bio_link_dead ? '' : (s.endo_source || s.bio_url || s.website) || '');
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;
@@ -29,10 +30,10 @@ function buildHtml(providers, subtitle) {
           <span class="name">${s.name}</span>
           <span class="called">called ☐</span></div>
         <div class="badge">${signalLabels(s)}</div>
-        <div class="line">${s.specialtyLabel || s.specialty}${s.practice ? ' · ' + s.practice : ''}</div>
+        <div class="line">${displaySpecialty(s)}${s.practice ? ' · ' + s.practice : ''}</div>
         <div class="line">${[s.city, s.state].filter(Boolean).join(', ')} ${s.zip}</div>
         ${s.phone ? `<div class="phone">${s.phone}</div>` : ''}
-        ${(s.endo_source || s.website) ? `<div class="line">${(s.endo_source || s.website).replace(/^https?:\/\//, '')}</div>` : ''}
+        ${bioLink(s) ? `<div class="line">${bioLink(s).replace(/^https?:\/\//, '')}</div>` : ''}
         <div class="notes">Notes: ________________________________________________</div>
       </div>`
     )
@@ -168,7 +169,7 @@ export default function CallList() {
               </View>
               <Text style={styles.badgeV}>{signalLabels(s)}</Text>
               <Text style={styles.line}>
-                {s.specialtyLabel || s.specialty}{s.practice ? ` · ${s.practice}` : ''}
+                {displaySpecialty(s)}{s.practice ? ` · ${s.practice}` : ''}
               </Text>
               <Text style={styles.line}>
                 {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
@@ -184,9 +185,9 @@ export default function CallList() {
               ) : (
                 <Text style={styles.noPhone}>No phone on file — see bio</Text>
               )}
-              {(s.endo_source || s.website) ? (
-                <Pressable onPress={() => openUrl(s.endo_source || s.website)} accessibilityRole="button" accessibilityLabel={`Bio page for ${s.name}`}>
-                  <Text style={styles.web}>{(s.endo_source || s.website).replace(/^https?:\/\//, '')}</Text>
+              {bioLink(s) ? (
+                <Pressable onPress={() => openUrl(bioLink(s))} accessibilityRole="button" accessibilityLabel={`Bio page for ${s.name}`}>
+                  <Text style={styles.web}>{bioLink(s).replace(/^https?:\/\//, '')}</Text>
                 </Pressable>
               ) : null}
               <Text style={styles.notes}>Notes: ________________________________</Text>

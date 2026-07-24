@@ -1,8 +1,10 @@
 import React from 'react';
+import { View } from 'react-native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ScreeningProvider } from '../src/state/ScreeningContext';
+import { TopNav } from '../src/components/TopNav';
 import { colors } from '../src/theme';
 
 export default function RootLayout() {
@@ -10,26 +12,30 @@ export default function RootLayout() {
     <SafeAreaProvider>
       <ScreeningProvider>
         <StatusBar style="dark" />
-        <Stack
-          screenOptions={{
-            headerStyle: { backgroundColor: colors.surface },
-            headerTintColor: colors.primaryDark,
-            headerTitleStyle: { fontWeight: '700' },
-            headerShadowVisible: false,
-            contentStyle: { backgroundColor: colors.bg },
-          }}
-        >
-          <Stack.Screen name="index" options={{ title: 'EndoScreen', headerShown: false }} />
-          <Stack.Screen name="screening" options={{ title: 'Symptom check' }} />
-          <Stack.Screen name="safe" options={{ title: 'Teen & young adult check' }} />
-          <Stack.Screen name="fauconnier" options={{ title: 'Detailed check' }} />
-          <Stack.Screen name="results" options={{ title: 'Your results' }} />
-          <Stack.Screen name="find-care" options={{ title: 'Find a specialist' }} />
-          <Stack.Screen name="call-list" options={{ title: 'Call list' }} />
-          <Stack.Screen name="surgeon/[id]" options={{ title: 'Specialist' }} />
-          <Stack.Screen name="about" options={{ title: 'About this tool' }} />
-          <Stack.Screen name="terms" options={{ title: 'Terms & disclaimer' }} />
-        </Stack>
+        {/* One persistent site menu above every screen; the router owns the body. */}
+        <View style={{ flex: 1, backgroundColor: colors.bg }}>
+          <TopNav />
+          <View style={{ flex: 1 }}>
+            <Stack
+              screenOptions={{
+                headerShown: false,
+                contentStyle: { backgroundColor: colors.bg },
+              }}
+            >
+              <Stack.Screen name="index" />
+              <Stack.Screen name="checks" />
+              <Stack.Screen name="screening" />
+              <Stack.Screen name="safe" />
+              <Stack.Screen name="fauconnier" />
+              <Stack.Screen name="results" />
+              <Stack.Screen name="find-care" />
+              <Stack.Screen name="call-list" />
+              <Stack.Screen name="surgeon/[id]" />
+              <Stack.Screen name="about" />
+              <Stack.Screen name="terms" />
+            </Stack>
+          </View>
+        </View>
       </ScreeningProvider>
     </SafeAreaProvider>
   );

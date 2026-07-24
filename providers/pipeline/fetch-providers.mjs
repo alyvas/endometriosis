@@ -5,9 +5,9 @@
  * Pulls OB/GYN providers from the free, public-domain NPPES NPI Registry API,
  * normalizes them into the app's provider schema, merges a hand-curated overlay
  * of verified specialists (websites, appointment links, verified flag), and
- * writes providers/runtime/providers.generated.json for the app to consume.
+ * writes providers/runtime/providers.urls.json for the app to consume.
  *
- * CACHING / DIFF (the important part): the previous providers.generated.json IS
+ * CACHING / DIFF (the important part): the previous providers.urls.json IS
  * the cache — a re-run reads it as prior state (keyed by NPI), reuses unchanged
  * records, preserves subagent-enrichment fields (website/fellowship/bioSignals),
  * and detects change, so we don't re-verify what hasn't moved or drop providers
@@ -43,9 +43,9 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
 
 const CURATED_PATH = resolve(ROOT, 'providers/pipeline/data/providers.curated.json');
-const OUT_PATH = resolve(ROOT, 'providers/runtime/providers.generated.json');
+const OUT_PATH = resolve(ROOT, 'providers/runtime/providers.urls.json');
 const CENTROIDS_PATH = resolve(ROOT, 'providers/pipeline/data/zip-centroids.json'); // optional metro coords
-const MIGS_SEED_PATH = resolve(ROOT, 'providers/temp/migs-seed.json'); // MIGS-fellowship Tier-B overlay
+const MIGS_SEED_PATH = resolve(ROOT, 'providers/temp/migs/migs-seed.json'); // MIGS-fellowship Tier-B overlay
 
 const MIGS_MIN_CONFIDENCE = 0.6; // gate: only merge MIGS matches at/above this NPPES-match confidence
 
@@ -75,7 +75,7 @@ export const ENDO_TAXONOMY_CODES = new Set([
 export const SPECIALTY = {
   '207V00000X': { code: 'obgyn', label: 'OB/GYN' },
   '207VG0400X': { code: 'gyn', label: 'Gynecology' },
-  '207VF0040X': { code: 'urogyn', label: 'Urogynecology (FPMRS)' },
+  '207VF0040X': { code: 'urogyn', label: 'Urogynecology' },
 };
 
 // Restrict to physicians (surgeons). NPPES `credential` is free text; keep only
@@ -93,6 +93,49 @@ export function isPhysicianOrBlank(cred) {
   if (t.length === 0) return true; // blank -> assume physician (taxonomy already gyn)
   if (t.includes('MD') || t.includes('DO')) return true;
   return !t.some((x) => NON_PHYSICIAN_CREDS.has(x));
+}
+
+// Canonicalize the free-text NPPES credential into a standard form: the primary
+// physician degree (MD/DO) first, then any additional degrees, comma-separated,
+// periods/spaces stripped, deduped. Owner directive 2026-07-22.
+//   "M.D."               -> "MD"
+//   "M.D., M.P.H."       -> "MD, MPH"
+//   "MD FACOG"           -> "MD, FACOG"
+//   "D.O., F.A.C.O.O.G." -> "DO, FACOOG"
+//   "MD, MD, FACOG"      -> "MD, FACOG"      (deduped)
+//   "MEDICAL DOCTOR"     -> "MD"
+//   ""                   -> ""               (left blank, never invented)
+const PRIMARY_CRED = ['MD', 'DO', 'MBBS', 'MBCHB']; // ordered by precedence
+// Conventional mixed-case for degrees that aren't written all-caps.
+const CRED_CASE = { PHD: 'PhD', MSC: 'MSc', MBCHB: 'MBChB', SCD: 'ScD', MPHIL: 'MPhil', MSED: 'MSEd' };
+// Business-entity / practice suffixes and NPPES junk — not degrees, so dropped.
+const NON_DEGREE = new Set(['PC', 'PLLC', 'LLC', 'LTD', 'INC', 'SC', 'LLP', 'PA', 'PLC']);
+export function normalizeCredential(cred) {
+  const s = String(cred || '').toUpperCase()
+    .replace(/\([^)]*\)/g, ' ')                 // drop parentheticals: "(antic. 5/16/14)"
+    .replace(/\bMEDICAL\s+DOCTOR\b/g, 'MD');
+  const tokens = [];
+  for (const seg of s.split(',')) {
+    // Real spaces separate distinct degrees ("MD FACOG"); periods are intra-degree
+    // dots, so strip them within each space-delimited word ("PH.D." -> "PHD",
+    // "M.D." -> "MD"). Then merge any run of leftover single letters ("M. D." ->
+    // "M","D" -> "MD"; "F A C O G" -> "FACOG").
+    const words = seg.trim().split(/\s+/).map((w) => w.replace(/\./g, '')).filter(Boolean);
+    let buf = '';
+    const flush = () => { if (buf) { tokens.push(buf); buf = ''; } };
+    for (const w of words) {
+      if (w.length === 1) buf += w;
+      else { flush(); tokens.push(w); }
+    }
+    flush();
+  }
+  // "M,D," style (single letters split across commas) -> join into one degree.
+  let list = tokens.length && tokens.every((t) => t.length === 1)
+    ? [tokens.join('')] : tokens;
+  list = [...new Set(list)].filter((t) => !NON_DEGREE.has(t)); // dedup + drop non-degrees
+  const primary = PRIMARY_CRED.filter((p) => list.includes(p));
+  const rest = list.filter((t) => !primary.includes(t));
+  return [...primary, ...rest].map((t) => CRED_CASE[t] || t).join(', ');
 }
 
 // STRICT MD/DO gate (owner directive 2026-07-19: accept ONLY MD or DO physicians;
@@ -324,8 +367,8 @@ export function normalizeNppes(rec) {
   return {
     id: npi,
     npi,
-    name: basic.credential ? `${name}, ${basic.credential}` : name,
-    credential: basic.credential || '',
+    name: basic.credential ? `${name}, ${normalizeCredential(basic.credential)}` : name,
+    credential: normalizeCredential(basic.credential),
     practice: rec.organization_name || basic.organization_name || '',
     taxonomyCode: primaryTax.code || '',
     // Primary practice location (used for default display + centroid lookup).

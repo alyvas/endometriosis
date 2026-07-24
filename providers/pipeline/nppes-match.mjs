@@ -32,8 +32,8 @@ import { parseName, isObgynTaxonomy, normalizeState } from './migs-lib.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
-const CRAWL_DIR = resolve(ROOT, 'providers/temp/migs-crawl');
-const OUT_PATH = resolve(ROOT, 'providers/temp/migs-matches.json');
+const CRAWL_DIR = resolve(ROOT, 'providers/temp/migs/migs-crawl');
+const OUT_PATH = resolve(ROOT, 'providers/temp/migs/migs-matches.json');
 
 const args = Object.fromEntries(process.argv.slice(2).map((x) => {
   const m = x.match(/^--([^=]+)=(.*)$/); return m ? [m[1], m[2]] : [x.replace(/^--/, ''), true];

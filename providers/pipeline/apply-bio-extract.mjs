@@ -4,7 +4,7 @@
  *
  * Reads the extraction JSON (bio-extract.json, produced by a Sonnet agent that
  * read the Playwright-saved bio text) and sets the endometriosis flags on the
- * confirmed providers in providers.generated.json.
+ * confirmed providers in providers.urls.json.
  *
  * Verification here is DETERMINISTIC and free — no model rollout to check, no
  * page to re-fetch, because Stage 2 already saved the exact rendered page text:
@@ -24,11 +24,11 @@ import { detectFellowships } from './fellowship-lib.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
-const GEN_PATH = resolve(ROOT, 'providers/runtime/providers.generated.json');
-const EXTRACT_PATH = resolve(ROOT, 'providers/temp/bio-extract.json');
-const URLS_PATH = resolve(ROOT, 'providers/temp/bio-urls.json');
-const TEXT_DIR = resolve(ROOT, 'providers/temp/bio-text');
-const REVIEW_PATH = resolve(ROOT, 'providers/temp/bio-extract-review.json');
+const GEN_PATH = resolve(ROOT, 'providers/runtime/providers.urls.json');
+const EXTRACT_PATH = resolve(ROOT, 'providers/temp/bio/bio-extract.json');
+const URLS_PATH = GEN_PATH; // bio_url lives on the provider record now
+const TEXT_DIR = resolve(ROOT, 'providers/temp/bio/bio-text');
+const REVIEW_PATH = resolve(ROOT, 'providers/temp/bio/bio-extract-review.json');
 const MIN_CONF = 0.6;
 
 const args = Object.fromEntries(process.argv.slice(2).map((x) => {
@@ -50,7 +50,9 @@ function quoteOnText(quote, text) {
 function main() {
   const gen = JSON.parse(readFileSync(GEN_PATH, 'utf8'));
   const byNpi = new Map(gen.providers.map((p) => [String(p.npi), p]));
-  const urls = new Map((existsSync(URLS_PATH) ? JSON.parse(readFileSync(URLS_PATH, 'utf8')) : []).map((u) => [String(u.npi), u]));
+  // bio_url now lives on the provider record itself (providers.urls.json).
+  const urls = new Map((existsSync(URLS_PATH) ? (JSON.parse(readFileSync(URLS_PATH, 'utf8')).providers || []) : [])
+    .filter((p) => p.bio_url).map((p) => [String(p.npi), { npi: String(p.npi), name: p.name, bio_url: p.bio_url }]));
   const extracts = existsSync(EXTRACT_PATH) ? JSON.parse(readFileSync(EXTRACT_PATH, 'utf8')) : [];
   const review = [];
   let confirmed = 0, excision = 0, centers = 0;
@@ -105,7 +107,7 @@ function main() {
     fellowProviders++;
     if (!args.dry) {
       p.fellowships = [...set];
-      p.fellowship_source = 'bio-text';
+      p.fellowship_source = 'bio/bio-text';
       p.fellowship_evidence = tags.map((t) => `${t.label}: ${t.evidence}`).join('; ');
     }
   }

@@ -4,7 +4,7 @@
  *
  * Standalone (no model tokens, no endo/Sonnet flow): scans every provider's saved
  * bio-text/<npi>.txt for fellowship language via fellowship-lib and unions the
- * detected tags into that provider's record in providers.generated.json. Fellowship
+ * detected tags into that provider's record in providers.urls.json. Fellowship
  * is orthogonal to endometriosis confirmation (MIGS-trained ≠ treats-endo), so this
  * runs independently and idempotently.
  *
@@ -16,8 +16,8 @@ import { fileURLToPath } from 'node:url';
 import { detectFellowships } from './fellowship-lib.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-const GEN = resolve(ROOT, 'providers/runtime/providers.generated.json');
-const TEXT_DIR = resolve(ROOT, 'providers/temp/bio-text');
+const GEN = resolve(ROOT, 'providers/runtime/providers.urls.json');
+const TEXT_DIR = resolve(ROOT, 'providers/temp/bio/bio-text');
 const DRY = process.argv.includes('--dry');
 const DATE = new Date().toISOString().slice(0, 10);
 
@@ -41,7 +41,7 @@ if (existsSync(TEXT_DIR)) for (const f of readdirSync(TEXT_DIR)) {
   tagged++;
   if (!DRY) {
     p.fellowships = [...set];
-    p.fellowship_source = 'bio-text';
+    p.fellowship_source = 'bio/bio-text';
     p.fellowship_evidence = tags.map((t) => `${t.label}: ${t.evidence}`).join('; ');
   }
 }

@@ -3,9 +3,18 @@
 A cross-platform app (web, iOS, and Android from one React codebase) that lets
 people:
 
-1. **Screen their symptoms** using a questionnaire adapted from the validated
-   Chapron questionnaire-based endometriosis screening score, and
-2. **Find endometriosis specialists** near them by ZIP code and insurance.
+1. **Screen their symptoms** using one of three validated, age-routed endometriosis
+   screening scores (Chapron / SAFE / Fauconnier), and
+2. **Find endometriosis specialists** near them by ZIP code or state, alongside the
+   accredited **Centers of Excellence** in that area.
+
+**Directory status (2026-07-24):** 6,119 OB/GYN MD/DOs from the public-domain NPPES registry,
+split across **four runtime files**. The app displays **`providers.final.json` — 420 providers**
+(**380 bio-confirmed to treat endometriosis + 40 MIGS-fellowship-trained**, across **43 states**),
+plus **55 AAGL/SRC COEMIG-accredited Centers of Excellence**. Fellowships (MIGS · FPMRS) are read
+from each provider's **credentials section by a Sonnet pass**, not phrase-matching, and providers
+rank **MIGS-first**. There is **no insurance filter** — NPPES carries no plan-participation data
+(see CLAUDE.md).
 
 Prominent, repeated language makes clear this is **a screening aid only — not a
 diagnosis** — and that only a licensed medical provider can diagnose
@@ -52,32 +61,61 @@ npm run export:web   # outputs to dist/
 
 ```
 app/                         # Expo Router screens (routes)
-  _layout.js                 # Root stack + providers
+  _layout.js                 # Root: persistent top nav (TopNav) above the router stack
   index.js                   # Home
-  screening.js               # The questionnaire
+  checks.js                  # Screening chooser — asks which validated check to take
+  screening.js               # Chapron questionnaire (adults)
+  safe.js  fauconnier.js     # SAFE (teens) · Fauconnier (detailed) questionnaires
   results.js                 # Score + risk band + guidance
-  find-care.js               # Specialist search (ZIP + insurance)
+  find-care.js               # Specialist finder (ZIP or state; Doctors ⇄ Centers toggle)
+  call-list.js               # Printable call list
   surgeon/[id].js            # Specialist detail
-  about.js                   # How the screening works
-  terms.js                   # Terms of use, disclaimer, liability language
+  about.js  terms.js         # About · Terms/disclaimer/liability
 src/
   data/
     chapronScore.js          # Questions, point weights, thresholds, scoring — the medical core
     safeScore.js             # SAFE screen (teens/young adults)
     fauconnierScore.js       # Fauconnier ENDOPAIN-4D
-  components/                # Reusable UI (buttons, cards, disclaimer, risk meter)
+  components/                # Reusable UI (TopNav, buttons, cards, disclaimer, risk meter)
   state/ScreeningContext.js  # Holds answers/results across screens
-  theme.js                   # Design tokens
+  theme.js                   # Design tokens ("Viridian")
 providers/                   # Specialist-finder subsystem (all provider code lives here)
   runtime/                   # App-facing: imported by app/find-care, surgeon/[id], call-list
-    surgeons.js              # Specialist directory + ZIP geo search + badges
-    insurers.js              # Insurance filter options
-    providers.generated.json # Provider data (NPPES base ∪ curated ∪ MIGS seed)
+    surgeons.js              # Directory search + ZIP geo + relevance rank + badges + searchCenters()
+    providers.final.json     # THE DISPLAYABLE SET — THE APP IMPORTS ONLY THIS FILE
+    providers.urls.json      # Working bio URL but not displayable — re-extract pool (gitignored)
+    providers.error-urls.json# URL errored (carries bio_error: why) — never displayed (gitignored)
+    providers.no-url.json    # No URL, or URL confirmed dead — never displayed (gitignored)
+    centers.json             # AAGL/SRC COEMIG-accredited Centers of Excellence (facilities)
     zip-prefix-to-state.json # ZIP→state lookup
   pipeline/                  # Node data pipeline (not bundled into the app)
     fetch-providers.mjs      # NPPES refresh + confidence-gated merge
+    fetch-bios.mjs           # Playwright (real Chrome): bio URL → cleaned text (no model tokens)
+    credential-audit.mjs     # quarantine wrong-person / non-physician (PA/NP) bios
+    prune-dead-urls.mjs      # re-verify dead URLs → no-url
+    apply-bio-status.mjs     # stamp bio_status + bio_link_dead
+    resolve-location-conflicts.mjs # drop stale NPPES address when a roster location supersedes it
+    split-provider-files.mjs # partition the 3 pools by URL status
+    fellowship-sonnet-prep.mjs     # → per-provider credential excerpts for the Sonnet fellowship pass
+    apply-fellowship-sonnet.mjs    # merge Sonnet MIGS/FPMRS verdicts (+ deterministic safety net)
+    sanitize-fellowships.mjs # keep {MIGS,FPMRS}; defer to Sonnet verdicts; MIS-service sub-field
+    build-final.mjs          # carve the displayable providers.final.json out of urls.json (run LAST)
+    pre-extract.mjs          # build the Sonnet endo-extract work list (endo-mention gated)
+    apply-bio-extract.mjs    # Sonnet extraction → endo flags
+    match-centers.mjs        # link providers → COEMIG centers (affiliation only)
+    open-error-batch.mjs     # open error-URLs in your browser (VPN recovery)
+    ingest-manual-html.mjs   # render manually-saved HTML → bio text
     data/                    # curated overlay + CBGF program list
 ```
+
+**Provider data model — four files, every provider in exactly one.**
+`providers.final.json` (**the displayable set the app imports** — working bio URL AND MIGS-trained or
+endo-confirmed) · `providers.urls.json` (working URL but not yet displayable — the re-extract pool) ·
+`providers.error-urls.json` (URL errored; `bio_error` records what went wrong) · `providers.no-url.json`
+(no URL, or confirmed dead). `split-provider-files.mjs` partitions the three pools and `build-final.mjs`
+carves out `final.json`; `tests/data-integrity.mjs` enforces the invariant (25 checks). **Only
+`final.json` is committed to git** — the three pools are gitignored, local-only working data,
+regenerable via the pipeline.
 
 ## The screening model
 
@@ -147,9 +185,12 @@ test**.
 
 ## Before going to production
 
-- Replace the sample surgeon directory (`providers/runtime/surgeons.js`) with a verified,
-  regularly-updated provider feed, and wire ZIP resolution to a real geocoding
-  service.
+- The directory is real (NPPES + bio-confirmation + Sonnet credential reading), but **recall is
+  precision-first and incomplete** — 117 providers' bios are bot-blocked and 2,576 have no findable
+  institutional bio, so their endo/fellowship status is unknown; and a real MIGS surgeon whose page
+  states only a job title (no fellowship/board-cert line) is shown via endo signals but not tagged
+  MIGS. Keep refreshing it, and wire ZIP resolution to a real geocoding service (a per-provider **Map**
+  view is deferred until the data carries coordinates — today only ~30 metro ZIPs have centroids).
 - Have clinicians confirm the scoring weights (ideally the exact validated
   coefficients) and the wording of results.
 - Have legal/regulatory counsel review the disclaimer, terms, and privacy
