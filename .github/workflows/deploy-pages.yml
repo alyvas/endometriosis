@@ -1,0 +1,85 @@
+# Build the Expo web export and publish it to GitHub Pages.
+#
+# Deploys from the `draft` branch, because that is where the work lands — GitHub Pages does not
+# require the default branch, only that a workflow uploads an artifact. Change `branches:` if the
+# working branch ever moves. `workflow_dispatch` lets you publish on demand without a push.
+#
+# THREE THINGS THIS DOES THAT A PLAIN STATIC UPLOAD WOULD MISS:
+#   1. .nojekyll — Expo emits its bundle into `_expo/`, and GitHub Pages runs Jekyll by default,
+#      which DROPS every directory beginning with an underscore. Without this file the site
+#      deploys "successfully" and renders a blank page.
+#   2. 404.html — the app is a single-page app with client-side routes (/checks, /find-care).
+#      Pages has no rewrite rules, so a refresh or a shared deep link 404s unless the 404 page is
+#      itself the app shell.
+#   3. EXPO_BASE_URL — a project site is served from /<repo>/, not /. See app.config.js.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [draft]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a running deploy finish rather than cancelling it midway.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # Data checks run before anything is published: this directory is patient-facing, and a
+      # build that fails integrity should never reach the web.
+      - name: Verify provider data
+        run: node tests/data-integrity.mjs
+
+      - name: Build web export
+        env:
+          EXPO_BASE_URL: /${{ github.event.repository.name }}
+        run: npx expo export --platform web
+
+      # Expo rewrites the paths IT emits (/_expo/...) for baseUrl, but not absolute paths written
+      # by hand in public/index.html, nor the url() references inside public/fonts/mukta.css.
+      # Left alone they resolve to the domain root, 404, and the site silently falls back to the
+      # system typeface — the exact "set correctly and silently does nothing" failure the font
+      # notes warn about. Rewrite them to match the base path.
+      - name: Prefix hand-written asset paths with the base URL
+        env:
+          BASE: /${{ github.event.repository.name }}
+        run: |
+          sed -i "s#\"/fonts/#\"${BASE}/fonts/#g" dist/index.html
+          sed -i "s#url(/fonts/#url(${BASE}/fonts/#g" dist/fonts/mukta.css
+          grep -q "${BASE}/fonts/mukta.css" dist/index.html || { echo "font path rewrite failed"; exit 1; }
+
+      - name: Add SPA fallback and disable Jekyll
+        run: |
+          cp dist/index.html dist/404.html
+          touch dist/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

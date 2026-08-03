@@ -2,8 +2,13 @@
 providers/temp/
 
 # provider pool files — NOT displayed by the app, regenerable via the pipeline.
-# Only providers.final.json (the displayable set) is tracked in git; the three pools
-# below are local working data, rebuilt by split-provider-files.mjs + build-final.mjs.
+# Only providers.final.json (the displayable set) and providers.to-review.json (the
+# adjudication queue) are tracked in git; the three pools below are local working data,
+# rebuilt by split-provider-files.mjs + build-final.mjs.
+#
+# to-review.json is deliberately NOT ignored: once a human starts ruling on rows
+# (review_status 'kept'/'dropped'), that state is human judgement and cannot be
+# regenerated from the audit files.
 providers/runtime/providers.urls.json
 providers/runtime/providers.error-urls.json
 providers/runtime/providers.no-url.json
@@ -14,6 +19,24 @@ node_modules/
 
 # local research PDFs (not project files)
 papers/
+
+# Review workbooks and verification exports.
+# SAFE TO IGNORE because the RULINGS are merged into the runtime JSON (review_status /
+# review_ruled_by / SRC_MIGS_surgeon), and that IS committed — so the outcome survives even
+# though the spreadsheet does not. KEEP YOUR OWN BACKUP of these files anyway: a human ruling
+# cannot be regenerated, and the workbook is the only record of how it was reached.
+*.xlsx
+*.xlsm
+~$*
+
+# Verification hand-off packs — regenerable with providers/pipeline/export-verify-lists.mjs
+verify-*/
+
+# editor / OS cruft
+.vscode/
+.idea/
+*.swp
+Thumbs.db
 
 # Expo
 .expo/
