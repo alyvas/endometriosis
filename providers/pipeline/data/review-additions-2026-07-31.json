@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-07-31",
+  "source": "endoscreen-review.xlsx (sheet `review`) — rows the reviewer added, which carry no NPI",
+  "note": "Names + roster URLs only. Each needs an NPPES match and a bio fetch before it can become a provider record.",
+  "rows": [
+    {
+      "sheetRow": 54,
+      "url": "https://www.scalmigs.org/faculty",
+      "notes": "Sadikah Behbehani MD, FRCSC (MIGS)\n\nJoy Brotherton MD, FACOG (MIGS)\n\nMelissa Gutierrez MD, FACOG (MIGS)\n\nBruce S. Kahn MD, FACOG (MIGS)\n\nMichelle G. Park MD, FACOG (MIGS)\n\nEdward Tangchitnob MD, FACOG, FACS (MIGS)\n\nMireille Truong MD, FACOG (MIGS)\n\nAlexander Wang, MD (MIGS)\n\nKelly Wright MD, FACOG, FACS (MIGS)"
+    },
+    {
+      "sheetRow": 74,
+      "url": "",
+      "notes": "Katie H. Garrelts, MD (MIGS)\n\nElizabeth R. Shy, MD (MIGS)\n\nGeoffrey D. Bowers, MD (MIGS)\n\nhttps://doctors.virtua.org/search?unified=Minimally+Invasive+Gynecologic+Surgery&categories=provider_name%2Cclinical_keywords%2Cpractice_group%2Cspecialties%2Cprimary_care%2Clocation_name&sort=networks%2Crelevance%2Cavailability_density_best"
+    },
+    {
+      "sheetRow": 76,
+      "url": "",
+      "notes": "https://chicago.medicine.uic.edu/obstetrics-gynecology/divisions/division-of-minimally-invasive-gynecologic-surgery-migs/\n\nJoseph Maurice, MD\nRanda Hassan, MD\nNicole Massad, MD"
+    },
+    {
+      "sheetRow": 114,
+      "url": "",
+      "notes": "Shannon B. Green, MD performs MIGS\n\nNichole A. Pardo, MD, performs MIGS\n\nhttps://www.foxhallobgyn.com/our-doctors/"
+    },
+    {
+      "sheetRow": 129,
+      "url": "",
+      "notes": "DAVID KMAK, MD\nperforms minimally invasive surgery\n\nhttps://hutzelwomens.com/meet-the-team/"
+    }
+  ]
+}

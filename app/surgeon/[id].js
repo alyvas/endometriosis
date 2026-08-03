@@ -3,9 +3,8 @@ import { Text, View, ScrollView, StyleSheet, Pressable, Linking, Platform } from
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../../src/components/ui';
-import { Disclaimer } from '../../src/components/Disclaimer';
 import { colors, spacing, radius, font } from '../../src/theme';
-import { SURGEONS, providerBadges, displaySpecialty } from '../../providers/runtime/surgeons';
+import { SURGEONS, providerBadges } from '../../providers/runtime/surgeons';
 const bioLink = (s) => (s.bio_link_dead ? '' : (s.endo_source || s.bio_url || s.website) || '');
 
 function openUrl(url) {
@@ -45,10 +44,7 @@ export default function SurgeonDetail() {
     >
       <Card style={styles.headerCard}>
         <Text style={styles.name}>{surgeon.name}</Text>
-        {surgeon.practice ? <Text style={styles.practice}>{surgeon.practice}</Text> : null}
-        <View style={styles.specialtyPill}>
-          <Text style={styles.specialtyPillText}>{displaySpecialty(surgeon)}</Text>
-        </View>
+        {/* `practice` is NOT rendered — see the note in surgeons.js (owner directive 2026-08-01). */}
         <View style={styles.badgeRow}>
           {providerBadges(surgeon).map((b) => (
             <View key={b.label} style={styles.badge}>
@@ -154,7 +150,7 @@ export default function SurgeonDetail() {
         </Card>
       ) : null}
 
-      <Disclaimer variant="banner" />
+      {/* No disclaimer here — see the note in components/Disclaimer.js. */}
       <Text style={styles.sampleNote}>
         Provider facts are from the public NPPES registry; any website, fellowship, or
         endometriosis flags come from the provider’s own public bio. Verify all details —
@@ -184,16 +180,6 @@ const styles = StyleSheet.create({
   link: { color: colors.primary, fontWeight: '700', fontSize: font.body },
   headerCard: { gap: spacing.sm },
   name: { color: colors.text, fontSize: font.h2, fontWeight: '800' },
-  practice: { color: colors.textMuted, fontSize: font.body, fontWeight: '600' },
-  specialtyPill: {
-    alignSelf: 'flex-start',
-    backgroundColor: colors.primarySoft,
-    paddingVertical: 6,
-    paddingHorizontal: spacing.md,
-    borderRadius: radius.pill,
-    marginTop: spacing.xs,
-  },
-  specialtyPillText: { color: colors.primaryDark, fontWeight: '700', fontSize: font.small },
   badgeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs, marginTop: spacing.xs },
   badge: {
     backgroundColor: colors.riskLowBg,

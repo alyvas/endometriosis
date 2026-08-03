@@ -5,7 +5,6 @@ import { useRouter } from 'expo-router';
 import { Card, PrimaryButton, SecondaryButton } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, radius, font, fonts } from '../src/theme';
-import { QUESTIONS } from '../src/data/chapronScore';
 
 export default function Home() {
   const router = useRouter();
@@ -28,32 +27,32 @@ export default function Home() {
         </Text>
       </View>
 
+      {/* ONE general button (owner directive 2026-08-01) — choosing between the three
+          validated instruments happens on /choose-check, not here. The disclaimer and the
+          on-device guarantee live with this button because it is the point of decision. */}
       <Card style={styles.ctaCard}>
         <Text style={styles.ctaTitle}>Symptom screening</Text>
         <Text style={styles.ctaBody}>
-          {QUESTIONS.length} quick questions (about 3 minutes). Get a risk estimate and
-          guidance on what to do next. Two versions, based on validated screening scores:
+          A few quick questions. Get a risk estimate and guidance on what to do next, based on
+          validated screening scores.
         </Text>
-        <PrimaryButton title="Adult check (Chapron)" onPress={() => router.push('/screening')} />
-        <SecondaryButton title="Teen & young adult check (SAFE)" onPress={() => router.push('/safe')} />
-        <Pressable onPress={() => router.push('/fauconnier')} style={styles.tertiaryLink}>
-          <Text style={styles.tertiaryLinkText}>Or take the detailed 21-question check (Fauconnier) →</Text>
-        </Pressable>
-        <Text style={styles.ctaHint}>
-          Under about 20? The teen &amp; young adult version was built for your age group.
-        </Text>
+        <PrimaryButton
+          title="Check whether your symptoms could be endometriosis"
+          onPress={() => router.push('/choose-check')}
+        />
+        <Disclaimer variant="banner" privacy style={{ marginTop: spacing.xs }} />
       </Card>
 
       <Card style={styles.ctaCard}>
         <Text style={styles.ctaTitle}>Find a specialist</Text>
         <Text style={styles.ctaBody}>
-          Search endometriosis surgeons and specialists by ZIP code and insurance.
+          Search endometriosis surgeons and specialists by zip code and insurance.
         </Text>
         <SecondaryButton title="Find care near me" onPress={() => router.push('/find-care')} />
       </Card>
 
-      <Disclaimer variant="banner" style={{ marginTop: spacing.sm }} />
-
+      {/* No page-foot disclaimer — it now sits with the screening button above, where it is
+          read rather than skimmed past. */}
       <View style={styles.linksRow}>
         <Pressable onPress={() => router.push('/about')}>
           <Text style={styles.link}>How it works</Text>
@@ -116,23 +115,6 @@ const styles = StyleSheet.create({
     color: colors.textMuted,
     fontSize: font.small,
     lineHeight: 21,
-  },
-  ctaHint: {
-    color: colors.textFaint,
-    fontSize: font.tiny,
-    lineHeight: 17,
-    textAlign: 'center',
-    marginTop: spacing.xs,
-  },
-  tertiaryLink: {
-    alignItems: 'center',
-    paddingVertical: spacing.xs,
-  },
-  tertiaryLinkText: {
-    color: colors.primary,
-    fontSize: font.small,
-    fontWeight: '700',
-    textAlign: 'center',
   },
   linksRow: {
     flexDirection: 'row',

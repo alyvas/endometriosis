@@ -1,0 +1,867 @@
+{
+  "generatedAt": "2026-08-01",
+  "source": "https://www.surgicalreview.org/find-a-provider/ (US + Minimally Invasive Gynecology)",
+  "note": "NPIs resolved from the live NPPES registry. NOTHING IS MERGED — apply-src-surgeons.mjs does that, and only after a bio-URL pass.",
+  "counts": {
+    "todo": 23,
+    "resolved": 12,
+    "ambiguous": 5,
+    "unresolved": 6,
+    "heldNoBio": 0
+  },
+  "resolved": [
+    {
+      "npi": "1417957887",
+      "score": 16,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do"
+      ],
+      "src": {
+        "name": "Param Gill, MD",
+        "contexts": [
+          "Surgeon of Excellence — Adventist Health Lodi Memorial Hospital"
+        ],
+        "affiliation": "Adventist Health Lodi Memorial Hospital",
+        "city": "Lodi",
+        "state": "CA",
+        "stateName": "California",
+        "zip": "95240",
+        "address": "975 S Fairmont Ave",
+        "phone": "(209) 339-7572"
+      },
+      "nppes": {
+        "npi": "1417957887",
+        "name": "PARAMPAL K GILL",
+        "credential": "M.D.",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "LODI",
+        "state": "CA",
+        "zip": "95240",
+        "address": "999 S FAIRMONT AVE",
+        "phone": "209-334-4924"
+      }
+    },
+    {
+      "npi": "1245327782",
+      "score": 18,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do",
+        "middle-name"
+      ],
+      "src": {
+        "name": "M. Susan Scanlon, MD",
+        "contexts": [
+          "Surgeon of Excellence — Ascension Saint Alexius"
+        ],
+        "affiliation": "Ascension Saint Alexius",
+        "city": "Hoffman Estates",
+        "state": "IL",
+        "stateName": "Illinois",
+        "zip": "60169",
+        "address": "1555 Barrington Rd Doctor's Building 3 - Suite 2350",
+        "phone": "(847) 707-1218"
+      },
+      "nppes": {
+        "npi": "1245327782",
+        "name": "MARY SUSAN SCANLON",
+        "credential": "MD",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "HOFFMAN ESTATES",
+        "state": "IL",
+        "zip": "60169",
+        "address": "1721 MOON LAKE BLVD STE 100",
+        "phone": "847-884-9700"
+      }
+    },
+    {
+      "npi": "1811984941",
+      "score": 18,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do",
+        "middle-name"
+      ],
+      "src": {
+        "name": "Blair Tolar, MD, FACOG",
+        "contexts": [
+          "Surgeon of Excellence — Baptist Health Paducah"
+        ],
+        "affiliation": "Baptist Health Paducah",
+        "city": "Paducah",
+        "state": "KY",
+        "stateName": "Kentucky",
+        "zip": "42003",
+        "address": "2501 Kentucky Ave.",
+        "phone": "(270) 575-2810"
+      },
+      "nppes": {
+        "npi": "1811984941",
+        "name": "STEWART BLAIR TOLAR",
+        "credential": "MD",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "PADUCAH",
+        "state": "KY",
+        "zip": "42003",
+        "address": "2605 KENTUCKY AVE",
+        "phone": "270-443-1220"
+      }
+    },
+    {
+      "npi": "1518077163",
+      "score": 9,
+      "why": [
+        "state",
+        "obgyn-taxonomy",
+        "md-do",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Anne Walker, MD",
+        "contexts": [
+          "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+        ],
+        "affiliation": "Capital Health Medical Center - Hopewell",
+        "city": "Pennington",
+        "state": "NJ",
+        "stateName": "New Jersey",
+        "zip": "08534",
+        "address": "1 Capital Way",
+        "phone": "(609) 731-2616"
+      },
+      "nppes": {
+        "npi": "1518077163",
+        "name": "ANNE WALKER",
+        "credential": "M.D.",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "BROWNS MILLS",
+        "state": "NJ",
+        "zip": "08015",
+        "address": "6 EARLIN AVE",
+        "phone": "609-537-7200"
+      }
+    },
+    {
+      "npi": "1558477513",
+      "score": 9,
+      "why": [
+        "state",
+        "obgyn-taxonomy",
+        "md-do",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Gholam Kiani, MD",
+        "contexts": [
+          "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+        ],
+        "affiliation": "Doctors Hospital at Renaissance Women's Hospital",
+        "city": "Edinburg",
+        "state": "TX",
+        "stateName": "Texas",
+        "zip": "78539",
+        "address": "5502 S. McColl Rd.",
+        "phone": "(956) 362-7877"
+      },
+      "nppes": {
+        "npi": "1558477513",
+        "name": "GHOLAM A KIANI KHOZANI",
+        "credential": "M.D.",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "MCALLEN",
+        "state": "TX",
+        "zip": "78504",
+        "address": "5121 N JACKSON RD STE 10",
+        "phone": "956-803-0401"
+      }
+    },
+    {
+      "npi": "1891907119",
+      "score": 18,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do",
+        "middle-name"
+      ],
+      "src": {
+        "name": "Greg J. Marchand, MD, FACS, FICS, FACOG",
+        "contexts": [
+          "listed independently"
+        ],
+        "affiliation": "Marchand Institute for Minimally Invasive Surgery",
+        "city": "Mesa",
+        "state": "AZ",
+        "stateName": "Arizona",
+        "zip": "85209",
+        "address": "10238 E. Hampton Ave., Ste. 212",
+        "phone": "(480) 999-0905"
+      },
+      "nppes": {
+        "npi": "1891907119",
+        "name": "GREGORY J MARCHAND",
+        "credential": "M.D.",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "MESA",
+        "state": "AZ",
+        "zip": "85209",
+        "address": "10238 E HAMPTON AVE STE 212",
+        "phone": "480-999-0905"
+      }
+    },
+    {
+      "npi": "1790927465",
+      "score": 15,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "adjacent-taxonomy",
+        "md-do",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Maria Schiavone, MD",
+        "contexts": [
+          "Surgeon of Excellence — Holy Name Medical Center"
+        ],
+        "affiliation": "Holy Name Medical Center",
+        "city": "Teaneck",
+        "state": "NJ",
+        "stateName": "New Jersey",
+        "zip": "07666",
+        "address": "718 Teaneck Rd.",
+        "phone": "(201) 833-3000"
+      },
+      "nppes": {
+        "npi": "1790927465",
+        "name": "MARIA SCHIAVONE-FORLENZA",
+        "credential": "MD",
+        "taxonomyCode": "207VX0201X",
+        "taxonomyDesc": "Obstetrics & Gynecology, Gynecologic Oncology",
+        "city": "TEANECK",
+        "state": "NJ",
+        "zip": "07666",
+        "address": "718 TEANECK RD",
+        "phone": "201-833-3000"
+      }
+    },
+    {
+      "npi": "1508838269",
+      "score": 17,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Johann Piquion, MD, MPH",
+        "contexts": [
+          "listed independently"
+        ],
+        "affiliation": "",
+        "city": "Rochester",
+        "state": "NY",
+        "stateName": "New York",
+        "zip": "14620",
+        "address": "125 Lattimore Rd. East Entrance, Ste 200",
+        "phone": "(585) 273-3608"
+      },
+      "nppes": {
+        "npi": "1508838269",
+        "name": "JOHANN M PIQUION-JOSEPH",
+        "credential": "MD",
+        "taxonomyCode": "207V00000X",
+        "taxonomyDesc": "Obstetrics & Gynecology",
+        "city": "ROCHESTER",
+        "state": "NY",
+        "zip": "14620",
+        "address": "125 LATTIMORE RD STE 200",
+        "phone": "585-273-3608"
+      }
+    },
+    {
+      "npi": "1215354451",
+      "score": 14,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "md-do",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Anjali Patel, MD",
+        "contexts": [
+          "Surgeon of Excellence — North Shore University Hospital"
+        ],
+        "affiliation": "North Shore University Hospital",
+        "city": "Manhasset",
+        "state": "NY",
+        "stateName": "New York",
+        "zip": "11030",
+        "address": "300 Community Dr. 5 Katz Administrative Ste.",
+        "phone": "(516) 562-8574"
+      },
+      "nppes": {
+        "npi": "1215354451",
+        "name": "ANJALI PATEL",
+        "credential": "M.D",
+        "taxonomyCode": "390200000X",
+        "taxonomyDesc": "Student in an Organized Health Care Education/Training Program",
+        "city": "MANHASSET",
+        "state": "NY",
+        "zip": "11030",
+        "address": "300 COMMUNITY DR",
+        "phone": "516-562-0100"
+      }
+    },
+    {
+      "npi": "1528004579",
+      "score": 11,
+      "why": [
+        "state",
+        "zip",
+        "md-do",
+        "middle-name",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Rafael J. Perez, MD, FACOG",
+        "contexts": [
+          "Surgeon of Excellence — South Miami Hospital"
+        ],
+        "affiliation": "South Miami Hospital",
+        "city": "Miami",
+        "state": "FL",
+        "stateName": "Florida",
+        "zip": "33143",
+        "address": "6200 SW 73rd St.",
+        "phone": "(786) 662-0594"
+      },
+      "nppes": {
+        "npi": "1528004579",
+        "name": "RAFAEL J PEREZ",
+        "credential": "md",
+        "taxonomyCode": "174400000X",
+        "taxonomyDesc": "Specialist",
+        "city": "SOUTH MIAMI",
+        "state": "FL",
+        "zip": "33143",
+        "address": "7000 SW 62ND AVE",
+        "phone": "305-665-2060"
+      }
+    },
+    {
+      "npi": "1508217977",
+      "score": 17,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do",
+        "first-name-exact"
+      ],
+      "src": {
+        "name": "Diana Encalada-Soto, MD",
+        "contexts": [
+          "Surgeon of Excellence — Tampa General Hospital"
+        ],
+        "affiliation": "Tampa General Hospital",
+        "city": "Tampa",
+        "state": "FL",
+        "stateName": "Florida",
+        "zip": "33606",
+        "address": "1 Tampa General Cir.",
+        "phone": "(813) 335-0615"
+      },
+      "nppes": {
+        "npi": "1508217977",
+        "name": "DIANA MARIA ENCALADA SOTO",
+        "credential": "MD",
+        "taxonomyCode": "207VF0040X",
+        "taxonomyDesc": "Obstetrics & Gynecology, Urogynecology and Reconstructive Pelvic Surgery",
+        "city": "ROCHESTER",
+        "state": "MN",
+        "zip": "55905",
+        "address": "200 1ST ST SW",
+        "phone": "507-284-2511"
+      }
+    },
+    {
+      "npi": "1659328243",
+      "score": 16,
+      "why": [
+        "city",
+        "state",
+        "zip",
+        "obgyn-taxonomy",
+        "md-do"
+      ],
+      "src": {
+        "name": "Nash S. Moawad, MD, MS",
+        "contexts": [
+          "Surgeon of Excellence — UF Health Shands Hospital"
+        ],
+        "affiliation": "UF Health Shands Hospital",
+        "city": "Gainesville",
+        "state": "FL",
+        "stateName": "Florida",
+        "zip": "32610",
+        "address": "1600 SW Archer Rd.",
+        "phone": "(352) 519-8578"
+      },
+      "nppes": {
+        "npi": "1659328243",
+        "name": "NASHAT SAYED MOAWAD",
+        "credential": "MD",
+        "taxonomyCode": "207VG0400X",
+        "taxonomyDesc": "Obstetrics & Gynecology, Gynecology",
+        "city": "GAINESVILLE",
+        "state": "FL",
+        "zip": "32610",
+        "address": "1600 SW ARCHER RD",
+        "phone": "352-273-7673"
+      }
+    }
+  ],
+  "ambiguous": [
+    {
+      "src": {
+        "name": "Anwar Al-Kunani, MD",
+        "contexts": [
+          "Surgeon of Excellence — Ascension Saint Alexius"
+        ],
+        "affiliation": "Ascension Saint Alexius",
+        "city": "Hoffman Estates",
+        "state": "IL",
+        "stateName": "Illinois",
+        "zip": "60169",
+        "address": "1555 Barrington Rd Doctor's Building 3 - Suite 2350",
+        "phone": "(847) 707-1218"
+      },
+      "candidates": [
+        {
+          "score": 7,
+          "why": [
+            "state",
+            "adjacent-taxonomy",
+            "md-do",
+            "first-name-exact"
+          ],
+          "npi": "1932175908",
+          "name": "ANWAR S ALKUNANI",
+          "credential": "M.D.",
+          "taxonomyCode": "207VE0102X",
+          "taxonomyDesc": "Obstetrics & Gynecology, Reproductive Endocrinology",
+          "city": "ELK GROVE VILLAGE",
+          "state": "IL",
+          "zip": "60007",
+          "address": "901 BIESTERFIELD RD",
+          "phone": "847-387-9366"
+        }
+      ]
+    },
+    {
+      "src": {
+        "name": "Hosam Hanna, MD",
+        "contexts": [
+          "Surgeon of Excellence — Flushing Hospital Medical Center"
+        ],
+        "affiliation": "Flushing Hospital Medical Center",
+        "city": "Flushing",
+        "state": "NY",
+        "stateName": "New York",
+        "zip": "11355",
+        "address": "4500 Parsons Blvd Department of Surgery",
+        "phone": "(718) 670-5610"
+      },
+      "candidates": [
+        {
+          "score": 6,
+          "why": [
+            "obgyn-taxonomy",
+            "md-do",
+            "first-name-exact"
+          ],
+          "npi": "1932554318",
+          "name": "HOSAM HANNA",
+          "credential": "M.D.",
+          "taxonomyCode": "207V00000X",
+          "taxonomyDesc": "Obstetrics & Gynecology",
+          "city": "LOUISVILLE",
+          "state": "KY",
+          "zip": "40202",
+          "address": "401 E CHESTNUT ST UNIT 410",
+          "phone": "502-588-4400"
+        }
+      ]
+    },
+    {
+      "src": {
+        "name": "Kevin Daniel White, MD",
+        "contexts": [
+          "listed independently"
+        ],
+        "affiliation": "Allegiance Medical Clinic of Ruston",
+        "city": "Ruston",
+        "state": "LA",
+        "stateName": "Louisiana",
+        "zip": "71270",
+        "address": "411 E Vaughn Ave Ste. 311",
+        "phone": "(318) 254-2589"
+      },
+      "candidates": [
+        {
+          "score": 6,
+          "why": [
+            "obgyn-taxonomy",
+            "md-do",
+            "first-name-exact"
+          ],
+          "npi": "1548656630",
+          "name": "KEVIN WHITE",
+          "credential": "MD",
+          "taxonomyCode": "207V00000X",
+          "taxonomyDesc": "Obstetrics & Gynecology",
+          "city": "HAZARD",
+          "state": "KY",
+          "zip": "41701",
+          "address": "101 TOWN AND COUNTRY LN STE 100",
+          "phone": "606-439-1300"
+        },
+        {
+          "score": 3,
+          "why": [
+            "md-do",
+            "first-name-exact"
+          ],
+          "npi": "1164172441",
+          "name": "KEVIN WHITE",
+          "credential": "DO",
+          "taxonomyCode": "390200000X",
+          "taxonomyDesc": "Student in an Organized Health Care Education/Training Program",
+          "city": "CAMDEN",
+          "state": "NJ",
+          "zip": "08103",
+          "address": "1 COOPER PLZ",
+          "phone": "800-826-6737"
+        }
+      ]
+    },
+    {
+      "src": {
+        "name": "Amanda Ramos, MD",
+        "contexts": [
+          "Surgeon of Excellence — Lahey Hospital and Medical Center"
+        ],
+        "affiliation": "Lahey Hospital and Medical Center",
+        "city": "Burlington",
+        "state": "MA",
+        "stateName": "Massachusetts",
+        "zip": "01805",
+        "address": "41 Burlington Mall Rd.",
+        "phone": "(603) 391-8731"
+      },
+      "candidates": [
+        {
+          "score": 5,
+          "why": [
+            "state",
+            "adjacent-taxonomy",
+            "first-name-exact"
+          ],
+          "npi": "1538502489",
+          "name": "AMANDA RAMOS",
+          "credential": "",
+          "taxonomyCode": "207VX0201X",
+          "taxonomyDesc": "Obstetrics & Gynecology, Gynecologic Oncology",
+          "city": "BALTIMORE",
+          "state": "MD",
+          "zip": "21287",
+          "address": "JOHNS HOPKINS HOSPITAL",
+          "phone": "410-955-6710"
+        }
+      ]
+    },
+    {
+      "src": {
+        "name": "Stella L. Blosser, MD, MPH",
+        "contexts": [
+          "listed independently"
+        ],
+        "affiliation": "Mid Atlantic Permanente Medical Group - NOVA",
+        "city": "Burke",
+        "state": "VA",
+        "stateName": "Virginia",
+        "zip": "22015",
+        "address": "5999 Burke Commons Rd",
+        "phone": "(703) 287-4560"
+      },
+      "candidates": [
+        {
+          "score": 6,
+          "why": [
+            "obgyn-taxonomy",
+            "md-do",
+            "first-name-exact"
+          ],
+          "npi": "1962678649",
+          "name": "STELLA LII BLOSSER",
+          "credential": "MD, MPH",
+          "taxonomyCode": "207V00000X",
+          "taxonomyDesc": "Obstetrics & Gynecology",
+          "city": "ANNAPOLIS",
+          "state": "MD",
+          "zip": "21401",
+          "address": "129 LUBRANO DR",
+          "phone": "410-897-0501"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "src": {
+        "name": "Susan A. Orhan, MD",
+        "contexts": [
+          "Surgeon of Excellence — Ascension Saint Alexius"
+        ],
+        "affiliation": "Ascension Saint Alexius",
+        "city": "Hoffman Estates",
+        "state": "IL",
+        "stateName": "Illinois",
+        "zip": "60169",
+        "address": "1555 Barrington Rd Doctor's Building 3 - Suite 2350",
+        "phone": "(847) 707-1218"
+      },
+      "candidatesSeen": 0,
+      "blockedByGate": []
+    },
+    {
+      "src": {
+        "name": "James P. Wurzel, MD",
+        "contexts": [
+          "Surgeon of Excellence — Lovelace Women's Hospital"
+        ],
+        "affiliation": "Lovelace Women's Hospital",
+        "city": "Albuquerque",
+        "state": "NM",
+        "stateName": "New Mexico",
+        "zip": "87109",
+        "address": "4701 Montgomery Blvd. NE",
+        "phone": "(440) 487-5572"
+      },
+      "candidatesSeen": 0,
+      "blockedByGate": []
+    },
+    {
+      "src": {
+        "name": "Teresa Tam, MD, FACOG, FACS",
+        "contexts": [
+          "Surgeon of Excellence — Prime St. Francis Hospital",
+          "listed independently"
+        ],
+        "affiliation": "Prime St. Francis Hospital",
+        "city": "Evanston",
+        "state": "IL",
+        "stateName": "Illinois",
+        "zip": "60202",
+        "address": "355 Ridge Ave Department of Surgery",
+        "phone": "(847) 316-4921"
+      },
+      "candidatesSeen": 2,
+      "blockedByGate": [
+        "1447327713 TERESA TAM [taxonomy]"
+      ]
+    },
+    {
+      "src": {
+        "name": "Gary Scott Kasten, DO",
+        "contexts": [
+          "Surgeon of Excellence — South Shore University Hospital"
+        ],
+        "affiliation": "South Shore University Hospital",
+        "city": "Bay Shore",
+        "state": "NY",
+        "stateName": "New York",
+        "zip": "11706",
+        "address": "301 East Main St.",
+        "phone": "(631) 968-3000"
+      },
+      "candidatesSeen": 12,
+      "blockedByGate": [
+        "1346858552 LADY JUNE DURAN [given-name] [taxonomy]",
+        "1649727009 CAYLEY KASTEN [given-name] [taxonomy]",
+        "1346597978 DENA KASTEN [given-name]",
+        "1346132560 GABRIELLE KASTEN [given-name] [taxonomy]",
+        "1316019177 JAN KASTEN [given-name] [taxonomy]",
+        "1093916975 JANET KASTEN [given-name] [taxonomy]",
+        "1568893394 JASON KASTEN [given-name] [taxonomy]",
+        "1447692694 JEFFREY KASTEN [given-name] [taxonomy]",
+        "1548474919 LAWRENCE KASTEN [given-name] [taxonomy]",
+        "1730625484 MELISSA KASTEN [given-name]",
+        "1093996712 MICHAEL KASTEN [given-name] [taxonomy]",
+        "1295559433 YAAKOV KASTEN [given-name]"
+      ]
+    },
+    {
+      "src": {
+        "name": "Anze Urh, MD",
+        "contexts": [
+          "Surgeon of Excellence — South Shore University Hospital"
+        ],
+        "affiliation": "South Shore University Hospital",
+        "city": "Bay Shore",
+        "state": "NY",
+        "stateName": "New York",
+        "zip": "11706",
+        "address": "301 East Main St.",
+        "phone": "(631) 968-3000"
+      },
+      "candidatesSeen": 1,
+      "blockedByGate": []
+    },
+    {
+      "src": {
+        "name": "TruongChinh Quoc Nguyen, MD",
+        "contexts": [
+          "Surgeon of Excellence — University Of Texas Medical Branch Galveston"
+        ],
+        "affiliation": "University Of Texas Medical Branch Galveston",
+        "city": "Galveston",
+        "state": "TX",
+        "stateName": "Texas",
+        "zip": "77550",
+        "address": "301 University Blvd.",
+        "phone": "(409) 772-2610"
+      },
+      "candidatesSeen": 100,
+      "blockedByGate": [
+        "1881684306 HUONG-TRINH ARRIETA [given-name] [taxonomy]",
+        "1255587010 CAYLI BALCH [given-name] [taxonomy]",
+        "1275944282 RAISA BROADWELL [given-name] [taxonomy]",
+        "1023209392 HUONG BROWN [given-name] [taxonomy]",
+        "1083201479 JACQUELINE BUCKLEY [given-name] [taxonomy]",
+        "1124372925 THUEY CAUSEY [given-name] [taxonomy]",
+        "1154063824 PHUOC CHRISTIE-NGUYEN [given-name]",
+        "1851681233 JULIE CHY [given-name] [taxonomy]",
+        "1053526095 MARY CROUSE [given-name] [taxonomy]",
+        "1437416369 VIRGINIE DRUMMOND [given-name]",
+        "1821479072 MICHELLE FRICKE [given-name] [taxonomy]",
+        "1770774887 LAN-ANH GASCA [given-name] [taxonomy]",
+        "1336600139 KELLEY GONZALVO [given-name] [taxonomy]",
+        "1194088252 DIEM HERSCOVICI [given-name] [taxonomy]",
+        "1619265683 KATHY HOANG [given-name] [taxonomy]",
+        "1134707383 THERESE HOOF [given-name]",
+        "1366697096 ANGELA HOWARD [given-name] [taxonomy]",
+        "1306509468 VY JAIME [given-name] [taxonomy]",
+        "1376503623 SUSANNE JOHNSON [given-name] [taxonomy]",
+        "1861870784 HANH KEYBURN [given-name] [taxonomy]",
+        "1558087049 LINH LE [given-name] [taxonomy]",
+        "1841933546 TU LE [given-name] [taxonomy]",
+        "1154846061 VAN LE [given-name] [taxonomy]",
+        "1225405269 THE LETTUNICH [given-name] [taxonomy]",
+        "1457509473 JENNIFER LIM [given-name] [taxonomy]",
+        "1770256398 SELENA MA [given-name] [taxonomy]",
+        "1487073474 MICHELLE MANEEVESE [given-name] [taxonomy]",
+        "1225076698 MICHELE MCCOLM [given-name] [taxonomy]",
+        "1538314331 HANG MUNSAYAC [given-name] [taxonomy]",
+        "1225630841 JESSICA NAM [given-name] [taxonomy]",
+        "1750573085 KIM NEWMAN [given-name] [taxonomy]",
+        "1265320360 AARON NGUYEN [given-name] [taxonomy]",
+        "1497697452 AARON NGUYEN [given-name] [taxonomy]",
+        "1780453829 ABBY NGUYEN [given-name] [taxonomy]",
+        "1669208625 ABBY NGUYEN [given-name] [taxonomy]",
+        "1295661619 ABIGAIL NGUYEN [given-name]",
+        "1902793318 ADAM NGUYEN [given-name] [taxonomy]",
+        "1568817260 ADAM NGUYEN [given-name] [taxonomy]",
+        "1891713772 ADAM NGUYEN [given-name] [taxonomy]",
+        "1801500822 ADELINE NGUYEN [given-name] [taxonomy]",
+        "1578698080 ADRIAN NGUYEN [given-name] [taxonomy]",
+        "1649783937 AI NGUYEN [given-name] [taxonomy]",
+        "1538748645 AI VAN NGUYEN [given-name] [taxonomy]",
+        "1639060106 AI-VY NGUYEN [given-name] [taxonomy]",
+        "1104042464 AIMEE NGUYEN [given-name]",
+        "1295357465 AIVY NGUYEN [given-name] [taxonomy]",
+        "1114617784 ALAIN NGUYEN [given-name]",
+        "1104437839 ALAN NGUYEN [given-name] [taxonomy]",
+        "1730856501 ALAN NGUYEN [given-name] [taxonomy]",
+        "1497217020 ALAN NGUYEN [given-name] [taxonomy]",
+        "1376629931 TRINITY BUI [given-name] [taxonomy]",
+        "1780245043 TRAMARA DAM [given-name] [taxonomy]",
+        "1508191537 JUM FUNK [given-name] [taxonomy]",
+        "1083044408 ALISSA HINO [given-name] [taxonomy]",
+        "1902279862 TRAM JORDAAN [given-name] [taxonomy]",
+        "1427232404 CHARLIE NGUYEN [given-name] [taxonomy]",
+        "1598347619 DOANTRANG NGUYEN [given-name] [taxonomy]",
+        "1750753679 JOANNE NGUYEN [given-name] [taxonomy]",
+        "1790915163 JUSTIN TRUONG NGUYEN [given-name] [taxonomy]",
+        "1356921258 KHANH TRINH NGUYEN [given-name] [taxonomy]",
+        "1134012859 LAURA NGUYEN [given-name]",
+        "1477675858 PAUL NGUYEN [given-name] [taxonomy]",
+        "1821160573 PHILIPPE NGUYEN [given-name] [taxonomy]",
+        "1982754214 TAM NGUYEN [given-name] [taxonomy]",
+        "1528669447 THAO NGUYEN [given-name] [taxonomy]",
+        "1982456802 THI NGUYEN [given-name] [taxonomy]",
+        "1417055864 THIEN TRANG NGUYEN [given-name] [taxonomy]",
+        "1023339306 THOMAS NGUYEN [given-name] [taxonomy]",
+        "1679368898 TRA NGUYEN [given-name]",
+        "1063305514 TRA NGUYEN [given-name] [taxonomy]",
+        "1770981045 TRA MY NGUYEN [given-name] [taxonomy]",
+        "1033842976 TRAC NGUYEN [given-name] [taxonomy]",
+        "1871028662 TRAC NGUYEN [given-name] [taxonomy]",
+        "1184248288 TRAC NGUYEN [given-name] [taxonomy]",
+        "1467882480 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1295221794 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1851759369 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1346946985 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1487145397 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1902793151 TRACEY NGUYEN [given-name]",
+        "1336272491 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1871261685 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1558025981 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1649947813 TRACEY NGUYEN [given-name] [taxonomy]",
+        "1831108752 TRACH NGUYEN [given-name] [taxonomy]",
+        "1356394860 TRACI NGUYEN [given-name] [taxonomy]",
+        "1467001271 TRACI NGUYEN [given-name] [taxonomy]",
+        "1033802947 TRACIE NGUYEN [given-name] [taxonomy]",
+        "1679537732 TRACIE NGUYEN [given-name] [taxonomy]",
+        "1861603615 TRACY NGUYEN [given-name] [taxonomy]",
+        "1083340582 TRACY NGUYEN [given-name] [taxonomy]",
+        "1467188045 TRACY NGUYEN [given-name] [taxonomy]",
+        "1407635576 TRACY NGUYEN [given-name] [taxonomy]",
+        "1588300511 TRACY NGUYEN [given-name] [taxonomy]",
+        "1801763644 TRACY NGUYEN [given-name] [taxonomy]",
+        "1407734940 TRACY NGUYEN [given-name] [taxonomy]",
+        "1982094934 TRACY NGUYEN [given-name] [taxonomy]",
+        "1205327475 TRACY NGUYEN [given-name] [taxonomy]",
+        "1750946240 TRACY NGUYEN [given-name] [taxonomy]",
+        "1760218705 TRACY NGUYEN [given-name]"
+      ]
+    }
+  ],
+  "heldNoBio": []
+}

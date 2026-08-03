@@ -1,0 +1,1728 @@
+{
+  "generatedAt": "2026-08-01",
+  "source": "https://www.surgicalreview.org/find-a-provider/ (US + Minimally Invasive Gynecology)",
+  "note": "NOTHING IS MERGED FROM THIS FILE. Admission still needs an NPI and a confirmed bio page.",
+  "counts": {
+    "parsed": 207,
+    "displayed": 13,
+    "held": 18,
+    "missing": 176,
+    "heldWithNoBioPage": 1
+  },
+  "displayed": [
+    {
+      "name": "Anthony Nguyen, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Good Samaritan University Hospital"
+      ],
+      "npi": "1003311242",
+      "file": "final",
+      "city": "WEST ISLIP, NY",
+      "bio_url": "https://doctors.catholichealthli.org/provider/anthony-dung-nguyen/3184364",
+      "fellowships": [
+        "MIGS"
+      ]
+    },
+    {
+      "name": "Donald James DeBrakeleer, MS, DO",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ],
+      "npi": "1427049311",
+      "file": "final",
+      "city": "NEWTON, PA",
+      "bio_url": "https://providers.capitalhealth.org/urogynecology/donald-debrakeleer-do",
+      "fellowships": [
+        "FPMRS"
+      ]
+    },
+    {
+      "name": "Mark Christopher Pillitteri, DO, FACOG",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Good Samaritan University Hospital",
+        "listed independently"
+      ],
+      "npi": "1679677082",
+      "file": "final",
+      "city": "DEER PARK, NY",
+      "bio_url": "https://pillitteriobgyn.com/about-us/",
+      "fellowships": []
+    },
+    {
+      "name": "Amy McGaraghan, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ],
+      "npi": "1982675187",
+      "file": "final",
+      "city": "PEABODY, MA",
+      "bio_url": "https://physicians.lahey.org/details/904/",
+      "fellowships": []
+    },
+    {
+      "name": "Christina Johnson, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ],
+      "npi": "1376981241",
+      "file": "final",
+      "city": "BURLINGTON, MA",
+      "bio_url": "https://physicians.lahey.org/details/4041/christina-johnson-gynecology-burlington-peabody",
+      "fellowships": []
+    },
+    {
+      "name": "Lindsey Christine Michel, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ],
+      "npi": "1093101826",
+      "file": "final",
+      "city": "BROOKLYN, NY",
+      "bio_url": "https://maimo.org/find-a-doctor/lindsey-michel/",
+      "fellowships": [
+        "MIGS"
+      ]
+    },
+    {
+      "name": "Scott Gordon Chudnoff, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Maimonides Medical Center",
+        "listed independently"
+      ],
+      "npi": "1457431934",
+      "file": "final",
+      "city": "STAMFORD, CT",
+      "bio_url": "https://maimo.org/find-a-doctor/scott-chudnoff/",
+      "fellowships": [
+        "MIGS"
+      ]
+    },
+    {
+      "name": "Harvey Winkler, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — North Shore University Hospital"
+      ],
+      "npi": "1558421693",
+      "file": "final",
+      "city": "GREAT NECK, NY",
+      "bio_url": "https://www.newyorkurogyn.com/blank-page",
+      "fellowships": [
+        "FPMRS"
+      ]
+    },
+    {
+      "name": "Yitzhack Asulin, MD, FACS, FACOG",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Secaucus University Hospital"
+      ],
+      "npi": "1073752556",
+      "file": "final",
+      "city": "ENGLEWOOD, NJ",
+      "bio_url": "https://www.contemporarywomenshealthpc.com/provider/yitzhack-asulin-md-facs-facog",
+      "fellowships": []
+    },
+    {
+      "name": "Peter Simon Finamore, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — South Shore University Hospital"
+      ],
+      "npi": "1073532461",
+      "file": "final",
+      "city": "BAY SHORE, NY",
+      "bio_url": "https://www.northwell.edu/find-care/find-a-doctor/dr-peter-simon-finamore-md-1073532461",
+      "fellowships": [
+        "FPMRS"
+      ]
+    },
+    {
+      "name": "Xiaoming Guan, MD, PhD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Texas Children's Hospital Pavilion for Women",
+        "listed independently"
+      ],
+      "npi": "1174777015",
+      "file": "final",
+      "city": "HOUSTON, TX",
+      "bio_url": "https://www.bcm.edu/people-search/xiaoming-guan-22475",
+      "fellowships": [
+        "MIGS"
+      ]
+    },
+    {
+      "name": "Amira Quevedo, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — UF Health Shands Hospital"
+      ],
+      "npi": "1356769418",
+      "file": "final",
+      "city": "GAINESVILLE, FL",
+      "bio_url": "https://ufhealth.org/doctors/amira-quevedo",
+      "fellowships": [
+        "MIGS"
+      ]
+    },
+    {
+      "name": "Danielle Elizabeth Luciano, MD",
+      "state": "Connecticut",
+      "contexts": [
+        "Surgeon of Excellence — University of Connecticut Health"
+      ],
+      "npi": "1447239413",
+      "file": "final",
+      "city": "SOUTHINGTON, CT",
+      "bio_url": "https://www.uconnhealth.org/providers/profiles/luciano-danielle",
+      "fellowships": [
+        "MIGS"
+      ]
+    }
+  ],
+  "held": [
+    {
+      "name": "Marko J. Jachtorowycz, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ],
+      "npi": "1073597894",
+      "file": "urls",
+      "city": "MORTON GROVE, IL",
+      "bio_url": "https://www.mcsodoctors.com/jachtorowycz",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Matthew Sublette, MD",
+      "state": "Kentucky",
+      "contexts": [
+        "Surgeon of Excellence — Baptist Health Paducah"
+      ],
+      "npi": "1639397359",
+      "file": "urls",
+      "city": "PADUCAH, KY",
+      "bio_url": "https://www.baptisthealth.com/providers/matthew-l-sublette-md-obstetrics-and-gynecology",
+      "fellowships": [],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Flor Limas, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ],
+      "npi": "1245587914",
+      "file": "urls",
+      "city": "MCALLEN, TX",
+      "bio_url": "https://bornagainobgyn.com/doctors/",
+      "fellowships": [],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Elishia Renee McKay, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ],
+      "npi": "1679916043",
+      "file": "urls",
+      "city": "BROOKLYN, NY",
+      "bio_url": "https://maimo.org/find-a-doctor/elishia-mckay/",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Keith T. Downing, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Good Samaritan University Hospital"
+      ],
+      "npi": "1447277801",
+      "file": "urls",
+      "city": "BABYLON, NY",
+      "bio_url": "https://doctors.catholichealthli.org/provider/keith-thomas-downing/2406650",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Sonia Adams, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ],
+      "npi": "1730308974",
+      "file": "no-url",
+      "city": "BRIGHTON, MA",
+      "bio_url": "",
+      "fellowships": [],
+      "why": "NO BIO PAGE"
+    },
+    {
+      "name": "Richard Farnam, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Las Palmas Medical Center"
+      ],
+      "npi": "1205818234",
+      "file": "urls",
+      "city": "EL PASO, TX",
+      "bio_url": "https://www.thehospitalsofprovidence.com/provider/1205818234",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Carrie Swartz, MD",
+      "state": "New Mexico",
+      "contexts": [
+        "Surgeon of Excellence — Lovelace Women's Hospital"
+      ],
+      "npi": "1386653822",
+      "file": "urls",
+      "city": "ALBUQUERQUE, NM",
+      "bio_url": "https://lovelace.com/find-a-provider/provider/1386653822/",
+      "fellowships": [],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Dr. Justin T. Lee, MD, FACOG, FPMRS",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Mercy Hospital Bakersﬁeld"
+      ],
+      "npi": "1104913425",
+      "file": "urls",
+      "city": "BAKERSFIELD, CA",
+      "bio_url": "https://www.commonspirit.org/find-a-doctor/justin-thien-lee-1104913425",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "William Edward Porter, MD",
+      "state": "North Carolina",
+      "contexts": [
+        "Surgeon of Excellence — Novant Health Presbyterian Medical Center"
+      ],
+      "npi": "1750380549",
+      "file": "urls",
+      "city": "CHARLOTTE, NC",
+      "bio_url": "https://www.novanthealth.org/pf/providers/1750380549/william-porter",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Joseph Michael Malek, MD",
+      "state": "North Carolina",
+      "contexts": [
+        "Surgeon of Excellence — Novant Health Presbyterian Medical Center"
+      ],
+      "npi": "1205129830",
+      "file": "urls",
+      "city": "HUNTERSVILLE, NC",
+      "bio_url": "https://www.novanthealth.org/pf/providers/1205129830/joseph-malek",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Heidi Wittenberg, MD, FPMRS",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Health CPMC - Mission Bernal Campus",
+        "Surgeon of Excellence — Sutter Health CPMC - Van Ness"
+      ],
+      "npi": "1588652143",
+      "file": "urls",
+      "city": "SAN FRANCISCO, CA",
+      "bio_url": "https://www.mozaiccare.net/cv",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Dr. Alexandra Haessler",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Health CPMC - Mission Bernal Campus",
+        "Surgeon of Excellence — Sutter Health CPMC - Van Ness"
+      ],
+      "npi": "1407998164",
+      "file": "urls",
+      "city": "SAN FRANCISCO, CA",
+      "bio_url": "https://www.sutterhealth.org/find-provider/dr-alexandra-l-haessler-1046232271",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Dr. Katherine Hsiao, MD, FACOG",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Health CPMC - Mission Bernal Campus"
+      ],
+      "npi": "1437237674",
+      "file": "urls",
+      "city": "SAN FRANCISCO, CA",
+      "bio_url": "https://www.sutterhealth.org/find-provider/dr-katherine-t-hsiao-1046238498",
+      "fellowships": [],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Sharon Knight, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Health CPMC - Mission Bernal Campus",
+        "Surgeon of Excellence — Sutter Health CPMC - Van Ness"
+      ],
+      "npi": "1538195367",
+      "file": "urls",
+      "city": "SAN FRANCISCO, CA",
+      "bio_url": "https://phppd.providence.org/Intel/Provider/View/560707994109935",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Tamisa Koythong, MD",
+      "state": "Texas",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Texas Children's Hospital Pavilion for Women"
+      ],
+      "npi": "1083009393",
+      "file": "urls",
+      "city": "HOUSTON, TX",
+      "bio_url": "https://www.bcm.edu/people-search/tamisa-koythong-24875",
+      "fellowships": [],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Charelle M Carter-Brooks, MD, MSc",
+      "state": "District of Columbia",
+      "contexts": [
+        "Surgeon of Excellence — The George Washington University Hospital"
+      ],
+      "npi": "1962793604",
+      "file": "urls",
+      "city": "WASHINGTON, DC",
+      "bio_url": "https://gwdocs.com/profile/charelle-carter-brooks",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    },
+    {
+      "name": "Dr. Gokhan Sami Kilic",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — University Of Texas Medical Branch Galveston"
+      ],
+      "npi": "1366527392",
+      "file": "urls",
+      "city": "GALVESTON, TX",
+      "bio_url": "https://doctors.utmbhealth.com/profile/009507",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "why": "has a working bio URL but no MIGS/endo signal was confirmed from it"
+    }
+  ],
+  "missing": [
+    {
+      "name": "Allan Adajar, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — AdventHealth Apopka"
+      ]
+    },
+    {
+      "name": "Tycie Linneman, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — AdventHealth Ocala",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Param Gill, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Adventist Health Lodi Memorial Hospital"
+      ]
+    },
+    {
+      "name": "Albert Palileo, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ]
+    },
+    {
+      "name": "Allison Rachel Polland, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ]
+    },
+    {
+      "name": "Andre Hani Saad, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Plainview Hospital Northwell Health"
+      ]
+    },
+    {
+      "name": "Anouk R. Lambers, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Saratoga Hospital"
+      ]
+    },
+    {
+      "name": "German Calonje, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "Erwin G. Szela Jr., MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "Anwar Al-Kunani, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "Meredith Martin-Johnston, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "Assaad Semaan, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "Susan A. Orhan, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "M. Susan Scanlon, MD",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Ascension Saint Alexius"
+      ]
+    },
+    {
+      "name": "Ashley Blevins, MD",
+      "state": "Tennessee",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Blair Tolar, MD, FACOG",
+      "state": "Kentucky",
+      "contexts": [
+        "Surgeon of Excellence — Baptist Health Paducah"
+      ]
+    },
+    {
+      "name": "Amber Savells, MD",
+      "state": "Kentucky",
+      "contexts": [
+        "Surgeon of Excellence — Baptist Health Paducah"
+      ]
+    },
+    {
+      "name": "Nadim Bou Zgheib, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Dr. Brian Bower",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Yolanda Campbell, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Brenda Mitchell, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Amanda N. Pauley, MD, FACOG",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Andrea Kellar, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Paul Lee, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Amber Kuhl, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Lisa Burke, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Cabell Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Caleb Huff, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Joyce Varughese, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ]
+    },
+    {
+      "name": "Robert L. Berk, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ]
+    },
+    {
+      "name": "Meghan A. Patel, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ]
+    },
+    {
+      "name": "Audrey B. Tashjian, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ]
+    },
+    {
+      "name": "Kira Przybylko, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ]
+    },
+    {
+      "name": "Anne Walker, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Capital Health Medical Center - Hopewell"
+      ]
+    },
+    {
+      "name": "Carlos Sandoval-Herrera, MD, FACOG, FACS",
+      "state": "Illinois",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Mount Sinai Hospital and Medical Center"
+      ]
+    },
+    {
+      "name": "Christine Brodisch Wilson, MD",
+      "state": "Pennsylvania",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Mon Health Medical Center"
+      ]
+    },
+    {
+      "name": "Colleen Marie Murphy, MD",
+      "state": "North Carolina",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Novant Health Presbyterian Medical Center"
+      ]
+    },
+    {
+      "name": "David Jamison Patton, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Rene Luna, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Gholam Kiani, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Alejandro Tey, MD, FACOG",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Danielle Jimenez-Flores, MD, FACOG",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Jennifer Almonte-Gonzalez, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Lyuba Levine, MD, FACOG, FSGO",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Hazem Kanaan, DO",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Doctors Hospital at Renaissance Women's Hospital"
+      ]
+    },
+    {
+      "name": "Alejandro Alcaide, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Flushing Hospital Medical Center"
+      ]
+    },
+    {
+      "name": "Ghadir Salame, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Flushing Hospital Medical Center",
+        "Surgeon of Excellence — Staten Island University Hospital"
+      ]
+    },
+    {
+      "name": "Hosam Hanna, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Flushing Hospital Medical Center"
+      ]
+    },
+    {
+      "name": "Ervin Riano Marin, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Flushing Hospital Medical Center"
+      ]
+    },
+    {
+      "name": "Jennifer Lynn McEachron, DO",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Good Samaritan University Hospital",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Greg J. Marchand, MD, FACS, FICS, FACOG",
+      "state": "Arizona",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Sharyn N. Lewin, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Holy Name Medical Center"
+      ]
+    },
+    {
+      "name": "Maria Schiavone, MD",
+      "state": "New Jersey",
+      "contexts": [
+        "Surgeon of Excellence — Holy Name Medical Center"
+      ]
+    },
+    {
+      "name": "Ioannis Alagkiozidis, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ]
+    },
+    {
+      "name": "James Thomas Bohmer, MD",
+      "state": "North Carolina",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Novant Health Presbyterian Medical Center"
+      ]
+    },
+    {
+      "name": "Jason Aaron Sternchos, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — North Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Jeanine Valdez, MD",
+      "state": "New Mexico",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Lovelace Women's Hospital"
+      ]
+    },
+    {
+      "name": "Jill Leslie Fish, MD",
+      "state": "Nebraska",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Mary Lanning Healthcare"
+      ]
+    },
+    {
+      "name": "Johann Piquion, MD, MPH",
+      "state": "New York",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "John A. Sunyecz, MD",
+      "state": "Pennsylvania",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Mon Health Medical Center"
+      ]
+    },
+    {
+      "name": "John R. Wagner, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Northwell Health - Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Joseph Nassif, MD, MBA",
+      "state": "Texas",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Texas Children's Hospital Pavilion for Women"
+      ]
+    },
+    {
+      "name": "Justin To, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ]
+    },
+    {
+      "name": "Karen Ann Finkelstein, MD",
+      "state": "New Mexico",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Lovelace Women's Hospital"
+      ]
+    },
+    {
+      "name": "Kevin Daniel White, MD",
+      "state": "Louisiana",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Kurian Thott, MD",
+      "state": "Virginia",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Stafford Hospital"
+      ]
+    },
+    {
+      "name": "Caroline C. Nitschmann, MD, MS",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ]
+    },
+    {
+      "name": "Antonio Gargiulo, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ]
+    },
+    {
+      "name": "Amanda Ramos, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ]
+    },
+    {
+      "name": "Elizabeth Gagliardi, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ]
+    },
+    {
+      "name": "Jessica Shields, DO",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Lahey Hospital and Medical Center"
+      ]
+    },
+    {
+      "name": "Jose Salvador Saldivar, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — Las Palmas Medical Center"
+      ]
+    },
+    {
+      "name": "Michael L. Nimaroff, MD, MBA, FACOG",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Lenox Hill Hospital",
+        "Surgeon of Excellence — North Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Adi Katz, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Lenox Hill Hospital"
+      ]
+    },
+    {
+      "name": "Jeannine Villella, DO",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Lenox Hill Hospital"
+      ]
+    },
+    {
+      "name": "Elena Pereira, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Lenox Hill Hospital"
+      ]
+    },
+    {
+      "name": "Jill S. Whyte, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Long Island Jewish Medical Center"
+      ]
+    },
+    {
+      "name": "Lisa Dos Santos, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Long Island Jewish Medical Center"
+      ]
+    },
+    {
+      "name": "Helen Greco, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Long Island Jewish Medical Center"
+      ]
+    },
+    {
+      "name": "Karin K. Shih, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Long Island Jewish Medical Center"
+      ]
+    },
+    {
+      "name": "Uchenna Cletus Acholonu, Jr., MD, FACOG, FACS",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Long Island Jewish Medical Center"
+      ]
+    },
+    {
+      "name": "Marina Frimer, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Long Island Jewish Medical Center"
+      ]
+    },
+    {
+      "name": "James P. Wurzel, MD",
+      "state": "New Mexico",
+      "contexts": [
+        "Surgeon of Excellence — Lovelace Women's Hospital"
+      ]
+    },
+    {
+      "name": "Luis Alfonso Padilla-Paz, MD",
+      "state": "New Mexico",
+      "contexts": [
+        "Surgeon of Excellence — Lovelace Women's Hospital",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Joel Webb, MD",
+      "state": "New Mexico",
+      "contexts": [
+        "Surgeon of Excellence — Lovelace Women's Hospital"
+      ]
+    },
+    {
+      "name": "Ketura Wisner, DO",
+      "state": "New Mexico",
+      "contexts": [
+        "Surgeon of Excellence — Lovelace Women's Hospital"
+      ]
+    },
+    {
+      "name": "Pedram Bral, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Maimonides Medical Center"
+      ]
+    },
+    {
+      "name": "Todd Pankratz, MD",
+      "state": "Nebraska",
+      "contexts": [
+        "Surgeon of Excellence — Mary Lanning Healthcare",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Tyler Adam, MD",
+      "state": "Nebraska",
+      "contexts": [
+        "Surgeon of Excellence — Mary Lanning Healthcare",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Christopher J. Coffey, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Mass General Brigham - Salem Hospital (former North Shore Medical Center)"
+      ]
+    },
+    {
+      "name": "John R. Gelinas, DO",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Mass General Brigham - Salem Hospital (former North Shore Medical Center)"
+      ]
+    },
+    {
+      "name": "Melanie A. Nathan, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Mass General Brigham - Salem Hospital (former North Shore Medical Center)"
+      ]
+    },
+    {
+      "name": "Rosa Lorenia Diaz, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Mass General Brigham - Salem Hospital (former North Shore Medical Center)"
+      ]
+    },
+    {
+      "name": "Wiley L. Fowler, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Mercy General Hospital"
+      ]
+    },
+    {
+      "name": "Jonathan Tammela, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Mercy Hospital Bakersﬁeld"
+      ]
+    },
+    {
+      "name": "Erica Manrriquez, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Mercy Hospital Bakersﬁeld"
+      ]
+    },
+    {
+      "name": "Mohamad S. Mahmoud, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Rochester General Hospital"
+      ]
+    },
+    {
+      "name": "Susan Capelle, MD",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Mon Health Medical Center",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Craig Herring, MD, FACOG",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Mon Health Medical Center"
+      ]
+    },
+    {
+      "name": "William McBee, MD, FACOG",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Mon Health Medical Center",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Shane T. Prettyman, MD, FACOG",
+      "state": "West Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Mon Health Medical Center"
+      ]
+    },
+    {
+      "name": "Muhammad Siddique Tariq Qureshi, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently",
+        "Surgeon of Excellence — Rochester General Hospital"
+      ]
+    },
+    {
+      "name": "Steven Palter, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — North Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Alyson Grant, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — North Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Anjali Patel, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — North Shore University Hospital"
+      ]
+    },
+    {
+      "name": "David Holt Harrison, MD, FACOG",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Northeast Georgia Medical Center - Braselton"
+      ]
+    },
+    {
+      "name": "Jeffrey Ward, MD, FACOG",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Northeast Georgia Medical Center - Braselton"
+      ]
+    },
+    {
+      "name": "Keshma Saujani, MD, FACOG",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Northeast Georgia Medical Center - Gainesville"
+      ]
+    },
+    {
+      "name": "Viengngeun Bounkeua, MD, PhD",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Northeast Georgia Medical Center - Gainesville"
+      ]
+    },
+    {
+      "name": "Parker B. Long, DO",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Northeast Georgia Medical Center - Gainesville"
+      ]
+    },
+    {
+      "name": "Theodore L. Goldman, MD, FACOG, FACS",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Northwell Health - Huntington Hospital",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Gianni Rodriguez-Ayala, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Northwell Health - Huntington Hospital"
+      ]
+    },
+    {
+      "name": "Scott Matthew Schneider, MD",
+      "state": "North Carolina",
+      "contexts": [
+        "Surgeon of Excellence — Novant Health Presbyterian Medical Center",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Orlando Santandreu, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Mitzie-Ann Davis, MD",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Piedmont Fayette"
+      ]
+    },
+    {
+      "name": "Elizabeth W. Killebrew, MD, FACOG, MSCP, CCD",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Piedmont Fayette"
+      ]
+    },
+    {
+      "name": "Heather S. Turner, MD, FACOG, NCMP",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Piedmont Fayette"
+      ]
+    },
+    {
+      "name": "Matthew M. Ralsten III, MD, FACOG",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Piedmont Fayette"
+      ]
+    },
+    {
+      "name": "Edwin Bello, MD, FACOG",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Piedmont Fayette"
+      ]
+    },
+    {
+      "name": "Stephen Edward Scarantino, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Plainview Hospital Northwell Health",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Teresa Tam, MD, FACOG, FACS",
+      "state": "Illinois",
+      "contexts": [
+        "Surgeon of Excellence — Prime St. Francis Hospital",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Randolph Lizardo, MD, FACS",
+      "state": "Maryland",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Michelle Lee Chin, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Rochester General Hospital"
+      ]
+    },
+    {
+      "name": "William J. Fletcher, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Rochester General Hospital"
+      ]
+    },
+    {
+      "name": "Olivia Higgins, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Rochester General Hospital"
+      ]
+    },
+    {
+      "name": "Salman Okour, Md",
+      "state": "California",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Siobhan F. Hayden, MD, FACOG",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Saratoga Hospital",
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Marc Alembik, MD",
+      "state": "Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Sentara Northern Virginia Medical Center"
+      ]
+    },
+    {
+      "name": "Rafael J. Perez, MD, FACOG",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "John P. Diaz, MD, FACOG",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "Rene A. Paez, MD, FACOG",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "Joseph R. Venditto, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "Eric D. Schroeder, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "Eleftheria Kalogera, MD, M.Sc.",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "Jean-Marie Stephan, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — South Miami Hospital"
+      ]
+    },
+    {
+      "name": "Antoinette Sakaris, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — South Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Gary Scott Kasten, DO",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — South Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Anze Urh, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — South Shore University Hospital"
+      ]
+    },
+    {
+      "name": "Joe Crosby Clifton, MD",
+      "state": "Georgia",
+      "contexts": [
+        "Surgeon of Excellence — Southwell Medical"
+      ]
+    },
+    {
+      "name": "Amber Shemwell, MD",
+      "state": "Louisiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Francis Medical Center P&S Surgery & Heart Center"
+      ]
+    },
+    {
+      "name": "Dawn W. Pennebaker, MD",
+      "state": "Louisiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Francis Medical Center P&S Surgery & Heart Center"
+      ]
+    },
+    {
+      "name": "Sara J. Jones, DO",
+      "state": "Louisiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Francis Medical Center P&S Surgery & Heart Center"
+      ]
+    },
+    {
+      "name": "Laura Rush Petty, MD",
+      "state": "Louisiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Francis Medical Center P&S Surgery & Heart Center"
+      ]
+    },
+    {
+      "name": "Jason Wilson, MD",
+      "state": "Louisiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Francis Medical Center P&S Surgery & Heart Center"
+      ]
+    },
+    {
+      "name": "Logan Roka, MD",
+      "state": "Louisiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Francis Medical Center P&S Surgery & Heart Center"
+      ]
+    },
+    {
+      "name": "Rachael Sullivan, DO",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — St. Luke’s Health Memorial Lufkin"
+      ]
+    },
+    {
+      "name": "Kaywin Carter, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — St. Luke’s Health Memorial Lufkin"
+      ]
+    },
+    {
+      "name": "Dr. Douglas Dedelow",
+      "state": "Indiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Mary Medical Center"
+      ]
+    },
+    {
+      "name": "Dr. Travis K. Haldeman",
+      "state": "Indiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Mary Medical Center"
+      ]
+    },
+    {
+      "name": "LaChanda Dunlap-Wright, DO",
+      "state": "Indiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Mary Medical Center"
+      ]
+    },
+    {
+      "name": "Zachary Christopher Dobbin, MD, Phd",
+      "state": "Indiana",
+      "contexts": [
+        "Surgeon of Excellence — St. Mary Medical Center"
+      ]
+    },
+    {
+      "name": "Yetunde Nkechi Adenle, MD",
+      "state": "Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Stafford Hospital"
+      ]
+    },
+    {
+      "name": "TreChelle Monique Carson, MD",
+      "state": "Virginia",
+      "contexts": [
+        "Surgeon of Excellence — Stafford Hospital"
+      ]
+    },
+    {
+      "name": "Adi Davidov, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Staten Island University Hospital"
+      ]
+    },
+    {
+      "name": "Eli Serur, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Staten Island University Hospital"
+      ]
+    },
+    {
+      "name": "David M. Herzog, MD",
+      "state": "New York",
+      "contexts": [
+        "Surgeon of Excellence — Staten Island University Hospital"
+      ]
+    },
+    {
+      "name": "Stella L. Blosser, MD, MPH",
+      "state": "Virginia",
+      "contexts": [
+        "listed independently"
+      ]
+    },
+    {
+      "name": "Leslie Kardos, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Health CPMC - Mission Bernal Campus",
+        "Surgeon of Excellence — Sutter Health CPMC - Van Ness"
+      ]
+    },
+    {
+      "name": "Lejla Delic, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Health CPMC - Mission Bernal Campus",
+        "Surgeon of Excellence — Sutter Health CPMC - Van Ness"
+      ]
+    },
+    {
+      "name": "Kelli Beingesser, MD",
+      "state": "California",
+      "contexts": [
+        "Surgeon of Excellence — Sutter Maternity & Surgery Center"
+      ]
+    },
+    {
+      "name": "Emad Mikhail, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — Tampa General Hospital"
+      ]
+    },
+    {
+      "name": "Diana Encalada-Soto, MD",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — Tampa General Hospital"
+      ]
+    },
+    {
+      "name": "Evan Friedman, MD",
+      "state": "District of Columbia",
+      "contexts": [
+        "Surgeon of Excellence — The George Washington University Hospital"
+      ]
+    },
+    {
+      "name": "Nicole P. Chappell, MD",
+      "state": "District of Columbia",
+      "contexts": [
+        "Surgeon of Excellence — The George Washington University Hospital"
+      ]
+    },
+    {
+      "name": "Ying Liu, MD",
+      "state": "District of Columbia",
+      "contexts": [
+        "Surgeon of Excellence — The George Washington University Hospital"
+      ]
+    },
+    {
+      "name": "William J. Galvin III, MD",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Tufts Medicine Lowell General Hospital"
+      ]
+    },
+    {
+      "name": "Kristin Angelina D'Orsi, DO",
+      "state": "Massachusetts",
+      "contexts": [
+        "Surgeon of Excellence — Tufts Medicine Lowell General Hospital"
+      ]
+    },
+    {
+      "name": "Nash S. Moawad, MD, MS",
+      "state": "Florida",
+      "contexts": [
+        "Surgeon of Excellence — UF Health Shands Hospital"
+      ]
+    },
+    {
+      "name": "Amanda Paige Ulrich, MD",
+      "state": "Connecticut",
+      "contexts": [
+        "Surgeon of Excellence — University of Connecticut Health"
+      ]
+    },
+    {
+      "name": "Alexis Newmark, MD",
+      "state": "Connecticut",
+      "contexts": [
+        "Surgeon of Excellence — University of Connecticut Health"
+      ]
+    },
+    {
+      "name": "Harry Wallace Johnson, Jr., MD",
+      "state": "Maryland",
+      "contexts": [
+        "Surgeon of Excellence — University of Maryland Medical Center"
+      ]
+    },
+    {
+      "name": "Gautam G. Rao, MD",
+      "state": "Maryland",
+      "contexts": [
+        "Surgeon of Excellence — University of Maryland Medical Center"
+      ]
+    },
+    {
+      "name": "Dr. Dana Marie Roque",
+      "state": "Maryland",
+      "contexts": [
+        "Surgeon of Excellence — University of Maryland Medical Center"
+      ]
+    },
+    {
+      "name": "TruongChinh Quoc Nguyen, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — University Of Texas Medical Branch Galveston"
+      ]
+    },
+    {
+      "name": "Asha Bhagsingh Bhalwal, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — UTHEALTH Houston McGovern Medical School Department OB/GYN"
+      ]
+    },
+    {
+      "name": "Alvaro Ignacio Montealegre, MD",
+      "state": "Texas",
+      "contexts": [
+        "Surgeon of Excellence — UTHEALTH Houston McGovern Medical School Department OB/GYN"
+      ]
+    },
+    {
+      "name": "Yi-Chun Lee, MD",
+      "state": "New York",
+      "contexts": [
+        "listed independently"
+      ]
+    }
+  ]
+}

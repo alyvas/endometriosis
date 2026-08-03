@@ -102,7 +102,7 @@ export default function Fauconnier() {
         of endometriosis and sorts you into a rule-out, intermediate, or rule-in group. Answer
         yes or no to each.
       </Text>
-      <Disclaimer variant="banner" />
+      {/* No disclaimer here — shown at the screening entry point instead. */}
 
       <Card style={styles.qCard}>
         <SectionLabel>About you</SectionLabel>

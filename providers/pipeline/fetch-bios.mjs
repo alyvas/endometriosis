@@ -65,6 +65,13 @@ const ROOT = resolve(__dirname, '../..');
 // providers.urls.json (those without live in providers.no-url.json).
 const URLS_PATH = resolve(ROOT, 'providers/runtime/providers.urls.json');
 const ERROR_PATH = resolve(ROOT, 'providers/runtime/providers.error-urls.json');
+// The DISPLAYED set and the review queue also carry bio_urls, and they are the records
+// that matter most — yet they used to be the only files this fetcher never refreshed, so
+// a corrected or migrated link kept serving text scraped from the OLD page indefinitely
+// (owner directive 2026-07-30). Cached text is keyed by NPI, so including them costs
+// nothing on a normal run: anything already cached is skipped.
+const FINAL_PATH = resolve(ROOT, 'providers/runtime/providers.final.json');
+const REVIEW_PATH = resolve(ROOT, 'providers/runtime/providers.to-review.json');
 const TEXT_DIR = resolve(ROOT, 'providers/temp/bio/bio-text');
 const STATUS_PATH = resolve(ROOT, 'providers/temp/bio/bio-fetch-status.json');
 const INDEX_JSON = resolve(ROOT, 'providers/temp/bio/bio-index.json');
@@ -446,7 +453,19 @@ async function main() {
   const rdProviders = (p) => (existsSync(p) ? (JSON.parse(readFileSync(p, 'utf8')).providers || []) : []);
   // --urls-only restricts the fetch to the working set (skip the 121 error-urls so a
   // targeted "fill in urls.json's missing text" run doesn't re-hammer the bot-walls).
-  const providers = [...rdProviders(URLS_PATH), ...(args['urls-only'] ? [] : rdProviders(ERROR_PATH))].filter((p) => p.bio_url);
+  let providers = [
+    ...rdProviders(FINAL_PATH), ...rdProviders(REVIEW_PATH),
+    ...rdProviders(URLS_PATH), ...(args['urls-only'] ? [] : rdProviders(ERROR_PATH)),
+  ].filter((p) => p.bio_url);
+  // De-dup by NPI (a provider appears in exactly one file, but be defensive).
+  providers = [...new Map(providers.map((p) => [String(p.npi), p])).values()];
+  // --npis=a,b,c targets a specific set — used to refresh records whose bio_url changed
+  // or whose cached page turned out to be a bot-wall, without touching anything else.
+  if (args.npis) {
+    const want = new Set(String(args.npis).split(',').map((s) => s.trim()).filter(Boolean));
+    providers = providers.filter((p) => want.has(String(p.npi)));
+    console.log(`[fetch-bios] --npis filter: ${providers.length} of ${want.size} requested NPIs matched`);
+  }
   mkdirSync(TEXT_DIR, { recursive: true });
 
   if (args['index-only']) {

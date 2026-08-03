@@ -12,7 +12,6 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, Chip, SectionLabel } from '../src/components/ui';
-import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, radius, font, fonts, shadow } from '../src/theme';
 import {
   searchSurgeons,
@@ -20,18 +19,36 @@ import {
   US_STATES,
   stateName,
   providerBadges,
-  displaySpecialty,
+  SURFACED_FELLOWSHIPS,
+  CENTERS_ACCREDITATION,
+  CENTERS_SOURCE,
+  statesWithoutProviders,
 } from '../providers/runtime/surgeons';
 
 // Fellowship display: short chip label (full name) + an italic descriptor of what it means.
 const FELLOWSHIP_LABEL = {
   MIGS: 'Minimally Invasive Gynecologic Surgery (MIGS)',
   FPMRS: 'Female Pelvic Medicine & Reconstructive Surgery (FPMRS)',
+  REI: 'Reproductive Endocrinology & Infertility (REI)',
+  PAG: 'Pediatric & Adolescent Gynecology',
 };
 const FELLOWSHIP_DESC = {
   MIGS: 'Advanced laparoscopic/robotic fellowship training, including endometriosis excision — the key endometriosis-surgery credential.',
   FPMRS: 'Urogynecology fellowship — pelvic-floor disorders. Not itself an endometriosis credential; some MIGS surgeons are also dual-trained in it.',
+  REI: 'Fertility fellowship. Not itself an endometriosis credential, but REI surgeons often treat endometriosis where it affects fertility.',
+  PAG: 'Fellowship in gynecologic care for children and teenagers — relevant if symptoms began in adolescence.',
 };
+
+// States where no provider cleared verification. Computed from the data, never hardcoded,
+// so the sentence in the intro cannot drift as coverage grows. Naming them is the honest
+// move: an empty result in Wyoming is a gap in OUR verification, not evidence that no
+// endometriosis surgeon practises there.
+const UNVERIFIED_STATES = statesWithoutProviders();
+
+// SRC's own listing of providers accredited in ENDOMETRIOSIS care. Note this is a DIFFERENT,
+// narrower accreditation than the COEMIG (minimally invasive gynecology) one that the 55
+// centres in centers.json hold — see the note in CLAUDE.md.
+const SRC_ENDO_URL = 'https://www.surgicalreview.org/find-a-provider/';
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
 const telHref = (phone) => `tel:${(phone || '').replace(/[^0-9]/g, '')}`;
@@ -42,7 +59,7 @@ const badgeTextStyle = (kind) =>
 
 // Write-in state field: type any part of a state name and pick from live matches.
 // Selecting a state is what commits the value (onChange(code)); clearing the box clears it.
-function StateAutocomplete({ value, onChange }) {
+function StateAutocomplete({ value, onChange, onSubmit }) {
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
   const text = focused ? query : (value ? stateName(value) : '');
@@ -63,6 +80,18 @@ function StateAutocomplete({ value, onChange }) {
         accessibilityLabel="State — type to search"
         autoCapitalize="words"
         autoCorrect={false}
+        returnKeyType="search"
+        onSubmitEditing={() => {
+          // Enter with exactly one match picks it, then searches — otherwise the user has
+          // to reach for the mouse mid-keyboard-flow.
+          if (!value && matches.length === 1) {
+            const pick = matches[0];
+            onChange(pick.code); setQuery(pick.name); setFocused(false);
+            onSubmit && onSubmit({ state: pick.code, zip: '' });
+            return;
+          }
+          onSubmit && onSubmit();
+        }}
       />
       {matches.length ? (
         <View style={styles.autoList}>
@@ -93,6 +122,11 @@ export default function FindCare() {
   // Which list the finder is showing: individual doctors, or the accredited
   // Centers of Excellence in the same area.
   const [view, setView] = useState('providers');
+  // The COMMITTED search (owner directive 2026-07-30 — the Search button is back).
+  // Typing no longer searches; results only change when you press Search or hit Enter.
+  // Keeping this separate from the raw inputs is what makes the button meaningful —
+  // otherwise it would be decoration over a list that had already updated.
+  const [query, setQuery] = useState({ zip: '', state: '' });
 
   // ZIP and state are mutually exclusive — the one you touch last wins.
   const onZipChange = (t) => {
@@ -107,28 +141,40 @@ export default function FindCare() {
 
   const zipEntered = /^\d{5}$/.test(zip);
   const canSearch = zipEntered || !!state;
+  const searched = !!(query.zip || query.state);
+
+  // `override` lets a caller commit a value it just set in the same tick — React state
+  // updates are async, so a plain runSearch() right after setState would read the OLD
+  // state and search for nothing.
+  const runSearch = (override = {}) => {
+    const s = override.state !== undefined ? override.state : state;
+    const z = override.zip !== undefined ? override.zip : (zipEntered ? zip : '');
+    if (!z && !s) return;
+    setFellowship('');           // a new search starts from an unfiltered list
+    setQuery({ zip: z, state: s });
+  };
 
   const search = useMemo(
-    () => searchSurgeons({ zip: zipEntered ? zip : '', state }),
-    [zip, zipEntered, state]
+    () => searchSurgeons({ zip: query.zip, state: query.state }),
+    [query]
   );
 
-  // Live results — no "search" button; narrow by fellowship if one is picked.
+  // Results for the COMMITTED query; narrow by fellowship if one is picked.
   const results = useMemo(
     () => (fellowship ? search.results.filter((s) => (s.fellowships || []).includes(fellowship)) : search.results),
     [search.results, fellowship]
   );
-  // Fellowships offered as filters — MIGS and FPMRS, each shown only when a result carries
-  // it (MIGS first). Full names + an italic descriptor render alongside the chips.
+  // Fellowships offered as filters — MIGS, FPMRS, REI and PAG, each shown only when a
+  // result carries it. Full names + an italic descriptor render alongside the chips.
   const fellowshipsAvailable = useMemo(
-    () => ['MIGS', 'FPMRS'].filter((f) => search.results.some((s) => (s.fellowships || []).includes(f))),
+    () => SURFACED_FELLOWSHIPS.filter((f) => search.results.some((s) => (s.fellowships || []).includes(f))),
     [search.results]
   );
   // Accredited Centers of Excellence in the searched area — shown as their own
   // pinned section above the individual specialists.
   const centers = useMemo(
-    () => searchCenters({ zip: zipEntered ? zip : '', state }),
-    [zip, zipEntered, state]
+    () => searchCenters({ zip: query.zip, state: query.state }),
+    [query]
   );
 
   return (
@@ -137,10 +183,25 @@ export default function FindCare() {
       contentContainerStyle={[styles.content, { maxWidth: wide ? 1040 : 640, paddingBottom: insets.bottom + spacing.xxl }]}
       keyboardShouldPersistTaps="handled"
     >
+      {/* Where the "Center of Excellence" designation comes from, stated up front so a patient
+          can check the accrediting body rather than take the badge on faith. */}
+      <Pressable onPress={() => openUrl(SRC_ENDO_URL)} accessibilityRole="link">
+        <Text style={styles.srcNote}>
+          Centers of Excellence on this page are accredited by the{' '}
+          <Text style={styles.srcNoteLink}>Surgical Review Corporation (SRC)</Text> — see who
+          holds an SRC endometriosis-care accreditation.
+        </Text>
+      </Pressable>
+
       <Text style={styles.intro}>
-        Find endometriosis specialists. Search by <Text style={styles.bold}>ZIP code</Text> or,
-        if you’re in a rural area, by <Text style={styles.bold}>state</Text> — results appear as
-        you type.
+        Find endometriosis specialists. Search by <Text style={styles.bold}>zip code</Text> or by{' '}
+        <Text style={styles.bold}>state</Text>, then press <Text style={styles.bold}>Search</Text>.
+        {UNVERIFIED_STATES.length ? (
+          <Text>
+            {' '}Unfortunately, we were not able to verify endometriosis providers in these
+            states: <Text style={styles.bold}>{UNVERIFIED_STATES.map((x) => x.name).join(', ')}</Text>.
+          </Text>
+        ) : null}
       </Text>
 
       <Card style={styles.searchCard}>
@@ -158,16 +219,28 @@ export default function FindCare() {
               maxLength={5}
               style={styles.input}
               accessibilityLabel="ZIP code"
+              returnKeyType="search"
+              onSubmitEditing={() => runSearch()}
             />
           </View>
           <Text style={styles.orInline}>or</Text>
           <View style={styles.filterState}>
             <SectionLabel>State</SectionLabel>
-            <StateAutocomplete value={state} onChange={onStateChange} />
+            <StateAutocomplete value={state} onChange={onStateChange} onSubmit={runSearch} />
           </View>
         </View>
 
-        {canSearch && view === 'providers' && fellowshipsAvailable.length ? (
+        <Pressable
+          onPress={() => runSearch()}
+          disabled={!canSearch}
+          style={[styles.searchBtn, !canSearch && styles.searchBtnDisabled]}
+          accessibilityRole="button"
+          accessibilityLabel="Search for specialists"
+        >
+          <Text style={[styles.searchBtnText, !canSearch && styles.searchBtnTextDisabled]}>Search</Text>
+        </Pressable>
+
+        {searched && view === 'providers' && fellowshipsAvailable.length ? (
           <View style={{ marginTop: spacing.lg }}>
             <SectionLabel>Filter by fellowship</SectionLabel>
             <View style={styles.chips}>
@@ -185,11 +258,11 @@ export default function FindCare() {
         ) : null}
 
         {!canSearch && (zip.length > 0 || state) ? (
-          <Text style={styles.hint}>Enter a 5-digit ZIP code or choose a state.</Text>
+          <Text style={styles.hint}>Enter a 5-digit zip code or choose a state.</Text>
         ) : null}
       </Card>
 
-      {canSearch ? (
+      {searched ? (
         <View style={styles.results}>
           {/* Toggle between the two lists for this area: specialists or accredited centers. */}
           <View style={styles.toggle}>
@@ -219,15 +292,40 @@ export default function FindCare() {
             centers.length ? (
               <View style={styles.centersSection}>
                 <Text style={styles.centersSub}>
-                  AAGL/SRC-accredited{search.stateUsed ? ` in ${stateName(search.stateUsed)}` : ''} · {centers.length} center{centers.length === 1 ? '' : 's'}
+                  {CENTERS_ACCREDITATION}-accredited{search.stateUsed ? ` in ${stateName(search.stateUsed)}` : ''} · {centers.length} center{centers.length === 1 ? '' : 's'}
+                </Text>
+                {/* Where this registry comes from. Patients (and we) should be able to check
+                    the accrediting body's own list rather than take ours on faith. */}
+                <Text style={styles.centersSource}>
+                  Accredited by AAGL and the Surgical Review Corporation as Centers of
+                  Excellence in Minimally Invasive Gynecology (COEMIG).{' '}
+                  {CENTERS_SOURCE ? (
+                    <Text style={styles.centersSourceLink} onPress={() => openUrl(CENTERS_SOURCE)}>
+                      See the official directory
+                    </Text>
+                  ) : null}
                 </Text>
                 <View style={[styles.cardGrid, wide && styles.cardGridWide]}>
                 {centers.map((c) => (
                 <Card key={c.id} style={[styles.centerCard, wide && styles.cardHalf]}>
                   <Text style={styles.centerName}>{c.name}</Text>
                   <View style={styles.centerBadgeRow}>
+                    {/* Name the ACTUAL designation. Most of these hold COEMIG — minimally
+                        invasive gynecology, NOT endometriosis — and a bare "Accredited Center
+                        of Excellence" on an endometriosis page reads as an endometriosis
+                        credential they do not have. The 8 that DO hold one are badged with it
+                        explicitly, and it leads. */}
+                    {c.endo_accreditation ? (
+                      <View style={[styles.centerBadge, styles.centerBadgeEndo]}>
+                        <Text style={[styles.centerBadgeText, styles.centerBadgeEndoText]}>
+                          SRC {c.endo_accreditation.replace(/^Center of Excellence in /, '')}
+                        </Text>
+                      </View>
+                    ) : null}
                     <View style={styles.centerBadge}>
-                      <Text style={styles.centerBadgeText}>Accredited Center of Excellence</Text>
+                      <Text style={styles.centerBadgeText}>
+                        {c.endo_accreditation ? 'Also minimally invasive gynecology (COEMIG)' : 'Accredited in minimally invasive gynecology (COEMIG)'}
+                      </Text>
                     </View>
                   </View>
                   <Text style={styles.location}>
@@ -240,8 +338,13 @@ export default function FindCare() {
                         <Text style={styles.actionBtnText}>{c.phone}</Text>
                       </Pressable>
                     ) : null}
-                    {c.website ? (
-                      <Pressable onPress={() => openUrl(c.website)} style={styles.actionBtnAlt} accessibilityRole="button" accessibilityLabel={`Open the website for ${c.name}`}>
+                    {/* "Visit center" is shown ONLY when the link actually reaches
+                        endometriosis-relevant content (website_tier 1-3). For tier 4 the
+                        organisation has nothing about endometriosis anywhere on its domain,
+                        and dropping a patient on a hospital homepage is worse than offering
+                        no button at all — they still have the phone number. */}
+                    {c.website && c.website_tier !== 4 ? (
+                      <Pressable onPress={() => openUrl(c.website)} style={styles.actionBtnAlt} accessibilityRole="button" accessibilityLabel={`Open the endometriosis page for ${c.name}`}>
                         <Text style={styles.actionBtnAltText}>Visit center</Text>
                       </Pressable>
                     ) : null}
@@ -283,7 +386,7 @@ export default function FindCare() {
               <Text style={styles.noticeText}>
                 {search.stateUsed
                   ? `No confirmed endometriosis specialists are listed in ${stateName(search.stateUsed)} yet. This directory is still growing — try a neighboring state, ask your primary care provider for a referral, or ask any specialist about telehealth.`
-                  : 'No specialists matched. Try a different ZIP or search by state.'}
+                  : 'No specialists matched. Try a different zip code or search by state.'}
               </Text>
             </Card>
           ) : (
@@ -328,8 +431,10 @@ export default function FindCare() {
                     );
                   })()}
 
-                  {s.practice ? <Text style={styles.practice}>{s.practice}</Text> : null}
-                  <Text style={styles.specialty}>{displaySpecialty(s)}</Text>
+                  {/* `practice` is NOT rendered — see the note in surgeons.js. It is NPPES
+                      organization_name or a page-title heuristic, and the values are unusable
+                      on a patient-facing card ("My Doctor Online", "Obstetrics & Gynecology",
+                      "Deer Park, NY", truncated page titles). Owner directive 2026-08-01. */}
                   <Text style={styles.location}>
                     {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
                     {s.locationCount > 1 ? `  ·  ${s.locationCount} locations` : ''}
@@ -379,7 +484,8 @@ export default function FindCare() {
         </View>
       ) : null}
 
-      <Disclaimer variant="banner" style={{ marginTop: spacing.md }} />
+      {/* No disclaimer here (owner directive 2026-08-01) — it belongs at the screening
+          entry point, not on every screen. */}
       <Text style={styles.dataNote}>
         Provider listings in this demo are sample data. Always confirm a provider’s credentials
         and insurance participation directly with their office before booking.
@@ -397,11 +503,21 @@ const styles = StyleSheet.create({
     width: '100%',
     alignSelf: 'center',
   },
+  srcNote: {
+    color: colors.textMuted,
+    fontSize: font.small,
+    lineHeight: 20,
+    marginBottom: spacing.sm,
+  },
+  srcNoteLink: { color: colors.primary, fontWeight: '700' },
   intro: { color: colors.textMuted, fontSize: font.small, lineHeight: 21 },
   bold: { fontWeight: '800', color: colors.text },
   searchCard: { gap: spacing.xs, zIndex: 10 },
   // ZIP + state on one line.
-  filterRow: { flexDirection: 'row', alignItems: 'flex-end', gap: spacing.sm },
+  // zIndex here (not just on autoWrap) so the state dropdown paints OVER the Search
+  // button below it — the button is a later sibling, so without a stacking context on
+  // this row it wins on paint order and swallows the match list.
+  filterRow: { flexDirection: 'row', alignItems: 'flex-end', gap: spacing.sm, zIndex: 30 },
   filterZip: { flexBasis: 130, flexGrow: 0, flexShrink: 1 },
   filterState: { flex: 1 },
   orInline: { color: colors.textFaint, fontSize: font.small, fontWeight: '700', paddingBottom: 12 },
@@ -416,7 +532,10 @@ const styles = StyleSheet.create({
   // Responsive card grid: single column on mobile, two columns on wide screens.
   cardGrid: { gap: spacing.md },
   cardGridWide: { flexDirection: 'row', flexWrap: 'wrap' },
-  cardHalf: { flexBasis: '48%', flexGrow: 1, minWidth: 300 },
+  // maxWidth caps the growth: without it, `flexGrow: 1` lets a lone trailing card (odd
+  // result count) stretch across the full row, so the last provider rendered twice as
+  // wide as everyone else.
+  cardHalf: { flexBasis: '48%', flexGrow: 1, maxWidth: '48%', minWidth: 300 },
   input: {
     borderWidth: 1,
     borderColor: colors.border,
@@ -461,17 +580,18 @@ const styles = StyleSheet.create({
   pickerRowSelected: { color: colors.primary, fontWeight: '800' },
   pickerClear: { color: colors.textMuted, fontSize: font.small, fontWeight: '700' },
   chips: { flexDirection: 'row', flexWrap: 'wrap', marginHorizontal: -spacing.xs, marginTop: spacing.xs },
+  hint: { color: colors.textFaint, fontSize: font.tiny, marginTop: spacing.sm, textAlign: 'center' },
   searchBtn: {
+    zIndex: 1,                 // must paint BELOW filterRow's state dropdown
     marginTop: spacing.lg,
     backgroundColor: colors.primary,
     paddingVertical: 14,
-    borderRadius: radius.pill,
+    borderRadius: radius.sm,
     alignItems: 'center',
   },
-  searchBtnDisabled: { opacity: 0.45 },
-  searchBtnPressed: { backgroundColor: colors.primaryDark },
-  searchBtnText: { color: colors.white, fontWeight: '700', fontSize: font.body },
-  hint: { color: colors.textFaint, fontSize: font.tiny, marginTop: spacing.sm, textAlign: 'center' },
+  searchBtnDisabled: { backgroundColor: colors.primarySoft },
+  searchBtnText: { color: '#FFFFFF', fontSize: font.body, fontWeight: '800', letterSpacing: 0.2 },
+  searchBtnTextDisabled: { color: colors.textFaint },
   results: { gap: spacing.md },
   toggle: {
     flexDirection: 'row',
@@ -488,10 +608,20 @@ const styles = StyleSheet.create({
   resultCount: { color: colors.text, fontWeight: '700', fontSize: font.small },
   centersSection: { gap: spacing.sm, borderLeftWidth: 3, borderLeftColor: colors.primary, paddingLeft: spacing.md, marginBottom: spacing.sm },
   centersHeading: { color: colors.text, fontFamily: fonts.serif, fontSize: font.h3, fontWeight: '700' },
+  centersSource: {
+    color: colors.textMuted,
+    fontSize: font.tiny,
+    lineHeight: 17,
+    marginTop: 2,
+    marginBottom: spacing.xs,
+  },
+  centersSourceLink: { color: colors.primary, fontWeight: '700' },
   centersSub: { color: colors.textFaint, fontSize: font.tiny, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.5 },
   centerCard: { gap: 4 },
   centerName: { color: colors.text, fontFamily: fonts.serif, fontSize: font.h3, fontWeight: '600' },
   centerBadgeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs, marginTop: 4 },
+  centerBadgeEndo: { backgroundColor: colors.primary },
+  centerBadgeEndoText: { color: '#FFFFFF' },
   centerBadge: { borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: spacing.sm, backgroundColor: colors.primarySoft },
   centerBadgeText: { fontSize: font.tiny, fontWeight: '800', color: colors.primaryDark },
   callListBtn: {
@@ -520,8 +650,6 @@ const styles = StyleSheet.create({
   badgeVerified: { backgroundColor: colors.riskLowBg },
   badgeVerifiedText: { color: colors.riskLow },
   confirmNote: { color: colors.warningText, fontSize: font.tiny, marginTop: 4, fontStyle: 'italic' },
-  practice: { color: colors.text, fontSize: font.small, fontWeight: '600', marginTop: 2 },
-  specialty: { color: colors.textMuted, fontSize: font.small, lineHeight: 19 },
   location: { color: colors.textFaint, fontSize: font.small, marginTop: 2 },
   centerAffiliation: { color: colors.primaryDark, fontSize: font.small, fontWeight: '600', marginTop: 4 },
   acceptsText: { color: colors.riskLow, fontSize: font.small, fontWeight: '700', marginTop: 2 },

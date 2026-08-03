@@ -1,9 +1,9 @@
 // Central design tokens so the app reads as one system across web, iOS, and Android.
 //
 // Theme: "Viridian" — cool near-white ground, near-black ink, a single restrained
-// viridian (blue-green) accent, a high-contrast serif for display and a refined
-// sans for text. Generous whitespace, hairline rules, near-sharp corners, no drop
-// shadows, no illustrations.
+// viridian (blue-green) accent, and Mukta (humanist sans) throughout, with display
+// and body separated by weight rather than by a serif/sans pairing. Generous
+// whitespace, hairline rules, near-sharp corners, no drop shadows, no illustrations.
 export const colors = {
   bg: '#F5F7F6',        // cool near-white
   surface: '#FFFFFF',
@@ -31,6 +31,15 @@ export const colors = {
   warningBg: '#F3F0E2',
   warningBorder: '#DFD7B8',
   warningText: '#6B5A28',
+
+  // Neutral gray notice — used by the disclaimer (owner directive 2026-08-01). Deliberately
+  // NOT the amber `warning*` palette above: the disclaimer is a standing statement of what the
+  // app is, shown once at the screening entry point, not an alert about something going wrong.
+  // Amber made it read as an error state on a screen where nothing has gone wrong. The text
+  // colour still clears WCAG AA against noticeBg.
+  noticeBg: '#F1F3F2',
+  noticeBorder: '#DCE1E0',
+  noticeText: '#4A5251',
 };
 
 export const spacing = {
@@ -52,11 +61,23 @@ export const radius = {
 };
 
 // Type roles. `serif` carries display/headings; `sans` carries body + UI.
-// Comma stacks resolve on web + macOS to the intended faces (licensed
-// equivalents — e.g. Fraunces / Inter — get bundled via expo-font for native).
+//
+// TYPEFACE: Mukta (owner directive 2026-08-01) — a humanist sans, weights 200–800.
+// It carries BOTH roles: the display/body distinction is now made by WEIGHT and size
+// (headings run 700–800, body 400–600) rather than by a serif/sans contrast. The two token
+// names are kept so every call site does not have to change, and so the split stays
+// available if the serif display is ever restored — swap `serif` back to a serif stack and
+// nothing else needs touching.
+//
+// Loaded on web by app/+html.js from self-hosted woff2 in public/fonts (see that file for
+// why it is not a Google CDN link). On native, Mukta is NOT bundled — there is no expo-font
+// dependency yet — so the stack falls through to the platform sans below. That is a graceful
+// degradation, not a bug: to make native match, add expo-font + the Mukta .ttf files and
+// load them in app/_layout.js.
+const MUKTA_STACK = 'Mukta, "Avenir Next", "Helvetica Neue", -apple-system, system-ui, sans-serif';
 export const fonts = {
-  serif: 'Hoefler Text, "Iowan Old Style", "Palatino Linotype", Georgia, serif',
-  sans: '"Avenir Next", "Helvetica Neue", -apple-system, system-ui, sans-serif',
+  serif: MUKTA_STACK,
+  sans: MUKTA_STACK,
 };
 
 export const font = {

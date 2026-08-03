@@ -6,8 +6,19 @@ import { colors, spacing, radius, font } from '../theme';
  * Reusable "not a diagnosis" notice. `variant` controls emphasis:
  *  - 'banner'  : compact inline warning
  *  - 'block'   : full paragraph for results / detailed screens
+ *
+ * WHERE THE BANNER GOES (owner directive 2026-08-01): the SCREENING ENTRY POINT only — the
+ * home page's screening card and the Screening tab's landing screen, i.e. the moment before
+ * someone starts a questionnaire. It is deliberately NOT repeated on Find care, on provider
+ * detail, or at the foot of every screen: a warning shown on every page is wallpaper, and
+ * stops being read exactly where it matters. The `block` variant is a different thing and
+ * stays where it is — on results, About and Terms — because that is the substantive
+ * "what this result does and does not mean" explanation.
+ *
+ * `privacy` appends the on-device guarantee. Use it at the entry point, where the user is
+ * deciding whether to type symptoms in.
  */
-export function Disclaimer({ variant = 'banner', style }) {
+export function Disclaimer({ variant = 'banner', style, privacy = false }) {
   if (variant === 'block') {
     return (
       <View style={[styles.block, style]}>
@@ -31,10 +42,19 @@ export function Disclaimer({ variant = 'banner', style }) {
   return (
     <View style={[styles.banner, style]}>
       <Text style={styles.bannerIcon}>ⓘ</Text>
-      <Text style={styles.bannerText}>
-        Screening aid only — this is <Text style={styles.bold}>not a diagnosis</Text>.
-        Only a licensed medical provider can diagnose endometriosis.
-      </Text>
+      <View style={styles.bannerBody}>
+        <Text style={styles.bannerText}>
+          EndoScreen is a screening aid only — it does{' '}
+          <Text style={styles.bold}>not provide a diagnosis</Text> of endometriosis. Only a
+          licensed medical provider can diagnose endometriosis.
+        </Text>
+        {privacy ? (
+          <Text style={[styles.bannerText, styles.bannerPrivacy]}>
+            No information you enter is saved or recorded anywhere — everything stays on your
+            own device.
+          </Text>
+        ) : null}
+      </View>
     </View>
   );
 }
@@ -43,43 +63,49 @@ const styles = StyleSheet.create({
   banner: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    backgroundColor: colors.warningBg,
-    borderColor: colors.warningBorder,
+    backgroundColor: colors.noticeBg,
+    borderColor: colors.noticeBorder,
     borderWidth: 1,
     borderRadius: radius.md,
     padding: spacing.md,
     gap: spacing.sm,
   },
   bannerIcon: {
-    color: colors.warningText,
+    color: colors.noticeText,
     fontSize: font.body,
     fontWeight: '700',
     lineHeight: 20,
   },
-  bannerText: {
+  bannerBody: {
     flex: 1,
-    color: colors.warningText,
+    gap: spacing.xs,
+  },
+  bannerText: {
+    color: colors.noticeText,
     fontSize: font.small,
     lineHeight: 20,
+  },
+  bannerPrivacy: {
+    fontWeight: '700',
   },
   bold: {
     fontWeight: '800',
   },
   block: {
-    backgroundColor: colors.warningBg,
-    borderColor: colors.warningBorder,
+    backgroundColor: colors.noticeBg,
+    borderColor: colors.noticeBorder,
     borderWidth: 1,
     borderRadius: radius.lg,
     padding: spacing.lg,
   },
   blockTitle: {
-    color: colors.warningText,
+    color: colors.noticeText,
     fontSize: font.h3,
     fontWeight: '800',
     marginBottom: spacing.sm,
   },
   blockText: {
-    color: colors.warningText,
+    color: colors.noticeText,
     fontSize: font.small,
     lineHeight: 21,
   },

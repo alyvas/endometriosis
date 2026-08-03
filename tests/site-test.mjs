@@ -18,6 +18,11 @@ const check = (cond, msg) => { if (cond) { pass++; } else { fails.push(msg); con
 const settle = async (page, ms = 700) => { try { await page.waitForLoadState('networkidle', { timeout: 3000 }); } catch {} await page.waitForTimeout(ms); };
 const bodyText = async (page) => (await page.locator('body').innerText()).toLowerCase();
 const clickText = async (page, t, opts = {}) => { await page.getByText(t, opts).first().click(); };
+// Results are committed by the Search button (restored 2026-07-30) — typing alone no
+// longer searches, so every criteria change must be followed by pressSearch().
+const pressSearch = async (page) => {
+  await page.getByRole('button', { name: 'Search for specialists' }).first().click();
+};
 // The state field is a write-in autocomplete: type, then pick the match.
 const selectState = async (page, name) => {
   const input = page.getByPlaceholder('Type a state');
@@ -38,7 +43,11 @@ try {
   await settle(page, 1000);
   let t = await bodyText(page);
   check(t.includes('understand your symptoms'), 'HOME: hero headline renders');
-  check(t.includes('adult check'), 'HOME: Chapron button renders');
+  check(t.includes('check whether your symptoms could be endometriosis'), 'HOME: general screening button renders');
+  check(!t.includes('adult check'), 'HOME: does NOT list the individual instruments (that is /choose-check)');
+  check(t.includes('screening aid only') && t.includes('not provide a diagnosis'),
+    'HOME: disclaimer sits with the screening button');
+  check(t.includes('stays on your own device'), 'HOME: on-device guarantee is stated');
   check(t.includes('find care near me'), 'HOME: Find care button renders');
 
   // ---- 2. NAV → FIND CARE ----
@@ -47,9 +56,12 @@ try {
   t = await bodyText(page);
   check(t.includes('zip code') && t.includes('state'), 'NAV: reached find-care (zip/state fields)');
   check(!/\d+\s+specialist/.test(t), 'FIND-CARE: no results shown before a filter is set');
+  check(t.includes('search'), 'FIND-CARE: Search button is present');
+  check(!t.includes('not provide a diagnosis'), 'FIND-CARE: carries NO disclaimer (it belongs at the screening entry)');
 
   // ---- 3. STATE FILTER ----
   await selectState(page, 'California');
+  await pressSearch(page);
   await settle(page);
   t = await bodyText(page);
   const caCount = +((t.match(/(\d+)\s+specialist/) || [])[1] || 0);
@@ -78,7 +90,12 @@ try {
   await settle(page, 900);
   await clickText(page, 'Find care near me');
   await settle(page);
-  await page.getByPlaceholder('e.g. 44106').fill('85006'); // Phoenix, AZ
+  const zipInput = page.getByPlaceholder('e.g. 44106');
+  await zipInput.fill('85006'); // Phoenix, AZ
+  await settle(page, 300);
+  t = await bodyText(page);
+  check(!/\d+\s+specialist/.test(t), 'SEARCH BUTTON: typing a ZIP alone does NOT search');
+  await zipInput.press('Enter');   // Enter in a field submits, same as the button
   await settle(page);
   t = await bodyText(page);
   const azCount = +((t.match(/(\d+)\s+specialist/) || [])[1] || 0);
@@ -98,6 +115,7 @@ try {
   await clickText(page, 'Find care near me');
   await settle(page);
   await selectState(page, 'California');
+  await pressSearch(page);
   await settle(page);
   await clickText(page, 'Make a call list');
   await settle(page);
@@ -108,10 +126,21 @@ try {
   // ---- 8. SCREENING → RESULTS → PRINT ----
   await page.goto(BASE, { waitUntil: 'domcontentloaded' });
   await settle(page, 900);
-  await clickText(page, 'Adult check');
+  await clickText(page, 'Check whether your symptoms could be endometriosis');
+  await settle(page);
+  t = await bodyText(page);
+  check(t.includes('which check is right for you'), 'CHOOSE: general button reaches the chooser');
+  for (const label of ['adult check (chapron)', 'adult check (fauconnier)', 'teen & young adult check (safe)']) {
+    check(t.includes(label), `CHOOSE: lists "${label}"`);
+  }
+  // Counts are derived from the question banks, so assert the real numbers show up.
+  check(/8 questions/.test(t) && /21 questions/.test(t) && /6 questions/.test(t),
+    'CHOOSE: each option shows its question count');
+  await clickText(page, 'Adult check (Chapron)');
   await settle(page);
   t = await bodyText(page);
   check(t.includes('answered') || t.includes('menstrual'), 'SCREENING: questionnaire loads');
+  check(!t.includes('not provide a diagnosis'), 'SCREENING: no repeated disclaimer inside the questionnaire');
 
   // ---- 9. STATIC PAGES ----
   await page.goto(BASE, { waitUntil: 'domcontentloaded' });

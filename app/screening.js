@@ -10,7 +10,6 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Card, PrimaryButton, SectionLabel } from '../src/components/ui';
-import { Disclaimer } from '../src/components/Disclaimer';
 import { BmiInput } from '../src/components/BmiInput';
 import { colors, spacing, radius, font } from '../src/theme';
 import { QUESTIONS } from '../src/data/chapronScore';
@@ -65,7 +64,7 @@ export default function Screening() {
           responses stay on your device.
         </Text>
 
-        <Disclaimer variant="banner" style={{ marginBottom: spacing.md }} />
+        {/* No disclaimer here — shown at the screening entry point instead. */}
 
         <Card style={styles.qCard}>
           <SectionLabel>About you</SectionLabel>

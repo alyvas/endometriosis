@@ -46,14 +46,47 @@ const UNRELATED = ['Neurosurger', 'Dermatolog', 'Cardiolog', 'Nephrolog', 'Ophth
   'Psychiatr', 'Orthopaed', 'Otolaryngolog', 'Pulmonolog', 'Rheumatolog'];
 const isMenu = (t) => UNRELATED.filter((k) => t.includes(k)).length >= 3;
 // The only fellowships the endometriosis finder surfaces (in this display order).
-const SURFACED = ['MIGS', 'FPMRS'];
+// REI and PAG joined MIGS/FPMRS on 2026-07-30 (owner directive): both legitimately co-occur
+// with endometriosis care — REI surgeons treat endo for fertility, PAG for adolescents.
+const SURFACED = ['MIGS', 'FPMRS', 'REI', 'PAG'];
 
-let reDetected = 0, droppedMenu = 0, keptDual = 0, misTagged = 0;
+// Every provenance whose verdict was reached by a human or by a pass that outranks this
+// file's deterministic detector. See the correctness note in the loop below before editing.
+// `sonnet-credentials` is NOT here — it is handled separately (its verdict is kept, but the
+// minimally-invasive SERVICE sub-field is still recomputed).
+const ADJUDICATED_SOURCES = new Set([
+  'human-review',         // a person typed it in a review workbook
+  'audit-agreed',         // two independent bio reads agreed (apply-audit-split.mjs)
+  'tiered-verification',  // re-checked against board / programme roster (apply-verify-results.mjs)
+  'doximity-verified',    // physician-maintained profile, ruled in by the owner 2026-07-31
+]);
+
+let reDetected = 0, droppedMenu = 0, keptDual = 0, misTagged = 0, humanSkipped = 0;
 for (const { path } of FILES) {
   if (!existsSync(path)) continue;
   const doc = JSON.parse(readFileSync(path, 'utf8'));
   for (const p of doc.providers) {
     const txtPath = resolve(BIO, `${p.npi}.txt`);
+    // ADJUDICATED verdicts outrank every detector in this file and must never be re-derived:
+    //   'human-review'        — a person typed it in the review workbook.
+    //   'audit-agreed'        — two independent bio reads agreed (apply-audit-split.mjs).
+    //   'tiered-verification' — re-checked against the issuing board / programme roster /
+    //                           a re-fetched first-party page (apply-verify-results.mjs).
+    // Skipping them is not an optimisation, it is a correctness requirement. The fallback
+    // branch below uses the OLD deterministic detector, which is exactly what the Sonnet pass
+    // and the two-read gate were built to replace; letting it run over an adjudicated record
+    // silently reinstates the false positives those passes removed, and the next audit-split
+    // then yanks the provider out of the app over a disagreement this file invented.
+    //
+    // THIS HAS NOW BITTEN TWICE. First 'audit-agreed' was missing and 263 adjudicated verdicts
+    // were re-derived; then 'tiered-verification' was missing and 28 MIGS badges vanished on
+    // the next run. The list is keyed on an open-ended string, so EVERY new fellowship_source
+    // value is a fresh chance to regress — hence ADJUDICATED_SOURCES is defined in one place
+    // and any new provenance value MUST be added to it in the same commit that introduces it.
+    if (ADJUDICATED_SOURCES.has(p.fellowship_source)) {
+      humanSkipped++;
+      continue;
+    }
     // Sonnet already read this provider's credentials section — trust that verdict, only
     // (re)compute the minimally-invasive SERVICE sub-field below; never re-derive fellowships.
     const sonnet = p.fellowship_source === 'sonnet-credentials';
@@ -83,5 +116,5 @@ for (const { path } of FILES) {
   if (!DRY) writeFileSync(path, JSON.stringify({ generatedAt: '2026-07-24', providers: doc.providers }, null, 2) + '\n');
 }
 
-console.log(`[sanitize-fellowships] re-detected from bio-text: ${reDetected} · dropped menu-harvested: ${droppedMenu} · legit MIGS+FPMRS duals kept: ${keptDual} · minimally-invasive-service flags: ${misTagged}${DRY ? ' [DRY RUN]' : ''}`);
+console.log(`[sanitize-fellowships] re-detected from bio-text: ${reDetected} · dropped menu-harvested: ${droppedMenu} · legit duals kept: ${keptDual} · minimally-invasive-service flags: ${misTagged} · adjudicated (left untouched): ${humanSkipped}${DRY ? ' [DRY RUN]' : ''}`);
 if (!DRY) console.log('[sanitize-fellowships] wrote all files. Run build-final.mjs then data-integrity.mjs.');

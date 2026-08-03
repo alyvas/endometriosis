@@ -88,7 +88,7 @@ export default function Safe() {
         The SAFE score is a 6-question screen designed for teenagers and young adults. Answer
         for how things are for you now, or were during your teen years.
       </Text>
-      <Disclaimer variant="banner" />
+      {/* No disclaimer here — shown at the screening entry point instead. */}
 
       {sections.map(([section, qs]) => (
         <View key={section} style={styles.section}>

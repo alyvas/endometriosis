@@ -4,9 +4,11 @@
  * The app loads `providers.final.json` — the curated, DISPLAYABLE partition of the
  * directory, produced by `providers/pipeline/build-final.mjs`. A provider is in it
  * iff they actively treat endometriosis (verified / bio-confirmed endo flag) OR hold
- * a MIGS fellowship with a working bio URL. The other three runtime files
- * (`providers.urls.json` / `providers.error-urls.json` / `providers.no-url.json`)
- * are the non-displayable pipeline pools and are never imported here.
+ * a MIGS fellowship with a working bio URL, AND two independent bio reads agree on
+ * that eligibility. The other four runtime files — the adjudication queue
+ * (`providers.to-review.json`, where the two reads DISAGREED) and the three
+ * non-displayable pools (`providers.urls.json` / `providers.error-urls.json` /
+ * `providers.no-url.json`) — are never imported here.
  *
  * THIS SAMPLE DATA IS FOR DEMONSTRATION. Confirm every provider's credentials
  * and insurance participation directly with their office before relying on it.
@@ -25,6 +27,25 @@ export const PROVIDERS_UPDATED_AT = generated.generatedAt;
 // are FACILITIES, surfaced as their own entries in search — not providers.
 export const CENTERS = centersData.centers || [];
 export const CENTERS_ACCREDITATION = centersData.accreditation || '';
+// Where the centre registry came from — surfaced in the finder so a patient can see who
+// accredits these facilities and go check the list themselves.
+export const CENTERS_SOURCE = centersData.source || '';
+
+/**
+ * States with NO displayable provider, computed from the data rather than hardcoded so the
+ * list cannot go stale as coverage grows. The finder names these outright: a patient in
+ * Wyoming searching and finding nothing deserves to know it is a gap in our verification,
+ * not a verdict that no endometriosis surgeon practises in their state.
+ */
+export function statesWithoutProviders() {
+  const covered = new Set();
+  for (const s of SURGEONS) {
+    for (const st of (s.states && s.states.length ? s.states : [s.state])) {
+      if (st) covered.add(String(st).toUpperCase());
+    }
+  }
+  return US_STATES.filter((s) => !covered.has(s.code));
+}
 
 // US states + DC for the state picker.
 export const US_STATES = [
@@ -211,19 +232,31 @@ export function resolveZip(zip) {
  * (fellowship training), 'verified' (curated).
  * @returns {Array<{label:string, kind:'endo'|'fellow'|'verified'}>}
  */
+// The fellowships the finder surfaces, in display order. MIGS is the endometriosis
+// fellowship; the other three legitimately co-occur with endometriosis care — FPMRS
+// (urogynecology), REI (fertility surgery for endo), PAG (adolescent endometriosis).
+export const SURFACED_FELLOWSHIPS = ['MIGS', 'FPMRS', 'REI', 'PAG'];
+// Badge text. MIGS/FPMRS/REI are widely-used acronyms; PAG is not, so it is spelled out.
+export const FELLOWSHIP_SHORT = {
+  MIGS: 'MIGS',
+  FPMRS: 'FPMRS',
+  REI: 'REI',
+  PAG: 'Pediatric & adolescent gynecology',
+};
+
 export function providerBadges(s) {
   const b = [];
   // Fellowship(s) FIRST — the training line sits directly under the provider's name.
-  // Data carries only {MIGS, FPMRS} (sanitize-fellowships.mjs), so a genuinely dual-trained
-  // surgeon shows both; the display order is MIGS then FPMRS.
-  for (const f of ['MIGS', 'FPMRS'].filter((f) => (s.fellowships || []).includes(f))) {
-    b.push({ label: `${f} fellowship`, kind: 'fellow' });
+  // Data carries {MIGS, FPMRS, REI, PAG} (sanitize-fellowships.mjs), so a genuinely
+  // dual-trained surgeon shows both; MIGS leads, then the co-occurring subspecialties.
+  for (const f of SURFACED_FELLOWSHIPS.filter((f) => (s.fellowships || []).includes(f))) {
+    b.push({ label: `${FELLOWSHIP_SHORT[f]} fellowship`, kind: 'fellow' });
   }
   // Then the endometriosis signals.
   if (s.verified) b.push({ label: '✓ Verified specialist', kind: 'verified' });
   if (s.performs_endometriosis_excision) b.push({ label: 'Performs excision surgery', kind: 'endo' });
   if (s.endometriosis_center_of_excellence) b.push({ label: 'Endometriosis center', kind: 'endo' });
-  if (s.endometriosis_focus) b.push({ label: 'Endometriosis focus', kind: 'endo' });
+  if (s.endometriosis_focus) b.push({ label: 'Treats endometriosis', kind: 'endo' });
   // Minimally-invasive surgery as a service sub-field — shown alongside the endo signals
   // when the provider is NOT a MIGS fellow (a MIGS fellow's fellowship badge already implies it).
   if (s.minimally_invasive_surgery && !(s.fellowships || []).includes('MIGS')) {
@@ -244,14 +277,48 @@ export function treatsEndometriosis(s) {
   );
 }
 
-// Relevance score — ranks providers by how strong their endometriosis signal is, so the
-// list leads with the most-relevant clinicians (e.g. MIGS + excision + center of excellence)
-// rather than by location alone. Higher = more relevant. All signals are bio-verified.
+// The surfaced fellowships that are NOT MIGS. They legitimately co-occur with endometriosis
+// care but, unlike MIGS, are not themselves endometriosis training — so they only lift a
+// provider's tier when the bio ALSO confirms endometriosis care.
+const OTHER_FELLOWSHIPS = SURFACED_FELLOWSHIPS.filter((f) => f !== 'MIGS');
+
+/**
+ * The five ranking tiers (owner directive 2026-07-31). Lower number = higher in results.
+ *
+ * A patient searching this app wants an endometriosis surgeon, and the two things that
+ * predict one are MIGS training (the endometriosis fellowship) and the provider's own page
+ * saying they treat it. The tiers are those two facts crossed:
+ *
+ *   1  MIGS fellowship AND treats endometriosis      — both signals; the strongest match
+ *   2  MIGS fellowship                               — the endo fellowship, endo not stated
+ *   3  Other fellowship (FPMRS/REI/PAG) AND treats endometriosis
+ *   4  Treats endometriosis, no fellowship
+ *   5  Everything else                               — silently last
+ *
+ * Tier 5 is deliberately a CATCH-ALL rather than "mentions minimally invasive surgery": it
+ * is the only tier that can absorb an unforeseen combination, so no provider can ever fall
+ * through the ranking and land in an undefined position. In practice it holds providers a
+ * human reviewer admitted (review_status:'kept') whose pages evidence surgical capability
+ * but never mention endometriosis — shown, because a reviewer vouched for them, but ranked
+ * beneath everyone with an actual endometriosis signal.
+ */
+export function providerTier(s) {
+  const fellowships = s.fellowships || [];
+  const migs = fellowships.includes('MIGS');
+  const endo = treatsEndometriosis(s);
+  if (migs) return endo ? 1 : 2;
+  if (endo) return fellowships.some((f) => OTHER_FELLOWSHIPS.includes(f)) ? 3 : 4;
+  return 5;
+}
+
+// Relevance score — the tier decides the band, the finer signals order providers WITHIN it,
+// and location breaks the remaining ties (see searchSurgeons). Higher = more relevant.
+//
+// The 1000-per-tier step is what makes the tiers real: the within-tier points can total at
+// most 19, so no accumulation of weaker signals can ever promote a provider across a tier
+// boundary. That is the property a plain additive score kept losing.
 export function relevanceScore(s) {
-  let n = 0;
-  // MIGS fellowship is the top priority — it alone outranks every combination of the other
-  // signals, so any MIGS fellow sorts above any non-MIGS provider (owner directive 2026-07-24).
-  if ((s.fellowships || []).includes('MIGS')) n += 100;
+  let n = (6 - providerTier(s)) * 1000;
   if (s.verified) n += 6;                              // hand-curated specialist
   if (s.performs_endometriosis_excision) n += 5;       // excision surgery — the gold standard
   if (s.endometriosis_center_of_excellence) n += 4;    // works at an endo center
@@ -261,16 +328,27 @@ export function relevanceScore(s) {
   return n;
 }
 
-// Displayed specialty. NPPES self-reported taxonomy is the source, but it lags reality: many
-// bio-confirmed endometriosis / MIGS surgeons are still coded "Urogynecology (FPMRS)" from an
-// old registration. Showing that subspecialty next to verified endo signals is misleading, so
-// for those providers we fall back to the accurate base — OB/GYN.
-export function displaySpecialty(s) {
-  if (s.specialty === 'urogyn' && (treatsEndometriosis(s) || (s.fellowships || []).includes('MIGS'))) {
-    return 'OB/GYN';
-  }
-  return s.specialtyLabel || s.specialty;
-}
+// NOTE: `practice` is NOT displayed anywhere either (owner directive 2026-08-01) — same
+// reasoning as the specialty line below, one tier worse. It is NPPES `organization_name`
+// falling back to a page-title heuristic, and only 88 of 545 displayed providers have any
+// value at all. Of those that do, the strings are a grab-bag of things that are not a
+// practice name: portal branding ("My Doctor Online"), a specialty ("Obstetrics &
+// Gynecology"), a job title ("Obstetrician-Gynecologist"), a bare city ("Deer Park, NY"),
+// and truncated scraped page titles ("NewYork-Presbyterian Doctor in New York, NY",
+// "Endometriosis and Fertility Treatment Los Angeles and Newpor"). Rendering it bolded above
+// the address made a minority of cards look authoritative while saying nothing true. The
+// field stays in the data — the pipeline reads it — it is simply never shown.
+
+// NOTE: the specialty line is NOT displayed anywhere (owner directive 2026-07-27). The
+// `specialty`/`specialtyLabel` fields come from the NPPES self-reported NUCC taxonomy — a
+// dropdown the provider picked once, possibly years ago, with no endometriosis or MIGS
+// option in it. The result was incoherent: of the displayed MIGS fellows, 92 were coded
+// "Gynecology", 69 "OB/GYN" and 10 "Urogynecology" — same training, three labels. The old
+// `displaySpecialty()` patched only the urogyn case, and it fired for 21 of 21 urogyn-coded
+// providers, i.e. we were overriding that label 100% of the time. Since every provider here
+// is an OB/GYN by construction, the line carried no information and was removed rather than
+// patched further. The fields remain in the data (the pipeline routes on them); they are
+// simply never rendered.
 
 // A provider's practice sites. New records carry `locations`; fall back to the
 // flat primary fields for older/curated records that don't.

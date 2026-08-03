@@ -1,0 +1,3282 @@
+{
+  "generatedAt": "2026-07-24",
+  "providers": [
+    {
+      "id": "1356376313",
+      "npi": "1356376313",
+      "name": "ADAM GRIFFIN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4510 MAIN STREET, SNYDER, NY 14226",
+      "city": "SNYDER",
+      "state": "NY",
+      "zip": "14226",
+      "phone": "716-839-3057",
+      "locations": [
+        {
+          "address": "4510 MAIN STREET, SNYDER, NY 14226",
+          "city": "SNYDER",
+          "state": "NY",
+          "zip": "14226",
+          "phone": "716-839-3057"
+        }
+      ],
+      "zips": [
+        "14226"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS",
+        "REI"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "endo_source": "https://www.buffaloivf.com/team-dr_adam_griffin.html",
+      "endo_quote": "leader in the use of the da Vinci robotic surgical system for the management of uterine fibroids, endometriosis, tubal factor infertility",
+      "endo_confidence": 0.7,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-24",
+      "bio_url": "https://www.buffaloivf.com/team-dr_adam_griffin.html",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "fellowship_source": "tiered-verification",
+      "audit_status": "agreed",
+      "fellowship_evidence": "Director of the Advanced Pelvic Surgery Fellowship Program in Minimally Invasive Gynecologic Surgery",
+      "fellowship_source_url": "https://www.buffaloivf.com/team-dr_adam_griffin.html",
+      "fellowship_verified_tier": 1,
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ],
+      "review_status": "pending",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS",
+            "REI"
+          ],
+          "note": "currently tagged MIGS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [
+            "REI"
+          ],
+          "tier": 1,
+          "source_url": "https://www.buffaloivf.com/team-dr_adam_griffin.html",
+          "quote": "Director of the Advanced Pelvic Surgery Fellowship Program in Minimally Invasive Gynecologic Surgery",
+          "reasoning": "His own bio states he completed a fellowship in Reproductive Endocrinology and Infertility at Harvard/Brigham and Women's Hospital (2009) and subsequently DIRECTED (did not complete as a trainee) the Advanced Pelvic Surgery/MIGS fellowship at University of Rochester; directing a program is not a training credential."
+        }
+      }
+    },
+    {
+      "id": "1154900165",
+      "npi": "1154900165",
+      "name": "ERIC SHUFFLE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "4500 SAN PABLO RD S, JACKSONVILLE, FL 32224",
+      "city": "JACKSONVILLE",
+      "state": "FL",
+      "zip": "32224",
+      "phone": "904-953-2000",
+      "locations": [
+        {
+          "address": "4500 SAN PABLO RD S, JACKSONVILLE, FL 32224",
+          "city": "JACKSONVILLE",
+          "state": "FL",
+          "zip": "32224",
+          "phone": "904-953-2000"
+        }
+      ],
+      "zips": [
+        "32224"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": true,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "locationKey": "32224,43606|9049532000",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Eric Messer Shuffle, M.D.",
+      "migs_source": {
+        "program": "Mayo Clinic Florida",
+        "role": "current_fellow",
+        "grad_year": null,
+        "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/"
+      },
+      "match_confidence": 0.7,
+      "endo_source": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/",
+      "endo_quote": "I’m especially interested in how robotic-assisted surgery is advancing the management of complex gynecologic conditions like uterine fibroids and endometriosis.",
+      "endo_confidence": 0.98,
+      "endo_onpage": "confirmed",
+      "endo_confirmed_at": "2026-07-18",
+      "bio_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-florida/meet-our-fellows/",
+      "bio_status": "ok",
+      "fellowship_source": "sonnet-credentials",
+      "review_status": "dropped",
+      "review_conflict": "audit_excluded",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [],
+          "endo_quote": "I’m especially interested in how robotic-assisted surgery is advancing the management of complex gynecologic conditions like uterine fibroids and endometriosis.",
+          "fellowship_evidence": null
+        },
+        "audit": {
+          "verdict": "excluded",
+          "notes": "The supplied URL is a program roster/faculty page rather than a clearly matching individual biography.",
+          "reasons": [
+            "Listed URL is not a clearly matching individual biography for this provider.",
+            "No completed MIGS fellowship or explicit endometriosis treatment was verified on the official biography.",
+            "BIOGRAPHY_NAME_MISMATCH_OR_UNCLEAR",
+            "NO_VERIFIED_MIGS_FELLOWSHIP_OR_ENDOMETRIOSIS_TREATMENT_MENTION",
+            "AUDITOR_DID_NOT_CONFIRM_INCLUSION_CRITERION",
+            "LOW_CONFIDENCE_EVIDENCE"
+          ],
+          "performs_migs": null
+        }
+      },
+      "secondary_locations": [
+        {
+          "address": "2142 N COVE BLVD, TOLEDO, OH 43606",
+          "city": "TOLEDO",
+          "state": "OH",
+          "zip": "43606",
+          "phone": "419-291-2192"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-30",
+      "review_note": "currently a fellow; also include Melissa Cantave, M.D. for later years",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ]
+    },
+    {
+      "id": "1700405792",
+      "npi": "1700405792",
+      "name": "NATALIA PARRA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "622 W 168TH ST PH 16, NEW YORK, NY 10032",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10032",
+      "phone": "212-305-2463",
+      "locations": [
+        {
+          "address": "622 W 168TH ST PH 16, NEW YORK, NY 10032",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10032",
+          "phone": "212-305-2463"
+        }
+      ],
+      "zips": [
+        "10032"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "locationKey": "10032|2123052463",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Natalia Parra, MD",
+      "migs_source": {
+        "program": "Columbia University Medical Center",
+        "role": "current_fellow",
+        "grad_year": null,
+        "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "endo_source": "https://doctors.nyp.org/natalia-s-parra-md/acn-west-audubon-primary-care-practice",
+      "endo_quote": "Endometriosis",
+      "endo_confidence": 0.85,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-24",
+      "bio_url": "https://doctors.nyp.org/natalia-s-parra-md/acn-west-audubon-primary-care-practice",
+      "bio_status": "ok",
+      "fellowship_source": "sonnet-credentials",
+      "review_status": "dropped",
+      "review_conflict": "audit_excluded",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [],
+          "endo_quote": "Endometriosis",
+          "fellowship_evidence": null
+        },
+        "audit": {
+          "verdict": "excluded",
+          "notes": "Current-fellow status was not counted as a completed fellowship.",
+          "reasons": [
+            "Biography only lists endometriosis as an interest/condition without a clear treatment claim.",
+            "NO_VERIFIED_MIGS_FELLOWSHIP_OR_ENDOMETRIOSIS_TREATMENT_MENTION",
+            "AUDITOR_DID_NOT_CONFIRM_INCLUSION_CRITERION"
+          ],
+          "performs_migs": null
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-30",
+      "review_note": "currently a fellow",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS"
+      ]
+    },
+    {
+      "id": "1093275794",
+      "npi": "1093275794",
+      "name": "JESSICA CHAOUL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "161 FORT WASHINGTON AVE, NEW YORK, NY 10032",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10032",
+      "phone": "855-756-2496",
+      "locations": [
+        {
+          "address": "161 FORT WASHINGTON AVE, NEW YORK, NY 10032",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10032",
+          "phone": "855-756-2496"
+        }
+      ],
+      "zips": [
+        "10032"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": true,
+      "verified": false,
+      "status": "new",
+      "locationKey": "10032|8557562496",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Jessica Chaoul, MD",
+      "migs_source": {
+        "program": "Columbia University Medical Center",
+        "role": "current_fellow",
+        "grad_year": null,
+        "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "endo_source": "https://doctors.nyp.org/jessica-chaoul-md/acn-west-audubon-primary-care-practice",
+      "endo_quote": "Endometriosis",
+      "endo_confidence": 0.85,
+      "endo_method": "playwright+sonnet",
+      "endo_confirmed_at": "2026-07-24",
+      "bio_url": "https://doctors.nyp.org/jessica-chaoul-md/acn-west-audubon-primary-care-practice",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "fellowship_source": "sonnet-credentials",
+      "review_status": "dropped",
+      "review_conflict": "audit_excluded",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [],
+          "endo_quote": "Endometriosis",
+          "fellowship_evidence": null
+        },
+        "audit": {
+          "verdict": "excluded",
+          "notes": "Current-fellow status was not counted as a completed fellowship.",
+          "reasons": [
+            "Biography only lists endometriosis as an interest/condition without a clear treatment claim.",
+            "NO_VERIFIED_MIGS_FELLOWSHIP_OR_ENDOMETRIOSIS_TREATMENT_MENTION",
+            "AUDITOR_DID_NOT_CONFIRM_INCLUSION_CRITERION"
+          ],
+          "performs_migs": true
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-30",
+      "review_note": "currently a fellow\nMonica Allen, MD\nCaroline Min, MD\nNatalia Parra, MD\nJessica Chaoul, MD",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ]
+    },
+    {
+      "id": "1467461178",
+      "npi": "1467461178",
+      "name": "JENNIFER DROZ, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1101 MADISON ST STE 950, SEATTLE, WA 98104",
+      "city": "SEATTLE",
+      "state": "WA",
+      "zip": "98104",
+      "phone": "206-582-5800",
+      "locations": [
+        {
+          "address": "1101 MADISON ST STE 950, SEATTLE, WA 98104",
+          "city": "SEATTLE",
+          "state": "WA",
+          "zip": "98104",
+          "phone": "206-582-5800"
+        }
+      ],
+      "zips": [
+        "98104"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://seaobgyn.com/physicians/jennifer-droz-md/",
+      "bio_status": "ok",
+      "fellowship_source": "sonnet-credentials",
+      "fellowship_evidence": "a Minimally Invasive Gynecology Fellowship at the University of Rochester",
+      "review_status": "dropped",
+      "review_conflict": "audit_excluded",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "endo_quote": null,
+          "fellowship_evidence": "a Minimally Invasive Gynecology Fellowship at the University of Rochester"
+        },
+        "audit": {
+          "verdict": "excluded",
+          "notes": "Official Seattle OB/GYN bio states she became a laborist in 2024 and no longer sees OB/GYN outpatients.",
+          "reasons": [
+            "Official biography states she no longer sees OB/GYN outpatients and works as a laborist.",
+            "AUDITOR_DID_NOT_CONFIRM_INCLUSION_CRITERION"
+          ],
+          "performs_migs": true
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-30",
+      "review_note": "Dr. Droz has accepted a position as a laborist in 2024 and will no longer be seeing patients in an outpatient clinical setting."
+    },
+    {
+      "id": "1043334808",
+      "npi": "1043334808",
+      "name": "ERNEST LOCKROW, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "8901 ROCKVILLE PIKE, BETHESDA, MD 20889",
+      "city": "BETHESDA",
+      "state": "MD",
+      "zip": "20889",
+      "phone": "301-295-1232",
+      "locations": [
+        {
+          "address": "8901 ROCKVILLE PIKE, BETHESDA, MD 20889",
+          "city": "BETHESDA",
+          "state": "MD",
+          "zip": "20889",
+          "phone": "301-295-1232"
+        }
+      ],
+      "zips": [
+        "20889"
+      ],
+      "states": [
+        "MD"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS",
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.usuhs.edu/profile/ernest-lockrow-do",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "fellowship_source": "sonnet-credentials",
+      "review_status": "dropped",
+      "review_conflict": "audit_excluded",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS",
+            "FPMRS"
+          ],
+          "endo_quote": null,
+          "fellowship_evidence": null
+        },
+        "audit": {
+          "verdict": "excluded",
+          "notes": "Founding and directing the DoD MIGS fellowship is leadership, not evidence of fellowship completion. The bio contains no endometriosis mention.",
+          "reasons": [
+            "No verified completed MIGS fellowship and no provider-specific official biography statement that the physician treats endometriosis.",
+            "NO_VERIFIED_MIGS_FELLOWSHIP_OR_ENDOMETRIOSIS_TREATMENT_MENTION",
+            "AUDITOR_DID_NOT_CONFIRM_INCLUSION_CRITERION"
+          ],
+          "performs_migs": true
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-30",
+      "review_note": "emeritus"
+    },
+    {
+      "id": "1265091623",
+      "npi": "1265091623",
+      "name": "SARAH THAPPA, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "601 ELMWOOD AVE., ROCHESTER, NY 14642",
+      "city": "ROCHESTER",
+      "state": "NY",
+      "zip": "14642",
+      "phone": "585-276-5368",
+      "locations": [
+        {
+          "address": "601 ELMWOOD AVE., ROCHESTER, NY 14642",
+          "city": "ROCHESTER",
+          "state": "NY",
+          "zip": "14642",
+          "phone": "585-276-5368"
+        }
+      ],
+      "zips": [
+        "14642"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "14621,14642|5852765368",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Sarah Thappa, DO, MS",
+      "migs_source": {
+        "program": "Weill Cornell Medicine",
+        "role": "current_fellow",
+        "grad_year": null,
+        "source_url": "https://obgyn.weillcornell.org/sarah-thappa-do-ms"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url": "https://obgyn.weillcornell.org/sarah-thappa-do-ms",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "fellowship_source": "sonnet-credentials",
+      "secondary_locations": [
+        {
+          "address": "1425 PORTLAND AVE, ROCHESTER, NY 14621",
+          "city": "ROCHESTER",
+          "state": "NY",
+          "zip": "14621",
+          "phone": "585-922-4683"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "MIGS"
+          ],
+          "tier": 4,
+          "source_url": "https://obgyn.weillcornell.org/about-us/our-fellows",
+          "quote": "Complex Benign Gynecology ... Sarah Thappa, DO, MS (PGY-6) ... Expected graduation: 2025",
+          "reasoning": "Weill Cornell's own fellows-listing page shows her as the Complex Benign Gynecology fellow with an expected 2025 graduation, and Weill Cornell's own program page states its Complex Benign Gynecology fellowship IS its Minimally Invasive Gynecologic Surgery fellowship; today is 2026-07-30, over a year past her expected graduation, so the fellowship is inferred complete (her own bio page's 'PGY-6/Fellow' label appears stale, not updated post-graduation).",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_note": "still in training (Weill Cornell fellows page) — fellowship not completed",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ]
+    },
+    {
+      "id": "1972553121",
+      "npi": "1972553121",
+      "name": "BARBARA STRICKER, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "687 N MAIN ST, ATTLEBORO, MA 02703",
+      "city": "ATTLEBORO",
+      "state": "MA",
+      "zip": "02703",
+      "phone": "508-222-3200",
+      "locations": [
+        {
+          "address": "687 N MAIN ST, ATTLEBORO, MA 02703",
+          "city": "ATTLEBORO",
+          "state": "MA",
+          "zip": "02703",
+          "phone": "508-222-3200"
+        }
+      ],
+      "zips": [
+        "02703"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "bio_url": "https://www.sturdyhealth.org/find-a-provider/profile/barbara-stricker/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/barbara-stricker-md",
+          "quote": "Female Pelvic Medicine and Reconstructive Surgery - American Board of Obstetrics and Gynecology",
+          "reasoning": "Her practice's own page (sturdyhealth.org) returned HTTP 403 on direct fetch and ABOG Verify Certification was not fetchable, but Doximity confirms FPMRS board certification (matching the existing tag); no fellowship or ABOG Focused Practice Designation in MIGS is corroborated anywhere, and her 1988-1992 residency predates the FMIGS program (established 2001), making a completed MIGS fellowship implausible despite the practice page listing 'Minimally Invasive Gynecological Surgery' alongside her certifications.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_note": "no endometriosis mention on bio",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ]
+    },
+    {
+      "id": "1881856797",
+      "npi": "1881856797",
+      "name": "SHERIF EL NASHAR, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4500 SAN PABLO RD S, JACKSONVILLE, FL 32224",
+      "city": "JACKSONVILLE",
+      "state": "FL",
+      "zip": "32224",
+      "phone": "904-953-2000",
+      "locations": [
+        {
+          "address": "4500 SAN PABLO RD S, JACKSONVILLE, FL 32224",
+          "city": "JACKSONVILLE",
+          "state": "FL",
+          "zip": "32224",
+          "phone": "904-953-2000"
+        }
+      ],
+      "zips": [
+        "32224"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.mayo.edu/research/faculty/el-nashar-sherif-a-m-b-b-ch-m-s/bio-20551465",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://case.edu/medicine/reproductive-biology/faculty-residents-fellows/academic-faculty/sherif-el-nashar",
+          "quote": "Fellowship in Urogynecology, Mayo Clinic ... American Board of Obstetrics and Gynecology - Female Pelvic Medicine and Reconstructive Surgery",
+          "reasoning": "His listed bio_url (mayo.edu) returned HTTP 403; his Case Western Reserve School of Medicine faculty profile (first-party, tier 4) confirms both a completed urogynecology fellowship at Mayo Clinic and ABOG FPMRS board certification.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_note": "no endometriosis mention on bio",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ]
+    },
+    {
+      "id": "1275778680",
+      "npi": "1275778680",
+      "name": "OMAR DUENAS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1 MEDICAL CENTER DR, MORGANTOWN, WV 26506",
+      "city": "MORGANTOWN",
+      "state": "WV",
+      "zip": "26506",
+      "phone": "914-318-4852",
+      "locations": [
+        {
+          "address": "1 MEDICAL CENTER DR, MORGANTOWN, WV 26506",
+          "city": "MORGANTOWN",
+          "state": "WV",
+          "zip": "26506",
+          "phone": "914-318-4852"
+        }
+      ],
+      "zips": [
+        "26506"
+      ],
+      "states": [
+        "WV"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://doctors.wvumedicine.org/profile/?id=4501",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://directory.hsc.wvu.edu/Profile/51555",
+          "quote": "Fellowship - Female Pelvic Medicine and Reconstructive Surgery University of Massachusetts",
+          "reasoning": "His WVU Health Sciences Center faculty directory profile (first-party, individual page) documents a completed FPMRS fellowship at UMass, matching his existing FPMRS tag; his own WVU doctor-finder page would not render for verification and independent search corroborates only the FPMRS fellowship.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_note": "no endometriosis mention on bio",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ]
+    },
+    {
+      "id": "1821358839",
+      "npi": "1821358839",
+      "name": "ANDREA AVONDSTONDT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "21 COLUMBIA ST STE 100, ORLANDO, FL 32806",
+      "city": "ORLANDO",
+      "state": "FL",
+      "zip": "32806",
+      "phone": "321-842-4810",
+      "locations": [
+        {
+          "address": "21 COLUMBIA ST STE 100, ORLANDO, FL 32806",
+          "city": "ORLANDO",
+          "state": "FL",
+          "zip": "32806",
+          "phone": "321-842-4810"
+        }
+      ],
+      "zips": [
+        "32806"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.orlandohealth.com/physician-finder/andrea-avondstondt-md",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery",
+      "minimally_invasive_surgery": true,
+      "secondary_locations": [
+        {
+          "address": "293 NW PEACOCK BLVD STE 202, PORT ST LUCIE, FL 34986",
+          "city": "PORT ST LUCIE",
+          "state": "FL",
+          "zip": "34986",
+          "phone": "772-878-6599"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/andrea-avondstondt-md",
+          "quote": "Urogynecology and Reconstructive Pelvic Surgery (Obgyn), Atlantic Health, 2017-2020; Female Pelvic Medicine and Reconstructive Surgery (American Board of Obstetrics and Gynecology)",
+          "reasoning": "Fellowship + FPMRS board certification confirmed (own bio_url returned HTTP 429 on repeated tries, so Doximity used as the definitive fallback); no MIGS training or endometriosis interest found (her focus is incontinence, prolapse, robotic-assisted hysterectomy for endometrial cancer, which is unrelated to endometriosis).",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1700804242",
+      "npi": "1700804242",
+      "name": "WILLIAM MOORE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3368 HIGHWAY 280, ALEXANDER CITY, AL 35010",
+      "city": "ALEXANDER CITY",
+      "state": "AL",
+      "zip": "35010",
+      "phone": "256-234-3477",
+      "locations": [
+        {
+          "address": "3368 HIGHWAY 280, ALEXANDER CITY, AL 35010",
+          "city": "ALEXANDER CITY",
+          "state": "AL",
+          "zip": "35010",
+          "phone": "256-234-3477"
+        }
+      ],
+      "zips": [
+        "35010"
+      ],
+      "states": [
+        "AL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://russellcares.com/physicians/william-h-moore-md/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/william-moore-md-e06a6d13",
+          "quote": "American Board of Obstetrics and Gynecology: Female Pelvic Medicine and Reconstructive Surgery",
+          "reasoning": "His bio_url describes him only as a 'Gynecologist, Urogynecologist & Infertility Specialist' (job title, no fellowship). Doximity shows no listed fellowship but an ABOG subspecialty board certification in FPMRS, which requires an accredited fellowship. No endometriosis mention anywhere.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1487049565",
+      "npi": "1487049565",
+      "name": "NINA METCALFE, MD, MS",
+      "credential": "MD, MS",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1800 PEACHTREE ST NW STE 700, ATLANTA, GA 30309",
+      "city": "ATLANTA",
+      "state": "GA",
+      "zip": "30309",
+      "phone": "678-344-8900",
+      "locations": [
+        {
+          "address": "1800 PEACHTREE ST NW STE 700, ATLANTA, GA 30309",
+          "city": "ATLANTA",
+          "state": "GA",
+          "zip": "30309",
+          "phone": "678-344-8900"
+        }
+      ],
+      "zips": [
+        "30309"
+      ],
+      "states": [
+        "GA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://advancedgynecology.com/providers/nina-metcalfe-md",
+      "bio_status": "ok",
+      "secondary_locations": [
+        {
+          "address": "11660 ALPHARETTA HWY STE 710, ROSWELL, GA 30076",
+          "city": "ROSWELL",
+          "state": "GA",
+          "zip": "30076",
+          "phone": "404-495-5394"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/nina-metcalfe-md",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2019 - 2022",
+          "reasoning": "Doximity shows a completed FPMRS fellowship at Emory (2019-2022) and ABOG FPMRS board certification. Her own practice bio page frames endometriosis as a condition 'the practice' treats generally (per direct page read), not a personal clinical interest of hers — her individual bio paragraph covers only her education and personal background.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1033475025",
+      "npi": "1033475025",
+      "name": "GNANKANG NAPOE, MD, MS",
+      "credential": "MD, MS",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "55 FRUIT ST, BOSTON, MA 02114",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02114",
+      "phone": "617-724-2229",
+      "locations": [
+        {
+          "address": "55 FRUIT ST, BOSTON, MA 02114",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02114",
+          "phone": "617-724-2229"
+        }
+      ],
+      "zips": [
+        "02114"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://www.massgeneral.org/doctors/24615/gnankang-napoe",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "bio_url": "https://www.massgeneral.org/doctors/24615/gnankang-napoe",
+      "bio_status": "ok",
+      "secondary_locations": [
+        {
+          "address": "75 FRANCIS ST, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-4838"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/gnankang-napoe-md",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2016 - 2019 at Women and Infants Hospital of Rhode Island/Brown University; American Board of Obstetrics and Gynecology Female Pelvic Medicine and Reconstructive Surgery",
+          "reasoning": "She is Chief/Division Chief of Urogynecology and Reconstructive Pelvic Surgery at Mass General Brigham; Doximity confirms completed FPMRS fellowship and board certification. No endometriosis evidence found.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "fellowship_source": "tiered-verification",
+      "fellowship_evidence": "Fellowship, Women and Infants Hospital/ Brown University",
+      "fellowship_source_url": "https://www.massgeneral.org/doctors/24615/gnankang-napoe",
+      "fellowship_verified_tier": 1,
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1942529367",
+      "npi": "1942529367",
+      "name": "EMIL GURSHUMOV, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "3049 BRIGHTON 6TH ST, BROOKLYN, NY 11235",
+      "city": "BROOKLYN",
+      "state": "NY",
+      "zip": "11235",
+      "phone": "718-934-0322",
+      "locations": [
+        {
+          "address": "3049 BRIGHTON 6TH ST, BROOKLYN, NY 11235",
+          "city": "BROOKLYN",
+          "state": "NY",
+          "zip": "11235",
+          "phone": "718-934-0322"
+        }
+      ],
+      "zips": [
+        "11235"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [],
+      "website": "https://www.southnassau.org/south-nassau-nursing/find-a-doctor/gurshumov-emil-md-181",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "REI: reproductive endocrinology; FPMRS: female pelvic medicine; GYN_ONC: gynecologic oncology; MFM: maternal fetal medicine; PAG: pediatric and adolescent gynecology",
+      "bio_url": "https://www.southnassau.org/south-nassau-nursing/find-a-doctor/gurshumov-emil-md-181",
+      "bio_status": "ok",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/emil-gurshumov-md",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery, Atlantic Health (Mt. Sinai School of Medicine at Atlantic Health), 2010-2013, Status: Completed",
+          "reasoning": "His bio_url (South Nassau find-a-doctor page) is a generic search interface with no individual content. Doximity confirms a completed FPMRS fellowship 2010-2013. His practice materials describe only incontinence/prolapse/pelvic floor disorders; no endometriosis mention.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1851579528",
+      "npi": "1851579528",
+      "name": "DANIELLE MARKLE PRICE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1925 MIZELL AVE, WINTER PARK, FL 32792",
+      "city": "WINTER PARK",
+      "state": "FL",
+      "zip": "32792",
+      "phone": "407-303-1380",
+      "locations": [
+        {
+          "address": "1925 MIZELL AVE, WINTER PARK, FL 32792",
+          "city": "WINTER PARK",
+          "state": "FL",
+          "zip": "32792",
+          "phone": "407-303-1380"
+        }
+      ],
+      "zips": [
+        "32792"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://www.adventhealth.com/doctors/danielle-markle-price-md-1851579528",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "bio_url": "https://www.adventhealth.com/doctors/danielle-markle-price-md-1851579528",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/danielle-markle-price-md",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), UC Irvine; Board Certifications: Female Pelvic Medicine and Reconstructive Surgery",
+          "reasoning": "adventhealth.com blocked WebFetch (403); Doximity confirms a completed FPMRS fellowship and ABOG board cert. 'Specialist in robotic and minimally invasive gynecologic surgery' describes her practice, not a fellowship. No endometriosis statement found.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1386955037",
+      "npi": "1386955037",
+      "name": "CHIDIMMA ABANULO, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "5289 NE ELAM YOUNG PKWY STE 150, HILLSBORO, OR 97124",
+      "city": "HILLSBORO",
+      "state": "OR",
+      "zip": "97124",
+      "phone": "971-353-4925",
+      "locations": [
+        {
+          "address": "5289 NE ELAM YOUNG PKWY STE 150, HILLSBORO, OR 97124",
+          "city": "HILLSBORO",
+          "state": "OR",
+          "zip": "97124",
+          "phone": "971-353-4925"
+        }
+      ],
+      "zips": [
+        "97124"
+      ],
+      "states": [
+        "OR"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.providence.org/doctors/urogynecology/or/portland/chidimma-abanulo-1386955037",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/chidimma-abanulo-md",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2015 - 2018",
+          "reasoning": "Doximity confirms a completed urogynecology (FPMRS) fellowship at Emory (2015-2018); her Providence bio lists 'Minimally Invasive Gynecologic Surgery' only inside an alphabetized services/conditions list, not a fellowship, and endometriosis is not mentioned.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1659344422",
+      "npi": "1659344422",
+      "name": "DOBIE GILES, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "600 HIGHLAND AVE, MADISON, WI 53792",
+      "city": "MADISON",
+      "state": "WI",
+      "zip": "53792",
+      "phone": "608-263-6240",
+      "locations": [
+        {
+          "address": "600 HIGHLAND AVE, MADISON, WI 53792",
+          "city": "MADISON",
+          "state": "WI",
+          "zip": "53792",
+          "phone": "608-263-6240"
+        }
+      ],
+      "zips": [
+        "53792"
+      ],
+      "states": [
+        "WI"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.uwhealth.org/providers/dobie-l-giles-md",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://www.obgyn.wisc.edu/directory/profile/20738717",
+          "quote": "Mayo Clinic, Phoenix, AZ (fellowship, Urogynecology and Reconstructive Pelvic Surgery); American Board of Obstetrics and Gynecology - Female Pelvic Medicine and Reconstructive Surgery",
+          "reasoning": "UW-Madison OB-GYN institutional faculty page confirms a completed FPMRS fellowship at Mayo Clinic Arizona; his UW Health bio page returned 403 but this first-party departmental page corroborates. No MIGS fellowship or endometriosis mention.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1336147693",
+      "npi": "1336147693",
+      "name": "EARLE PESCATORE, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "61 MEMORIAL MEDICAL PKWY STE 3807, PALM COAST, FL 32164",
+      "city": "PALM COAST",
+      "state": "FL",
+      "zip": "32164",
+      "phone": "386-231-5386",
+      "locations": [
+        {
+          "address": "61 MEMORIAL MEDICAL PKWY STE 3807, PALM COAST, FL 32164",
+          "city": "PALM COAST",
+          "state": "FL",
+          "zip": "32164",
+          "phone": "386-231-5386"
+        }
+      ],
+      "zips": [
+        "32164"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "bio_url": "https://www.adventhealth.com/doctors/earle-pescatore-do-1336147693",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "secondary_locations": [
+        {
+          "address": "2021 E COMMERCIAL BLVD, FT LAUDERDALE, FL 33308",
+          "city": "FT LAUDERDALE",
+          "state": "FL",
+          "zip": "33308",
+          "phone": "954-734-1298"
+        },
+        {
+          "address": "751 N RUTLEDGE ST, SPRINGFIELD, IL 62702",
+          "city": "SPRINGFIELD",
+          "state": "IL",
+          "zip": "62702",
+          "phone": "217-545-8000"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://www.adventhealth.com/find-doctor/doctor/earle-pescatore-do-1336147693",
+          "quote": "sub-specialty certified in Female Pelvic Medicine and Reconstructive Surgery (FPMRS)",
+          "reasoning": "First-party AdventHealth listing confirms FPMRS board subspecialty certification (his adventhealth.com/doctors bio page returned 403, but this AdventHealth find-doctor page is the same first-party domain). His separate 'fellowship in health care policy' is unrelated to MIGS. No endometriosis mention.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1285918433",
+      "npi": "1285918433",
+      "name": "CHRISTA LEWIS, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2451 INTELLIPLEX DR STE 260, SHELBYVILLE, IN 46176",
+      "city": "SHELBYVILLE",
+      "state": "IN",
+      "zip": "46176",
+      "phone": "317-398-0121",
+      "locations": [
+        {
+          "address": "2451 INTELLIPLEX DR STE 260, SHELBYVILLE, IN 46176",
+          "city": "SHELBYVILLE",
+          "state": "IN",
+          "zip": "46176",
+          "phone": "317-398-0121"
+        }
+      ],
+      "zips": [
+        "46176"
+      ],
+      "states": [
+        "IN"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.mymhp.org/physicians/christa-lewis-do/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology",
+      "secondary_locations": [
+        {
+          "address": "2451 INTELLIPLEX DR, SHELBYVILLE, IN 46176",
+          "city": "SHELBYVILLE",
+          "state": "IN",
+          "zip": "46176",
+          "phone": "317-392-3211"
+        },
+        {
+          "address": "2451 INTELLIPLEX DR STE 230, SHELBYVILLE, IN 46176",
+          "city": "SHELBYVILLE",
+          "state": "IN",
+          "zip": "46176",
+          "phone": "317-398-0193"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/christa-lewis-do",
+          "quote": "Atlantic Health Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2010 - 2013",
+          "reasoning": "Doximity confirms a completed urogynecology (FPMRS) fellowship at Atlantic Health (2010-2013), matching the fellowship location named on her own hospital bio; her bio_url is dominated by unrelated hospital-wide service navigation and mentions no endometriosis or MIGS fellowship.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1144230889",
+      "npi": "1144230889",
+      "name": "ANNA MCNANLEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "3931 LOUISIANA AVE S, ST LOUIS PARK, MN 55426",
+      "city": "ST LOUIS PARK",
+      "state": "MN",
+      "zip": "55426",
+      "phone": "952-993-1586",
+      "locations": [
+        {
+          "address": "3931 LOUISIANA AVE S, ST LOUIS PARK, MN 55426",
+          "city": "ST LOUIS PARK",
+          "state": "MN",
+          "zip": "55426",
+          "phone": "952-993-1586"
+        }
+      ],
+      "zips": [
+        "55426"
+      ],
+      "states": [
+        "MN"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.healthpartners.com/care/find/doctor/79836/",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/anna-mcnanley-md",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2007 - 2010",
+          "reasoning": "FPMRS fellowship at University of Rochester Medical Center and ABOG FPMRS board certification confirmed; no MIGS or endometriosis mention.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1962457663",
+      "npi": "1962457663",
+      "name": "GARY HARVEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2825 FORT MISSOULA RD, MISSOULA, MT 59804",
+      "city": "MISSOULA",
+      "state": "MT",
+      "zip": "59804",
+      "phone": "406-728-4292",
+      "locations": [
+        {
+          "address": "2825 FORT MISSOULA RD, MISSOULA, MT 59804",
+          "city": "MISSOULA",
+          "state": "MT",
+          "zip": "59804",
+          "phone": "406-728-4292"
+        }
+      ],
+      "zips": [
+        "59804"
+      ],
+      "states": [
+        "MT"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.garyharveymd.com/about",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecologist",
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 1,
+          "source_url": "https://www.garyharveymd.com/about",
+          "quote": "Dr. Harvey is certified by the American Board of Obstetrics and Gynecology and is a Fellow of the American College of Obstetricians and Gynecologists.",
+          "reasoning": "No fellowship (MIGS or FPMRS) is documented anywhere despite his 'urogynecologist'/'certified robotic surgeon' branding, which is job-title language only; 'Endometriosis Pelvic Pain' appears solely in the site's duplicated top-nav services menu (confirmed to be a site-wide menu, not a personal conditions-treated narrative), so it does not count as attributed to him."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1275502072",
+      "npi": "1275502072",
+      "name": "CHRISTOPHER FABRICANT, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "655 SHREWSBURY AVE STE 201, SHREWSBURY, NJ 07702",
+      "city": "SHREWSBURY",
+      "state": "NJ",
+      "zip": "07702",
+      "phone": "732-269-7903",
+      "locations": [
+        {
+          "address": "655 SHREWSBURY AVE STE 201, SHREWSBURY, NJ 07702",
+          "city": "SHREWSBURY",
+          "state": "NJ",
+          "zip": "07702",
+          "phone": "732-269-7903"
+        }
+      ],
+      "zips": [
+        "07702"
+      ],
+      "states": [
+        "NJ"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://jerseyshoreuniversitymedicalcenter.com/find-a-doctor/1275502072/fabricant",
+      "bio_status": "ok",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/christopher-fabricant-md",
+          "quote": "University of Texas Southwestern Medical Center Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn)",
+          "reasoning": "bio_url redirects to a generic Hackensack Meridian hospital-location page with an A-Z specialty menu (Neurosurgery, Radiology, Stroke Care, Vascular, etc.) unrelated to him - exactly the menu-harvest artifact the sanitizer is meant to catch. His actual fellowship, confirmed on Doximity, was in Urogynecology/FPMRS, not MIGS. No endometriosis evidence found.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1659613818",
+      "npi": "1659613818",
+      "name": "CHRISTINE PAN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "18220 SH 249, HOUSTON, TX 77070",
+      "city": "HOUSTON",
+      "state": "TX",
+      "zip": "77070",
+      "phone": "346-604-1423",
+      "locations": [
+        {
+          "address": "18220 SH 249, HOUSTON, TX 77070",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77070",
+          "phone": "346-604-1423"
+        }
+      ],
+      "zips": [
+        "77070"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://www.houstonmethodist.org/doctor/christine-pan/",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "bio_url": "https://www.houstonmethodist.org/doctor/christine-pan/",
+      "bio_status": "ok",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/christine-pan-md",
+          "quote": "Fellowship, Female Pelvic Medicine And Reconstructive Surgery (Obgyn), 2017 - 2020, Indiana University School of Medicine",
+          "reasoning": "Houston Methodist bio_url is a generic nav shell with no personal content; Doximity confirms a completed FPMRS fellowship and ABOG FPMRS board cert. No MIGS or endometriosis evidence found.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1346236551",
+      "npi": "1346236551",
+      "name": "BRYAN PERKINS, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "8051 S EMERSON AVE STE 400, INDIANAPOLIS, IN 46237",
+      "city": "INDIANAPOLIS",
+      "state": "IN",
+      "zip": "46237",
+      "phone": "317-865-3600",
+      "locations": [
+        {
+          "address": "8051 S EMERSON AVE STE 400, INDIANAPOLIS, IN 46237",
+          "city": "INDIANAPOLIS",
+          "state": "IN",
+          "zip": "46237",
+          "phone": "317-865-3600"
+        }
+      ],
+      "zips": [
+        "46237"
+      ],
+      "states": [
+        "IN"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://axiawh.com/providers/perkins-bryan/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/bryan-perkins-md",
+          "quote": "",
+          "reasoning": "Practice bio lists Urogynecology/Minimally Invasive Surgery only as specialty tags, and his Doximity education record shows medical school + residency only, no fellowship at all; no endometriosis mention anywhere."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1730133851",
+      "npi": "1730133851",
+      "name": "CHRISTINE GALE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "2100 CLINCH AVE STE 310, KNOXVILLE, TN 37916",
+      "city": "KNOXVILLE",
+      "state": "TN",
+      "zip": "37916",
+      "phone": "865-546-0221",
+      "locations": [
+        {
+          "address": "2100 CLINCH AVE STE 310, KNOXVILLE, TN 37916",
+          "city": "KNOXVILLE",
+          "state": "TN",
+          "zip": "37916",
+          "phone": "865-546-0221"
+        }
+      ],
+      "zips": [
+        "37916"
+      ],
+      "states": [
+        "TN"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.fsobgyn.com/team-member/dr-christine-l-gale/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "tier": null,
+          "source_url": "https://www.fsobgyn.com/team-member/dr-christine-l-gale/",
+          "quote": "",
+          "reasoning": "Her bio_url now resolves to a Fort Sanders OBGYN team roster that does not include her at all (practice/page has changed); no acceptable-tier source could be found. Multiple lower-tier directory listings independently describe her only as general OB/GYN (adolescent medicine, birth control, C-section) with FACOG, with no mention of FPMRS or MIGS anywhere, so the currently-tagged FPMRS appears unsupported, but nothing definitive could be confirmed."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1720570682",
+      "npi": "1720570682",
+      "name": "STEPHANIE AMAYA, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1441 N 12TH ST FL 3, PHOENIX, AZ 85006",
+      "city": "PHOENIX",
+      "state": "AZ",
+      "zip": "85006",
+      "phone": "602-521-5700",
+      "locations": [
+        {
+          "address": "1441 N 12TH ST FL 3, PHOENIX, AZ 85006",
+          "city": "PHOENIX",
+          "state": "AZ",
+          "zip": "85006",
+          "phone": "602-521-5700"
+        }
+      ],
+      "zips": [
+        "85006"
+      ],
+      "states": [
+        "AZ"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://phoenixmed.arizona.edu/obgyn/faculty/obstetrics-and-gynecology",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology; MFM: maternal-fetal medicine; CFP: complex family planning",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 1,
+          "source_url": "https://phoenixmed.arizona.edu/obgyn/faculty/obstetrics-and-gynecology",
+          "quote": "Fellowship: Complex Family Planning, Stanford University",
+          "reasoning": "Her own listed fellowship is Complex Family Planning at Stanford; 'Complex Benign Gynecology & Minimally Invasive Gynecologic Surgery' on the page is a separate faculty-division heading, not attributed to her as a completed fellowship; no FPMRS or endometriosis is mentioned for her."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1902919954",
+      "npi": "1902919954",
+      "name": "YVONNE COLLINS, MD, FACOG",
+      "credential": "MD, FACOG",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4440 W 95TH ST, OAK LAWN, IL 60453",
+      "city": "OAK LAWN",
+      "state": "IL",
+      "zip": "60453",
+      "phone": "708-684-5630",
+      "locations": [
+        {
+          "address": "4440 W 95TH ST, OAK LAWN, IL 60453",
+          "city": "OAK LAWN",
+          "state": "IL",
+          "zip": "60453",
+          "phone": "708-684-5630"
+        }
+      ],
+      "zips": [
+        "60453"
+      ],
+      "states": [
+        "IL"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "FPMRS",
+        "REI"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.feinberg.northwestern.edu/sites/obgyn/faculty/profile.html?xid=53375",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; REI: reproductive endocrinology & infertility; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS",
+            "REI"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 4,
+          "source_url": "https://medsocietiesforclimatehealth.org/team/yvonne-collins/",
+          "quote": "Fellowship training in Gynecologic Oncology at Roswell Park Cancer Institute in Buffalo, New York.",
+          "reasoning": "Her Northwestern faculty page rendered no bio text; the cached excerpt naming MIGS/REI was the department's whole division list (a shared menu), not her own credentials, and her own professional society bio confirms her actual fellowship was Gynecologic Oncology -- so the currently-tagged FPMRS and REI are both menu-harvest false positives."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1326482696",
+      "npi": "1326482696",
+      "name": "JOCELYN FITZGERALD, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "300 HALKET ST STE 5600, PITTSBURGH, PA 15213",
+      "city": "PITTSBURGH",
+      "state": "PA",
+      "zip": "15213",
+      "phone": "412-641-6665",
+      "locations": [
+        {
+          "address": "300 HALKET ST STE 5600, PITTSBURGH, PA 15213",
+          "city": "PITTSBURGH",
+          "state": "PA",
+          "zip": "15213",
+          "phone": "412-641-6665"
+        }
+      ],
+      "zips": [
+        "15213"
+      ],
+      "states": [
+        "PA"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.obgyn.pitt.edu/people/jocelyn-fitzgerald-md",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_quote_implies_only",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 1,
+          "source_url": "https://www.obgyn.pitt.edu/people/jocelyn-fitzgerald-md",
+          "quote": "Female Pelvic Medicine and Reconstructive Surgery, Georgetown University School of Medicine",
+          "reasoning": "FPMRS fellowship at Georgetown confirmed. The cached excerpt was a publication title in the Journal of Minimally Invasive Gynecology, not a personal fellowship or endometriosis claim. No endometriosis mention.",
+          "held_because": "quote does not state a completed fellowship or board certification"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1982791505",
+      "npi": "1982791505",
+      "name": "OZ HARMANLI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "800 HOWARD AVE, NEW HAVEN, CT 06519",
+      "city": "NEW HAVEN",
+      "state": "CT",
+      "zip": "06519",
+      "phone": "203-785-6927",
+      "locations": [
+        {
+          "address": "800 HOWARD AVE, NEW HAVEN, CT 06519",
+          "city": "NEW HAVEN",
+          "state": "CT",
+          "zip": "06519",
+          "phone": "203-785-6927"
+        }
+      ],
+      "zips": [
+        "06519"
+      ],
+      "states": [
+        "CT"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS",
+        "PAG"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.yalemedicine.org/specialists/oz-harmanli",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology; PAG: pediatric and adolescent gynecology",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS",
+            "PAG"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://medicine.yale.edu/profile/oz-harmanli/",
+          "quote": "Fellowship: Female Pelvic Medicine and Reconstructive Surgery (Urogynecology) at Temple University School of Medicine, Philadelphia, Pennsylvania in 1997-1999 ... Board certification: ... Female Pelvic Medicine and Reconstructive Surgery (Urogynecology), 2014",
+          "reasoning": "His Yale Medicine bio_url lists no fellowship at all but links out to this Yale School of Medicine academic profile (first-party), which confirms a completed FPMRS fellowship and board certification. It explicitly does NOT mention a Pediatric & Adolescent Gynecology fellowship, so the existing PAG tag appears to be a false positive from a JMIG/JPAG publication-venue mismatch, not evidence of PAG training. No endometriosis mention on either page despite his extensive publication list.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1154434074",
+      "npi": "1154434074",
+      "name": "POORTI RILEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "4600 SW 46TH COURT, OCALA, FL 34474",
+      "city": "OCALA",
+      "state": "FL",
+      "zip": "34474",
+      "phone": "352-369-5999",
+      "locations": [
+        {
+          "address": "4600 SW 46TH COURT, OCALA, FL 34474",
+          "city": "OCALA",
+          "state": "FL",
+          "zip": "34474",
+          "phone": "352-369-5999"
+        }
+      ],
+      "zips": [
+        "34474"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://ocalaflwomenshealth.com/about-us/poorti-riley-m-d/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology",
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 1,
+          "source_url": "https://ocalaflwomenshealth.com/about-us/poorti-riley-m-d/",
+          "quote": "She stayed at the University of Florida to complete a residency in Obstetrics and Gynecology in 1999.",
+          "reasoning": "Own bio shows residency only, general OB/GYN performing robotic surgery, no fellowship of any kind; her practice's urogynecology care is explicitly provided by a colleague (Dr. Kelsey Lipking), so the currently-tagged FPMRS appears misattributed. No endometriosis mention."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1932596681",
+      "npi": "1932596681",
+      "name": "TRANG PHAM, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "2626 N WEBB RD, WICHITA, KS 67226",
+      "city": "WICHITA",
+      "state": "KS",
+      "zip": "67226",
+      "phone": "316-636-6100",
+      "locations": [
+        {
+          "address": "2626 N WEBB RD, WICHITA, KS 67226",
+          "city": "WICHITA",
+          "state": "KS",
+          "zip": "67226",
+          "phone": "316-636-6100"
+        }
+      ],
+      "zips": [
+        "67226"
+      ],
+      "states": [
+        "KS"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://wichitaurology.com/our-team/",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://www.kumc.edu/school-of-medicine/campuses/wichita/academics/obgyn-wichita/about/faculty.html",
+          "quote": "American Board of Obstetrics and Gynecology Subspecialty of Female Pelvic Medicine and Reconstructive Surgery, American Board of Obstetrics and Gynecology",
+          "reasoning": "Her bio_url (a urology group team page) does not include her at all; her KU Medical Center Wichita OB/GYN faculty listing confirms FPMRS board certification. No MIGS fellowship or endometriosis mention was found anywhere.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1235192170",
+      "npi": "1235192170",
+      "name": "JOHN JELOVSEK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "1200 NAVAHO DR, RALEIGH, NC 27609",
+      "city": "RALEIGH",
+      "state": "NC",
+      "zip": "27609",
+      "phone": "919-385-1999",
+      "locations": [
+        {
+          "address": "1200 NAVAHO DR, RALEIGH, NC 27609",
+          "city": "RALEIGH",
+          "state": "NC",
+          "zip": "27609",
+          "phone": "919-385-1999"
+        }
+      ],
+      "zips": [
+        "27609"
+      ],
+      "states": [
+        "NC"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.dukehealth.org/find-doctors-physicians/j-eric-jelovsek-md",
+      "bio_status": "ok",
+      "review_status": "dropped",
+      "review_conflict": "verification_quote_implies_only",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 1,
+          "source_url": "https://www.dukehealth.org/find-doctors-physicians/j-eric-jelovsek-md",
+          "quote": "Female Pelvic Medicine and Reconstructive Surgery, Cleveland Clinic (Ohio), 2003-2006",
+          "reasoning": "FPMRS fellowship at Cleveland Clinic (2003-2006) confirmed, plus FPMRS board certification. The cached excerpt was a bibliography citation ('Robotic surgery' book chapter title), not a personal claim. No endometriosis mention.",
+          "held_because": "quote does not state a completed fellowship or board certification"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1689091514",
+      "npi": "1689091514",
+      "name": "KEILA MUNIZ, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "104 UNION AVE STE 804, SYRACUSE, NY 13203",
+      "city": "SYRACUSE",
+      "state": "NY",
+      "zip": "13203",
+      "phone": "315-370-3505",
+      "locations": [
+        {
+          "address": "104 UNION AVE STE 804, SYRACUSE, NY 13203",
+          "city": "SYRACUSE",
+          "state": "NY",
+          "zip": "13203",
+          "phone": "315-370-3505"
+        }
+      ],
+      "zips": [
+        "13203"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://www.sjhsyr.org/provider/keila-siomara-muniz-md-obstetrics-gynecology",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "bio_url": "https://www.sjhsyr.org/provider/keila-siomara-muniz-md-obstetrics-gynecology",
+      "bio_status": "ok",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://www.sjhsyr.org/newsroom/press-releases/dr-keila-muniz-fellowship-trained-urogynecologist-joins-st-josephs",
+          "quote": "fellowship-trained urogynecologist specializing in the treatment of urinary incontinence, pelvic organ prolapse, and general pelvic medicine",
+          "reasoning": "Hospital press release confirms a completed urogynecology/FPMRS fellowship (Johns Hopkins); her own provider page lists only pelvic-floor conditions, with no MIGS fellowship or endometriosis mention.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1245677582",
+      "npi": "1245677582",
+      "name": "RACHEL HIGH, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "6550 FANNIN ST STE 2221, HOUSTON, TX 77030",
+      "city": "HOUSTON",
+      "state": "TX",
+      "zip": "77030",
+      "phone": "713-441-5800",
+      "locations": [
+        {
+          "address": "6550 FANNIN ST STE 2221, HOUSTON, TX 77030",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77030",
+          "phone": "713-441-5800"
+        }
+      ],
+      "zips": [
+        "77030"
+      ],
+      "states": [
+        "TX"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://www.houstonmethodist.org/doctor/rachel-a-high/",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "bio_url": "https://www.houstonmethodist.org/doctor/rachel-a-high/",
+      "bio_status": "ok",
+      "secondary_locations": [
+        {
+          "address": "18400 KATY FWY STE 360, HOUSTON, TX 77094",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77094",
+          "phone": "713-441-5800"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/rachel-high-do",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2017 - 2020",
+          "reasoning": "Own bio (houstonmethodist.org) returned only nav-menu template text; Doximity shows a completed FPMRS fellowship at Baylor Scott & White; no MIGS or endometriosis mention.",
+          "held_because": "resolved at tier 5 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1700826641",
+      "npi": "1700826641",
+      "name": "SUSAN HENDRIX, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "4727 SAINT ANTOINE ST, DETROIT, MI 48201",
+      "city": "DETROIT",
+      "state": "MI",
+      "zip": "48201",
+      "phone": "313-745-0499",
+      "locations": [
+        {
+          "address": "4727 SAINT ANTOINE ST, DETROIT, MI 48201",
+          "city": "DETROIT",
+          "state": "MI",
+          "zip": "48201",
+          "phone": "313-745-0499"
+        }
+      ],
+      "zips": [
+        "48201"
+      ],
+      "states": [
+        "MI"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://hutzelwomens.com/meet-the-team/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1629286323",
+      "npi": "1629286323",
+      "name": "AMY STENSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "3181 SW SAM JACKSON PARK RD, PORTLAND, OR 97239",
+      "city": "PORTLAND",
+      "state": "OR",
+      "zip": "97239",
+      "phone": "310-279-3079",
+      "locations": [
+        {
+          "address": "3181 SW SAM JACKSON PARK RD, PORTLAND, OR 97239",
+          "city": "PORTLAND",
+          "state": "OR",
+          "zip": "97239",
+          "phone": "310-279-3079"
+        }
+      ],
+      "zips": [
+        "97239"
+      ],
+      "states": [
+        "OR"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.ohsu.edu/providers/amy-l-stenson-md-mph",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery",
+      "minimally_invasive_surgery": true,
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1881638013",
+      "npi": "1881638013",
+      "name": "ROBERT HALTERMAN, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1100 E POPLAR ST, CLARKSVILLE, AR 72830",
+      "city": "CLARKSVILLE",
+      "state": "AR",
+      "zip": "72830",
+      "phone": "479-754-5337",
+      "locations": [
+        {
+          "address": "1100 E POPLAR ST, CLARKSVILLE, AR 72830",
+          "city": "CLARKSVILLE",
+          "state": "AR",
+          "zip": "72830",
+          "phone": "479-754-5337"
+        }
+      ],
+      "zips": [
+        "72830"
+      ],
+      "states": [
+        "AR"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.jrmc.com/medicalservice/womens-health/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgeries",
+      "minimally_invasive_surgery": true,
+      "secondary_locations": [
+        {
+          "address": "4320 WORNALL RD STE 336, KANSAS CITY, MO 64111",
+          "city": "KANSAS CITY",
+          "state": "MO",
+          "zip": "64111",
+          "phone": "816-932-6100"
+        },
+        {
+          "address": "1000 W 10TH ST, ROLLA, MO 65401",
+          "city": "ROLLA",
+          "state": "MO",
+          "zip": "65401",
+          "phone": "573-458-8899"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1205831203",
+      "npi": "1205831203",
+      "name": "RONALD BURTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1432 S DOBSON RD, MESA, AZ 85202",
+      "city": "MESA",
+      "state": "AZ",
+      "zip": "85202",
+      "phone": "480-834-5111",
+      "locations": [
+        {
+          "address": "1432 S DOBSON RD, MESA, AZ 85202",
+          "city": "MESA",
+          "state": "AZ",
+          "zip": "85202",
+          "phone": "480-834-5111"
+        }
+      ],
+      "zips": [
+        "85202"
+      ],
+      "states": [
+        "AZ"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "bio_url": "https://www.thewomanscenter.com/contents/providers1",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ],
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1215008933",
+      "npi": "1215008933",
+      "name": "ACHIM HEINTZE, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "5215 LOUGHBORO RD NW, WASHINGTON, DC 20016",
+      "city": "WASHINGTON",
+      "state": "DC",
+      "zip": "20016",
+      "phone": "202-243-3500",
+      "locations": [
+        {
+          "address": "5215 LOUGHBORO RD NW, WASHINGTON, DC 20016",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "zip": "20016",
+          "phone": "202-243-3500"
+        }
+      ],
+      "zips": [
+        "20016"
+      ],
+      "states": [
+        "DC"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.foxhallobgyn.com/our-doctors/",
+      "bio_status": "ok",
+      "center_id": "the-george-washington-university-hospital",
+      "center_name": "The George Washington University Hospital",
+      "minimally_invasive_surgery": true,
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS"
+      ],
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1629337241",
+      "npi": "1629337241",
+      "name": "SANA ANSARI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1315 JESSE JEWELL PKWY NE STE 201, GAINESVILLE, GA 30501",
+      "city": "GAINESVILLE",
+      "state": "GA",
+      "zip": "30501",
+      "phone": "770-219-8765",
+      "locations": [
+        {
+          "address": "1315 JESSE JEWELL PKWY NE STE 201, GAINESVILLE, GA 30501",
+          "city": "GAINESVILLE",
+          "state": "GA",
+          "zip": "30501",
+          "phone": "770-219-8765"
+        }
+      ],
+      "zips": [
+        "30501"
+      ],
+      "states": [
+        "GA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-19",
+      "lastSeen": "2026-07-19",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "FPMRS: female pelvic medicine and reconstructive surgery",
+      "bio_url": "https://doctors.nghs.com/provider/sana-ansari/2985994",
+      "bio_status": "ok",
+      "secondary_locations": [
+        {
+          "address": "5656 KELLEY ST, HOUSTON, TX 77026",
+          "city": "HOUSTON",
+          "state": "TX",
+          "zip": "77026",
+          "phone": "713-500-7780"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1568672160",
+      "npi": "1568672160",
+      "name": "FARNAZ ALMASGANJ, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "1650 4TH ST SE, ROCHESTER, MN 55904",
+      "city": "ROCHESTER",
+      "state": "MN",
+      "zip": "55904",
+      "phone": "507-529-6600",
+      "locations": [
+        {
+          "address": "1650 4TH ST SE, ROCHESTER, MN 55904",
+          "city": "ROCHESTER",
+          "state": "MN",
+          "zip": "55904",
+          "phone": "507-529-6600"
+        }
+      ],
+      "zips": [
+        "55904"
+      ],
+      "states": [
+        "MN"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://www.olmmed.org/find-a-provider/profile/?id=580",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "FPMRS: urogynecology",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS"
+      ],
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1265772024",
+      "npi": "1265772024",
+      "name": "WILLIAM GOLDSTON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "1390 CAPITAL BLVD, RALEIGH, NC 27603",
+      "city": "RALEIGH",
+      "state": "NC",
+      "zip": "27603",
+      "phone": "919-832-0820",
+      "locations": [
+        {
+          "address": "1390 CAPITAL BLVD, RALEIGH, NC 27603",
+          "city": "RALEIGH",
+          "state": "NC",
+          "zip": "27603",
+          "phone": "919-832-0820"
+        }
+      ],
+      "zips": [
+        "27603"
+      ],
+      "states": [
+        "NC"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "PAG"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://midcarolinaobgyn.com/our-practice/our-providers/",
+      "bio_status": "ok",
+      "fellowship_source": "bio/bio-text",
+      "fellowship_evidence": "PAG: pediatric and adolescent gynecology",
+      "review_status": "dropped",
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31"
+    },
+    {
+      "id": "1801479431",
+      "npi": "1801479431",
+      "name": "CHELSEA PETERSON, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "800 STANTON L YOUNG BLVD, OKLAHOMA CITY, OK 73104",
+      "city": "OKLAHOMA CITY",
+      "state": "OK",
+      "zip": "73104",
+      "phone": "405-271-8469",
+      "locations": [
+        {
+          "address": "800 STANTON L YOUNG BLVD, OKLAHOMA CITY, OK 73104",
+          "city": "OKLAHOMA CITY",
+          "state": "OK",
+          "zip": "73104",
+          "phone": "405-271-8469"
+        }
+      ],
+      "zips": [
+        "73104"
+      ],
+      "states": [
+        "OK"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS",
+        "REI",
+        "PAG"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://medicine.ouhsc.edu/academic-departments/obstetrics-and-gynecology/fellowships/urogynecology-and-reconstructive-pelvic-surgery-fellowship/fellows/chelsea-peterson-md",
+      "bio_status": "ok",
+      "fellowship_source": "cleared-scatter-artifact",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; REI: reproductive endocrinology and infertility; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine; PAG: pediatric and adolescent gynecology",
+      "minimally_invasive_surgery": true,
+      "fellowship_cleared_reason": "FPMRS+REI+PAG harvested from a hospital specialty menu, not this physician's credentials",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_status": "pending",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS",
+            "REI",
+            "PAG"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/chelsea-peterson-md",
+          "quote": "Residency, Obstetrics and Gynecology, 2021 - 2025",
+          "reasoning": "Her bio_url (OUHSC fellows page) returns only generic department navigation. Doximity/other sources show residency ending 2025 followed by an OU urogynecology fellowship still in progress (2024-2027) - a current fellow in training, which never counts. No MIGS or endometriosis mention found."
+        }
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Card } from '../src/components/ui';
 import { colors, spacing, radius, font } from '../src/theme';
-import { searchSurgeons, stateName, providerBadges, displaySpecialty, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
+import { searchSurgeons, stateName, providerBadges, PROVIDERS_UPDATED_AT } from '../providers/runtime/surgeons';
 const bioLink = (s) => (s.bio_link_dead ? '' : (s.endo_source || s.bio_url || s.website) || '');
 
 const openUrl = (url) => Linking.openURL(url).catch(() => {});
@@ -30,7 +30,6 @@ function buildHtml(providers, subtitle) {
           <span class="name">${s.name}</span>
           <span class="called">called ☐</span></div>
         <div class="badge">${signalLabels(s)}</div>
-        <div class="line">${displaySpecialty(s)}${s.practice ? ' · ' + s.practice : ''}</div>
         <div class="line">${[s.city, s.state].filter(Boolean).join(', ')} ${s.zip}</div>
         ${s.phone ? `<div class="phone">${s.phone}</div>` : ''}
         ${bioLink(s) ? `<div class="line">${bioLink(s).replace(/^https?:\/\//, '')}</div>` : ''}
@@ -168,9 +167,7 @@ export default function CallList() {
                 <Text style={styles.called}>called ☐</Text>
               </View>
               <Text style={styles.badgeV}>{signalLabels(s)}</Text>
-              <Text style={styles.line}>
-                {displaySpecialty(s)}{s.practice ? ` · ${s.practice}` : ''}
-              </Text>
+              {/* `practice` is NOT rendered — see the note in surgeons.js (owner directive 2026-08-01). */}
               <Text style={styles.line}>
                 {[s.city, s.state].filter(Boolean).join(', ')} {s.zip}
               </Text>
