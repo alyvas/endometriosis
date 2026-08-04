@@ -1,9 +1,9 @@
 # Build the Expo web export and publish it to GitHub Pages.
 #
-# Deploys from `main`, with `draft` kept as a trigger so work-in-progress can still be published
-# without promoting it first. GitHub Pages does not require the default branch — only that a
-# workflow uploads an artifact — so either branch can publish. `workflow_dispatch` lets you
-# publish on demand without pushing anything.
+# PUBLISHES FROM `main` ONLY (owner directive 2026-08-04). `draft` is local working space and
+# must never reach the live site, so it is deliberately absent from the trigger below — do not
+# add it back for convenience. Promote to `main` when something is ready to be public.
+# `workflow_dispatch` re-publishes the current `main` on demand without needing a push.
 #
 # THREE THINGS THIS DOES THAT A PLAIN STATIC UPLOAD WOULD MISS:
 #   1. .nojekyll — Expo emits its bundle into `_expo/`, and GitHub Pages runs Jekyll by default,
@@ -17,7 +17,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, draft]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
