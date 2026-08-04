@@ -23,7 +23,7 @@ export default function Home() {
         <Text style={styles.title}>Understand your symptoms.{'\n'}Take the next step.</Text>
         <Text style={styles.subtitle}>
           A short, private questionnaire based on published endometriosis screening
-          research — then help finding a specialist near you.
+          research. Then help finding a specialist near you.
         </Text>
       </View>
 

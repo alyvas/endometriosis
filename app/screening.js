@@ -70,7 +70,7 @@ export default function Screening() {
           <SectionLabel>About you</SectionLabel>
           <Text style={styles.qText}>How old are you?</Text>
           <Text style={styles.qHelp}>
-            Optional. This isn’t part of the score — it only helps us tell you how well the
+            Optional. This isn’t part of the score. It only helps us tell you how well the
             score applies to your age group.
           </Text>
           <TextInput

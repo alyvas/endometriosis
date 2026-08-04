@@ -110,13 +110,13 @@ export default function SurgeonDetail() {
           <Text style={styles.infoLabel}>About the training</Text>
           {(surgeon.fellowships || []).includes('MIGS') ? (
             <Text style={styles.defText}>
-              <Text style={styles.defTerm}>MIGS</Text> — Minimally Invasive Gynecologic Surgery: advanced fellowship
+              <Text style={styles.defTerm}>MIGS</Text>{'  '}Minimally Invasive Gynecologic Surgery. Advanced fellowship
               training in laparoscopic and robotic surgery, including endometriosis excision.
             </Text>
           ) : null}
           {(surgeon.fellowships || []).includes('FPMRS') ? (
             <Text style={styles.defText}>
-              <Text style={styles.defTerm}>FPMRS</Text> — Female Pelvic Medicine &amp; Reconstructive Surgery
+              <Text style={styles.defTerm}>FPMRS</Text>{'  '}Female Pelvic Medicine &amp; Reconstructive Surgery
               (urogynecology): pelvic-floor disorders; some MIGS surgeons are also dual-trained in it.
             </Text>
           ) : null}
@@ -153,8 +153,9 @@ export default function SurgeonDetail() {
       {/* No disclaimer here — see the note in components/Disclaimer.js. */}
       <Text style={styles.sampleNote}>
         Provider facts are from the public NPPES registry; any website, fellowship, or
-        endometriosis flags come from the provider’s own public bio. Verify all details —
-        credentials, that they treat endometriosis, and insurance — directly before booking.
+        endometriosis flags come from the provider’s own public bio. Verify all details,
+        including credentials, that they treat endometriosis, and insurance, directly before
+        booking.
       </Text>
     </ScrollView>
   );

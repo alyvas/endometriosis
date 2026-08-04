@@ -105,7 +105,7 @@ export default function Results() {
           • Consider tracking your symptoms (pain, timing, severity) to share at your visit.
         </Text>
         <Text style={styles.nextItem}>
-          • You can bring this result with you — it may help start the conversation.
+          • You can bring this result with you. It may help start the conversation.
         </Text>
         <SecondaryButton
           title="Print / save my result"

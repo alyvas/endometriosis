@@ -64,7 +64,7 @@ export function BmiInput({ value, onResolve }) {
 
       {bmi != null && !skipped ? (
         <Text style={styles.bmiOut}>
-          BMI ≈ {bmi.toFixed(1)} — {bmi < 22 ? 'under 22 (counts)' : '22 or higher'}
+          BMI ≈ {bmi.toFixed(1)}. {bmi < 22 ? 'under 22 (counts)' : '22 or higher'}
         </Text>
       ) : null}
 

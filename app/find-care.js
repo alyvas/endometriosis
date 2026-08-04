@@ -33,10 +33,10 @@ const FELLOWSHIP_LABEL = {
   PAG: 'Pediatric & Adolescent Gynecology',
 };
 const FELLOWSHIP_DESC = {
-  MIGS: 'Advanced laparoscopic/robotic fellowship training, including endometriosis excision — the key endometriosis-surgery credential.',
-  FPMRS: 'Urogynecology fellowship — pelvic-floor disorders. Not itself an endometriosis credential; some MIGS surgeons are also dual-trained in it.',
+  MIGS: 'Advanced laparoscopic/robotic fellowship training, including endometriosis excision. This is the key endometriosis-surgery credential.',
+  FPMRS: 'Urogynecology fellowship for pelvic-floor disorders. Not itself an endometriosis credential; some MIGS surgeons are also dual-trained in it.',
   REI: 'Fertility fellowship. Not itself an endometriosis credential, but REI surgeons often treat endometriosis where it affects fertility.',
-  PAG: 'Fellowship in gynecologic care for children and teenagers — relevant if symptoms began in adolescence.',
+  PAG: 'Fellowship in gynecologic care for children and teenagers. Relevant if symptoms began in adolescence.',
 };
 
 // States where no provider cleared verification. Computed from the data, never hardcoded,
@@ -74,10 +74,10 @@ function StateAutocomplete({ value, onChange, onSubmit }) {
         onFocus={() => { setFocused(true); setQuery(value ? stateName(value) : ''); }}
         onBlur={() => setTimeout(() => setFocused(false), 150)}
         onChangeText={(t) => { setQuery(t); if (value) onChange(''); }}
-        placeholder="Type a state"
+        placeholder="e.g. Texas"
         placeholderTextColor={colors.textFaint}
         style={styles.input}
-        accessibilityLabel="State — type to search"
+        accessibilityLabel="State. Type to search"
         autoCapitalize="words"
         autoCorrect={false}
         returnKeyType="search"
@@ -183,13 +183,15 @@ export default function FindCare() {
       contentContainerStyle={[styles.content, { maxWidth: wide ? 1040 : 640, paddingBottom: insets.bottom + spacing.xxl }]}
       keyboardShouldPersistTaps="handled"
     >
+      <Text style={styles.kicker}>FIND CARE</Text>
+      <Text style={styles.title}>Search for a provider near you</Text>
+
       {/* Where the "Center of Excellence" designation comes from, stated up front so a patient
           can check the accrediting body rather than take the badge on faith. */}
       <Pressable onPress={() => openUrl(SRC_ENDO_URL)} accessibilityRole="link">
         <Text style={styles.srcNote}>
           Centers of Excellence on this page are accredited by the{' '}
-          <Text style={styles.srcNoteLink}>Surgical Review Corporation (SRC)</Text> — see who
-          holds an SRC endometriosis-care accreditation.
+          <Text style={styles.srcNoteLink}>Surgical Review Corporation (SRC)</Text>.
         </Text>
       </Pressable>
 
@@ -212,7 +214,7 @@ export default function FindCare() {
             <TextInput
               value={zip}
               onChangeText={onZipChange}
-              placeholder="e.g. 44106"
+              placeholder="e.g. 78540"
               placeholderTextColor={colors.textFaint}
               keyboardType="number-pad"
               inputMode="numeric"
@@ -251,7 +253,7 @@ export default function FindCare() {
             </View>
             {(fellowship ? [fellowship] : fellowshipsAvailable).map((f) => (
               <Text key={f} style={styles.fellowshipDesc}>
-                <Text style={styles.fellowshipDescTerm}>{f}</Text> — {FELLOWSHIP_DESC[f]}
+                <Text style={styles.fellowshipDescTerm}>{f}</Text>{'  '}{FELLOWSHIP_DESC[f]}
               </Text>
             ))}
           </View>
@@ -385,7 +387,7 @@ export default function FindCare() {
             <Card>
               <Text style={styles.noticeText}>
                 {search.stateUsed
-                  ? `No confirmed endometriosis specialists are listed in ${stateName(search.stateUsed)} yet. This directory is still growing — try a neighboring state, ask your primary care provider for a referral, or ask any specialist about telehealth.`
+                  ? `No confirmed endometriosis specialists are listed in ${stateName(search.stateUsed)} yet. This directory is still growing. Try a neighboring state, ask your primary care provider for a referral, or ask any specialist about telehealth.`
                   : 'No specialists matched. Try a different zip code or search by state.'}
               </Text>
             </Card>
@@ -487,8 +489,8 @@ export default function FindCare() {
       {/* No disclaimer here (owner directive 2026-08-01) — it belongs at the screening
           entry point, not on every screen. */}
       <Text style={styles.dataNote}>
-        Provider listings in this demo are sample data. Always confirm a provider’s credentials
-        and insurance participation directly with their office before booking.
+        Always confirm a provider’s credentials and insurance participation directly with their
+        office before booking.
       </Text>
     </ScrollView>
   );
@@ -502,6 +504,15 @@ const styles = StyleSheet.create({
     maxWidth: 640,
     width: '100%',
     alignSelf: 'center',
+  },
+  kicker: { color: colors.primary, fontSize: font.tiny, fontWeight: '800', letterSpacing: 1.2 },
+  title: {
+    color: colors.text,
+    fontFamily: fonts.serif,
+    fontSize: font.h1,
+    fontWeight: '700',
+    marginTop: spacing.xs,
+    marginBottom: spacing.sm,
   },
   srcNote: {
     color: colors.textMuted,

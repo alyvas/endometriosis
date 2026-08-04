@@ -55,7 +55,7 @@ export const SAFE_QUESTIONS = [
     help: 'Pain in the lower abdomen / pelvis, in your teen years or now.',
     options: [
       { label: 'No / rarely', value: 'no', points: 0 },
-      { label: 'Yes — often or very often', value: 'yes', points: 1 },
+      { label: 'Yes, often or very often', value: 'yes', points: 1 },
     ],
   },
   {

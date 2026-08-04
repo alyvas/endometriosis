@@ -111,7 +111,7 @@ export const QUESTIONS = [
     help: 'Any cyclic urinary symptom (a rating of 1 or more) counts toward the total.',
     options: [
       { label: 'None (0)', value: '0', points: 0 },
-      { label: 'Yes — any (1–10)', value: '1-10', points: 12 },
+      { label: 'Yes, any (1–10)', value: '1-10', points: 12 },
     ],
   },
   {
@@ -121,8 +121,8 @@ export const QUESTIONS = [
     text: 'Are your periods regular and typically shorter than 28 days apart?',
     help: 'Cycle length is counted from the first day of one period to the first day of the next.',
     options: [
-      { label: 'No — 28 days or longer, or irregular', value: 'no', points: 0 },
-      { label: 'Yes — regular and under 28 days', value: 'yes', points: 4 },
+      { label: 'No, 28 days or longer, or irregular', value: 'no', points: 0 },
+      { label: 'Yes, regular and under 28 days', value: 'yes', points: 4 },
     ],
   },
   {

@@ -66,7 +66,7 @@ export default function Terms() {
         To the fullest extent permitted by law, the app, its creators, contributors, and
         affiliates shall not be liable for any direct, indirect, incidental, consequential,
         special, or exemplary damages arising out of or related to your use of, or inability
-        to use, the app, its results, or the provider information it contains — including any
+        to use, the app, its results, or the provider information it contains, including any
         decisions made or actions taken based on that information.
       </Text>
 

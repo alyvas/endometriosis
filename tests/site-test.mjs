@@ -25,7 +25,7 @@ const pressSearch = async (page) => {
 };
 // The state field is a write-in autocomplete: type, then pick the match.
 const selectState = async (page, name) => {
-  const input = page.getByPlaceholder('Type a state');
+  const input = page.getByPlaceholder('e.g. Texas');
   await input.click();
   await input.fill(name.slice(0, 5));
   await page.waitForTimeout(300);
@@ -90,7 +90,7 @@ try {
   await settle(page, 900);
   await clickText(page, 'Find care near me');
   await settle(page);
-  const zipInput = page.getByPlaceholder('e.g. 44106');
+  const zipInput = page.getByPlaceholder('e.g. 78540');
   await zipInput.fill('85006'); // Phoenix, AZ
   await settle(page, 300);
   t = await bodyText(page);

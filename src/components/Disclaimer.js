@@ -26,8 +26,8 @@ export function Disclaimer({ variant = 'banner', style, privacy = false }) {
         <Text style={styles.blockText}>
           This screening tool does not diagnose endometriosis or any other medical
           condition. It only estimates how closely your reported symptoms match
-          patterns seen in screening research. A result of any level — including a
-          lower-likelihood result — cannot rule endometriosis in or out.
+          patterns seen in screening research. A result of any level, including a
+          lower-likelihood result, cannot rule endometriosis in or out.
           {'\n\n'}
           Endometriosis can only be diagnosed by a licensed medical provider,
           typically through clinical evaluation, imaging, and sometimes laparoscopic
@@ -44,13 +44,13 @@ export function Disclaimer({ variant = 'banner', style, privacy = false }) {
       <Text style={styles.bannerIcon}>ⓘ</Text>
       <View style={styles.bannerBody}>
         <Text style={styles.bannerText}>
-          EndoScreen is a screening aid only — it does{' '}
+          EndoScreen is a screening aid only. It does{' '}
           <Text style={styles.bold}>not provide a diagnosis</Text> of endometriosis. Only a
           licensed medical provider can diagnose endometriosis.
         </Text>
         {privacy ? (
           <Text style={[styles.bannerText, styles.bannerPrivacy]}>
-            No information you enter is saved or recorded anywhere — everything stays on your
+            No information you enter is saved or recorded anywhere. Everything stays on your
             own device.
           </Text>
         ) : null}

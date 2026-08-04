@@ -52,7 +52,7 @@ export default function ChooseCheck() {
       <Text style={styles.title}>Which check is right for you?</Text>
       <Text style={styles.sub}>
         Each is a published, validated endometriosis screening questionnaire. Pick the one
-        that fits — you can take another afterwards.
+        that fits. You can take another afterwards.
       </Text>
 
       {CHECKS.map((c) => (

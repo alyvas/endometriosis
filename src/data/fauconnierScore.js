@@ -63,7 +63,7 @@ export const FAUCONNIER_QUESTIONS = [
   { id: 'stabbingPain', section: 'Pelvic pain & periods', coef: -0.50397, text: 'Is your pain stabbing in nature?' },
   { id: 'lowerBackPain', section: 'Pelvic pain & periods', coef: -0.23761, text: 'Do you get lower back pain with your pelvic pain or periods?' },
   { id: 'legHipPain', section: 'Pelvic pain & periods', coef: -1.01338, text: 'Does the pain spread to your legs or hips?' },
-  { id: 'disablingPain', section: 'Pelvic pain & periods', coef: 1.19157, text: 'Is your pain disabling — does it stop you doing normal activities?' },
+  { id: 'disablingPain', section: 'Pelvic pain & periods', coef: 1.19157, text: 'Is your pain disabling? Does it stop you doing normal activities?' },
   { id: 'painAffectsMobility', section: 'Pelvic pain & periods', coef: 0.36398, text: 'Does the pain affect your ability to move around?' },
 
   // Subpart 2 — Dyspareunia (items 11–13)
@@ -92,7 +92,7 @@ export const FAUCONNIER_LEVELS = {
     body:
       'Your estimated probability is below the study’s rule-out threshold, a level with very ' +
       'high sensitivity (few true cases fall here). Endometriosis is unlikely, but not ' +
-      'impossible — if symptoms persist or worsen, still see a provider.',
+      'impossible. If symptoms persist or worsen, still see a provider.',
   },
   intermediate: {
     key: 'intermediate',

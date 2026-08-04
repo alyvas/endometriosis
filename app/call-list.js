@@ -180,7 +180,7 @@ export default function CallList() {
                   <Text style={styles.phone}>{s.phone}</Text>
                 </Pressable>
               ) : (
-                <Text style={styles.noPhone}>No phone on file — see bio</Text>
+                <Text style={styles.noPhone}>No phone on file. See bio</Text>
               )}
               {bioLink(s) ? (
                 <Pressable onPress={() => openUrl(bioLink(s))} accessibilityRole="button" accessibilityLabel={`Bio page for ${s.name}`}>
