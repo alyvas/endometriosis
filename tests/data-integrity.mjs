@@ -72,12 +72,21 @@ const check = (cond, msg) => { if (cond) pass++; else { fails.push(msg); console
 const dupes = (arr) => { const seen = new Set(), d = new Set(); for (const x of arr) { if (seen.has(x)) d.add(x); seen.add(x); } return [...d]; };
 
 // ---- all six files present and sane ----
+// THE THREE POOL FILES ARE GITIGNORED (see .gitignore): urls / error-urls / no-url are
+// local-only working data, regenerable by the pipeline. So a fresh clone — or a CI checkout,
+// which is the same thing — legitimately holds only the three COMMITTED files and asserting the
+// pools exist there is a guaranteed failure with nothing wrong. Require them only when this is a
+// full working copy, and say plainly when it is not: a partial run must never be mistaken for a
+// full verification just because it ends in "0 failed".
+const POOLS_PRESENT = urlsFile !== null && errorFile !== null && noUrlFile !== null;
 check(finalFile !== null, 'providers.final.json exists');
 check(reviewFile !== null, 'providers.to-review.json exists');
-check(urlsFile !== null, 'providers.urls.json exists');
-check(errorFile !== null, 'providers.error-urls.json exists');
-check(noUrlFile !== null, 'providers.no-url.json exists');
 check(fellowsFile !== null, 'providers.currently-fellows.json exists');
+if (POOLS_PRESENT) {
+  check(urlsFile !== null, 'providers.urls.json exists');
+  check(errorFile !== null, 'providers.error-urls.json exists');
+  check(noUrlFile !== null, 'providers.no-url.json exists');
+}
 check(display.length > 0, 'providers.final.json is non-empty');
 
 // ---- NPI validity + per-file uniqueness ----
@@ -191,7 +200,9 @@ const hiddenEndo = [...errUrl, ...noUrl].filter(isEndo);
 // ---- coverage: nobody from the NPPES universe is missing ----
 const allNpis = new Set([...finalNpis, ...reviewNpis, ...urlNpis, ...errNpis, ...noUrlNpis, ...fellowNpis]);
 const cacheDir = resolve(ROOT, 'providers/temp/nppes-cache');
-if (existsSync(cacheDir)) {
+// Needs the POOLS too: "nobody was lost" is a statement about all six files, so without them
+// every provider held in a pool reads as missing. Meaningless rather than merely incomplete.
+if (existsSync(cacheDir) && POOLS_PRESENT) {
   const universe = new Set();
   for (const f of readdirSync(cacheDir).filter((x) => x.endsWith('.json'))) {
     for (const rec of rd(resolve(cacheDir, f)) || []) {
@@ -209,7 +220,8 @@ if (existsSync(cacheDir)) {
 
 // ---- MIGS backbone: no seeded MIGS fellow silently fell out of all three files. ----
 const seedPath = resolve(ROOT, 'providers/temp/migs/migs-seed.json');
-if (existsSync(seedPath)) {
+// Same reason as coverage above: only answerable across all six files.
+if (existsSync(seedPath) && POOLS_PRESENT) {
   const seed = rd(seedPath);
   const seedRecs = Array.isArray(seed) ? seed : (seed.providers || seed.matches || Object.values(seed));
   const EXCLUDED_TAX = new Set(['207VX0201X', '207VM0101X', '207VE0102X', '207VX0000X']);
@@ -243,5 +255,8 @@ if (centersDoc) {
   console.log(`  (centers ${centers.length}, provider→center affiliations ${affiliatedAll}, displayed affiliated ${display.filter((p) => p.center_id).length})`);
 }
 
-console.log(`\n[data-integrity] ${pass} passed, ${fails.length} failed`);
+const scope = POOLS_PRESENT
+  ? 'full working copy — all six files'
+  : 'COMMITTED DATA ONLY (pool files absent: fresh clone or CI) — pool and coverage checks skipped';
+console.log(`\n[data-integrity] ${pass} passed, ${fails.length} failed · ${scope}`);
 process.exit(fails.length ? 1 : 0);
