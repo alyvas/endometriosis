@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>EndoScreen</title>
+
+    <!--
+      NOINDEX while this is a preview (owner directive 2026-08-02). The provider directory is
+      still being verified against an independent audit, so the site should not be findable by
+      someone searching for an endometriosis surgeon yet. Delete this tag to allow indexing.
+    -->
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!--
+      CUSTOM HTML TEMPLATE. Expo uses this file instead of its built-in template because
+      app.json sets web.output:"single" (a SPA). Note that Expo Router's app/+html.js is
+      IGNORED in "single" mode — it only applies to static rendering — so this is the only
+      place to put <head> tags for the web build.
+
+      It exists to load Mukta, the app typeface (owner directive 2026-08-01).
+
+      WHY THE FONT IS SELF-HOSTED rather than linked from fonts.googleapis.com: a CDN <link>
+      sends every visitor's IP and User-Agent to Google on every page load. This is a health
+      app whose core promise is that screening never leaves the device, so adding a
+      third-party request to the same pages is the wrong trade for saving 108 KB. Mukta is
+      SIL Open Font License 1.1, so redistributing it is explicitly permitted.
+
+      TO REGENERATE the font files + CSS (e.g. to add a weight or subset):
+        curl -A "<a modern browser UA>" \
+          "https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" \
+          -o /tmp/mukta.css
+        # download each latin / latin-ext woff2 it references into public/fonts/,
+        # then rewrite the src: urls to /fonts/<file>.
+    -->
+    <link rel="stylesheet" href="/fonts/mukta.css" />
+    <!-- Preload only the two weights above the fold (body 400, headings 800), latin subset.
+         The rest load on demand via font-display:swap, so first paint is not blocked. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/mukta-400-latin.woff2" crossorigin="anonymous" />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/mukta-800-latin.woff2" crossorigin="anonymous" />
+
+    <!-- The `react-native-web` recommended style reset. -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+
+    <!--
+      MUKTA EVERYWHERE, on web.
+
+      Why a blanket rule rather than the theme tokens alone: react-native-web writes its OWN
+      default font stack onto every <Text> it renders, and only 32 of the app's ~169 text
+      styles set fontFamily explicitly. So setting the `fonts` tokens in src/theme.js changes
+      a fifth of the type and leaves the rest on the system stack — which is exactly what
+      happened on the first attempt. The `#root *` selector carries id specificity, so it beats
+      RNW's generated single-class default without needing !important.
+
+      THE TRADE-OFF, stated plainly: this also overrides the per-element fontFamily choices
+      that DO come from the theme. That is harmless today because fonts.serif and fonts.sans
+      are both Mukta. **If the serif display face is ever restored, narrow or delete this rule**
+      — otherwise the token will be set correctly and silently have no effect on web.
+
+      Safe to apply globally here because the app renders no icon font or monospace type
+      (@expo/vector-icons is a dependency but is not used in app/ or src/).
+    -->
+    <style id="app-typeface">
+      #root,
+      #root * {
+        font-family: Mukta, 'Avenir Next', 'Helvetica Neue', -apple-system, system-ui, sans-serif;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

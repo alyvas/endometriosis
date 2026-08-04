@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "EndoScreen",
+    "slug": "endo-screen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "endoscreen",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.endoscreen.app"
+    },
+    "android": {
+      "package": "com.endoscreen.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

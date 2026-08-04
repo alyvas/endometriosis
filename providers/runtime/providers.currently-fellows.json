@@ -1,0 +1,1206 @@
+{
+  "generatedAt": "2026-07-24",
+  "providers": [
+    {
+      "id": "1164959953",
+      "npi": "1164959953",
+      "name": "ALEEZA ABBASI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "800 STANTON L YOUNG BLVD, OKLAHOMA CITY, OK 73104",
+      "city": "OKLAHOMA CITY",
+      "state": "OK",
+      "zip": "73104",
+      "phone": "405-271-8469",
+      "locations": [
+        {
+          "address": "800 STANTON L YOUNG BLVD, OKLAHOMA CITY, OK 73104",
+          "city": "OKLAHOMA CITY",
+          "state": "OK",
+          "zip": "73104",
+          "phone": "405-271-8469"
+        }
+      ],
+      "zips": [
+        "73104"
+      ],
+      "states": [
+        "OK"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://medicine.ouhsc.edu/academic-departments/obstetrics-and-gynecology/fellowships/female-pelvic-medicine-fellowship/fellows/aleeza-abbasi-md",
+      "bio_status": "ok",
+      "fellowship_source": "cleared-scatter-artifact",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; REI: reproductive endocrinology and infertility; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine; PAG: pediatric and adolescent gynecology",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS",
+            "REI",
+            "PAG"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/aleeza-abbasi-md-d9743bd7",
+          "quote": "Fellowship, Urogynecology and Reconstructive Pelvic Surgery (Obgyn), 2023 - 2026",
+          "reasoning": "She is a CURRENT FPMRS fellow (2023-2026, coinciding with today's date) with no completion or board-certification evidence found, so the fellowship is not yet counted as completed; her cached excerpt naming REI/PAG/MIGS/GYN-ONC is drawn from OUHSC's shared department fellowships-menu page listing all programs the department offers, not her own credentials, so those tags are not supported. No endometriosis mention found anywhere."
+        }
+      },
+      "fellowship_cleared_reason": "FPMRS+REI+PAG harvested from a hospital specialty menu, not this physician's credentials",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1851972244",
+      "npi": "1851972244",
+      "name": "RACHEL CASKEY, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "525 E 68TH ST STE F9, NEW YORK, NY 10065",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10065",
+      "phone": "646-962-7400",
+      "locations": [
+        {
+          "address": "525 E 68TH ST STE F9, NEW YORK, NY 10065",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10065",
+          "phone": "646-962-7400"
+        }
+      ],
+      "zips": [
+        "10065"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://obgyn.weillcornell.org/rachel-caskey-md",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine; CFP: complex family planning",
+      "bio_url": "https://obgyn.weillcornell.org/rachel-caskey-md",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 1,
+          "source_url": "https://obgyn.weillcornell.org/rachel-caskey-md",
+          "quote": "Currently a PGY-5 Fellow in Urogynecology and Reconstructive Pelvic Surgery at Weill Cornell",
+          "reasoning": "Her own Weill Cornell profile shows she is a CURRENT PGY-5 fellow in Urogynecology/FPMRS, not yet a graduate — fellowship not completed, so FPMRS is not yet true. The endometriosis/MIGS text in the cache is Weill Cornell's department-wide program list, not attributed to her personally, and no clinical-interest text names endometriosis for her."
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1548899081",
+      "npi": "1548899081",
+      "name": "CHRISTINE ABOSEIF, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "800 STANTON L YOUNG BLVD # 2475, OKLAHOMA CITY, OK 73104",
+      "city": "OKLAHOMA CITY",
+      "state": "OK",
+      "zip": "73104",
+      "phone": "405-271-8469",
+      "locations": [
+        {
+          "address": "800 STANTON L YOUNG BLVD # 2475, OKLAHOMA CITY, OK 73104",
+          "city": "OKLAHOMA CITY",
+          "state": "OK",
+          "zip": "73104",
+          "phone": "405-271-8469"
+        }
+      ],
+      "zips": [
+        "73104"
+      ],
+      "states": [
+        "OK"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://medicine.ouhsc.edu/directory/christine-aboseif-md",
+      "bio_status": "ok",
+      "fellowship_source": "cleared-scatter-artifact",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; REI: reproductive endocrinology and infertility; FPMRS: urogynecology; GYN_ONC: gynecologic oncology; MFM: maternal-fetal medicine; PAG: pediatric and adolescent gynecology",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_contradicts_tag",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS",
+            "REI",
+            "PAG"
+          ],
+          "note": "currently tagged FPMRS"
+        },
+        "audit": {
+          "verdict": "not supported",
+          "claims": [],
+          "tier": 5,
+          "source_url": "https://www.doximity.com/pub/christine-aboseif-md",
+          "quote": "She is currently a Clinical Fellow at the University of Oklahoma Health Sciences Center",
+          "reasoning": "Her bio_url is a generic OUHSC OB/GYN department navigation menu (REI/MIGS/Gyn Onc/Urogyn tags are menu-harvested, not specific to her); Doximity confirms she completed residency in 2024 and is presently an ongoing (not completed) Clinical Fellow in the OUHSC Female Pelvic Medicine/urogynecology fellowship, so FPMRS does not yet count as a completed fellowship, and endometriosis is not mentioned anywhere."
+        }
+      },
+      "fellowship_cleared_reason": "FPMRS+REI+PAG harvested from a hospital specialty menu, not this physician's credentials",
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1124555297",
+      "npi": "1124555297",
+      "name": "FEVEN GETANEH, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "5 E 98TH ST # 2ND, NEW YORK, NY 10029",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10029",
+      "phone": "212-241-7952",
+      "locations": [
+        {
+          "address": "5 E 98TH ST # 2ND, NEW YORK, NY 10029",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10029",
+          "phone": "212-241-7952"
+        }
+      ],
+      "zips": [
+        "10029"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "FPMRS"
+      ],
+      "website": "https://profiles.mountsinai.org/feven-getaneh",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "directory-match",
+      "firstSeen": "2026-07-22",
+      "lastSeen": "2026-07-22",
+      "fellowship_source": "bio-text",
+      "fellowship_evidence": "MIGS: minimally invasive gynecologic surgery; FPMRS: female pelvic medicine and reconstructive surgery",
+      "bio_url": "https://profiles.mountsinai.org/feven-getaneh",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "FPMRS"
+          ]
+        },
+        "audit": {
+          "claims": [
+            "FPMRS"
+          ],
+          "tier": 4,
+          "source_url": "https://www.medstarhealth.org/education/fellowship-programs/female-pelvic-medicine-and-reconstructive-surgery/alumni",
+          "quote": "Feven Getaneh, MD / Urogynecology / Mount Sinai, New York (listed in the 2024 graduating class)",
+          "reasoning": "Her Mount Sinai profile bio_url 403'd, but MedStar's own FPMRS fellowship alumni roster lists her by name as a 2024 graduate, definitively confirming the completed FPMRS fellowship; no MIGS fellowship or endometriosis attribution was found on any accessible source.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "MIGS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1700379294",
+      "npi": "1700379294",
+      "name": "GOLNAZ NAMAZI, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "75 FRANCIS ST, BOSTON, MA 02115",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02115",
+      "phone": "617-525-8582",
+      "locations": [
+        {
+          "address": "75 FRANCIS ST, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-525-8582"
+        }
+      ],
+      "zips": [
+        "02115"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "needsReview": true,
+      "candidate_source": "nppes-national",
+      "firstSeen": "2026-07-24",
+      "lastSeen": "2026-07-24",
+      "bio_url": "https://physiciandirectory.brighamandwomens.org/faulkner/details/17227/golnaz-namazi-obstetrics_gynecology-boston",
+      "bio_status": "ok",
+      "minimally_invasive_surgery": true,
+      "review_status": "dropped",
+      "review_conflict": "verification_needs_review",
+      "review_evidence": {
+        "ours": {
+          "fellowships": []
+        },
+        "audit": {
+          "claims": [
+            "MIGS"
+          ],
+          "tier": 4,
+          "source_url": "https://www.scalmigs.org/faculty",
+          "quote": "Golnaz Namazi MD MIGS Fellow Department of Obstetrics & Gynecology University of California, Riverside",
+          "reasoning": "Regional MIGS society faculty page lists her by name as a MIGS Fellow from UC Riverside, consistent with her own Brigham bio placing her in the Division of Minimally Invasive Gynecology Surgery and a fellowship dated 2022-2024; no endometriosis claim was found anywhere in her accessible bio text.",
+          "held_because": "resolved at tier 4 (beyond auto-apply 3)"
+        }
+      },
+      "verification_checked_at": "2026-07-31",
+      "verification_ruled_out": [
+        "FPMRS",
+        "endometriosis"
+      ],
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1558998450",
+      "npi": "1558998450",
+      "name": "ALISON FITZGERALD",
+      "credential": "",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "75 FRANCIS ST, BOSTON, MA 02115",
+      "city": "BOSTON",
+      "state": "MA",
+      "zip": "02115",
+      "phone": "617-732-5500",
+      "locations": [
+        {
+          "address": "75 FRANCIS ST, BOSTON, MA 02115",
+          "city": "BOSTON",
+          "state": "MA",
+          "zip": "02115",
+          "phone": "617-732-5500"
+        }
+      ],
+      "zips": [
+        "02115"
+      ],
+      "states": [
+        "MA"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "02115|6177325500",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Alison Fitzgerald, MD",
+      "migs_source": {
+        "program": "Brigham and Women’s Hospital",
+        "role": "current_fellow",
+        "grad_year": "2026",
+        "source_url": "https://www.brighamandwomens.org/obgyn/for-medical-professionals/minimally-invasive-gynecologic-surgery-migs-fellowship-program"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Brigham and Women's Hospital",
+          "reasoning": "Appears on Brigham and Women's Hospital's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1760019301",
+      "npi": "1760019301",
+      "name": "MAGGIE JIANG, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "2799 W GRAND BLVD, DETROIT, MI 48202",
+      "city": "DETROIT",
+      "state": "MI",
+      "zip": "48202",
+      "phone": "313-900-1808",
+      "locations": [
+        {
+          "address": "2799 W GRAND BLVD, DETROIT, MI 48202",
+          "city": "DETROIT",
+          "state": "MI",
+          "zip": "48202",
+          "phone": "313-900-1808"
+        }
+      ],
+      "zips": [
+        "48202"
+      ],
+      "states": [
+        "MI"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "48202,48322|3139001808",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Maggie Jiang, D.O.",
+      "migs_source": {
+        "program": "Henry Ford Health- Henry Ford Hospital",
+        "role": "current_fellow",
+        "grad_year": "2024-2026",
+        "source_url": "https://www.henryford.com/hcp/med-ed/residencies-fellowships/hfh/ob-gyn/fellowship-programs/complex-benign-gynecology/current-fellow"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "secondary_locations": [
+        {
+          "address": "6777 W MAPLE RD, WEST BLOOMFIELD, MI 48322",
+          "city": "WEST BLOOMFIELD",
+          "state": "MI",
+          "zip": "48322",
+          "phone": "313-900-1808"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Henry Ford Health- Henry Ford Hospital",
+          "reasoning": "Appears on Henry Ford Health- Henry Ford Hospital's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1588292999",
+      "npi": "1588292999",
+      "name": "KRISTEN WOODWARD, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "200 1ST ST SW, ROCHESTER, MN 55905",
+      "city": "ROCHESTER",
+      "state": "MN",
+      "zip": "55905",
+      "phone": "507-284-2511",
+      "locations": [
+        {
+          "address": "200 1ST ST SW, ROCHESTER, MN 55905",
+          "city": "ROCHESTER",
+          "state": "MN",
+          "zip": "55905",
+          "phone": "507-284-2511"
+        }
+      ],
+      "zips": [
+        "55905"
+      ],
+      "states": [
+        "MN"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "55905,97210,97239|5072842511",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Kristen Woodward, MD",
+      "migs_source": {
+        "program": "Legacy Health Medical Group",
+        "role": "current_fellow",
+        "grad_year": "2026",
+        "source_url": "https://www.legacyhealth.org/for-health-professionals/education-for-health-professionals/graduate-medical-education/fellowship-programs/complex-benign-gynecology/meet-the-faculty"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "secondary_locations": [
+        {
+          "address": "2222 NW LOVEJOY ST STE 304, PORTLAND, OR 97210",
+          "city": "PORTLAND",
+          "state": "OR",
+          "zip": "97210",
+          "phone": "503-413-5787"
+        },
+        {
+          "address": "3181 SW SAM JACKSON PARK RD, PORTLAND, OR 97239",
+          "city": "PORTLAND",
+          "state": "OR",
+          "zip": "97239",
+          "phone": "503-418-4500"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Legacy Health Medical Group",
+          "reasoning": "Appears on Legacy Health Medical Group's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1952864498",
+      "npi": "1952864498",
+      "name": "KELSEY STEWART, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VF0040X",
+      "address": "200 1ST ST SW, ROCHESTER, MN 55905",
+      "city": "ROCHESTER",
+      "state": "MN",
+      "zip": "55905",
+      "phone": "507-284-2511",
+      "locations": [
+        {
+          "address": "200 1ST ST SW, ROCHESTER, MN 55905",
+          "city": "ROCHESTER",
+          "state": "MN",
+          "zip": "55905",
+          "phone": "507-284-2511"
+        }
+      ],
+      "zips": [
+        "55905"
+      ],
+      "states": [
+        "MN"
+      ],
+      "insurance": [],
+      "specialty": "urogyn",
+      "specialtyLabel": "Urogynecology",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "55455,55905|5072842511",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Kelsey Stewart, M.D.",
+      "migs_source": {
+        "program": "Mayo Clinic Rochester",
+        "role": "current_fellow",
+        "grad_year": "2026",
+        "source_url": "https://college.mayo.edu/academics/residencies-and-fellowships/complex-benign-gynecology-fellowship-minnesota/meet-our-fellows/"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "secondary_locations": [
+        {
+          "address": "420 DELWARE ST SE, MINNEAPOLIS, MN 55455",
+          "city": "MINNEAPOLIS",
+          "state": "MN",
+          "zip": "55455",
+          "phone": "612-301-3417"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Mayo Clinic Rochester",
+          "reasoning": "Appears on Mayo Clinic Rochester's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1679153712",
+      "npi": "1679153712",
+      "name": "MONICA ALLEN, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "622 W 168TH ST PH 16-29, NEW YORK, NY 10032",
+      "city": "NEW YORK",
+      "state": "NY",
+      "zip": "10032",
+      "phone": "212-305-2376",
+      "locations": [
+        {
+          "address": "622 W 168TH ST PH 16-29, NEW YORK, NY 10032",
+          "city": "NEW YORK",
+          "state": "NY",
+          "zip": "10032",
+          "phone": "212-305-2376"
+        }
+      ],
+      "zips": [
+        "10032"
+      ],
+      "states": [
+        "NY"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "10032|2123052376",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Monica Allen, MD",
+      "migs_source": {
+        "program": "Columbia University Medical Center",
+        "role": "current_fellow",
+        "grad_year": null,
+        "source_url": "https://www.obgyn.columbia.edu/education/fellowships/meet-our-fellows"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Columbia University Medical Center",
+          "reasoning": "Appears on Columbia University Medical Center's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1821558693",
+      "npi": "1821558693",
+      "name": "SHOBHA SRIDHAR, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "9500 EUCLID AVE, CLEVELAND, OH 44195",
+      "city": "CLEVELAND",
+      "state": "OH",
+      "zip": "44195",
+      "phone": "216-444-6601",
+      "locations": [
+        {
+          "address": "9500 EUCLID AVE, CLEVELAND, OH 44195",
+          "city": "CLEVELAND",
+          "state": "OH",
+          "zip": "44195",
+          "phone": "216-444-6601"
+        }
+      ],
+      "zips": [
+        "44195"
+      ],
+      "states": [
+        "OH"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "20010,44195,60611|2164446601",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Shobha Sridhar, MD",
+      "migs_source": {
+        "program": "Cleveland Clinic Ohio",
+        "role": "current_fellow",
+        "grad_year": "2026",
+        "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "secondary_locations": [
+        {
+          "address": "110 IRVING ST NW DEPT OF, WASHINGTON, DC 20010",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "zip": "20010",
+          "phone": "202-877-8035"
+        },
+        {
+          "address": "675 N SAINT CLAIR ST STE 14-200, CHICAGO, IL 60611",
+          "city": "CHICAGO",
+          "state": "IL",
+          "zip": "60611",
+          "phone": "312-695-7382"
+        }
+      ],
+      "location_pruned_at": "2026-07-27",
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Cleveland Clinic Ohio",
+          "reasoning": "Appears on Cleveland Clinic Ohio's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1942878152",
+      "npi": "1942878152",
+      "name": "LISA BERKOWITZ, DO",
+      "credential": "DO",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "5501 OLD YORK ROAD, PHILADELPHIA, PA 19141",
+      "city": "PHILADELPHIA",
+      "state": "PA",
+      "zip": "19141",
+      "phone": "215-456-8261",
+      "locations": [
+        {
+          "address": "5501 OLD YORK ROAD, PHILADELPHIA, PA 19141",
+          "city": "PHILADELPHIA",
+          "state": "PA",
+          "zip": "19141",
+          "phone": "215-456-8261"
+        }
+      ],
+      "zips": [
+        "19141"
+      ],
+      "states": [
+        "PA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "19141|2154568261",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Lisa Berkowitz, MD",
+      "migs_source": {
+        "program": "Cleveland Clinic Ohio",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "source_url": "https://my.clevelandclinic.org/departments/obgyn-womens-health/medical-professionals/education-programs/minimally-invasive-gynecologic-surgery-fellowship"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Cleveland Clinic Ohio",
+          "reasoning": "Appears on Cleveland Clinic Ohio's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1609413459",
+      "npi": "1609413459",
+      "name": "FLEUR MAK, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207V00000X",
+      "address": "920 N WASHINGTON ST STE 200, SPOKANE, WA 99201",
+      "city": "SPOKANE",
+      "state": "WA",
+      "zip": "99201",
+      "phone": "509-252-4200",
+      "locations": [
+        {
+          "address": "920 N WASHINGTON ST STE 200, SPOKANE, WA 99201",
+          "city": "SPOKANE",
+          "state": "WA",
+          "zip": "99201",
+          "phone": "509-252-4200"
+        }
+      ],
+      "zips": [
+        "99201"
+      ],
+      "states": [
+        "WA"
+      ],
+      "insurance": [],
+      "specialty": "obgyn",
+      "specialtyLabel": "OB/GYN",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "99201|5092524200",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Fleur Mak",
+      "migs_source": {
+        "program": "Dell Medical School – The University of Texas at Austin",
+        "role": "current_fellow",
+        "grad_year": null,
+        "source_url": "https://dellmed.utexas.edu/education/academics/graduate-medical-education/complex-benign-gynecology-fellowship/fellow-listing"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Dell Medical School – The University of Texas at Austin",
+          "reasoning": "Appears on Dell Medical School – The University of Texas at Austin's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1801464136",
+      "npi": "1801464136",
+      "name": "SHELBY HARTWELL, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3100 WESTON RD, WESTON, FL 33331",
+      "city": "WESTON",
+      "state": "FL",
+      "zip": "33331",
+      "phone": "954-659-5000",
+      "locations": [
+        {
+          "address": "3100 WESTON RD, WESTON, FL 33331",
+          "city": "WESTON",
+          "state": "FL",
+          "zip": "33331",
+          "phone": "954-659-5000"
+        }
+      ],
+      "zips": [
+        "33331"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "33331|9546595000",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Shelby Hartwell, MD",
+      "migs_source": {
+        "program": "Cleveland Clinic Florida",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_url_not_found": true,
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Cleveland Clinic Florida",
+          "reasoning": "Appears on Cleveland Clinic Florida's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    },
+    {
+      "id": "1851978415",
+      "npi": "1851978415",
+      "name": "TAYLORE KING, MD",
+      "credential": "MD",
+      "practice": "",
+      "taxonomyCode": "207VG0400X",
+      "address": "3100 WESTON RD, WESTON, FL 33331",
+      "city": "WESTON",
+      "state": "FL",
+      "zip": "33331",
+      "phone": "404-778-7777",
+      "locations": [
+        {
+          "address": "3100 WESTON RD, WESTON, FL 33331",
+          "city": "WESTON",
+          "state": "FL",
+          "zip": "33331",
+          "phone": "404-778-7777"
+        }
+      ],
+      "zips": [
+        "33331"
+      ],
+      "states": [
+        "FL"
+      ],
+      "insurance": [],
+      "specialty": "gyn",
+      "specialtyLabel": "Gynecology",
+      "fellowships": [
+        "MIGS"
+      ],
+      "website": "",
+      "performs_endometriosis_excision": false,
+      "endometriosis_center_of_excellence": false,
+      "endometriosis_focus": false,
+      "verified": false,
+      "status": "new",
+      "locationKey": "33331|4047787777",
+      "missCount": 0,
+      "firstSeen": "2026-07-18",
+      "lastSeen": "2026-07-18",
+      "practice_location_source": "nppes",
+      "location_conflict": null,
+      "roster_name": "Taylore King, MD",
+      "migs_source": {
+        "program": "Cleveland Clinic Florida",
+        "role": "current_fellow",
+        "grad_year": "2027",
+        "source_url": "https://my.clevelandclinic.org/florida/medical-professionals/education/graduate-medical-education/minimally-invasive-gynecological-surgery-fellowship"
+      },
+      "match_confidence": 0.7,
+      "needsReview": true,
+      "bio_status": "ok",
+      "bio_url_not_found": true,
+      "review_status": "dropped",
+      "review_conflict": "badged_but_still_in_training",
+      "review_evidence": {
+        "ours": {
+          "fellowships": [
+            "MIGS"
+          ],
+          "note": "displayed as MIGS fellowship-trained"
+        },
+        "audit": {
+          "verdict": "still in training",
+          "program": "Cleveland Clinic Florida",
+          "reasoning": "Appears on Cleveland Clinic Florida's CURRENT-fellow roster — fellowship not yet completed (may have graduated since the page was written)."
+        }
+      },
+      "review_ruled_by": "human",
+      "review_ruled_at": "2026-07-31",
+      "review_round": "verify2-2026-07-31",
+      "review_note": "current fellow",
+      "current_fellow": true
+    }
+  ]
+}
