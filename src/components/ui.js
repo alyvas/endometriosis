@@ -11,6 +11,33 @@ export function Card({ style, children }) {
   return <View style={[styles.card, style]}>{children}</View>;
 }
 
+/**
+ * The page header: eyebrow, title, and an optional standfirst.
+ *
+ * WHY THIS IS A COMPONENT. Five screens each hand-rolled the same three lines, and the spacing
+ * drifted to four different rhythms. The cause is structural rather than careless: the three
+ * <Text> elements were direct children of the screen's ScrollView, so the container's `gap`
+ * fired BETWEEN them and then each screen layered its own margins on top. Change the container
+ * gap for an unrelated reason and the header silently re-spaces.
+ *
+ * Wrapping them in a View with no gap of its own fixes that for good: the header spaces itself
+ * internally, and the container's gap applies once, to the block. Screens pass content, never
+ * spacing.
+ *
+ * `children` renders in the standfirst slot, so a screen can pass rich text (bold spans, links)
+ * rather than a plain string.
+ */
+export function PageHeader({ kicker, title, sub, children }) {
+  const body = children ?? sub;
+  return (
+    <View style={styles.pageHeader}>
+      {kicker ? <Text style={styles.pageKicker}>{kicker}</Text> : null}
+      <Text style={styles.pageTitle}>{title}</Text>
+      {body ? <Text style={styles.pageSub}>{body}</Text> : null}
+    </View>
+  );
+}
+
 export function PrimaryButton({ title, onPress, disabled, style }) {
   return (
     <Pressable
@@ -69,6 +96,30 @@ export function SectionLabel({ children }) {
 }
 
 const styles = StyleSheet.create({
+  // Page header. One rhythm for every screen: 8px eyebrow-to-title, 12px title-to-standfirst.
+  // The wrapper deliberately sets no gap, so a screen's container gap cannot reach inside.
+  pageHeader: { width: '100%' },
+  pageKicker: {
+    color: colors.primary,
+    fontSize: font.tiny,
+    fontWeight: '800',
+    letterSpacing: 1.2,
+    marginBottom: spacing.sm,
+  },
+  pageTitle: {
+    color: colors.text,
+    fontFamily: fonts.serif,
+    fontSize: font.h1,
+    fontWeight: '700',
+    lineHeight: Math.round(font.h1 * 1.18),
+  },
+  pageSub: {
+    color: colors.textMuted,
+    fontSize: font.small,
+    lineHeight: 21,
+    marginTop: spacing.md,
+  },
+
   card: {
     backgroundColor: colors.surface,
     borderRadius: radius.lg,

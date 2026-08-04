@@ -2,7 +2,7 @@ import React from 'react';
 import { Text, ScrollView, StyleSheet } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { Card, PrimaryButton } from '../src/components/ui';
+import { Card, PrimaryButton, PageHeader } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, font, fonts } from '../src/theme';
 
@@ -22,12 +22,11 @@ export default function Checks() {
       style={styles.screen}
       contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + spacing.xxl }]}
     >
-      <Text style={styles.kicker}>SYMPTOM SCREENING</Text>
-      <Text style={styles.title}>Symptom screening</Text>
-      <Text style={styles.sub}>
-        A short, private questionnaire based on published endometriosis screening research,
-        followed by guidance on what to do next.
-      </Text>
+      <PageHeader
+        kicker="SYMPTOM SCREENING"
+        title="Symptom screening"
+        sub="A short, private questionnaire based on published endometriosis screening research, followed by guidance on what to do next."
+      />
 
       <Card style={styles.card}>
         <PrimaryButton
@@ -50,14 +49,5 @@ const styles = StyleSheet.create({
     alignSelf: 'center',
     paddingTop: spacing.xl,
   },
-  kicker: { color: colors.primary, fontSize: font.tiny, fontWeight: '800', letterSpacing: 1.2 },
-  title: {
-    color: colors.text,
-    fontFamily: fonts.serif,
-    fontSize: font.h1,
-    fontWeight: '700',
-    marginTop: spacing.xs,
-  },
-  sub: { color: colors.textMuted, fontSize: font.small, lineHeight: 21, marginBottom: spacing.xs },
   card: { gap: spacing.sm },
 });

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Text, View, ScrollView, StyleSheet, Pressable, Linking } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Card } from '../src/components/ui';
+import { Card, PageHeader } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, font, fonts } from '../src/theme';
 import { QUESTIONS, THRESHOLDS, MAX_SCORE, CITATION } from '../src/data/chapronScore';
@@ -131,13 +131,11 @@ export default function About() {
       style={styles.screen}
       contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + spacing.xxl }]}
     >
-      <Text style={styles.kicker}>ABOUT</Text>
-      <Text style={styles.h1}>How this screening works</Text>
-      <Text style={styles.sub}>
-        EndoScreen uses three questionnaires from published research. Each one is implemented
-        exactly as its authors published it, including the scoring. They ask different things and
-        suit different people, so you can take one or compare across them.
-      </Text>
+      <PageHeader
+        kicker="ABOUT"
+        title="How this screening works"
+        sub="EndoScreen uses three questionnaires from published research. Each one is implemented exactly as its authors published it, including the scoring. They ask different things and suit different people, so you can take one or compare across them."
+      />
 
       {CHECKS.map((c) => (
         <CheckBox key={c.key} check={c} />
@@ -166,20 +164,12 @@ const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   content: {
     padding: spacing.lg,
+    paddingTop: spacing.xl,
     gap: spacing.lg,
     maxWidth: 640,
     width: '100%',
     alignSelf: 'center',
   },
-  kicker: { color: colors.primary, fontSize: font.tiny, fontWeight: '800', letterSpacing: 1.2 },
-  h1: {
-    color: colors.text,
-    fontFamily: fonts.serif,
-    fontSize: font.h1,
-    fontWeight: '700',
-    marginTop: spacing.xs,
-  },
-  sub: { color: colors.textMuted, fontSize: font.small, lineHeight: 21 },
   h2: { color: colors.text, fontSize: font.h3, fontWeight: '800', marginBottom: spacing.sm },
   h3: {
     color: colors.text,

@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { Card, Chip, SectionLabel } from '../src/components/ui';
+import { Card, Chip, SectionLabel, PageHeader } from '../src/components/ui';
 import { colors, spacing, radius, font, fonts, shadow } from '../src/theme';
 import {
   searchSurgeons,
@@ -183,8 +183,16 @@ export default function FindCare() {
       contentContainerStyle={[styles.content, { maxWidth: wide ? 1040 : 640, paddingBottom: insets.bottom + spacing.xxl }]}
       keyboardShouldPersistTaps="handled"
     >
-      <Text style={styles.kicker}>FIND CARE</Text>
-      <Text style={styles.title}>Search for a provider near you</Text>
+      <PageHeader kicker="FIND CARE" title="Search for a provider near you">
+        Find endometriosis specialists. Search by <Text style={styles.bold}>zip code</Text> or by{' '}
+        <Text style={styles.bold}>state</Text>, then press <Text style={styles.bold}>Search</Text>.
+        {UNVERIFIED_STATES.length ? (
+          <Text>
+            {' '}Unfortunately, we were not able to verify endometriosis providers in these
+            states: <Text style={styles.bold}>{UNVERIFIED_STATES.map((x) => x.name).join(', ')}</Text>.
+          </Text>
+        ) : null}
+      </PageHeader>
 
       {/* Where the "Center of Excellence" designation comes from, stated up front so a patient
           can check the accrediting body rather than take the badge on faith. */}
@@ -194,17 +202,6 @@ export default function FindCare() {
           <Text style={styles.srcNoteLink}>Surgical Review Corporation (SRC)</Text>.
         </Text>
       </Pressable>
-
-      <Text style={styles.intro}>
-        Find endometriosis specialists. Search by <Text style={styles.bold}>zip code</Text> or by{' '}
-        <Text style={styles.bold}>state</Text>, then press <Text style={styles.bold}>Search</Text>.
-        {UNVERIFIED_STATES.length ? (
-          <Text>
-            {' '}Unfortunately, we were not able to verify endometriosis providers in these
-            states: <Text style={styles.bold}>{UNVERIFIED_STATES.map((x) => x.name).join(', ')}</Text>.
-          </Text>
-        ) : null}
-      </Text>
 
       <Card style={styles.searchCard}>
         {/* ZIP and state on one line — they take up less room and read as one control. */}
@@ -500,19 +497,11 @@ const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   content: {
     padding: spacing.lg,
+    paddingTop: spacing.xl,
     gap: spacing.lg,
     maxWidth: 640,
     width: '100%',
     alignSelf: 'center',
-  },
-  kicker: { color: colors.primary, fontSize: font.tiny, fontWeight: '800', letterSpacing: 1.2 },
-  title: {
-    color: colors.text,
-    fontFamily: fonts.serif,
-    fontSize: font.h1,
-    fontWeight: '700',
-    marginTop: spacing.xs,
-    marginBottom: spacing.sm,
   },
   srcNote: {
     color: colors.textMuted,

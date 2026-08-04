@@ -2,7 +2,7 @@ import React from 'react';
 import { Text, View, ScrollView, StyleSheet, Pressable } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { Card, PrimaryButton, SecondaryButton } from '../src/components/ui';
+import { Card, PrimaryButton, SecondaryButton, PageHeader } from '../src/components/ui';
 import { Disclaimer } from '../src/components/Disclaimer';
 import { colors, spacing, radius, font, fonts } from '../src/theme';
 
@@ -18,14 +18,11 @@ export default function Home() {
         { paddingTop: spacing.xl, paddingBottom: insets.bottom + spacing.xxl },
       ]}
     >
-      <View style={styles.hero}>
-        <Text style={styles.kicker}>ENDOMETRIOSIS SCREENING</Text>
-        <Text style={styles.title}>Understand your symptoms.{'\n'}Take the next step.</Text>
-        <Text style={styles.subtitle}>
-          A short, private questionnaire based on published endometriosis screening
-          research. Then help finding a specialist near you.
-        </Text>
-      </View>
+      <PageHeader
+        kicker="ENDOMETRIOSIS SCREENING"
+        title={'Understand your symptoms.\nTake the next step.'}
+        sub="A short, private questionnaire based on published endometriosis screening research. Then help finding a specialist near you."
+      />
 
       {/* ONE general button (owner directive 2026-08-01) — choosing between the three
           validated instruments happens on /choose-check, not here. The disclaimer and the
@@ -77,30 +74,6 @@ const styles = StyleSheet.create({
     maxWidth: 640,
     width: '100%',
     alignSelf: 'center',
-  },
-  hero: {
-    marginBottom: spacing.sm,
-  },
-  kicker: {
-    color: colors.primary,
-    fontWeight: '800',
-    fontSize: font.tiny,
-    letterSpacing: 1.2,
-    marginBottom: spacing.sm,
-  },
-  title: {
-    color: colors.text,
-    fontFamily: fonts.serif,
-    fontSize: font.h1,
-    fontWeight: '600',
-    lineHeight: 37,
-    letterSpacing: -0.3,
-    marginBottom: spacing.md,
-  },
-  subtitle: {
-    color: colors.textMuted,
-    fontSize: font.body,
-    lineHeight: 23,
   },
   ctaCard: {
     gap: spacing.md,

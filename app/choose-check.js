@@ -2,7 +2,7 @@ import React from 'react';
 import { Text, View, ScrollView, StyleSheet, Pressable } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { Card } from '../src/components/ui';
+import { Card, PageHeader } from '../src/components/ui';
 import { colors, spacing, font, fonts } from '../src/theme';
 import { QUESTIONS } from '../src/data/chapronScore';
 import { FAUCONNIER_QUESTIONS } from '../src/data/fauconnierScore';
@@ -48,12 +48,11 @@ export default function ChooseCheck() {
       style={styles.screen}
       contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + spacing.xxl }]}
     >
-      <Text style={styles.kicker}>SYMPTOM SCREENING</Text>
-      <Text style={styles.title}>Which check is right for you?</Text>
-      <Text style={styles.sub}>
-        Each is a published, validated endometriosis screening questionnaire. Pick the one
-        that fits. You can take another afterwards.
-      </Text>
+      <PageHeader
+        kicker="SYMPTOM SCREENING"
+        title="Which check is right for you?"
+        sub="Each is a published, validated endometriosis screening questionnaire. Pick the one that fits. You can take another afterwards."
+      />
 
       {CHECKS.map((c) => (
         <Pressable
@@ -84,15 +83,6 @@ const styles = StyleSheet.create({
     alignSelf: 'center',
     paddingTop: spacing.xl,
   },
-  kicker: { color: colors.primary, fontSize: font.tiny, fontWeight: '800', letterSpacing: 1.2 },
-  title: {
-    color: colors.text,
-    fontFamily: fonts.serif,
-    fontSize: font.h1,
-    fontWeight: '700',
-    marginTop: spacing.xs,
-  },
-  sub: { color: colors.textMuted, fontSize: font.small, lineHeight: 21, marginBottom: spacing.xs },
   option: { borderRadius: 6 },
   optionPressed: { opacity: 0.7 },
   optionCard: { gap: 2 },
